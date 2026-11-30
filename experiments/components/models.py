@@ -1,9 +1,12 @@
 """Chat models behind one interface, whatever serves the model.
 
-Every model receives the prompt as a single user message. A model generates a
-list of prompts and returns one text per prompt, in order. A model can also
-return the log-probability of each of a few answers to one prompt. Libraries
-are imported inside each class, so a backend needs only its own dependencies.
+Each model is a component of configurations.models, which an experiment builds
+from its model key only when it has work left. Every model receives the prompt
+as a single user message. A model generates a list of prompts with the
+decoding of the experiment and returns one text per prompt, in order. A model
+can also return the log-probability of each of a few answers to one prompt.
+Libraries are imported inside each class, so a model needs only its own
+dependencies.
 """
 
 import functools
@@ -20,18 +23,23 @@ logger = logging.getLogger(__name__)
 
 
 class ChatModel(ABC):
-    """A chat model shared by every experiment.
-
-    Every backend accepts arbitrary keyword arguments, since an experiment
-    passes the parameters of every backend.
-    """
+    """A chat model shared by every experiment."""
 
     def reseed(self, seed: int):
         """Seed the sampling of the model. A model without a seed ignores it."""
 
     @abstractmethod
-    def generate(self, prompts: list[str]) -> list[str]:
-        """Return one text per prompt, in order."""
+    def generate(
+        self,
+        prompts: list[str],
+        max_new_tokens: int,
+        temperature: float,
+        top_p: float,
+    ) -> list[str]:
+        """Return one text per prompt, in order.
+
+        A temperature of 0 decodes greedily.
+        """
 
     def answer_logprobs(self, prompt: str, answers: list[list[str]]) -> list[float]:
         """Return the log-probability that the model answers ``prompt`` with each
@@ -42,57 +50,24 @@ class ChatModel(ABC):
         """
         raise NotImplementedError(f"{type(self).__name__} returns no probabilities")
 
-
-def report_stops(stops: Counter, expected: str):
-    """Print how many answers stopped for a reason other than ``expected``.
-
-    A refused or truncated answer reads as a blank, so the log keeps the count.
-    """
-    unexpected = {reason: n for reason, n in stops.items() if reason != expected}
-    if unexpected:
-        logger.warning("Answers not ended by %s: %s", expected, unexpected)
-
-
-def needs_bos(tokenizer) -> bool:
-    """Tell whether the tokenizer must add the BOS token to a chat prompt.
-
-    A chat template that writes the BOS token of the tokenizer itself needs no
-    second one. A tokenizer without a BOS token adds none.
-    """
-    if tokenizer.bos_token is None:
-        return False
-    text = tokenizer.apply_chat_template(
-        [{"role": "user", "content": ""}], add_generation_prompt=True, tokenize=False
-    )
-    return not text.startswith(tokenizer.bos_token)
-
-
-def logsumexp(values: list[float]) -> float:
-    """Return log(sum(exp(values))), or NaN for no values."""
-    if not values:
-        return math.nan
-    top = max(values)
-    return top + math.log(sum(math.exp(value - top) for value in values))
+    @staticmethod
+    def logsumexp(values: list[float]) -> float:
+        """Return log(sum(exp(values))), or NaN for no values."""
+        if not values:
+            return math.nan
+        top = max(values)
+        return top + math.log(sum(math.exp(value - top) for value in values))
 
 
 class HFModel(ChatModel):
     """A Hugging Face chat model on the local GPUs, in bfloat16.
 
-    A temperature or a nucleus threshold left to None keeps the default of the
-    model. Deterministic mode runs PyTorch deterministic algorithms, which
-    slows generation.
+    Deterministic mode runs PyTorch deterministic algorithms, which slows
+    generation.
     """
 
     def __init__(
-        self,
-        model_name: str,
-        max_new_tokens: int,
-        batch_size: int,
-        do_sample: bool = True,
-        temperature: float | None = None,
-        top_p: float | None = None,
-        deterministic: bool = False,
-        **kwargs,
+        self, model_name: str, batch_size: int, deterministic: bool, seeded: bool
     ):
         import torch
         from transformers import (
@@ -107,17 +82,27 @@ class HFModel(ChatModel):
         self.tokenizer = AutoTokenizer.from_pretrained(model_name, padding_side="left")
         if self.tokenizer.pad_token is None:
             self.tokenizer.pad_token = self.tokenizer.eos_token
-        self.add_bos = needs_bos(self.tokenizer)
+        self.add_bos = self.needs_bos(self.tokenizer)
         self.model = AutoModelForCausalLM.from_pretrained(
             model_name, device_map="auto", dtype=torch.bfloat16
         )
-        self.max_new_tokens = max_new_tokens
         self.batch_size = batch_size
-        self.decoding = {"do_sample": do_sample}
-        if do_sample and temperature is not None:
-            self.decoding["temperature"] = temperature
-        if do_sample and top_p is not None:
-            self.decoding["top_p"] = top_p
+
+    @staticmethod
+    def needs_bos(tokenizer) -> bool:
+        """Tell whether the tokenizer must add the BOS token to a chat prompt.
+
+        A chat template that writes the BOS token of the tokenizer itself needs
+        no second one. A tokenizer without a BOS token adds none.
+        """
+        if tokenizer.bos_token is None:
+            return False
+        text = tokenizer.apply_chat_template(
+            [{"role": "user", "content": ""}],
+            add_generation_prompt=True,
+            tokenize=False,
+        )
+        return not text.startswith(tokenizer.bos_token)
 
     def reseed(self, seed: int):
         from transformers import set_seed
@@ -141,18 +126,21 @@ class HFModel(ChatModel):
             add_special_tokens=self.add_bos,
         ).to(self.model.device)
 
-    def generate(self, prompts: list[str]) -> list[str]:
+    def generate(self, prompts, max_new_tokens, temperature, top_p):
         import torch
 
+        decoding = {"do_sample": temperature > 0}
+        if temperature > 0:
+            decoding |= {"temperature": temperature, "top_p": top_p}
         outputs = []
         for start in range(0, len(prompts), self.batch_size):
             inputs = self.encode(prompts[start : start + self.batch_size])
             with torch.inference_mode():
                 generated = self.model.generate(
                     **inputs,
-                    max_new_tokens=self.max_new_tokens,
+                    max_new_tokens=max_new_tokens,
                     pad_token_id=self.tokenizer.pad_token_id,
-                    **self.decoding,
+                    **decoding,
                 )
             outputs += self.tokenizer.batch_decode(
                 generated[:, inputs["input_ids"].shape[-1] :], skip_special_tokens=True
@@ -216,7 +204,7 @@ class HFModel(ChatModel):
                     )
                     logprob += later[range(len(ids) - 1), ids[1:]].sum().item()
                 logprobs.append(logprob)
-            result.append(logsumexp(logprobs))
+            result.append(self.logsumexp(logprobs))
         if not all(map(math.isfinite, result)):
             raise RuntimeError(f"non-finite log-probabilities {result} for {prompt!r}")
         return result
@@ -233,51 +221,66 @@ class OpenAIModel(ChatModel):
     def __init__(
         self,
         model_name: str,
-        temperature: float | None,
         base_url: str | None,
         reasoning_effort: str | None,
         max_retries: int,
-        top_logprobs: int | None = None,
-        **kwargs,
+        top_logprobs: int,
+        seeded: bool,
     ):
         from openai import OpenAI
 
         self.client = OpenAI(base_url=base_url, max_retries=max_retries)
         self.model_name = model_name
+        self.reasoning = (
+            {} if reasoning_effort is None else {"reasoning_effort": reasoning_effort}
+        )
         self.top_logprobs = top_logprobs
-        self.sampling = {} if temperature is None else {"temperature": temperature}
-        if reasoning_effort is not None:
-            self.sampling["reasoning_effort"] = reasoning_effort
 
-    def complete(self, prompt: str, **options):
+    @staticmethod
+    def report_stops(stops: Counter, expected: str):
+        """Log how many answers stopped for a reason other than ``expected``.
+
+        A refused or truncated answer reads as a blank, so the log keeps the
+        count.
+        """
+        unexpected = {reason: n for reason, n in stops.items() if reason != expected}
+        if unexpected:
+            logger.warning(f"Answers not ended by {expected}: {unexpected}")
+
+    def complete(self, prompt: str, temperature: float, **options):
         return self.client.chat.completions.create(
             model=self.model_name,
             messages=[{"role": "user", "content": prompt}],
-            **self.sampling,
+            temperature=temperature,
+            **self.reasoning,
             **options,
         ).choices[0]
 
-    def generate(self, prompts: list[str]) -> list[str]:
+    def generate(self, prompts, max_new_tokens, temperature, top_p):
+        """Answer every prompt in turn. The token budget and the nucleus
+        threshold are not sent, as GPT received neither before."""
         outputs, stops = [], Counter()
         for prompt in prompts:
-            choice = self.complete(prompt)
+            choice = self.complete(prompt, temperature)
             stops[choice.finish_reason] += 1
             outputs.append(choice.message.content or "")
-        report_stops(stops, expected="stop")
+        self.report_stops(stops, expected="stop")
         return outputs
 
     def answer_logprobs(self, prompt: str, answers: list[list[str]]) -> list[float]:
         """Score every answer from the alternatives of the first answer token.
 
-        The API returns only the ``top_logprobs`` likeliest first tokens. A
-        spelling counts when one of them equals it, so a spelling of several
-        tokens, or one outside the alternatives, is not scored. An answer
-        without a scored spelling is NaN.
+        The API returns only the ``top_logprobs`` likeliest first tokens, at
+        temperature 0. A spelling counts when one of them equals it, so a
+        spelling of several tokens, or one outside the alternatives, is not
+        scored. An answer without a scored spelling is NaN.
         """
-        choice = self.complete(prompt, logprobs=True, top_logprobs=self.top_logprobs)
+        choice = self.complete(
+            prompt, 0.0, logprobs=True, top_logprobs=self.top_logprobs
+        )
         top = choice.logprobs.content[0].top_logprobs
         return [
-            logsumexp([t.logprob for t in top if t.token.strip() in spellings])
+            self.logsumexp([t.logprob for t in top if t.token.strip() in spellings])
             for spellings in answers
         ]
 
@@ -292,7 +295,7 @@ class RandomModel(ChatModel):
     members gives a blank answer.
     """
 
-    def __init__(self, dataset_path: str, **kwargs):
+    def __init__(self, dataset_path: str, seeded: bool):
         df = pd.read_csv(dataset_path, index_col=0)
         members = pd.concat([df[column] for column in ("english", "german", "spanish")])
         self.words = sorted(set(members.dropna().str.strip().str.lower()))
@@ -301,17 +304,10 @@ class RandomModel(ChatModel):
     def reseed(self, seed: int):
         self.rng.seed(seed)
 
-    def generate(self, prompts: list[str]) -> list[str]:
+    def generate(self, prompts, max_new_tokens=None, temperature=None, top_p=None):
         outputs = []
         for prompt in prompts:
             letter = re.search(r'"(\w)"', prompt).group(1).lower()
             candidates = [word for word in self.words if word.startswith(letter)]
             outputs.append(self.rng.choice(candidates) if candidates else "")
         return outputs
-
-
-BACKENDS = {
-    "hf": HFModel,
-    "openai": OpenAIModel,
-    "random": RandomModel,
-}

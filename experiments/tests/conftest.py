@@ -1,26 +1,36 @@
-"""Fixtures shared by the tests of the rating, pairwise and logprob experiments."""
+"""Fixtures shared by the tests of every experiment."""
 
+from pathlib import Path
 from types import SimpleNamespace
 
 import pandas as pd
 import pytest
+from cinnamon.registry import Registry
 
 from components import models
 
 
+@pytest.fixture(scope="session", autouse=True)
+def registry():
+    """Build the registry once, as run.py does."""
+    Registry.build(directory=Path(__file__).parents[1])
+
+
 class FakeModel(models.ChatModel):
-    """Answers with ``reply(prompt)`` and records every seed and prompt."""
+    """Answers with ``reply(prompt)`` and records every seed, prompt and
+    decoding."""
 
     def __init__(self, reply=lambda prompt: "5", logprobs=None):
         self.reply = reply
         self.logprobs = logprobs
-        self.seeds, self.prompts = [], []
+        self.seeds, self.prompts, self.decodings = [], [], []
 
     def reseed(self, seed):
         self.seeds.append(seed)
 
-    def generate(self, prompts):
+    def generate(self, prompts, **decoding):
         self.prompts += prompts
+        self.decodings.append(decoding)
         return [self.reply(prompt) for prompt in prompts]
 
     def answer_logprobs(self, prompt, answers):
@@ -47,33 +57,36 @@ def dataset(tmp_path):
 
 @pytest.fixture
 def backend(monkeypatch):
-    """Serve ``backend.model`` as the hf backend and count its loads."""
+    """Build ``backend.model`` for every model key, and count the builds.
+
+    The keys of the experiments still build through the registry.
+    """
     holder = SimpleNamespace(model=FakeModel(), loads=0)
+    build = Registry.from_key
 
-    def load(**kwargs):
-        holder.loads += 1
-        return holder.model
+    def from_key(key, **overrides):
+        if key.name == "model":
+            holder.loads += 1
+            return holder.model
+        return build(key, **overrides)
 
-    monkeypatch.setitem(models.BACKENDS, "hf", load)
+    monkeypatch.setattr(Registry, "from_key", from_key)
     return holder
 
 
 @pytest.fixture
 def build(tmp_path):
-    """Build a component of experiments 1 to 3 on ``dataset``, Spanish, with
-    small defaults changed by ``overrides``."""
+    """Build the Llama configuration of ``experiment`` in Spanish on
+    ``dataset``, with ``overrides`` applied."""
 
-    def make(component, dataset, **overrides):
-        params = dict(
-            dataset_path=str(dataset),
-            results_dir=str(tmp_path / "results"),
-            language="spanish",
-            limit=None,
-            overwrite=False,
-            backend="hf",
-            model_tag="llama",
-            model_name="unused",
-        )
-        return component(**params | overrides)
+    def make(experiment, dataset, **overrides):
+        from run import select_keys
+
+        (key,) = select_keys(experiment, ["llama"], {"language": ["spanish"]})
+        params = {
+            "dataset_path": str(dataset),
+            "results_dir": str(tmp_path / "results"),
+        }
+        return Registry.from_key(key, **params | overrides)
 
     return make

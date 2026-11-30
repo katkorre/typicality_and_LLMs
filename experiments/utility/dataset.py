@@ -27,3 +27,14 @@ def load_members(
     df = df[df[language].fillna("").astype(str).str.strip() != ""]
     categories = df["concept"].unique()[:limit]
     return df[df["concept"].isin(categories)].rename_axis("row")
+
+
+def load_gold(dataset_path: str, language: str) -> pd.DataFrame:
+    """Return the Scattergories gold members of ``language``, with typicality.
+
+    The columns are ``category``, ``member`` and ``typicality``.
+    """
+    members = load_members(dataset_path, language)
+    gold = members[["concept", language, typicality_column(language)]]
+    gold.columns = ["category", "member", "typicality"]
+    return gold.reset_index(drop=True)

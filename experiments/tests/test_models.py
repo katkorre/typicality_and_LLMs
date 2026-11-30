@@ -12,7 +12,9 @@ DATASET = "../data/typicalities_dataset.csv"
 
 
 def test_random_model_answers_with_the_letter_of_the_prompt():
-    model = models.RandomModel(DATASET)
+    """The random model answers with a dataset word of the prompt letter, repeatably
+    for a seed."""
+    model = models.RandomModel(DATASET, seeded=True)
     prompts = [
         Agent("a", None, ["animal"], language, None).build_prompt(letter, "animal")
         for language in ("english", "german", "spanish")
@@ -38,17 +40,21 @@ class TemplateTokenizer:
 
 
 def test_bos_is_added_only_when_the_template_lacks_it():
-    assert not models.needs_bos(TemplateTokenizer("<bos>", "<bos><user>"))
-    assert models.needs_bos(TemplateTokenizer("<bos>", "<user>"))
-    assert not models.needs_bos(TemplateTokenizer(None, "<user>"))
+    """The BOS token is added only when the chat template does not write it."""
+    needs_bos = models.HFModel.needs_bos
+    assert not needs_bos(TemplateTokenizer("<bos>", "<bos><user>"))
+    assert needs_bos(TemplateTokenizer("<bos>", "<user>"))
+    assert not needs_bos(TemplateTokenizer(None, "<user>"))
 
 
 def test_unexpected_stops_are_reported(caplog):
+    """Answers that end for another reason than the expected one are logged."""
     from collections import Counter
 
-    models.report_stops(Counter({"end_turn": 5}), expected="end_turn")
+    report_stops = models.OpenAIModel.report_stops
+    report_stops(Counter({"end_turn": 5}), expected="end_turn")
     assert not caplog.records
-    models.report_stops(Counter({"end_turn": 3, "max_tokens": 2}), expected="end_turn")
+    report_stops(Counter({"end_turn": 3, "max_tokens": 2}), expected="end_turn")
     assert "{'max_tokens': 2}" in caplog.text
 
 
@@ -74,6 +80,8 @@ def fake_sdk(monkeypatch, module, client_class, create):
 
 
 def test_openai_model_sends_the_sampling_and_reports_stops(monkeypatch, caplog):
+    """GPT receives the temperature and the reasoning effort, but no top-p or token
+    budget."""
     from types import SimpleNamespace
 
     requests = []
@@ -89,29 +97,35 @@ def test_openai_model_sends_the_sampling_and_reports_stops(monkeypatch, caplog):
     created = fake_sdk(monkeypatch, "openai", "OpenAI", create)
     model = models.OpenAIModel(
         model_name="gpt",
-        temperature=0.9,
         base_url=None,
         reasoning_effort="none",
         max_retries=8,
+        top_logprobs=20,
+        seeded=False,
     )
     assert created["max_retries"] == 8
-    assert model.generate(["a", "b"]) == ["Cat", ""]
-    assert requests[0]["temperature"] == 0.9
+    decoding = {"max_new_tokens": 30, "temperature": 0.8, "top_p": 0.9}
+    assert model.generate(["a", "b"], **decoding) == ["Cat", ""]
+    assert requests[0]["temperature"] == 0.8
     assert requests[0]["reasoning_effort"] == "none"
+    assert "top_p" not in requests[0] and "max_tokens" not in requests[0]
     assert "{'length': 1}" in caplog.text
 
     requests.clear()
     models.OpenAIModel(
         model_name="gpt",
-        temperature=None,
         base_url=None,
         reasoning_effort=None,
         max_retries=8,
-    ).generate(["a"])
-    assert "temperature" not in requests[0] and "reasoning_effort" not in requests[0]
+        top_logprobs=20,
+        seeded=False,
+    ).generate(["a"], **decoding)
+    assert "reasoning_effort" not in requests[0]
 
 
 def test_openai_scores_answers_from_the_first_token_alternatives(monkeypatch):
+    """GPT scores an answer from its first-token alternatives, and NaN when it is
+    missing."""
     requests = []
     alternatives = [("Sí", -0.1), ("Si", -2.5), (" No", -3.0), ("Ne", -4.0)]
 
@@ -125,11 +139,11 @@ def test_openai_scores_answers_from_the_first_token_alternatives(monkeypatch):
     fake_sdk(monkeypatch, "openai", "OpenAI", create)
     model = models.OpenAIModel(
         model_name="gpt",
-        temperature=0.0,
         base_url=None,
         reasoning_effort="none",
         max_retries=8,
         top_logprobs=20,
+        seeded=False,
     )
     yes, no, nein = model.answer_logprobs("q", [["Sí", "Si"], ["No"], ["Nein"]])
     assert yes == pytest.approx(math.log(math.exp(-0.1) + math.exp(-2.5)))
@@ -141,6 +155,8 @@ def test_openai_scores_answers_from_the_first_token_alternatives(monkeypatch):
 
 @pytest.mark.parametrize("architecture", ["llama", "gemma3"])
 def test_hf_log_probabilities_match_the_model(architecture):
+    """The float32 answer log-probabilities equal those of a full forward pass of tiny
+    Llama and Gemma 3 models."""
     torch = pytest.importorskip("torch")
     transformers = pytest.importorskip("transformers")
 
@@ -188,3 +204,32 @@ def test_hf_log_probabilities_match_the_model(architecture):
     want = [brute([5]), brute([7, 11, 13])]
     want.append(math.log(math.exp(want[0]) + math.exp(want[1])))
     assert got == pytest.approx(want, abs=1e-4)
+
+
+def test_hf_decoding_is_greedy_at_temperature_zero(monkeypatch):
+    """Temperature 0 decodes greedily, and a positive temperature samples with top-p."""
+    torch = pytest.importorskip("torch")
+
+    calls = []
+
+    class Network:
+        device = "cpu"
+
+        def generate(self, input_ids, **kwargs):
+            calls.append(kwargs)
+            return torch.cat([input_ids, torch.ones_like(input_ids[:, :1])], dim=1)
+
+    class Tokenizer:
+        pad_token_id = 0
+
+        def batch_decode(self, ids, **kwargs):
+            return ["x"] * len(ids)
+
+    model = models.HFModel.__new__(models.HFModel)
+    model.model, model.tokenizer, model.batch_size = Network(), Tokenizer(), 8
+    model.encode = lambda prompts: {"input_ids": torch.zeros(len(prompts), 3).long()}
+    model.generate(["a"], max_new_tokens=5, temperature=0.0, top_p=0.9)
+    model.generate(["a"], max_new_tokens=5, temperature=0.8, top_p=0.9)
+    assert calls[0]["do_sample"] is False and "temperature" not in calls[0]
+    assert calls[1]["do_sample"] is True
+    assert calls[1]["temperature"] == 0.8 and calls[1]["top_p"] == 0.9

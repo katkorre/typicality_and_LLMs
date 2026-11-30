@@ -72,13 +72,13 @@ that cannot be parsed is final. A parser accepts an answer only when it is the
 expected choice alone, possibly surrounded by punctuation or markdown, so the
 rating and pairwise answers follow the same rule.
 
-The rating experiment samples every answer with the seed plus the dataset row
-of the member, so an answer does not depend on the order of the members. The
-Hugging Face models of every experiment run PyTorch deterministic algorithms,
-so a rerun on the same hardware, software and seed repeats every answer.
-Deterministic mode changes no sampling distribution, but it slows
-generation. The rating experiment keeps the default sampling of each model, and
-the pairwise experiment decodes greedily. GPT answers with temperature 0.
+Experiments 1 to 3 do not sample. Rating and pairwise decode Llama and Gemma
+greedily and ask GPT with temperature 0, and logprob reads probabilities
+without generating. A rating prompt is asked alone, so its answer never
+depends on the other prompts of a batch. The Hugging Face models run PyTorch
+deterministic algorithms, so a rerun on the same hardware and software repeats
+every answer. Deterministic mode changes no sampling distribution, but it
+slows generation.
 
 ## Evaluation
 
@@ -95,6 +95,26 @@ values above 0.9 and below 0.1.
 
 The table goes to
 `../results/<experiment>/evaluation.csv`, one row per model and language.
+
+## Category names
+
+The prompts name each category in their own language, while the first runs
+of experiments 1 and 3 named it in English. The command
+`uv run python run.py category_check` measures whether this changes the
+answers, in German and Spanish. For every member, it asks the rating prompt
+and the logprob prompt once with the translated name and once with the
+English one. Neither prompt is sampled, so any difference comes from the
+name.
+
+The results go to `../results/category_check/<model>/<language>`, with one
+column per condition in `results.csv`. The file `summary.csv` compares the
+conditions over the members whose name differs between the two languages.
+Every German category differs, and so does every Spanish one except `animal`.
+The summary reports how many ratings parsed with each name. Over the
+members with both ratings parsed, it reports the share of identical ratings
+and their mean absolute difference. For logprob, it reports the mean absolute change of the log-odds and the share of
+members whose more likely answer flips. It also reports the Spearman
+correlation of each condition with the other and with the human norms.
 
 ## Experiment 4: Scattergories
 
@@ -136,12 +156,13 @@ before this rule counted every filled answer, so their `scores.csv` can give
 
 The prompt of a game without history equals the prompt of earlier versions.
 
-The command `uv run python -m components.analysis` reports the points of every
-agent over the finished games. A row is a model, a strategy setting, a round
+The command `uv run python run.py analysis` reports the points of every agent
+over the finished games, and writes them to
+`../results/scattergories/summary_<points>.csv`. A row is a model, a strategy setting, a round
 setting and an agent, and a column is a language. A game scores the sum of its
 rounds. A cell holds the mean and the standard deviation over seeds, followed
-by the number of seeds. The option `--points valid`
-reports the valid points instead.
+by the number of seeds. The analysis has one key for the game points and one
+for the valid points.
 
 When the first line of an output holds one to three words and nothing else,
 the whole line is the answer. For example, `Ice cream` reads as `ice cream`.
@@ -172,8 +193,10 @@ file. A round is finished once its `summary.csv` exists, and an unfinished game
 resumes at its first unfinished round. Every round reseeds the model from the
 seed and the round index, so a resumed game samples like an uninterrupted one.
 Each game reseeds the Hugging Face models first. The seed also fixes the
-letters of a game, so every model plays the same letters for a given seed. The
-API models take no seed, so their answers do not repeat exactly.
+letters of a game, so every model plays the same letters for a given seed.
+Every model samples with temperature 0.8, and Llama and Gemma also with top-p
+0.9. GPT takes no seed, so it plays only the first seed of a configuration,
+which also bounds its cost.
 
 ## Running on the cluster
 
@@ -194,13 +217,12 @@ offline. The models run in bfloat16. Gemma needs about 24 GB of GPU memory.
 
 The model `random` plays Scattergories without a language model, so a game
 runs in seconds on any machine. It serves only for debugging, and its games go
-to `../results/debug`. Each answer is a dataset member, in any language, that
+to `../results/scattergories/random`. Each answer is a dataset member, in any language, that
 starts with the letter of the round. The seed fixes the answers. Every round
 setting is available.
 
 ```bash
-uv run python run.py scattergories --model random
-uv run python -m components.analysis --results-dir ../results/debug
+uv run python run.py scattergories --model random --sanity-check
 ```
 
 ## Running the API model
@@ -227,7 +249,7 @@ categories into `../results/sanity_check`:
 ```bash
 mkdir -p logs
 sbatch cluster/build.sbatch
-for experiment in rating pairwise logprob scattergories; do
+for experiment in rating pairwise logprob category_check scattergories; do
   sbatch cluster/run.sbatch "$experiment" llama --sanity-check
   sbatch cluster/run.sbatch "$experiment" gemma --sanity-check
 done
@@ -237,7 +259,7 @@ Experiments 1 to 3 run one job per experiment and model, each covering the
 three languages:
 
 ```bash
-for experiment in rating pairwise logprob; do
+for experiment in rating pairwise logprob category_check; do
   for model in llama gemma; do
     sbatch cluster/run.sbatch "$experiment" "$model"
   done
@@ -266,12 +288,12 @@ and the three settings of 26 rounds, which keeps its cost bounded:
 
 ```bash
 uv sync --extra api
-for experiment in rating pairwise logprob; do
+for experiment in rating pairwise logprob category_check; do
   uv run python run.py "$experiment" --model gpt --sanity-check
   uv run python run.py "$experiment" --model gpt
 done
-uv run python run.py scattergories --model gpt --seeds 42 --sanity-check
-uv run python run.py scattergories --model gpt --seeds 42 --num-rounds 26 \
+uv run python run.py scattergories --model gpt --sanity-check
+uv run python run.py scattergories --model gpt --num-rounds 26 \
     --rounds without_history with_history with_history_sampling
 ```
 
@@ -279,9 +301,25 @@ After every game has finished, the summary reports the Scattergories points
 per agent:
 
 ```bash
-uv run python -m components.analysis
-uv run python -m components.analysis --points valid
+uv run python run.py analysis
 ```
+
+## Running from notebooks
+
+The folder `../notebooks` holds one notebook per experiment, one for the
+category check and one for the evaluation. Each notebook sets its parameters
+in one cell, lists the matching configurations, runs them and shows the
+results. It runs the same registered configurations as `run.py`, and starts
+with a sanity check on 3 categories. Start Jupyter from the environment of
+this project:
+
+```bash
+uv sync --extra gpu --extra api --extra dev
+uv run --with jupyterlab jupyter lab ../notebooks
+```
+
+The Scattergories notebook plays the `random` model by default, so it runs on
+any machine.
 
 ## Running locally
 
@@ -296,12 +334,15 @@ uv run pytest -q
 ## Configuration
 
 The experiments are registered with
-[cinnamon](https://github.com/nlp-unibo/cinnamon). Each configuration registers
-itself with the name of its experiment, the namespace `typicality`, and the
-model as its tag. The evaluation has one key per evaluated experiment. A
-variant adds a tag, such as `language=german` or `rounds=with_history`. A
-default value adds no tag, so the key of the English rating experiment carries
-only the model tag.
+[cinnamon](https://github.com/nlp-unibo/cinnamon) in the namespace `typicality`.
+The file `configurations/models.py` registers one configuration per model,
+with the name `model` and the model as its tag. Each experiment registers one
+configuration with its own name. Its field `model` holds the key of a model,
+and the other models are variants of that field. The component builds its
+model from that key, only when it has work left. A variant adds a tag, such
+as `model.gemma`, `language=german` or `rounds=with_history`. A default value
+adds no tag, so the key of the English rating experiment with Llama carries
+none.
 
 The script `run.py` runs every configuration of one experiment that matches
 its filters. An omitted `--model` selects every model. The option `--language` takes
@@ -314,15 +355,14 @@ A condition excludes 52 rounds outside `with_history_sampling`, so those
 combinations are never registered. The option `--list` prints the matching
 keys without running them.
 
-The file `configurations/base.py` sets the dataset, the language and the model
-parameters that every experiment shares, deterministic mode included. Each
-experiment has its own file in `configurations`, which also sets each model's
-name and decoding. Each GPT configuration also sets the retries of a failed
-request. The
-Scattergories Hugging Face models sample with temperature 0.8 and top-p 0.9.
-Sampling is what distinguishes the agents of a game without strategies, which
-share one prompt. GPT samples with temperature 0.9 in Scattergories. Every
-model receives the prompt as one user message through its chat template.
+The file `configurations/base.py` sets the dataset, the language and the
+model that every experiment shares, and the decoding of the experiments that
+generate. A temperature of 0 decodes greedily, and Scattergories alone sets
+0.8. Sampling is what distinguishes the agents of a game without strategies,
+which share one prompt. The model configurations set the name of each model.
+They also set deterministic mode and the batch size of Llama and Gemma, and
+the retries and reasoning effort of GPT. Every model receives the prompt as
+one user message through its chat template.
 
 The components log their progress through the standard `logging` module, and
 `run.py` prints the log at the INFO level.

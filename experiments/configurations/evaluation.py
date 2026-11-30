@@ -19,3 +19,7 @@ class EvaluationConfig(Configuration):
         variants=["logprob"],
         description="Experiment whose results are compared with the human norms.",
     )
+    quartiles: list[str] = Param(
+        ["low", "mid_low", "mid_high", "high"],
+        description="Names of the four quartiles of human typicality, lowest first.",
+    )

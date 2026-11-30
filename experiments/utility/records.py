@@ -1,6 +1,6 @@
 """Run directories of the rating, pairwise and logprob experiments.
 
-A model and a language write into ``results_dir/<model tag>/<language>``. The
+A model and a language write into ``results_dir/<model>/<language>``. The
 file ``results.csv`` holds the results, and ``metadata.json`` holds the run
 settings with the start of every run. A run resumes the rows that
 ``results.csv`` lacks, so it stops when the recorded settings differ from its
@@ -12,12 +12,25 @@ import json
 from datetime import UTC, datetime
 from pathlib import Path
 
+from cinnamon.registry import RegistrationKey, Registry
+
 # The libraries whose version can change an answer.
 LIBRARIES = ("torch", "transformers", "openai", "cinnamon-core")
 
 
-def run_dir(results_dir: str, model_tag: str, language: str) -> Path:
-    return Path(results_dir) / model_tag / language
+def model_tag(model: RegistrationKey) -> str:
+    """Return the name of a model key, such as ``llama``."""
+    return "-".join(sorted(model.tags))
+
+
+def model_settings(model: RegistrationKey) -> dict:
+    """Return the name and the configuration of a model, for the run record."""
+    config = Registry.retrieve_configuration(registration_key=model)
+    return {"model": model_tag(model), **config.model_dump(mode="json")}
+
+
+def run_dir(results_dir: str, model: RegistrationKey, language: str) -> Path:
+    return Path(results_dir) / model_tag(model) / language
 
 
 def library_versions() -> dict[str, str]:

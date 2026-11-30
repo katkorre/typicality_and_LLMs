@@ -7,7 +7,13 @@ import pandas as pd
 import pytest
 from scipy.stats import pearsonr, spearmanr
 
-from components.evaluation import Evaluation, agreement
+from components.evaluation import Evaluation
+
+QUARTILES = ["low", "mid_low", "mid_high", "high"]
+
+
+def agreement(df, experiment, language):
+    return Evaluation("unused", experiment, QUARTILES).agreement(df, language)
 
 
 def results(n=40, seed=0):
@@ -29,6 +35,8 @@ def results(n=40, seed=0):
 
 
 def test_rating_agreement_matches_scipy():
+    """The rating correlations and the bias equal those computed directly with scipy
+    and pandas."""
     df = results()
     df.loc[3, "rating"] = math.nan
     row = agreement(df, "rating", "english")
@@ -42,6 +50,8 @@ def test_rating_agreement_matches_scipy():
 
 
 def test_logprob_correlates_the_log_odds():
+    """Logprob correlates the log-odds with the norms and computes the bias on the
+    ratio."""
     df = results()
     row = agreement(df, "logprob", "english")
     logodds = df.logp_yes - df.logp_no
@@ -53,27 +63,30 @@ def test_logprob_correlates_the_log_odds():
 
 
 def test_evaluation_writes_one_row_per_model_and_language(tmp_path):
+    """The evaluation writes one row per results directory, and fails without any."""
     for model in ("gemma", "llama"):
         directory = tmp_path / "rating" / model / "english"
         directory.mkdir(parents=True)
         results(seed=len(model)).to_csv(directory / "results.csv")
-    Evaluation(results_dir=str(tmp_path), experiment="rating").run()
+    Evaluation(str(tmp_path), "rating", QUARTILES).run()
     table = pd.read_csv(tmp_path / "rating" / "evaluation.csv")
     assert table[["model", "language"]].values.tolist() == [
         ["gemma", "english"],
         ["llama", "english"],
     ]
     with pytest.raises(FileNotFoundError):
-        Evaluation(results_dir=str(tmp_path), experiment="logprob").run()
+        Evaluation(str(tmp_path), "logprob", QUARTILES).run()
 
 
 def test_too_few_scores_report_only_their_number():
+    """Fewer than four scored members report only their number, instead of failing."""
     df = results(n=10)
     df.loc[3:, "rating"] = math.nan
     assert agreement(df, "rating", "english") == {"n": 3}
 
 
 def test_quartiles_keep_equal_norms_together_as_qcut_does():
+    """On the real Spanish norms, the bias per quartile equals the one of pd.qcut."""
     from utility.dataset import load_members
 
     members = load_members("../data/typicalities_dataset.csv", "spanish")
@@ -90,6 +103,7 @@ def test_quartiles_keep_equal_norms_together_as_qcut_does():
 
 
 def test_a_tie_on_a_quartile_edge_leaves_that_quartile_empty():
+    """Ties on the quartile edges leave a quartile empty, as NaN, instead of failing."""
     df = results(n=8)
     df["typ_en"] = [0.1, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.9]
     row = agreement(df, "rating", "english")

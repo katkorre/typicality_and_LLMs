@@ -28,56 +28,54 @@ from utility.dataset import typicality_column
 
 logger = logging.getLogger(__name__)
 
-QUARTILES = ["low", "mid_low", "mid_high", "high"]
-
-
-def scores(df: pd.DataFrame, experiment: str) -> tuple[pd.Series, pd.Series]:
-    """Return the score to correlate and its value between 0 and 1."""
-    if experiment == "rating":
-        return df["rating"], (df["rating"] - 1) / 6
-    return df["logp_yes"] - df["logp_no"], df["p_yes"] / (df["p_yes"] + df["p_no"])
-
-
-def agreement(df: pd.DataFrame, experiment: str, language: str) -> dict:
-    """Compare the model scores in ``df`` with the human typicality."""
-    score, unit = scores(df, experiment)
-    human = df[typicality_column(language)]
-    keep = score.notna() & human.notna()
-    score, unit, human = score[keep], unit[keep], human[keep]
-    if len(score) < len(QUARTILES):
-        return {"n": len(score)}
-    pearson = pearsonr(score, human)
-    spearman = spearmanr(score, human)
-    # Equal norms share a quartile, as with pd.qcut. A tie on a quartile edge
-    # can leave a quartile empty, where pd.qcut would raise an error instead.
-    edges = human.quantile([0.25, 0.5, 0.75])
-    position = np.searchsorted(edges, human, side="left")
-    quartile = pd.Series(np.take(QUARTILES, position), index=human.index)
-    difference = unit - human
-    by_quartile = difference.groupby(quartile).mean().reindex(QUARTILES)
-    return {
-        "n": len(score),
-        "pearson_r": pearson.statistic,
-        "pearson_p": pearson.pvalue,
-        "spearman_r": spearman.statistic,
-        "spearman_p": spearman.pvalue,
-        "model_mean": unit.mean(),
-        "model_median": unit.median(),
-        "human_mean": human.mean(),
-        "human_median": human.median(),
-        "mean_difference": difference.mean(),
-        **{f"difference_{name}": by_quartile[name] for name in QUARTILES},
-        "model_above_0.9": (unit > 0.9).mean(),
-        "model_below_0.1": (unit < 0.1).mean(),
-        "human_above_0.9": (human > 0.9).mean(),
-        "human_below_0.1": (human < 0.1).mean(),
-    }
-
 
 class Evaluation:
-    def __init__(self, results_dir: str, experiment: str):
+    def __init__(self, results_dir: str, experiment: str, quartiles: list[str]):
         self.directory = Path(results_dir) / experiment
         self.experiment = experiment
+        self.quartiles = quartiles
+
+    def scores(self, df: pd.DataFrame) -> tuple[pd.Series, pd.Series]:
+        """Return the score to correlate and its value between 0 and 1."""
+        if self.experiment == "rating":
+            return df["rating"], (df["rating"] - 1) / 6
+        odds = df["logp_yes"] - df["logp_no"]
+        return odds, df["p_yes"] / (df["p_yes"] + df["p_no"])
+
+    def agreement(self, df: pd.DataFrame, language: str) -> dict:
+        """Compare the model scores in ``df`` with the human typicality."""
+        score, unit = self.scores(df)
+        human = df[typicality_column(language)]
+        keep = score.notna() & human.notna()
+        score, unit, human = score[keep], unit[keep], human[keep]
+        if len(score) < len(self.quartiles):
+            return {"n": len(score)}
+        pearson = pearsonr(score, human)
+        spearman = spearmanr(score, human)
+        # Equal norms share a quartile, as with pd.qcut. A tie on a quartile
+        # edge can leave a quartile empty, where pd.qcut would raise an error.
+        edges = human.quantile([0.25, 0.5, 0.75])
+        position = np.searchsorted(edges, human, side="left")
+        quartile = pd.Series(np.take(self.quartiles, position), index=human.index)
+        difference = unit - human
+        by_quartile = difference.groupby(quartile).mean().reindex(self.quartiles)
+        return {
+            "n": len(score),
+            "pearson_r": pearson.statistic,
+            "pearson_p": pearson.pvalue,
+            "spearman_r": spearman.statistic,
+            "spearman_p": spearman.pvalue,
+            "model_mean": unit.mean(),
+            "model_median": unit.median(),
+            "human_mean": human.mean(),
+            "human_median": human.median(),
+            "mean_difference": difference.mean(),
+            **{f"difference_{name}": by_quartile[name] for name in self.quartiles},
+            "model_above_0.9": (unit > 0.9).mean(),
+            "model_below_0.1": (unit < 0.1).mean(),
+            "human_above_0.9": (human > 0.9).mean(),
+            "human_below_0.1": (human < 0.1).mean(),
+        }
 
     def run(self):
         rows = []
@@ -85,14 +83,10 @@ class Evaluation:
             model, language = path.parent.parent.name, path.parent.name
             df = pd.read_csv(path, index_col="row")
             rows.append(
-                {
-                    "model": model,
-                    "language": language,
-                    **agreement(df, self.experiment, language),
-                }
+                {"model": model, "language": language, **self.agreement(df, language)}
             )
         if not rows:
             raise FileNotFoundError(f"no results under {self.directory}")
         table = pd.DataFrame(rows)
         table.to_csv(self.directory / "evaluation.csv", index=False)
-        logger.info("%s\n%s", self.directory / "evaluation.csv", table.to_string())
+        logger.info(f"{self.directory / 'evaluation.csv'}\n{table.to_string()}")

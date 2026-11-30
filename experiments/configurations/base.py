@@ -1,9 +1,17 @@
 from typing import Literal
 
 from cinnamon.configuration import Configuration, Param
+from cinnamon.registry import RegistrationKey
 
 #: The namespace of every registered configuration.
 NAMESPACE = "typicality"
+
+#: The key of every model, registered in configurations.models. An experiment
+#: selects one through its model field.
+LLAMA = RegistrationKey(name="model", namespace=NAMESPACE, tags={"llama"})
+GEMMA = RegistrationKey(name="model", namespace=NAMESPACE, tags={"gemma"})
+GPT = RegistrationKey(name="model", namespace=NAMESPACE, tags={"gpt"})
+RANDOM = RegistrationKey(name="model", namespace=NAMESPACE, tags={"random"})
 
 Language = Literal["english", "german", "spanish"]
 
@@ -30,46 +38,27 @@ class ExperimentConfig(Configuration):
         description="Use only the first limit categories, for a sanity check. "
         "None uses every category.",
     )
+    model: RegistrationKey = Param(
+        LLAMA,
+        variants=[GEMMA, GPT],
+        description="The model, built only when the experiment has work left.",
+    )
 
-    backend: str = Param(description="One of components.models.BACKENDS.")
-    model_tag: str = Param(description="Names the results of the model.")
-    model_name: str = Param(description="Model identifier passed to the backend.")
-    do_sample: bool = Param(
-        True,
-        description="Sample the answers of a Hugging Face model. "
-        "False decodes greedily.",
-    )
-    temperature: float | None = Param(
-        None,
+
+class GenerationConfig(ExperimentConfig):
+    """Decoding of the experiments whose model generates answers."""
+
+    temperature: float = Param(
+        0.0,
         ge=0,
-        description="Sampling temperature. None keeps the default of a Hugging "
-        "Face model and sends no temperature to an API model.",
+        description="Sampling temperature. 0 decodes a Hugging Face model "
+        "greedily and sends temperature 0 to GPT.",
     )
-    top_p: float | None = Param(
-        None,
+    top_p: float = Param(
+        0.9,
         gt=0,
         le=1,
-        description="Nucleus sampling threshold of a Hugging Face model. "
-        "None keeps the default of the model.",
+        description="Nucleus sampling threshold of a Hugging Face model when it "
+        "samples. GPT receives no threshold.",
     )
     max_new_tokens: int = Param(10, ge=1, description="Token budget of each answer.")
-    batch_size: int = Param(
-        1,
-        ge=1,
-        description="Prompts generated together by a Hugging Face model.",
-    )
-    deterministic: bool = Param(
-        True,
-        description="Run a Hugging Face model with PyTorch deterministic "
-        "algorithms, so a rerun on the same hardware and software repeats "
-        "every answer.",
-    )
-    base_url: str | None = Param(
-        None,
-        description="A custom OpenAI-compatible endpoint. "
-        "None reads OPENAI_BASE_URL, or falls back to the OpenAI API.",
-    )
-    reasoning_effort: str | None = Param(
-        None,
-        description="Reasoning effort of an OpenAI model. None sends no effort.",
-    )

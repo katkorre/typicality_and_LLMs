@@ -2,12 +2,15 @@ import json
 
 import pytest
 
+from configurations.base import LLAMA
 from utility.dataset import load_members
 from utility.parsing import parse_choice, parse_word
 from utility.records import check_settings, record_run, run_dir
 
 
 def test_load_members_keeps_the_dataset_rows_of_a_language(dataset):
+    """Members keep their dataset rows and columns, without blanks, and limit keeps the
+    first categories."""
     members = load_members(str(dataset), "spanish")
     assert members.index.tolist() == [9, 13, 18]
     assert members.index.name == "row"
@@ -17,6 +20,8 @@ def test_load_members_keeps_the_dataset_rows_of_a_language(dataset):
 
 
 def test_parse_choice_accepts_only_a_lone_choice():
+    """A choice parses only when it stands alone, possibly with punctuation or markdown
+    around it."""
     for text, choice in {"5": "5", " 5.": "5", "**6**": "6", '"3"': "3"}.items():
         assert parse_choice(text, "1234567") == choice
     for text in ("1 to 7: 5", "17", "Rating: 4", "8", ""):
@@ -27,7 +32,9 @@ def test_parse_choice_accepts_only_a_lone_choice():
 
 
 def test_the_record_keeps_settings_and_runs(tmp_path):
-    directory = run_dir(str(tmp_path), "llama", "spanish")
+    """The record refuses other settings unless overwritten, and an overwrite restarts
+    the runs."""
+    directory = run_dir(str(tmp_path), LLAMA, "spanish")
     assert directory == tmp_path / "llama" / "spanish"
     record_run(directory, {"seed": 1}, overwrite=False)
     (directory / "results.csv").write_text("row\n")
@@ -43,6 +50,7 @@ def test_the_record_keeps_settings_and_runs(tmp_path):
 
 
 def test_parse_word_reads_the_first_word():
+    """A Scattergories answer reads as its first word, without quotes or punctuation."""
     assert parse_word("Cat.") == "cat"
     assert parse_word('"Bär" ist ein Tier') == "bär"
     assert parse_word("t-shirt") == "t-shirt"
@@ -51,6 +59,7 @@ def test_parse_word_reads_the_first_word():
 
 
 def test_parse_word_keeps_a_compound_on_the_first_line():
+    """A compound alone on the first line, or after a label, reads as one answer."""
     assert parse_word("Ice cream") == "ice cream"
     assert parse_word("Ice cream scoop") == "ice cream scoop"
     assert parse_word('"Toaster oven"') == "toaster oven"
@@ -63,6 +72,7 @@ def test_parse_word_keeps_a_compound_on_the_first_line():
 
 
 def test_parse_word_keeps_digits_hyphens_and_trailing_periods():
+    """An answer keeps its digits and inner hyphens, and drops trailing periods."""
     assert parse_word("Queen Mary 2") == "queen mary 2"
     assert parse_word("MP3 player") == "mp3 player"
     assert parse_word("Board game.") == "board game"

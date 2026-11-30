@@ -3,11 +3,11 @@ from dataclasses import dataclass
 from components.models import ChatModel
 from utility.parsing import parse_word
 from utility.prompts import (
-    SCORES,
-    STRATEGIES,
-    STRATEGY_HEADER,
-    USED_WORDS,
-    build_prompt,
+    SCATTERGORIES_PROMPTS,
+    SCATTERGORIES_SCORES,
+    SCATTERGORIES_STRATEGIES,
+    SCATTERGORIES_STRATEGY_HEADER,
+    SCATTERGORIES_USED_WORDS,
     category_name,
 )
 
@@ -29,12 +29,15 @@ class Agent:
         categories: list[str],
         language: str,
         strategy: str | None = None,
+        decoding: dict | None = None,
     ):
+        """``decoding`` holds the keyword arguments of ``generate``."""
         self.name = name
         self.llm = llm
         self.categories = categories
         self.language = language
         self.strategy = strategy
+        self.decoding = decoding or {}
 
     def build_prompt(
         self,
@@ -54,25 +57,27 @@ class Agent:
         blocks = []
         if self.strategy is not None:
             blocks.append(
-                f"{STRATEGY_HEADER[language]}\n{STRATEGIES[self.strategy][language]}"
+                f"{SCATTERGORIES_STRATEGY_HEADER[language]}\n"
+                f"{SCATTERGORIES_STRATEGIES[self.strategy][language]}"
             )
         if scores is not None:
             own, others = scores
             blocks.append(
-                SCORES[language].format(own=own, others=", ".join(map(str, others)))
+                SCATTERGORIES_SCORES[language].format(
+                    own=own, others=", ".join(map(str, others))
+                )
             )
         if used_words:
             blocks.append(
-                USED_WORDS[language].format(
+                SCATTERGORIES_USED_WORDS[language].format(
                     category=name, letter=letter, words=", ".join(used_words)
                 )
             )
-        return build_prompt(
-            category=name,
-            letter=letter,
-            instructions="\n\n".join(blocks),
-            language=self.language,
-        ).strip()
+        return (
+            SCATTERGORIES_PROMPTS[language]
+            .format(category=name, letter=letter, instructions="\n\n".join(blocks))
+            .strip()
+        )
 
     def play(
         self,
@@ -88,7 +93,8 @@ class Agent:
                     letter, category, scores, used_words.get(category, ())
                 )
                 for category in self.categories
-            ]
+            ],
+            **self.decoding,
         )
         answer = AgentAnswer(
             agent_name=self.name,

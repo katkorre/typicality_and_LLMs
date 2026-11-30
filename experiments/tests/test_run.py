@@ -8,6 +8,8 @@ import pytest
 from cinnamon.registry import Registry
 
 import run
+from components.analysis import Analysis
+from components.category_check import CategoryCheck
 from components.evaluation import Evaluation
 from components.game import Scattergories
 from components.logprob import Logprob
@@ -20,10 +22,14 @@ CLASSES = {
     "logprob": Logprob,
     "scattergories": Scattergories,
     "evaluation": Evaluation,
+    "category_check": CategoryCheck,
+    "analysis": Analysis,
 }
 
 
 def test_every_key_builds_the_component_of_its_experiment():
+    """Every registered key builds the component of its experiment, for every model and
+    language."""
     Registry.build(directory=Path.cwd())
     for experiment, component in CLASSES.items():
         keys = run.select_keys(experiment, None, {})
@@ -38,9 +44,12 @@ def test_every_key_builds_the_component_of_its_experiment():
             built = Registry.from_key(keys[0])
             assert built.directory.parts[-2] == model
     assert len(run.select_keys("evaluation", None, {})) == 2
+    assert len(run.select_keys("analysis", None, {})) == 2
 
 
 def test_run_checks_the_options_of_each_experiment(monkeypatch):
+    """run.py rejects options that do not apply to the experiment, and passes the
+    overrides of the others."""
     built = []
 
     def from_key(key, **overrides):
@@ -76,7 +85,8 @@ def test_run_checks_the_options_of_each_experiment(monkeypatch):
 
 
 def test_run_applies_the_filters_and_overrides(monkeypatch, capsys):
-
+    """run.py selects the Scattergories games of the filters and passes the seeds and
+    the sanity check."""
     played = []
 
     class Game:
@@ -107,3 +117,31 @@ def test_run_applies_the_filters_and_overrides(monkeypatch, capsys):
     run.main()
     assert not played
     assert len(capsys.readouterr().out.splitlines()) == 24
+
+
+def test_run_experiment_takes_python_values(monkeypatch):
+    """A notebook passes one value or a list, booleans and numbers, and gets the
+    built components back."""
+    built = []
+
+    def from_key(key, **overrides):
+        component = SimpleNamespace(key=key, overrides=overrides, run=lambda: None)
+        built.append(component)
+        return component
+
+    monkeypatch.setattr(run.Registry, "from_key", from_key)
+    components = run.run_experiment(
+        "scattergories",
+        ["random"],
+        language="spanish",
+        rounds="with_history_sampling",
+        use_strategies=True,
+        num_rounds=52,
+        seeds=[7],
+    )
+    assert components == built and len(built) == 1
+    assert built[0].overrides == {"seeds": [7]}
+    run.run_experiment("analysis", overrides={"results_dir": "elsewhere"})
+    assert all(c.overrides == {"results_dir": "elsewhere"} for c in built[1:])
+    with pytest.raises(ValueError, match="scattergories only"):
+        run.prepare("rating", seeds=[1])

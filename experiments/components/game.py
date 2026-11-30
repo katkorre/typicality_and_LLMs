@@ -20,39 +20,16 @@ from collections import defaultdict
 from pathlib import Path
 
 import pandas as pd
+from cinnamon.registry import RegistrationKey, Registry
 
 from components.agent import Agent, AgentAnswer
-from components.models import BACKENDS, ChatModel
-from utility.dataset import load_members, typicality_column
-from utility.prompts import STRATEGIES
+from components.models import ChatModel
+from utility.dataset import load_gold
+from utility.prompts import SCATTERGORIES_STRATEGIES
+from utility.records import model_tag
 from utility.scoring import score_answers, score_answers_with_typicality
 
 logger = logging.getLogger(__name__)
-
-
-def load_gold(dataset_path: str, language: str) -> pd.DataFrame:
-    """Return the members of every category in ``language``, with typicality."""
-    members = load_members(dataset_path, language)
-    gold = members[["concept", language, typicality_column(language)]]
-    gold.columns = ["category", "member", "typicality"]
-    return gold.reset_index(drop=True)
-
-
-def build_agents(
-    llm: ChatModel,
-    categories: list[str],
-    language: str,
-    use_strategies: bool,
-    num_agents: int,
-):
-    if use_strategies:
-        return [
-            Agent(f"{strategy}_agent", llm, categories, language, strategy=strategy)
-            for strategy in STRATEGIES
-        ]
-    return [
-        Agent(f"agent_{idx}", llm, categories, language) for idx in range(num_agents)
-    ]
 
 
 class Scattergories:
@@ -61,7 +38,8 @@ class Scattergories:
     The model loads once. A finished game is skipped, and an unfinished game
     resumes at its first unfinished round, so a run that stops continues where
     it stopped when started again. Every round reseeds the model, so its outcome
-    does not depend on the games or rounds played before it in the same run.
+    does not depend on the games or rounds played before it in the same run. A
+    model without a seed, such as GPT, plays only the first seed.
     """
 
     def __init__(
@@ -76,9 +54,10 @@ class Scattergories:
         letters: set[str],
         seeds: list[int],
         limit: int | None,
-        backend: str,
-        model_tag: str,
-        **model_args,
+        model: RegistrationKey,
+        temperature: float,
+        top_p: float,
+        max_new_tokens: int,
     ):
         self.dataset_path = dataset_path
         self.results_dir = Path(results_dir)
@@ -88,11 +67,37 @@ class Scattergories:
         self.num_rounds = num_rounds
         self.num_agents = num_agents
         self.letters = "".join(sorted(letters))
-        self.seeds = seeds
         self.limit = limit
-        self.backend = backend
-        self.model_tag = model_tag
-        self.model_args = model_args
+        self.model = model
+        self.decoding = {
+            "max_new_tokens": max_new_tokens,
+            "temperature": temperature,
+            "top_p": top_p,
+        }
+        model_config = Registry.retrieve_configuration(registration_key=model)
+        self.model_name = getattr(model_config, "model_name", model_tag(model))
+        self.seeds = seeds if model_config.seeded else seeds[:1]
+
+    def build_agents(self, llm: ChatModel, categories: list[str]) -> list[Agent]:
+        """Return one agent per strategy, or ``num_agents`` agents without one."""
+        if self.use_strategies:
+            return [
+                Agent(
+                    f"{strategy}_agent",
+                    llm,
+                    categories,
+                    self.language,
+                    strategy=strategy,
+                    decoding=self.decoding,
+                )
+                for strategy in SCATTERGORIES_STRATEGIES
+            ]
+        return [
+            Agent(
+                f"agent_{idx}", llm, categories, self.language, decoding=self.decoding
+            )
+            for idx in range(self.num_agents)
+        ]
 
     def letter_sequence(self, seed: int) -> str:
         """Return the letter of every round of a game played with ``seed``."""
@@ -124,16 +129,14 @@ class Scattergories:
         index, so a resumed game samples like an uninterrupted one.
         """
         history = self.rounds != "without_history"
-        agents = build_agents(
-            llm, categories, self.language, self.use_strategies, self.num_agents
-        )
+        agents = self.build_agents(llm, categories)
         members = {
             category: set(words.str.strip().str.lower())
             for category, words in gold.groupby("category")["member"]
         }
 
         game_info = (
-            f"Model: {self.model_args['model_name']}\n"
+            f"Model: {self.model_name}\n"
             f"Round setting: {self.rounds}\n"
             f"Seed: {seed}\n"
             f"Rounds: {len(letters)}\n"
@@ -161,7 +164,7 @@ class Scattergories:
         for round_idx, letter in enumerate(letters, start=1):
             round_path = save_path / f"round_{round_idx}"
             if (round_path / "summary.csv").exists():
-                logger.info("Round #%d - Letter %s, already played", round_idx, letter)
+                logger.info(f"Round #{round_idx} - Letter {letter}, already played")
                 scores_df = pd.read_csv(
                     round_path / "scores.csv", keep_default_na=False, dtype=str
                 )
@@ -172,7 +175,7 @@ class Scattergories:
                 record(scores_df, answers, letter)
                 continue
 
-            logger.info("Round #%d - Letter %s", round_idx, letter)
+            logger.info(f"Round #{round_idx} - Letter {letter}")
             llm.reseed(seed * 100 + round_idx)
             used_words = {category: used[letter, category] for category in categories}
             answers, outputs = [], []
@@ -224,17 +227,17 @@ class Scattergories:
         rounds_dir = self.rounds
         if self.rounds == "with_history_sampling":
             rounds_dir = f"{self.rounds}_{self.num_rounds}"
-        game_dir = self.results_dir / self.model_tag / self.language
+        game_dir = self.results_dir / model_tag(self.model) / self.language
         game_dir = game_dir / strategy_dir / rounds_dir
         games = [(seed, game_dir / f"seed_{seed}") for seed in self.seeds]
         pending = [game for game in games if not (game[1] / "game_info.txt").exists()]
         done = len(games) - len(pending)
-        logger.info("%d games, %d already played", len(games), done)
+        logger.info(f"{len(games)} games, {done} already played")
         if not pending:
             return
 
-        llm = BACKENDS[self.backend](dataset_path=self.dataset_path, **self.model_args)
-        logger.info("Model loaded: %s", self.model_args["model_name"])
+        llm = Registry.from_key(self.model)
+        logger.info(f"Model loaded: {self.model_name}")
 
         gold = load_gold(self.dataset_path, self.language)
         categories = gold["category"].unique().tolist()[: self.limit]
@@ -247,4 +250,4 @@ class Scattergories:
                 seed=seed,
                 save_path=save_path,
             )
-            logger.info("Game written to %s", save_path)
+            logger.info(f"Game written to {save_path}")
