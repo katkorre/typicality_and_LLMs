@@ -14,10 +14,11 @@ class EvaluationConfig(Configuration):
         "../results",
         description="Directory that holds one directory of results per experiment.",
     )
-    experiment: Literal["rating", "logprob"] = Param(
+    experiment: Literal["rating", "fill_gap"] = Param(
         "rating",
-        variants=["logprob"],
-        description="Experiment whose results are compared with the human norms.",
+        variants=["fill_gap"],
+        description="Experiment whose results are compared with the human norms, "
+        "for each of its settings or templates.",
     )
     quartiles: list[str] = Param(
         ["low", "mid_low", "mid_high", "high"],

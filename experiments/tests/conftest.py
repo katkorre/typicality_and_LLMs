@@ -20,9 +20,10 @@ class FakeModel(models.ChatModel):
     """Answers with ``reply(prompt)`` and records every seed, prompt and
     decoding."""
 
-    def __init__(self, reply=lambda prompt: "5", logprobs=None):
+    def __init__(self, reply=lambda prompt: "5", logprobs=None, completion=None):
         self.reply = reply
         self.logprobs = logprobs
+        self.completion = completion
         self.seeds, self.prompts, self.decodings = [], [], []
 
     def reseed(self, seed):
@@ -36,6 +37,10 @@ class FakeModel(models.ChatModel):
     def answer_logprobs(self, prompt, answers):
         self.prompts.append(prompt)
         return self.logprobs(prompt, answers)
+
+    def completion_logprob(self, prompt, completion):
+        self.prompts.append(prompt)
+        return self.completion(prompt, completion)
 
 
 @pytest.fixture
@@ -77,12 +82,20 @@ def backend(monkeypatch):
 @pytest.fixture
 def build(tmp_path):
     """Build the Llama configuration of ``experiment`` in Spanish on
-    ``dataset``, with ``overrides`` applied."""
+    ``dataset``, with ``overrides`` applied.
+
+    An override named after a filter of run.py, such as ``setting``, selects
+    the key instead.
+    """
 
     def make(experiment, dataset, **overrides):
-        from run import select_keys
+        from run import FILTERS, select_keys
 
-        (key,) = select_keys(experiment, ["llama"], {"language": ["spanish"]})
+        filters = {"language": ["spanish"]}
+        filters |= {
+            name: [overrides.pop(name)] for name in FILTERS if name in overrides
+        }
+        (key,) = select_keys(experiment, ["llama"], filters)
         params = {
             "dataset_path": str(dataset),
             "results_dir": str(tmp_path / "results"),

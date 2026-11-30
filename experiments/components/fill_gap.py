@@ -1,17 +1,20 @@
-"""Experiment 3: score whether each member is a prototypical example.
+"""Experiment 3: score each member as the completion of a sentence with a gap.
 
-The prompt asks for one word, yes or no. ``results.csv`` holds the dataset
-rows of the language with, in the order of ``columns``, the probability and
-the log-probability of each answer. The log-odds log P(yes) - log P(no) rank
-the members without the saturation of P(yes) / (P(yes) + P(no)), which rounds
-to exactly 1 above log-odds 36.8. A probability below about 5e-324 is 0.
+A template holds an incomplete sentence about the category, such as
+``One example of a bird is ___.``, and the model receives it as the prompt.
+Each member is scored by teacher forcing its tokens as the answer, so nothing
+is generated or sampled. ``results.csv`` holds the dataset rows of the
+language with the log-probability of the member, its number of tokens, and
+their ratio, the mean log-probability per token. The mean corrects for the
+length of the member, since every further token lowers the total.
 
-An API model scores an answer only from the alternatives of its first token,
-so an answer can be missing; the run reports how many.
+Only a model that scores its whole answer runs this experiment. An API model
+returns the alternatives of the first answer token only.
 """
 
 import logging
 import math
+from pathlib import Path
 
 import pandas as pd
 from cinnamon.registry import RegistrationKey, Registry
@@ -19,9 +22,9 @@ from cinnamon.registry import RegistrationKey, Registry
 from utility.dataset import load_members
 from utility.prompts import (
     CATEGORY_NAMES,
-    LOGPROB_ANSWERS,
-    LOGPROB_PROMPTS,
+    FILL_GAP_PROMPTS,
     category_name,
+    indefinite_article,
 )
 from utility.records import (
     check_settings,
@@ -34,7 +37,7 @@ from utility.records import (
 logger = logging.getLogger(__name__)
 
 
-class Logprob:
+class FillGap:
     def __init__(
         self,
         dataset_path: str,
@@ -42,25 +45,26 @@ class Logprob:
         language: str,
         limit: int | None,
         model: RegistrationKey,
+        template: str,
         overwrite: bool,
         columns: list[str],
     ):
         self.dataset_path = dataset_path
-        self.directory = run_dir(results_dir, model, language)
+        self.directory = run_dir(str(Path(results_dir) / template), model, language)
         self.language = language
         self.limit = limit
         self.model = model
+        self.template = template
         self.overwrite = overwrite
         self.columns = columns
-        self.prompt = LOGPROB_PROMPTS[language.capitalize()]
-        self.answers = LOGPROB_ANSWERS[language.capitalize()]
+        self.prompt = FILL_GAP_PROMPTS[template][language.capitalize()]
         self.settings = {
             "dataset_path": dataset_path,
             "language": language,
             "limit": limit,
+            "template": template,
             **model_settings(model),
             "prompt": self.prompt,
-            "answers": self.answers,
             "category_names": CATEGORY_NAMES.get(language.capitalize()),
             **library_versions(),
         }
@@ -81,21 +85,15 @@ class Logprob:
         llm = Registry.from_key(self.model)
         record_run(self.directory, self.settings, self.overwrite)
         for row, item in pending.iterrows():
+            category = category_name(item["concept"], self.language)
             prompt = self.prompt.format(
-                member=item[self.language],
-                category=category_name(item["concept"], self.language),
+                category=category, article=indefinite_article(category)
             )
-            logp_yes, logp_no = llm.answer_logprobs(
-                prompt, [self.answers["yes"], self.answers["no"]]
+            logprob, tokens = llm.completion_logprob(prompt, item[self.language])
+            df.loc[row, ["scored", *self.columns]] = (
+                True,
+                logprob,
+                tokens,
+                logprob / tokens,
             )
-            values = [math.exp(logp_yes), math.exp(logp_no), logp_yes, logp_no]
-            df.loc[row, ["scored", *self.columns]] = (True, *values)
             df.to_csv(results)
-
-        p_yes, p_no, logp_yes, logp_no = (df[column] for column in self.columns)
-        missing = (logp_yes.isna() | logp_no.isna()).sum()
-        low = (p_yes + p_no < 0.5).sum()
-        logger.info(
-            f"{missing} of {len(df)} members miss an answer probability, and "
-            f"{low} put less than half of the probability on yes and no"
-        )

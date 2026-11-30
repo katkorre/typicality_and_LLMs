@@ -4,7 +4,7 @@ import pytest
 
 from configurations.base import LLAMA
 from utility.dataset import load_members
-from utility.parsing import parse_choice, parse_word
+from utility.parsing import parse_choice, parse_number, parse_word
 from utility.records import check_settings, record_run, run_dir
 
 
@@ -29,6 +29,15 @@ def test_parse_choice_accepts_only_a_lone_choice():
     assert parse_choice("A", "AB") == "A" and parse_choice(" **B**.", "AB") == "B"
     assert parse_choice("A or B", "AB") is None and parse_choice("AB", "AB") is None
     assert parse_choice("Sí", ["Sí", "No"]) == "Sí"
+
+
+def test_parse_number_accepts_a_lone_number_in_range():
+    """A number with a decimal point or comma parses, and a sign, text or a number out
+    of range does not."""
+    for text, number in [("0.85", 0.85), ("0,85", 0.85), (" **.5**.", 0.5), ("1", 1)]:
+        assert parse_number(text, 0, 1) == number
+    for text in ["-0.2", "1.5", "0.8 (typical)", "about 0.8", "", "0..8"]:
+        assert parse_number(text, 0, 1) is None
 
 
 def test_the_record_keeps_settings_and_runs(tmp_path):

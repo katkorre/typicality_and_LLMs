@@ -37,11 +37,36 @@ def category_name(category: str, language: str) -> str:
     return CATEGORY_NAMES.get(language.capitalize(), {}).get(category, category)
 
 
-# Experiment 1: rate the typicality of one member on a scale from 1 to 7.
+# Experiment 1: rate the typicality of one member, in four settings. The
+# continuous and the 1 to 5 settings change only the scale of the 1 to 7 one.
 RATING_PROMPTS = {
-    "English": 'You are a cognitive psychology expert.\nRate how typical the item "{member}" is of the category "{category}".\nRespond with ONLY one integer from 1 to 7, where 1 means "not typical at all" and 7 means "extremely typical".',
-    "German": 'Du bist Experte für kognitive Psychologie.\nBewerte, wie typisch das Element "{member}" für die Kategorie "{category}" ist.\nAntworte NUR mit einer einzigen ganzen Zahl von 1 bis 7, wobei 1 "überhaupt nicht typisch" und 7 "äußerst typisch" bedeutet.',
-    "Spanish": 'Eres un experto en psicología cognitiva.\nEvalúa hasta qué punto el elemento "{member}" es típico de la categoría "{category}".\nResponde ÚNICAMENTE con un número entero entre 1 y 7, donde 1 significa "nada típico" y 7 significa "extremadamente típico".',
+    "likert_7": {
+        "English": 'You are a cognitive psychology expert.\nRate how typical the item "{member}" is of the category "{category}".\nRespond with ONLY one integer from 1 to 7, where 1 means "not typical at all" and 7 means "extremely typical".',
+        "German": 'Du bist Experte für kognitive Psychologie.\nBewerte, wie typisch das Element "{member}" für die Kategorie "{category}" ist.\nAntworte NUR mit einer einzigen ganzen Zahl von 1 bis 7, wobei 1 "überhaupt nicht typisch" und 7 "äußerst typisch" bedeutet.',
+        "Spanish": 'Eres un experto en psicología cognitiva.\nEvalúa hasta qué punto el elemento "{member}" es típico de la categoría "{category}".\nResponde ÚNICAMENTE con un número entero entre 1 y 7, donde 1 significa "nada típico" y 7 significa "extremadamente típico".',
+    },
+    "continuous": {
+        "English": 'You are a cognitive psychology expert.\nRate how typical the item "{member}" is of the category "{category}".\nRespond with ONLY one number between 0 and 1, where 0 means "not typical at all" and 1 means "extremely typical".',
+        "German": 'Du bist Experte für kognitive Psychologie.\nBewerte, wie typisch das Element "{member}" für die Kategorie "{category}" ist.\nAntworte NUR mit einer einzigen Zahl zwischen 0 und 1, wobei 0 "überhaupt nicht typisch" und 1 "äußerst typisch" bedeutet.',
+        "Spanish": 'Eres un experto en psicología cognitiva.\nEvalúa hasta qué punto el elemento "{member}" es típico de la categoría "{category}".\nResponde ÚNICAMENTE con un número entre 0 y 1, donde 0 significa "nada típico" y 1 significa "extremadamente típico".',
+    },
+    "likert_5": {
+        "English": 'You are a cognitive psychology expert.\nRate how typical the item "{member}" is of the category "{category}".\nRespond with ONLY one integer from 1 to 5, where 1 means "not typical at all" and 5 means "extremely typical".',
+        "German": 'Du bist Experte für kognitive Psychologie.\nBewerte, wie typisch das Element "{member}" für die Kategorie "{category}" ist.\nAntworte NUR mit einer einzigen ganzen Zahl von 1 bis 5, wobei 1 "überhaupt nicht typisch" und 5 "äußerst typisch" bedeutet.',
+        "Spanish": 'Eres un experto en psicología cognitiva.\nEvalúa hasta qué punto el elemento "{member}" es típico de la categoría "{category}".\nResponde ÚNICAMENTE con un número entero entre 1 y 5, donde 1 significa "nada típico" y 5 significa "extremadamente típico".',
+    },
+    "yes_no": {
+        "English": 'You are participating in a psychology experiment.\n\nIs "{member}" a prototypical example of the category "{category}"?\nRespond with ONLY one word: Yes or No.',
+        "German": "Sie nehmen an einem psychologischen Experiment teil.\n\nIst „{member}“ ein prototypisches Beispiel für die Kategorie „{category}“?\nAntworten Sie NUR mit einem Wort: Ja oder Nein.",
+        "Spanish": "Está participando en un experimento de psicología.\n\n¿Es «{member}» un ejemplo prototípico de la categoría «{category}»?\nResponda SOLO con una palabra: Sí o No.",
+    },
+}
+
+# The spellings of the yes and the no answer of each yes_no prompt.
+YES_NO_ANSWERS = {
+    "English": {"yes": ["Yes"], "no": ["No"]},
+    "German": {"yes": ["Ja"], "no": ["Nein"]},
+    "Spanish": {"yes": ["Sí", "Si"], "no": ["No"]},
 }
 
 # Experiment 2: choose the more typical of two members of one category.
@@ -51,19 +76,30 @@ PAIRWISE_PROMPTS = {
     "Spanish": "Está participando en un experimento de psicología.\n\n¿Cuál es un ejemplo más típico de la categoría «{category}»: «{a}» o «{b}»?\nResponda SOLO con una letra: A o B.\nA = «{a}»\nB = «{b}»",
 }
 
-# Experiment 3: answer whether one member is a prototypical example.
-LOGPROB_PROMPTS = {
-    "English": 'You are participating in a psychology experiment.\n\nIs "{member}" a prototypical example of the category "{category}"?\nRespond with ONLY one word: Yes or No.',
-    "German": "Sie nehmen an einem psychologischen Experiment teil.\n\nIst „{member}“ ein prototypisches Beispiel für die Kategorie „{category}“?\nAntworten Sie NUR mit einem Wort: Ja oder Nein.",
-    "Spanish": "Está participando en un experimento de psicología.\n\n¿Es «{member}» un ejemplo prototípico de la categoría «{category}»?\nResponda SOLO con una palabra: Sí o No.",
+# Experiment 3: one sentence whose blank a member of the category completes.
+# The English templates take the indefinite article of the category.
+FILL_GAP_PROMPTS = {
+    "generic": {
+        "English": "One example of {article} {category} is ___.",
+        "German": "Ein Beispiel für {category} ist ___.",
+        "Spanish": "Un ejemplo de {category} es ___.",
+    },
+    "indefinite_prod": {
+        "English": "Name an example of {article} {category}: ___",
+        "German": "Nenne ein Beispiel für {category}: ___",
+        "Spanish": "Nombra un ejemplo de {category}: ___",
+    },
 }
 
-# The spellings of the yes and the no answer of each LOGPROB_PROMPTS prompt.
-LOGPROB_ANSWERS = {
-    "English": {"yes": ["Yes"], "no": ["No"]},
-    "German": {"yes": ["Ja"], "no": ["Nein"]},
-    "Spanish": {"yes": ["Sí", "Si"], "no": ["No"]},
-}
+
+def indefinite_article(name: str) -> str:
+    """Return the English indefinite article of ``name``.
+
+    The article follows the first letter, which fits every dataset category.
+    """
+    # ponytail: first-letter rule; a name such as "unit" or "hour" needs a table.
+    return "an" if name[:1].lower() in "aeiou" else "a"
+
 
 # Experiment 4: Scattergories, one prompt per category and agent.
 SCATTERGORIES_PROMPTS = {
