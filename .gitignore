@@ -5,7 +5,6 @@ build/
 .venv
 .ruff_cache/
 .pytest_cache/
-uv.lock
 
 # Sanity-check and debug output, and the Apptainer image with its Slurm logs.
 results/sanity_check/
