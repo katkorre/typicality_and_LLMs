@@ -47,6 +47,32 @@ def test_bos_is_added_only_when_the_template_lacks_it():
     assert not needs_bos(TemplateTokenizer(None, "<user>"))
 
 
+def test_a_pinned_date_replaces_the_current_date():
+    """A fixed date replaces the current date of a chat template, and a template
+    without one is refused instead of left unchanged."""
+    template = 'The current date is {{ strftime_now("%Y-%m-%d") }}.'
+    pinned = models.HFModel.pin_date(template, "2025-12-01")
+    assert pinned == 'The current date is {{ "2025-12-01" }}.'
+    with pytest.raises(ValueError, match="does not write"):
+        models.HFModel.pin_date("No date.", "2025-12-01")
+
+
+def test_answer_tokens_follow_the_prompt():
+    """An answer is tokenized after the chat text, without the space marker that a
+    SentencePiece tokenizer puts before a text of its own."""
+
+    class Tokenizer:
+        def apply_chat_template(self, messages, **options):
+            return f"<user>{messages[0]['content']}<bot>\n"
+
+        def encode(self, text, add_special_tokens):
+            return [ord(c) for c in ("_" + text if text[0] != "<" else text)]
+
+    model = models.HFModel.__new__(models.HFModel)
+    model.tokenizer, model.chat_template_options = Tokenizer(), {}
+    assert model.answer_ids("q", "Yes") == [ord(c) for c in "Yes"]
+
+
 def test_unexpected_stops_are_reported(caplog):
     """Answers that end for another reason than the expected one are logged."""
     from collections import Counter
@@ -155,8 +181,8 @@ def test_openai_scores_answers_from_the_first_token_alternatives(monkeypatch):
 
 @pytest.mark.parametrize("architecture", ["llama", "gemma3"])
 def test_hf_log_probabilities_match_the_model(architecture):
-    """The float32 answer log-probabilities equal those of a full forward pass of tiny
-    Llama and Gemma 3 models."""
+    """The float32 answer and completion log-probabilities equal those of a full
+    forward pass of tiny Llama and Gemma 3 models."""
     torch = pytest.importorskip("torch")
     transformers = pytest.importorskip("transformers")
 
@@ -191,7 +217,7 @@ def test_hf_log_probabilities_match_the_model(architecture):
 
     model = models.HFModel.__new__(models.HFModel)
     model.model = network
-    model.tokenizer = SimpleNamespace(encode=lambda s, **kwargs: spellings[s])
+    model.answer_ids = lambda prompt, answer: spellings[answer]
     model.encode = lambda prompts: {"input_ids": prompt_ids}
     got = model.answer_logprobs("q", [["yes"], ["no"], ["yes", "no"]])
 
@@ -204,6 +230,9 @@ def test_hf_log_probabilities_match_the_model(architecture):
     want = [brute([5]), brute([7, 11, 13])]
     want.append(math.log(math.exp(want[0]) + math.exp(want[1])))
     assert got == pytest.approx(want, abs=1e-4)
+    for completion, ids in spellings.items():
+        total, tokens = model.completion_logprob("q", completion)
+        assert total == pytest.approx(brute(ids), abs=1e-4) and tokens == len(ids)
 
 
 def test_hf_decoding_is_greedy_at_temperature_zero(monkeypatch):

@@ -22,6 +22,22 @@ def parse_choice(text: str, choices: str | list[str]) -> str | None:
     return match.group(1) if match else None
 
 
+def parse_number(text: str, low: float, high: float) -> float | None:
+    """Return the number that ``text`` consists of, between ``low`` and ``high``,
+    or None.
+
+    A decimal point or a decimal comma parses, so ``0.85``, ``0,85`` and ``.5``
+    read as numbers. Punctuation, markdown and white space may surround the
+    number, as with ``parse_choice``. A sign, any other text or a number out
+    of range does not parse.
+    """
+    match = re.fullmatch(r"[^\w.,+-]*(\d+(?:[.,]\d*)?|[.,]\d+)\W*", text)
+    if not match:
+        return None
+    number = float(match.group(1).replace(",", "."))
+    return number if low <= number <= high else None
+
+
 def normalize_word(token: str) -> str:
     """Keep the letters, digits and inner hyphens of a word, lowercased."""
     return "".join(ch for ch in token if ch.isalnum() or ch == "-").strip("-").lower()

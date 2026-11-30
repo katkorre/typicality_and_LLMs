@@ -4,7 +4,8 @@ Each model is a component of configurations.models, which an experiment builds
 from its model key only when it has work left. Every model receives the prompt
 as a single user message. A model generates a list of prompts with the
 decoding of the experiment and returns one text per prompt, in order. A model
-can also return the log-probability of each of a few answers to one prompt.
+can also return the log-probability of each of a few answers to one prompt,
+or of one whole completion of a prompt.
 Libraries are imported inside each class, so a model needs only its own
 dependencies.
 """
@@ -50,6 +51,11 @@ class ChatModel(ABC):
         """
         raise NotImplementedError(f"{type(self).__name__} returns no probabilities")
 
+    def completion_logprob(self, prompt: str, completion: str) -> tuple[float, int]:
+        """Return the log-probability that the model answers ``prompt`` with
+        ``completion``, and the number of tokens of ``completion``."""
+        raise NotImplementedError(f"{type(self).__name__} returns no probabilities")
+
     @staticmethod
     def logsumexp(values: list[float]) -> float:
         """Return log(sum(exp(values))), or NaN for no values."""
@@ -67,29 +73,52 @@ class HFModel(ChatModel):
     """
 
     def __init__(
-        self, model_name: str, batch_size: int, deterministic: bool, seeded: bool
+        self,
+        model_name: str,
+        batch_size: int,
+        deterministic: bool,
+        seeded: bool,
+        auto_class: str,
+        tokenizer_options: dict,
+        chat_template_options: dict,
+        fixed_date: str | None,
     ):
         import torch
-        from transformers import (
-            AutoModelForCausalLM,
-            AutoTokenizer,
-            enable_full_determinism,
-        )
+        import transformers
+        from transformers import AutoTokenizer, enable_full_determinism
 
         if deterministic:
             # Must run before CUDA starts, since it sets the cuBLAS workspace.
             enable_full_determinism(0)
-        self.tokenizer = AutoTokenizer.from_pretrained(model_name, padding_side="left")
+        self.tokenizer = AutoTokenizer.from_pretrained(
+            model_name, padding_side="left", **tokenizer_options
+        )
         if self.tokenizer.pad_token is None:
             self.tokenizer.pad_token = self.tokenizer.eos_token
-        self.add_bos = self.needs_bos(self.tokenizer)
-        self.model = AutoModelForCausalLM.from_pretrained(
+        if fixed_date is not None:
+            self.tokenizer.chat_template = self.pin_date(
+                self.tokenizer.chat_template, fixed_date
+            )
+        self.chat_template_options = chat_template_options
+        self.add_bos = self.needs_bos(self.tokenizer, **chat_template_options)
+        self.model = getattr(transformers, auto_class).from_pretrained(
             model_name, device_map="auto", dtype=torch.bfloat16
         )
         self.batch_size = batch_size
 
     @staticmethod
-    def needs_bos(tokenizer) -> bool:
+    def pin_date(template: str, date: str) -> str:
+        """Return ``template`` with ``date`` in place of the current date.
+
+        Raise ValueError when the template does not write the current date.
+        """
+        today = 'strftime_now("%Y-%m-%d")'
+        if today not in template:
+            raise ValueError(f"the chat template does not write {today}")
+        return template.replace(today, f'"{date}"')
+
+    @staticmethod
+    def needs_bos(tokenizer, **options) -> bool:
         """Tell whether the tokenizer must add the BOS token to a chat prompt.
 
         A chat template that writes the BOS token of the tokenizer itself needs
@@ -101,6 +130,7 @@ class HFModel(ChatModel):
             [{"role": "user", "content": ""}],
             add_generation_prompt=True,
             tokenize=False,
+            **options,
         )
         return not text.startswith(tokenizer.bos_token)
 
@@ -109,22 +139,39 @@ class HFModel(ChatModel):
 
         set_seed(seed)
 
+    def chat_text(self, prompt: str) -> str:
+        """Return the chat template applied to ``prompt``, up to the answer."""
+        return self.tokenizer.apply_chat_template(
+            [{"role": "user", "content": prompt}],
+            add_generation_prompt=True,
+            tokenize=False,
+            **self.chat_template_options,
+        )
+
     def encode(self, prompts: list[str]):
         """Return the padded chat inputs of ``prompts`` on the model device."""
-        texts = [
-            self.tokenizer.apply_chat_template(
-                [{"role": "user", "content": prompt}],
-                add_generation_prompt=True,
-                tokenize=False,
-            )
-            for prompt in prompts
-        ]
         return self.tokenizer(
-            texts,
+            [self.chat_text(prompt) for prompt in prompts],
             return_tensors="pt",
             padding=True,
             add_special_tokens=self.add_bos,
         ).to(self.model.device)
+
+    def answer_ids(self, prompt: str, answer: str) -> list[int]:
+        """Return the tokens of ``answer`` as they follow the chat text of
+        ``prompt``.
+
+        A tokenizer can split a word differently at the start of a text. A
+        SentencePiece tokenizer, for one, marks a space before ``Yes`` alone but
+        not after the line break that opens an answer. Raise RuntimeError when
+        the answer changes the tokens of the prompt.
+        """
+        text = self.chat_text(prompt)
+        prefix = self.tokenizer.encode(text, add_special_tokens=False)
+        ids = self.tokenizer.encode(text + answer, add_special_tokens=False)
+        if ids[: len(prefix)] != prefix:
+            raise RuntimeError(f"{answer!r} merges with the end of {prompt!r}")
+        return ids[len(prefix) :]
 
     def generate(self, prompts, max_new_tokens, temperature, top_p):
         import torch
@@ -195,7 +242,7 @@ class HFModel(ChatModel):
         for spellings in answers:
             logprobs = []
             for spelling in spellings:
-                ids = self.tokenizer.encode(spelling, add_special_tokens=False)
+                ids = self.answer_ids(prompt, spelling)
                 logprob = first[ids[0]].item()
                 if len(ids) > 1:
                     start = torch.tensor([ids[:-1]], device=input_ids.device)
@@ -208,6 +255,20 @@ class HFModel(ChatModel):
         if not all(map(math.isfinite, result)):
             raise RuntimeError(f"non-finite log-probabilities {result} for {prompt!r}")
         return result
+
+    def completion_logprob(self, prompt: str, completion: str) -> tuple[float, int]:
+        """Score ``completion`` by teacher forcing its tokens after the prompt, in
+        one forward pass."""
+        import torch
+
+        input_ids = self.encode([prompt])["input_ids"]
+        ids = self.answer_ids(prompt, completion)
+        forced = torch.tensor([ids], device=input_ids.device)[:, :-1]
+        logprobs = self.next_token_logprobs(torch.cat([input_ids, forced], 1), len(ids))
+        total = logprobs[range(len(ids)), ids].sum().item()
+        if not math.isfinite(total):
+            raise RuntimeError(f"non-finite log-probability of {completion!r}")
+        return total, len(ids)
 
 
 class OpenAIModel(ChatModel):

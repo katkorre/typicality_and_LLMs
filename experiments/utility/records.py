@@ -1,4 +1,4 @@
-"""Run directories of the rating, pairwise and logprob experiments.
+"""Run directories of the rating, pairwise, fill_gap and category_check experiments.
 
 A model and a language write into ``results_dir/<model>/<language>``. The
 file ``results.csv`` holds the results, and ``metadata.json`` holds the run

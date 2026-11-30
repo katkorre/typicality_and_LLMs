@@ -241,7 +241,16 @@ def test_every_condition_is_registered_and_selectable():
 
     _, invalid = Registry.build(directory=Path.cwd())
     models = models_of("scattergories")
-    assert models == {"llama", "gemma", "gpt", "random"}
+    assert models == {
+        "llama",
+        "gemma",
+        "qwen",
+        "ministral",
+        "eurollm",
+        "salamandra",
+        "gpt",
+        "random",
+    }
     invalid = [key for key in invalid if key.name == "scattergories"]
     assert len(invalid) == len(models) * 3 * 2 * 2
     assert all(

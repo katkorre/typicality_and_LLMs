@@ -4,7 +4,14 @@ from cinnamon.configuration import Param
 from cinnamon.registry import RegistrationKey, register_class
 from pydantic import Field
 
-from configurations.base import GEMMA, GPT, LLAMA, NAMESPACE, RANDOM, GenerationConfig
+from configurations.base import (
+    GPT,
+    LLAMA,
+    NAMESPACE,
+    OPEN_MODELS,
+    RANDOM,
+    GenerationConfig,
+)
 
 Letter = Annotated[str, Field(pattern=r"^[a-z]$")]
 Rounds = Literal["without_history", "with_history", "with_history_sampling"]
@@ -63,7 +70,7 @@ class ScattergoriesConfig(GenerationConfig):
     )
     model: RegistrationKey = Param(
         LLAMA,
-        variants=[GEMMA, GPT, RANDOM],
+        variants=[*OPEN_MODELS[1:], GPT, RANDOM],
         description="The model of every agent. The random model plays without a "
         "language model, to debug a game.",
     )

@@ -10,8 +10,16 @@ NAMESPACE = "typicality"
 #: selects one through its model field.
 LLAMA = RegistrationKey(name="model", namespace=NAMESPACE, tags={"llama"})
 GEMMA = RegistrationKey(name="model", namespace=NAMESPACE, tags={"gemma"})
+QWEN = RegistrationKey(name="model", namespace=NAMESPACE, tags={"qwen"})
+MINISTRAL = RegistrationKey(name="model", namespace=NAMESPACE, tags={"ministral"})
+EUROLLM = RegistrationKey(name="model", namespace=NAMESPACE, tags={"eurollm"})
+SALAMANDRA = RegistrationKey(name="model", namespace=NAMESPACE, tags={"salamandra"})
 GPT = RegistrationKey(name="model", namespace=NAMESPACE, tags={"gpt"})
 RANDOM = RegistrationKey(name="model", namespace=NAMESPACE, tags={"random"})
+
+#: The open models, which run on local GPUs. Llama is the default of every
+#: experiment, so the variants of the model field list the others.
+OPEN_MODELS = [LLAMA, GEMMA, QWEN, MINISTRAL, EUROLLM, SALAMANDRA]
 
 Language = Literal["english", "german", "spanish"]
 
@@ -40,7 +48,7 @@ class ExperimentConfig(Configuration):
     )
     model: RegistrationKey = Param(
         LLAMA,
-        variants=[GEMMA, GPT],
+        variants=[*OPEN_MODELS[1:], GPT],
         description="The model, built only when the experiment has work left.",
     )
 

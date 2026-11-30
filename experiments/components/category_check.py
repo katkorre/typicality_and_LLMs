@@ -1,103 +1,51 @@
 """Check whether the language of the category name changes the answers.
 
-The rating and logprob experiments name the category in the language of the
-prompt, for example ``Möbel`` for ``furniture``. This check asks both prompts
-of every member twice, once with the translated category name and once with
-the English one, and keeps everything else equal. Both experiments decode
+The settings of experiment 1 name the category in the language of the prompt,
+for example ``Möbel`` for ``furniture``. This check asks the prompt of one
+setting twice per member, once with the translated category name and once
+with the English one, and keeps everything else equal. The settings decode
 without sampling, so any difference comes from the name.
 
-``results.csv`` holds the dataset rows of the language, the translated name
-and, in the order of ``columns``, the rating and raw answer with each name and
-the yes and no log-probabilities with each name. ``summary.csv`` compares the
-two names over the members whose name differs between the two languages,
-since an identical name gives an identical prompt. A comparison counts only
-the members with both answers, and the summary reports how many ratings
-parsed with each name.
+``results.csv`` holds the dataset rows of the language, the translated name,
+and the columns of the setting with each name, suffixed with ``_translated``
+and ``_english``. ``summary.csv`` compares the two names over the members
+whose name differs between the two languages, since an identical name gives
+an identical prompt. A rating setting compares the ratings, and the yes_no
+setting compares the log-odds log P(yes) - log P(no). A comparison counts only
+the members with both scores, and the summary reports how many scores exist
+with each name.
 """
 
 import logging
 
 import numpy as np
 import pandas as pd
-from cinnamon.registry import RegistrationKey, Registry
+from cinnamon.registry import Registry
 from scipy.stats import spearmanr
 
-from utility.dataset import load_members, typicality_column
-from utility.parsing import parse_choice
-from utility.prompts import (
-    CATEGORY_NAMES,
-    LOGPROB_ANSWERS,
-    LOGPROB_PROMPTS,
-    RATING_PROMPTS,
-    category_name,
-)
-from utility.records import (
-    check_settings,
-    library_versions,
-    model_settings,
-    record_run,
-    run_dir,
-)
+from components.rating import Rating
+from utility.dataset import typicality_column
+from utility.prompts import category_name
+from utility.records import check_settings, record_run
 
 logger = logging.getLogger(__name__)
 
 
-class CategoryCheck:
-    def __init__(
-        self,
-        dataset_path: str,
-        results_dir: str,
-        language: str,
-        limit: int | None,
-        model: RegistrationKey,
-        temperature: float,
-        top_p: float,
-        max_new_tokens: int,
-        overwrite: bool,
-        choices: str,
-        columns: list[str],
-    ):
-        self.dataset_path = dataset_path
-        self.directory = run_dir(results_dir, model, language)
-        self.language = language
-        self.limit = limit
-        self.model = model
-        self.decoding = {
-            "max_new_tokens": max_new_tokens,
-            "temperature": temperature,
-            "top_p": top_p,
-        }
-        self.overwrite = overwrite
-        self.choices = choices
-        self.columns = columns
-        self.rating = RATING_PROMPTS[language.capitalize()]
-        self.logprob = LOGPROB_PROMPTS[language.capitalize()]
-        self.answers = LOGPROB_ANSWERS[language.capitalize()]
-        self.settings = {
-            "dataset_path": dataset_path,
-            "language": language,
-            "limit": limit,
-            **self.decoding,
-            "choices": choices,
-            **model_settings(model),
-            "rating_prompt": self.rating,
-            "logprob_prompt": self.logprob,
-            "answers": self.answers,
-            "category_names": CATEGORY_NAMES.get(language.capitalize()),
-            **library_versions(),
-        }
+class CategoryCheck(Rating):
+    #: The two names of a category, which suffix the columns of each answer.
+    names = ("translated", "english")
 
-    def rate(self, llm, member: str, category: str) -> tuple:
-        """Return the rating, or None, and the raw answer of one rating prompt."""
-        prompt = self.rating.format(member=member, category=category)
-        response = llm.generate([prompt], **self.decoding)[0]
-        choice = parse_choice(response, self.choices)
-        return (choice and int(choice)), response
+    @property
+    def named_columns(self) -> list[str]:
+        """The columns of the setting with each name, translated first."""
+        return [f"{column}_{name}" for name in self.names for column in self.columns]
 
-    def score(self, llm, member: str, category: str) -> list[float]:
-        """Return the yes and no log-probabilities of one logprob prompt."""
-        prompt = self.logprob.format(member=member, category=category)
-        return llm.answer_logprobs(prompt, [self.answers["yes"], self.answers["no"]])
+    def scores(self, df: pd.DataFrame, name: str) -> pd.Series:
+        """Return the rating, or the log-odds, of every member with ``name``."""
+        if self.setting == "yes_no":
+            _, _, logp_yes, logp_no = self.columns
+            return df[f"{logp_yes}_{name}"] - df[f"{logp_no}_{name}"]
+        return df[f"{self.columns[0]}_{name}"]
 
     @staticmethod
     def same(a: pd.Series, b: pd.Series) -> float:
@@ -120,63 +68,41 @@ class CategoryCheck:
         """Compare the two names over the members whose name changes."""
         changed = df[df["category_translated"] != df["concept"]]
         human = changed[typicality_column(self.language)]
-        (
-            translated,
-            _,
-            english,
-            _,
-            yes_translated,
-            no_translated,
-            yes_english,
-            no_english,
-        ) = (changed[column] for column in self.columns)
-        odds_translated = yes_translated - no_translated
-        odds_english = yes_english - no_english
+        translated, english = (self.scores(changed, name) for name in self.names)
+        if self.setting == "yes_no":
+            agreement = {"flipped": self.flipped(translated, english)}
+        else:
+            agreement = {"same": self.same(translated, english)}
         return {
             "members": len(df),
             "changed_name": len(changed),
-            "rating_parsed_translated": int(translated.notna().sum()),
-            "rating_parsed_english": int(english.notna().sum()),
-            "rating_same": self.same(translated, english),
-            "rating_abs_diff": (translated - english).abs().mean(),
-            "rating_spearman": self.spearman(translated, english),
-            "rating_human_translated": self.spearman(translated, human),
-            "rating_human_english": self.spearman(english, human),
-            "logodds_abs_diff": (odds_translated - odds_english).abs().mean(),
-            "logodds_flipped": self.flipped(odds_translated, odds_english),
-            "logodds_spearman": self.spearman(odds_translated, odds_english),
-            "logodds_human_translated": self.spearman(odds_translated, human),
-            "logodds_human_english": self.spearman(odds_english, human),
+            "scored_translated": int(translated.notna().sum()),
+            "scored_english": int(english.notna().sum()),
+            **agreement,
+            "abs_diff": (translated - english).abs().mean(),
+            "spearman": self.spearman(translated, english),
+            "human_translated": self.spearman(translated, human),
+            "human_english": self.spearman(english, human),
         }
 
     def run(self):
         check_settings(self.directory, self.settings, self.overwrite)
         results = self.directory / "results.csv"
-        responses = [column for column in self.columns if "response" in column]
-        if results.exists() and not self.overwrite:
-            df = pd.read_csv(
-                results, index_col="row", dtype=dict.fromkeys(responses, str)
-            )
-        else:
-            df = load_members(self.dataset_path, self.language, self.limit)
-            translated = df["concept"].map(lambda c: category_name(c, self.language))
-            df = df.assign(
-                category_translated=translated, **dict.fromkeys(self.columns)
-            )
-        pending = df[df[responses[0]].isna()]
+        df = self.load(results, self.named_columns)
+        translated = df["concept"].map(lambda c: category_name(c, self.language))
+        df["category_translated"] = translated
+        pending = df[~df["scored"]]
         logger.info(f"{len(df)} members, {len(pending)} to check")
         if not pending.empty:
             llm = Registry.from_key(self.model)
             record_run(self.directory, self.settings, self.overwrite)
             for row, item in pending.iterrows():
                 member = item[self.language]
-                translated, english = item["category_translated"], item["concept"]
-                df.loc[row, self.columns] = (
-                    *self.rate(llm, member, translated),
-                    *self.rate(llm, member, english),
-                    *self.score(llm, member, translated),
-                    *self.score(llm, member, english),
-                )
+                values = [
+                    *self.ask(llm, member, item["category_translated"]),
+                    *self.ask(llm, member, item["concept"]),
+                ]
+                df.loc[row, ["scored", *self.named_columns]] = (True, *values)
                 df.to_csv(results)
 
         summary = pd.DataFrame([self.summarize(df)])

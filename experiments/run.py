@@ -1,27 +1,31 @@
 """Run the configurations of one experiment that match every given filter.
 
-    python run.py rating                                # every model and language
-    python run.py rating --model gpt --language german
+    python run.py rating                                # every setting and model
+    python run.py rating --model gpt --language german --setting likert_5
+    python run.py rating --setting yes_no --model gemma --sanity-check
     python run.py pairwise --model llama --language spanish --overwrite
-    python run.py logprob --model gemma --sanity-check  # 3 categories
+    python run.py fill_gap --model llama --template generic
     python run.py scattergories --model llama --rounds with_history \\
         --use-strategies true
     python run.py scattergories --model gemma --rounds with_history_sampling \\
         --num-rounds 52 --seeds 42
     python run.py scattergories --model llama --list    # list the matches
-    python run.py evaluation                            # rating and logprob
+    python run.py evaluation                            # rating and fill_gap
     python run.py analysis                              # Scattergories points
     python run.py category_check --model llama gemma    # translated vs English
 
-The experiments are rating (1), pairwise (2), logprob (3) and scattergories
-(4). The evaluation compares the rating and logprob results with the human
-norms, and category_check compares their answers to translated and English
-category names. The analysis summarizes the points of the Scattergories
-games. A filter that is not given matches every value. Rating, pairwise,
-logprob and category_check resume their results, unless --overwrite discards
-them. The option --seeds replaces the seeds of the Scattergories games, and a
-seed names its game directory. A model without a seed, such as GPT, plays
-only the first. A sanity check uses the first 3 categories and writes under
+The experiments are rating (1), pairwise (2), fill_gap (3) and scattergories
+(4). Rating has four settings: likert_7, continuous, likert_5 and yes_no, the
+probabilities of yes and no. Fill_gap has the templates generic and
+indefinite_prod. The evaluation compares the rating and fill_gap results with
+the human norms, and category_check compares the rating answers to translated
+and English category names. The analysis summarizes the points of the
+Scattergories games. A filter that is not given matches every value, and a
+filter that an experiment lacks is an error. Rating, pairwise, fill_gap and
+category_check resume their results, unless --overwrite discards them. The
+option --seeds replaces the seeds of the Scattergories games, and a seed names
+its game directory. A model without a seed, such as GPT, plays only the first.
+A sanity check uses the first 3 categories and writes under
 ../results/sanity_check. Run from the experiments directory, since the
 registry scans it.
 """
@@ -30,7 +34,7 @@ import argparse
 import logging
 from pathlib import Path
 
-from cinnamon.registry import Registry
+from cinnamon.registry import RegistrationKey, Registry
 
 from configurations.base import NAMESPACE
 from utility.records import model_tag
@@ -39,18 +43,26 @@ logger = logging.getLogger("run")
 
 FILTERS = {
     "language": ["english", "german", "spanish"],
+    "setting": ["likert_7", "continuous", "likert_5", "yes_no"],
+    "template": ["generic", "indefinite_prod"],
     "rounds": ["without_history", "with_history", "with_history_sampling"],
     "use_strategies": ["true", "false"],
     "num_rounds": ["26", "52"],
 }
-#: The filters of the Scattergories games only.
-GAME_FILTERS = ("rounds", "use_strategies", "num_rounds")
+#: The experiments that write results tables, which resume or overwrite.
+TABLES = ("rating", "pairwise", "fill_gap", "category_check")
 
 
 def model_of(key) -> str | None:
     """Return the name of the model that ``key`` runs, or None without one."""
     model = Registry.retrieve_variant_values(key).get("model")
     return model_tag(model) if model is not None else None
+
+
+def model_repository(model: str) -> str:
+    """Return the Hugging Face repository of the open model named ``model``."""
+    key = RegistrationKey(name="model", namespace=NAMESPACE, tags={model})
+    return Registry.retrieve_configuration(registration_key=key).model_name
 
 
 def models_of(experiment: str) -> set[str]:
@@ -115,18 +127,16 @@ def prepare(
     experiment: str,
     models: list[str] | None = None,
     *,
-    language=None,
-    rounds=None,
-    use_strategies=None,
-    num_rounds=None,
     seeds: list[int] | None = None,
     overwrite: bool = False,
     sanity_check: bool = False,
+    **filters,
 ) -> tuple[list, dict]:
     """Return the keys that match the options, and the overrides to build them.
 
-    A filter takes one value or a list of values, and None matches every value.
-    Raise ValueError for an option that does not apply to the experiment.
+    ``filters`` names the variant parameters of ``FILTERS``. A filter takes one
+    value or a list of values, and None matches every value. Raise ValueError
+    for an option that does not apply to the experiment.
     """
     if experiment not in experiments():
         raise ValueError(f"no experiment {experiment}")
@@ -134,21 +144,23 @@ def prepare(
     if unknown:
         raise ValueError(f"{experiment} has no model {', '.join(sorted(unknown))}")
     filters = {
-        "language": as_values(language),
-        "rounds": as_values(rounds),
-        "use_strategies": as_values(use_strategies),
-        "num_rounds": as_values(num_rounds),
+        name: as_values(value) for name, value in filters.items() if value is not None
     }
+    keys = Registry.retrieve_keys(names=experiment, namespaces=NAMESPACE)
+    variants = Registry.retrieve_variant_values(next(iter(keys)))
+    lacking = sorted(
+        name for name in filters if name not in FILTERS or name not in variants
+    )
+    if lacking:
+        raise ValueError(f"{experiment} has no filter {', '.join(lacking)}")
     games = experiment == "scattergories"
-    tables = experiment in ("rating", "pairwise", "logprob", "category_check")
-    if not games and (seeds or any(filters[name] for name in GAME_FILTERS)):
-        raise ValueError("seeds and the round filters apply to scattergories only")
+    tables = experiment in TABLES
+    if not games and seeds:
+        raise ValueError("seeds apply to scattergories only")
     if not tables and overwrite:
         raise ValueError(f"overwrite does not apply to {experiment}")
-    if not games and not tables and (language or sanity_check):
-        raise ValueError(f"{experiment} takes no language and no sanity check")
-    if not games:
-        filters = {"language": filters["language"]} if tables else {}
+    if not games and not tables and sanity_check:
+        raise ValueError(f"{experiment} takes no sanity check")
 
     overrides = {}
     if seeds:

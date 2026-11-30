@@ -1,7 +1,20 @@
+from typing import Literal
+
 from cinnamon.configuration import Configuration, Param
 from cinnamon.registry import register_class
 
-from configurations.base import GEMMA, GPT, LLAMA, RANDOM
+from configurations.base import (
+    EUROLLM,
+    GEMMA,
+    GPT,
+    LLAMA,
+    MINISTRAL,
+    QWEN,
+    RANDOM,
+    SALAMANDRA,
+)
+
+AutoClass = Literal["AutoModelForCausalLM", "AutoModelForImageTextToText"]
 
 
 class ModelConfig(Configuration):
@@ -24,6 +37,27 @@ class HFModelConfig(ModelConfig):
         "hardware, software and seed repeats every answer. It changes no "
         "sampling distribution, but it slows generation.",
     )
+    auto_class: AutoClass = Param(
+        "AutoModelForCausalLM",
+        description="The transformers class that loads the model. A model whose "
+        "checkpoint also holds a vision encoder may need the image-text class to "
+        "match the names of its weights. Only text reaches the model either way.",
+    )
+    tokenizer_options: dict = Param(
+        {}, description="Keyword arguments of AutoTokenizer.from_pretrained."
+    )
+    chat_template_options: dict = Param(
+        {},
+        description="Variables of the chat template, passed to "
+        "apply_chat_template, such as the switch of a thinking mode.",
+    )
+    fixed_date: str | None = Param(
+        None,
+        pattern=r"^\d{4}-\d{2}-\d{2}$",
+        description="A date, as YYYY-MM-DD, that replaces the current date in a "
+        "chat template that writes it, so the prompt does not change from one "
+        "day to the next. None leaves the template as it is.",
+    )
 
 
 @register_class(key=LLAMA, component="components.models.HFModel")
@@ -34,6 +68,46 @@ class LlamaConfig(HFModelConfig):
 @register_class(key=GEMMA, component="components.models.HFModel")
 class GemmaConfig(HFModelConfig):
     model_name: str = Param("google/gemma-3-12b-it")
+
+
+@register_class(key=QWEN, component="components.models.HFModel")
+class QwenConfig(HFModelConfig):
+    model_name: str = Param("Qwen/Qwen3.5-9B")
+    auto_class: AutoClass = Param("AutoModelForImageTextToText")
+    chat_template_options: dict = Param(
+        {"enable_thinking": False},
+        description="The template thinks by default, which would spend the token "
+        "budget of an answer before the answer.",
+    )
+
+
+@register_class(key=MINISTRAL, component="components.models.HFModel")
+class MinistralConfig(HFModelConfig):
+    model_name: str = Param(
+        "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+        description="The bfloat16 release. The main repository holds FP8 weights.",
+    )
+    auto_class: AutoClass = Param("AutoModelForImageTextToText")
+    tokenizer_options: dict = Param(
+        {"fix_mistral_regex": True},
+        description="The released tokenizer splits words with a wrong pattern "
+        "unless this flag corrects it.",
+    )
+    fixed_date: str | None = Param(
+        "2025-12-01",
+        description="The default system prompt of the template states the current "
+        "date. The date is pinned to the release month of the model, 2512.",
+    )
+
+
+@register_class(key=EUROLLM, component="components.models.HFModel")
+class EuroLLMConfig(HFModelConfig):
+    model_name: str = Param("utter-project/EuroLLM-9B-Instruct-2512")
+
+
+@register_class(key=SALAMANDRA, component="components.models.HFModel")
+class SalamandraConfig(HFModelConfig):
+    model_name: str = Param("BSC-LT/salamandra-7b-instruct")
 
 
 @register_class(key=GPT, component="components.models.OpenAIModel")

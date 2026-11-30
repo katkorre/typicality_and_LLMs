@@ -11,15 +11,15 @@ import run
 from components.analysis import Analysis
 from components.category_check import CategoryCheck
 from components.evaluation import Evaluation
+from components.fill_gap import FillGap
 from components.game import Scattergories
-from components.logprob import Logprob
 from components.pairwise import Pairwise
 from components.rating import Rating
 
 CLASSES = {
     "rating": Rating,
     "pairwise": Pairwise,
-    "logprob": Logprob,
+    "fill_gap": FillGap,
     "scattergories": Scattergories,
     "evaluation": Evaluation,
     "category_check": CategoryCheck,
@@ -36,15 +36,33 @@ def test_every_key_builds_the_component_of_its_experiment():
         assert keys
         for key in keys[:6]:
             assert isinstance(Registry.from_key(key), component)
-    for experiment in ("rating", "pairwise", "logprob"):
-        assert run.models_of(experiment) == {"llama", "gemma", "gpt"}
+    for experiment, per_language in (("rating", 4), ("pairwise", 1), ("fill_gap", 2)):
         for model in run.models_of(experiment):
             keys = run.select_keys(experiment, [model], {"language": None})
-            assert len(keys) == 3
+            assert len(keys) == 3 * per_language
             built = Registry.from_key(keys[0])
             assert built.directory.parts[-2] == model
+    assert run.models_of("rating") == {
+        "llama",
+        "gemma",
+        "qwen",
+        "ministral",
+        "eurollm",
+        "salamandra",
+        "gpt",
+    }
+    assert len(run.select_keys("category_check", None, {})) == 2 * 4 * 7
     assert len(run.select_keys("evaluation", None, {})) == 2
     assert len(run.select_keys("analysis", None, {})) == 2
+
+
+def test_every_open_model_names_its_repository():
+    """The cluster scripts read the Hugging Face repository of a model key from its
+    configuration."""
+    assert run.model_repository("qwen") == "Qwen/Qwen3.5-9B"
+    assert run.model_repository("ministral").endswith("-2512-BF16")
+    for model in ("llama", "gemma", "eurollm", "salamandra"):
+        assert "/" in run.model_repository(model)
 
 
 def test_run_checks_the_options_of_each_experiment(monkeypatch):
@@ -64,24 +82,32 @@ def test_run_checks_the_options_of_each_experiment(monkeypatch):
         ["scattergories", "--model", "llama", "--overwrite"],
         ["evaluation", "--model", "llama"],
         ["evaluation", "--language", "german"],
+        ["pairwise", "--setting", "yes_no"],
+        ["rating", "--template", "generic"],
+        ["fill_gap", "--model", "gpt"],
     ):
         monkeypatch.setattr(sys, "argv", ["run.py", *argv])
         with pytest.raises(SystemExit):
             run.main()
 
-    argv = ["run.py", "logprob", "--model", "gemma", "gpt", "--language", "german"]
+    argv = ["run.py", "rating", "--model", "gemma", "gpt", "--language", "german"]
+    argv += ["--setting", "yes_no", "likert_5"]
     monkeypatch.setattr(sys, "argv", argv + ["--overwrite", "--sanity-check"])
     run.main()
-    assert len(built) == 2
+    assert len(built) == 4
     assert built[0][1] == {
         "overwrite": True,
         "limit": 3,
-        "results_dir": "../results/sanity_check/logprob",
+        "results_dir": "../results/sanity_check/rating",
     }
     built.clear()
     monkeypatch.setattr(sys, "argv", ["run.py", "rating"])
     run.main()
-    assert len(built) == 9
+    assert len(built) == 7 * 3 * 4
+    built.clear()
+    monkeypatch.setattr(sys, "argv", ["run.py", "fill_gap", "--template", "generic"])
+    run.main()
+    assert len(built) == 6 * 3
 
 
 def test_run_applies_the_filters_and_overrides(monkeypatch, capsys):
