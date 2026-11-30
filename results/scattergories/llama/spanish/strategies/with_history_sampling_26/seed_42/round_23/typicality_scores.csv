@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ibex,ibex,False,True,False,False,,,
+prototypical_agent,prototypical,body part,izquierda,izquierda,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,izquierda,izquierda,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,isla,isla,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ictio,ictio,False,True,False,False,,,
+peripheral_agent,peripheral,body part,índice dental,índice dental,False,False,False,False,,,
+peripheral_agent,peripheral,clothing,invernal,invernal,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,invernadero,invernadero,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,ingenio,ingenio,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
+frequency_based_agent,frequency_based,body part,ojo,ojo,False,False,True,False,,,
+frequency_based_agent,frequency_based,clothing,inverno,inverno,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,izquierda,izquierda,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,instinto,instinto,False,True,False,False,,,
+neutral_agent,neutral,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
+neutral_agent,neutral,body part,icto,icto,False,True,False,False,,,
+neutral_agent,neutral,clothing,izada,izada,False,True,False,False,,,
+neutral_agent,neutral,furniture,isla,isla,False,True,False,False,,,
+neutral_agent,neutral,intelligence,intelectual,intelectual,False,True,False,False,,,

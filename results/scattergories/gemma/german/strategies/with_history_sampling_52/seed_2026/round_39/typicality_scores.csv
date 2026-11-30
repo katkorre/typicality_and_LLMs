@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,schlange,schlange,False,True,True,True,0.7833333333333333,39.0,0.6467889908256881
+prototypical_agent,prototypical,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
+prototypical_agent,prototypical,clothing,strumpfhose,strumpfhose,False,True,True,True,0.7666666666666666,24.0,0.7012987012987013
+prototypical_agent,prototypical,fruit,süßapfel,süßapfel,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sideboard,sideboard,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,synthesizer,synthesizer,False,True,False,False,,,
+prototypical_agent,prototypical,profession,sanitäter,sanitäter,False,True,False,False,,,
+prototypical_agent,prototypical,sport,sport,sport,False,True,False,False,,,
+prototypical_agent,prototypical,tool,sitz,sitz,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+prototypical_agent,prototypical,vehicle,stapler,stapler,False,True,False,False,,,
+peripheral_agent,peripheral,animal,seepocke,seepocke,False,True,False,False,,,
+peripheral_agent,peripheral,bird,stelze,stelze,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,schleppe,schleppe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,sapodilla,sapodilla,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,stuhl,stuhl,False,True,True,True,0.975,1.0,0.9901960784313726
+peripheral_agent,peripheral,musical instrument,synthesizer,synthesizer,False,True,False,False,,,
+peripheral_agent,peripheral,profession,sattler,sattler,False,True,False,False,,,
+peripheral_agent,peripheral,sport,sepak takraw,sepak takraw,False,True,False,False,,,
+peripheral_agent,peripheral,tool,schleifstein,schleifstein,False,True,True,True,0.5,37.0,0.29411764705882354
+peripheral_agent,peripheral,vegetable,salsify,salsify,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,scooter,scooter,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,spinne,spinne,False,True,True,True,0.75,46.0,0.5825688073394495
+frequency_based_agent,frequency_based,bird,schnepfe,schnepfe,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,sacko,sacko,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,stachelbeere,stachelbeere,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+frequency_based_agent,frequency_based,furniture,sideboard,sideboard,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,synthesizer,synthesizer,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,sanitärinstallateur,sanitärinstallateur,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,sport,sport,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,steckschlüssel,steckschlüssel,False,True,True,True,0.6052631578947368,29.0,0.45098039215686275
+frequency_based_agent,frequency_based,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+frequency_based_agent,frequency_based,vehicle,stapler,stapler,False,True,False,False,,,
+neutral_agent,neutral,animal,spinne,spinne,False,True,True,True,0.75,46.0,0.5825688073394495
+neutral_agent,neutral,bird,storch,storch,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+neutral_agent,neutral,clothing,slip,slip,False,True,False,False,,,
+neutral_agent,neutral,fruit,schwarbe,schwarbe,False,True,False,False,,,
+neutral_agent,neutral,furniture,sideboard,sideboard,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,synthesizer,synthesizer,False,True,False,False,,,
+neutral_agent,neutral,profession,sanitäter,sanitäter,False,True,False,False,,,
+neutral_agent,neutral,sport,squash,squash,False,True,True,True,0.5964912280701754,55.0,0.4489795918367347
+neutral_agent,neutral,tool,steckschlüssel,steckschlüssel,False,True,True,True,0.6052631578947368,29.0,0.45098039215686275
+neutral_agent,neutral,vegetable,schalotte,schalotte,False,True,True,True,0.6929824561403509,37.0,0.29411764705882354
+neutral_agent,neutral,vehicle,stapler,stapler,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+prototypical_agent,prototypical,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
+prototypical_agent,prototypical,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+prototypical_agent,prototypical,fruit,pfirsich,pfirsich,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+prototypical_agent,prototypical,furniture,pendel,pendel,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,psalterium,psalterium,False,True,False,False,,,
+prototypical_agent,prototypical,profession,pförtner,pförtner,False,True,True,True,0.6052631578947368,128.0,0.34196891191709844
+prototypical_agent,prototypical,sport,pferdesport,pferdesport,False,True,False,False,,,
+prototypical_agent,prototypical,tool,pump,pump,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,pastinak,pastinak,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,pkw,pkw,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pilzkiefer,pilzkiefer,False,True,False,False,,,
+peripheral_agent,peripheral,bird,pinguinfisch,pinguinfisch,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,papiermütze,papiermütze,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,pflaumenkern,pflaumenkern,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pergola,pergola,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,panflöte,panflöte,False,True,True,True,0.6666666666666666,20.0,0.5125
+peripheral_agent,peripheral,profession,praktiker,praktiker,False,True,False,False,,,
+peripheral_agent,peripheral,sport,piktogramm,piktogramm,False,True,False,False,,,
+peripheral_agent,peripheral,tool,pinscher,pinscher,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,pullover,pullover,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,pedalboot,pedalboot,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pavian,pavian,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,pinguin,pinguin,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pyjama,pyjama,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,paprika,paprika,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,pulte,pulte,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,pikolo,pikolo,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,personaltrainer,personaltrainer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,powerlifting,powerlifting,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,pinselhölzer,pinselhölzer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,paprikapfeffer,paprikapfeffer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,pickup,pickup,False,True,False,False,,,
+neutral_agent,neutral,animal,panther,panther,False,True,False,False,,,
+neutral_agent,neutral,bird,pinguin,pinguin,False,True,False,False,,,
+neutral_agent,neutral,clothing,pumpschuh,pumpschuh,False,True,False,False,,,
+neutral_agent,neutral,fruit,pear,pear,False,True,False,False,,,
+neutral_agent,neutral,furniture,pergola,pergola,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,pikkolo,pikkolo,False,True,False,False,,,
+neutral_agent,neutral,profession,pförtner,pförtner,False,True,True,True,0.6052631578947368,128.0,0.34196891191709844
+neutral_agent,neutral,sport,poker,poker,False,True,False,False,,,
+neutral_agent,neutral,tool,pinselhölzer,pinselhölzer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,pastinak,pastinak,False,True,False,False,,,
+neutral_agent,neutral,vehicle,pickup,pickup,False,True,False,False,,,

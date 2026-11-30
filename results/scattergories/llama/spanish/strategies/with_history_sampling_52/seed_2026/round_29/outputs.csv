@@ -1,0 +1,27 @@
+agent,category,output
+prototypical_agent,animal,Nativo
+prototypical_agent,body part,Nariz
+prototypical_agent,clothing,Narvaja
+prototypical_agent,furniture,Nogalera
+prototypical_agent,intelligence,Necesario
+peripheral_agent,animal,Nematodo
+peripheral_agent,body part,Nervio
+peripheral_agent,clothing,"Necesito evitar palabras comunes como nudo, necesidad, necesario, necesito y nariz. Una opción poco representativa podría ser"
+peripheral_agent,furniture,"Nogalera no está permitido ya que fue una de las palabras ya usadas.
+
+Nogal no está permitido ya que fue una"
+peripheral_agent,intelligence,Necio
+frequency_based_agent,animal,Nativo
+frequency_based_agent,body part,"Nalgas no está permitido, ya está en la lista de palabras usadas.
+
+Nariz tampoco está permitido, ya está en"
+frequency_based_agent,clothing,"Necesito evitar generar una palabra que ya haya sido utilizada, por lo que mi elección es:
+Negligente
+Sin embargo,"
+frequency_based_agent,furniture,Nogalera
+frequency_based_agent,intelligence,Necesario
+neutral_agent,animal,Narceo.
+neutral_agent,body part,Nariz
+neutral_agent,clothing,Necesito que seas más claro.  No tengo una idea de que palabara empieza por la letra n para la categoria 
+neutral_agent,furniture,Noguchi
+neutral_agent,intelligence,Niño

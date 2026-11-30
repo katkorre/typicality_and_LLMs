@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,maus,maus,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+prototypical_agent,prototypical,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,möbelstuhl,möbelstuhl,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,maultrommel,maultrommel,False,True,False,False,,,
+prototypical_agent,prototypical,profession,manager,manager,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+prototypical_agent,prototypical,sport,martialkunst,martialkunst,False,True,False,False,,,
+prototypical_agent,prototypical,tool,meißel,meißel,False,True,True,True,0.8333333333333334,9.0,0.8333333333333334
+prototypical_agent,prototypical,vegetable,möhre,möhre,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,motorrad,motorrad,False,True,True,True,0.7999999999999999,14.0,0.7045454545454546
+peripheral_agent,peripheral,animal,milchkuh,milchkuh,False,True,False,False,,,
+peripheral_agent,peripheral,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+peripheral_agent,peripheral,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+peripheral_agent,peripheral,fruit,mandarine,mandarine,False,True,True,True,0.9166666666666666,10.0,0.7857142857142857
+peripheral_agent,peripheral,furniture,mantelgardine,mantelgardine,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,maultrommel,maultrommel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,maler,maler,False,True,True,True,0.8666666666666667,12.0,0.9404145077720207
+peripheral_agent,peripheral,sport,motorbootfahren,motorbootfahren,False,True,False,False,,,
+peripheral_agent,peripheral,tool,mauerpflasterer,mauerpflasterer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,möhre,möhre,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,motorrad,motorrad,False,True,True,True,0.7999999999999999,14.0,0.7045454545454546
+frequency_based_agent,frequency_based,animal,murmeltier,murmeltier,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+frequency_based_agent,frequency_based,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+frequency_based_agent,frequency_based,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+frequency_based_agent,frequency_based,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+frequency_based_agent,frequency_based,furniture,matratze,matratze,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+frequency_based_agent,frequency_based,profession,manager,manager,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+frequency_based_agent,frequency_based,sport,mountainbiking,mountainbiking,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,meißel,meißel,False,True,True,True,0.8333333333333334,9.0,0.8333333333333334
+frequency_based_agent,frequency_based,vegetable,mais,mais,False,True,True,True,0.7894736842105262,24.0,0.5490196078431373
+frequency_based_agent,frequency_based,vehicle,motorrad,motorrad,False,True,True,True,0.7999999999999999,14.0,0.7045454545454546
+neutral_agent,neutral,animal,muschel,muschel,False,True,True,True,0.3916666666666666,101.0,0.08256880733944955
+neutral_agent,neutral,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+neutral_agent,neutral,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+neutral_agent,neutral,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+neutral_agent,neutral,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+neutral_agent,neutral,musical instrument,melodika,melodika,False,True,False,False,,,
+neutral_agent,neutral,profession,manager,manager,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+neutral_agent,neutral,sport,martialkunst,martialkunst,False,True,False,False,,,
+neutral_agent,neutral,tool,meißel,meißel,False,True,True,True,0.8333333333333334,9.0,0.8333333333333334
+neutral_agent,neutral,vegetable,möhre,möhre,False,True,False,False,,,
+neutral_agent,neutral,vehicle,motorrad,motorrad,False,True,True,True,0.7999999999999999,14.0,0.7045454545454546

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,zebra,zebra,False,True,True,True,0.8166666666666668,31.0,0.7201834862385321
+prototypical_agent,prototypical,bird,zosterop,zosterop,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,zweitanzug,zweitanzug,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+prototypical_agent,prototypical,furniture,zimmermannstisch,zimmermannstisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,zither,zither,False,True,False,False,,,
+prototypical_agent,prototypical,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+prototypical_agent,prototypical,sport,zykluslauf,zykluslauf,False,True,False,False,,,
+prototypical_agent,prototypical,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+prototypical_agent,prototypical,vegetable,zwiebel,zwiebel,False,True,True,True,0.875,10.0,0.8137254901960784
+prototypical_agent,prototypical,vehicle,zug,zug,False,True,True,True,0.9833333333333334,4.0,0.9204545454545454
+peripheral_agent,peripheral,animal,zicklein,zicklein,False,True,False,False,,,
+peripheral_agent,peripheral,bird,zosterops,zosterops,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,zug,zug,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,zwiebel,zwiebel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,zimmerpflanzenschrank,zimmerpflanzenschrank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,zither,zither,False,True,False,False,,,
+peripheral_agent,peripheral,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+peripheral_agent,peripheral,sport,zugkunst,zugkunst,False,True,False,False,,,
+peripheral_agent,peripheral,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+peripheral_agent,peripheral,vegetable,zwiebel,zwiebel,False,True,True,True,0.875,10.0,0.8137254901960784
+peripheral_agent,peripheral,vehicle,zug,zug,False,True,True,True,0.9833333333333334,4.0,0.9204545454545454
+frequency_based_agent,frequency_based,animal,zebra,zebra,False,True,True,True,0.8166666666666668,31.0,0.7201834862385321
+frequency_based_agent,frequency_based,bird,zosterop,zosterop,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,zipper,zipper,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+frequency_based_agent,frequency_based,furniture,zimmer,zimmer,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,zither,zither,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+frequency_based_agent,frequency_based,sport,zykluslauf,zykluslauf,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+frequency_based_agent,frequency_based,vegetable,zwiebel,zwiebel,False,True,True,True,0.875,10.0,0.8137254901960784
+frequency_based_agent,frequency_based,vehicle,zug,zug,False,True,True,True,0.9833333333333334,4.0,0.9204545454545454
+neutral_agent,neutral,animal,zebra,zebra,False,True,True,True,0.8166666666666668,31.0,0.7201834862385321
+neutral_agent,neutral,bird,zwergvogel,zwergvogel,False,True,False,False,,,
+neutral_agent,neutral,clothing,zweitanzug,zweitanzug,False,True,False,False,,,
+neutral_agent,neutral,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+neutral_agent,neutral,furniture,zimmerpflanze,zimmerpflanze,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,zither,zither,False,True,False,False,,,
+neutral_agent,neutral,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+neutral_agent,neutral,sport,zugkraftsport,zugkraftsport,False,True,False,False,,,
+neutral_agent,neutral,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+neutral_agent,neutral,vegetable,zwiebel,zwiebel,False,True,True,True,0.875,10.0,0.8137254901960784
+neutral_agent,neutral,vehicle,zug,zug,False,True,True,True,0.9833333333333334,4.0,0.9204545454545454

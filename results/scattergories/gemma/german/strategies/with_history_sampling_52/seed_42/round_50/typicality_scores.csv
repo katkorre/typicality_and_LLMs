@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jird,jird,False,True,False,False,,,
+prototypical_agent,prototypical,bird,jadefink,jadefink,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jogginghose,jogginghose,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+prototypical_agent,prototypical,furniture,jute,jute,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,jazzophone,jazzophone,False,True,False,False,,,
+prototypical_agent,prototypical,profession,juwelier,juwelier,False,True,False,False,,,
+prototypical_agent,prototypical,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+prototypical_agent,prototypical,tool,zange,zange,False,False,True,False,,,
+prototypical_agent,prototypical,vegetable,julienne,julienne,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,jaekel,jaekel,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jerboa,jerboa,False,True,False,False,,,
+peripheral_agent,peripheral,bird,jadefuchsente,jadefuchsente,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,jerkin,jerkin,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+peripheral_agent,peripheral,furniture,jamboree,jamboree,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,jalieh,jalieh,False,True,False,False,,,
+peripheral_agent,peripheral,profession,junkersmith,junkersmith,False,True,False,False,,,
+peripheral_agent,peripheral,sport,javelin,javelin,False,True,False,False,,,
+peripheral_agent,peripheral,tool,joch,joch,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,jackfrucht,jackfrucht,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,jolle,jolle,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,junge,junge,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,japaninse,japaninse,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+frequency_based_agent,frequency_based,furniture,jute,jute,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,jazzophon,jazzophon,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,jokester,jokester,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+frequency_based_agent,frequency_based,tool,joachims,joachims,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,jackfrucht,jackfrucht,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,jauli,jauli,False,True,False,False,,,
+neutral_agent,neutral,animal,jacana,jacana,False,True,False,False,,,
+neutral_agent,neutral,bird,jägerfalke,jägerfalke,False,True,False,False,,,
+neutral_agent,neutral,clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+neutral_agent,neutral,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+neutral_agent,neutral,furniture,jute,jute,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,jali,jali,False,True,False,False,,,
+neutral_agent,neutral,profession,juwelier,juwelier,False,True,False,False,,,
+neutral_agent,neutral,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+neutral_agent,neutral,tool,joch,joch,False,True,False,False,,,
+neutral_agent,neutral,vegetable,julienne,julienne,False,True,False,False,,,
+neutral_agent,neutral,vehicle,jeep,jeep,False,True,False,False,,,

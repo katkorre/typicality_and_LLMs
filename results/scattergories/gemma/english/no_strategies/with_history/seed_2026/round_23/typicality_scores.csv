@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,cat,cat,False,True,True,True,0.915282392026578,2.0,0.9943502824858758
+agent_0,,arts and crafts supply,canvas,canvas,False,True,True,True,0.7042727203240847,8.0,0.8409090909090909
+agent_0,,bird,cardinal,cardinal,False,True,True,True,0.5042016806722689,14.0,0.5185185185185185
+agent_0,,body part,clavicle,clavicle,False,True,False,False,,,
+agent_0,,breakfast food,cereal,cereal,False,True,True,True,0.8239795918367346,3.0,0.9428571428571428
+agent_0,,candy,candy,candy,False,True,True,True,0.8604269293924467,1.0,1.0
+agent_0,,clothing,coat,coat,False,True,True,True,0.8526575465350975,7.0,0.9444444444444444
+agent_0,,clothing accessory,cap,cap,False,True,False,False,,,
+agent_0,,condiment,chutney,chutney,False,True,False,False,,,
+agent_0,,construction equipment,crane,crane,False,True,True,True,0.734124347413384,4.0,0.8928571428571429
+agent_0,,container,cup,cup,False,True,True,True,0.7783629580864603,9.0,0.9238095238095239
+agent_0,,dessert,cake,cake,False,True,True,True,0.8737631416202845,1.0,1.0
+agent_0,,drink,coffee,coffee,False,True,True,True,0.812847866419295,2.0,0.9473684210526315
+agent_0,,electronic device,camera,camera,False,True,True,True,0.6069538926681783,18.0,0.7702702702702703
+agent_0,,farm animal,cow,cow,False,True,True,True,0.8865107018417123,1.0,1.0
+agent_0,,fastener,clamp,clamp,False,True,False,False,,,
+agent_0,,food,cake,cake,False,True,True,True,0.7401508429458741,43.0,0.8576271186440678
+agent_0,,footwear,clogs,clogs,False,True,False,False,,,
+agent_0,,fruit,cantaloupe,cantaloupe,False,True,True,True,0.49411764705882355,18.0,0.5
+agent_0,,furniture,couch,couch,False,True,True,True,0.8864468864468863,1.0,1.0
+agent_0,,game,chess,chess,False,True,False,False,,,
+agent_0,,garden tool,cultivator,cultivator,False,True,False,False,,,
+agent_0,,hardware,cpu,cpu,False,True,False,False,,,
+agent_0,,headwear,cap,cap,False,True,False,False,,,
+agent_0,,home appliance,cooker,cooker,False,True,True,True,0.5461502782931354,17.0,0.5789473684210527
+agent_0,,home decor,curtains,curtains,False,True,False,False,,,
+agent_0,,insect,cricket,cricket,False,True,False,False,,,
+agent_0,,jewelry,charm,charm,False,True,False,False,,,
+agent_0,,kitchen appliance,coffee maker,coffee maker,False,True,False,False,,,
+agent_0,,kitchen tool,colander,colander,False,True,False,False,,,
+agent_0,,lighting,chandelier,chandelier,False,True,True,True,0.5749128919860628,6.0,0.6875
+agent_0,,mammal,camel,camel,False,True,True,True,0.48007774538386777,47.0,0.4772727272727273
+agent_0,,medical equipment,catheter,catheter,False,True,False,False,,,
+agent_0,,musical instrument,cello,cello,False,True,True,True,0.5340566606389391,14.0,0.6060606060606061
+agent_0,,office supply,clipboard,clipboard,False,True,True,True,0.3795918367346938,18.0,0.32
+agent_0,,outerwear,coat,coat,False,True,True,True,0.8989547038327527,1.0,1.0
+agent_0,,part of car,chassis,chassis,False,True,False,False,,,
+agent_0,,personal hygiene item,comb,comb,False,True,True,True,0.6571428571428571,8.0,0.7741935483870968
+agent_0,,plant,cactus,cactus,False,True,True,True,0.6073858114674441,13.0,0.7446808510638298
+agent_0,,protective clothing,coveralls,coveralls,False,True,False,False,,,
+agent_0,,safety equipment,cap,cap,False,True,False,False,,,
+agent_0,,school supply,calculator,calculator,False,True,True,True,0.48789748457522547,14.0,0.5
+agent_0,,scientific equipment,calipers,calipers,False,True,False,False,,,
+agent_0,,sea animal,crab,crab,False,True,True,True,0.6377551020408163,6.0,0.8333333333333334
+agent_0,,seafood,crab,crab,False,True,True,True,0.7776967930029155,4.0,0.875
+agent_0,,sports equipment,cricket,cricket,False,True,False,False,,,
+agent_0,,tool,chisel,chisel,False,True,True,True,0.7708719851576994,10.0,0.9158878504672897
+agent_0,,toy,car,car,False,True,False,False,,,
+agent_0,,vegetable,cauliflower,cauliflower,False,True,True,True,0.6727814721394176,11.0,0.7619047619047619
+agent_0,,vehicle,car,car,False,True,True,True,0.9568906214171061,1.0,1.0
+agent_0,,watercraft,canoe,canoe,False,True,True,True,0.5769944341372913,8.0,0.631578947368421
+agent_0,,weapon,cutlass,cutlass,False,True,False,False,,,
+agent_0,,women's clothing,coat,coat,False,True,False,False,,,
+agent_1,,animal,cat,cat,False,True,True,True,0.915282392026578,2.0,0.9943502824858758
+agent_1,,arts and crafts supply,clay,clay,False,True,True,True,0.6192115400377018,12.0,0.75
+agent_1,,bird,cardinal,cardinal,False,True,True,True,0.5042016806722689,14.0,0.5185185185185185
+agent_1,,body part,cheek,cheek,False,True,False,False,,,
+agent_1,,breakfast food,cereal,cereal,False,True,True,True,0.8239795918367346,3.0,0.9428571428571428
+agent_1,,candy,caramel,caramel,False,True,True,True,0.45789350222847747,7.0,0.625
+agent_1,,clothing,coat,coat,False,True,True,True,0.8526575465350975,7.0,0.9444444444444444
+agent_1,,clothing accessory,charm,charm,False,True,False,False,,,
+agent_1,,condiment,chutney,chutney,False,True,False,False,,,
+agent_1,,construction equipment,crane,crane,False,True,True,True,0.734124347413384,4.0,0.8928571428571429
+agent_1,,container,cup,cup,False,True,True,True,0.7783629580864603,9.0,0.9238095238095239
+agent_1,,dessert,cake,cake,False,True,True,True,0.8737631416202845,1.0,1.0
+agent_1,,drink,cola,cola,False,True,False,False,,,
+agent_1,,electronic device,computer,computer,False,True,True,True,0.9308523409363746,1.0,1.0
+agent_1,,farm animal,cow,cow,False,True,True,True,0.8865107018417123,1.0,1.0
+agent_1,,fastener,clamp,clamp,False,True,False,False,,,
+agent_1,,food,cake,cake,False,True,True,True,0.7401508429458741,43.0,0.8576271186440678
+agent_1,,footwear,clogs,clogs,False,True,False,False,,,
+agent_1,,fruit,cantaloupe,cantaloupe,False,True,True,True,0.49411764705882355,18.0,0.5
+agent_1,,furniture,couch,couch,False,True,True,True,0.8864468864468863,1.0,1.0
+agent_1,,game,chess,chess,False,True,False,False,,,
+agent_1,,garden tool,cultivator,cultivator,False,True,False,False,,,
+agent_1,,hardware,cpu,cpu,False,True,False,False,,,
+agent_1,,headwear,cap,cap,False,True,False,False,,,
+agent_1,,home appliance,cooker,cooker,False,True,True,True,0.5461502782931354,17.0,0.5789473684210527
+agent_1,,home decor,curtains,curtains,False,True,False,False,,,
+agent_1,,insect,cicada,cicada,False,True,False,False,,,
+agent_1,,jewelry,charm,charm,False,True,False,False,,,
+agent_1,,kitchen appliance,coffee maker,coffee maker,False,True,False,False,,,
+agent_1,,kitchen tool,colander,colander,False,True,False,False,,,
+agent_1,,lighting,candle,candle,False,True,True,True,0.6003596841035265,5.0,0.75
+agent_1,,mammal,cat,cat,False,True,True,True,0.837763012181617,4.0,0.9659090909090909
+agent_1,,medical equipment,catheter,catheter,False,True,False,False,,,
+agent_1,,musical instrument,clarinet,clarinet,False,True,True,True,0.6523493118177504,9.0,0.7575757575757576
+agent_1,,office supply,calculator,calculator,False,True,False,False,,,
+agent_1,,outerwear,coat,coat,False,True,True,True,0.8989547038327527,1.0,1.0
+agent_1,,part of car,chassis,chassis,False,True,False,False,,,
+agent_1,,personal hygiene item,comb,comb,False,True,True,True,0.6571428571428571,8.0,0.7741935483870968
+agent_1,,plant,cactus,cactus,False,True,True,True,0.6073858114674441,13.0,0.7446808510638298
+agent_1,,protective clothing,coveralls,coveralls,False,True,False,False,,,
+agent_1,,safety equipment,cap,cap,False,True,False,False,,,
+agent_1,,school supply,calculator,calculator,False,True,True,True,0.48789748457522547,14.0,0.5
+agent_1,,scientific equipment,calipers,calipers,False,True,False,False,,,
+agent_1,,sea animal,crab,crab,False,True,True,True,0.6377551020408163,6.0,0.8333333333333334
+agent_1,,seafood,crab,crab,False,True,True,True,0.7776967930029155,4.0,0.875
+agent_1,,sports equipment,cleats,cleats,False,True,False,False,,,
+agent_1,,tool,chisel,chisel,False,True,True,True,0.7708719851576994,10.0,0.9158878504672897
+agent_1,,toy,car,car,False,True,False,False,,,
+agent_1,,vegetable,cauliflower,cauliflower,False,True,True,True,0.6727814721394176,11.0,0.7619047619047619
+agent_1,,vehicle,car,car,False,True,True,True,0.9568906214171061,1.0,1.0
+agent_1,,watercraft,canoe,canoe,False,True,True,True,0.5769944341372913,8.0,0.631578947368421
+agent_1,,weapon,cutlass,cutlass,False,True,False,False,,,
+agent_1,,women's clothing,coat,coat,False,True,False,False,,,
+agent_2,,animal,cat,cat,False,True,True,True,0.915282392026578,2.0,0.9943502824858758
+agent_2,,arts and crafts supply,clay,clay,False,True,True,True,0.6192115400377018,12.0,0.75
+agent_2,,bird,cardinal,cardinal,False,True,True,True,0.5042016806722689,14.0,0.5185185185185185
+agent_2,,body part,cheek,cheek,False,True,False,False,,,
+agent_2,,breakfast food,cereal,cereal,False,True,True,True,0.8239795918367346,3.0,0.9428571428571428
+agent_2,,candy,caramel,caramel,False,True,True,True,0.45789350222847747,7.0,0.625
+agent_2,,clothing,coat,coat,False,True,True,True,0.8526575465350975,7.0,0.9444444444444444
+agent_2,,clothing accessory,charm,charm,False,True,False,False,,,
+agent_2,,condiment,chutney,chutney,False,True,False,False,,,
+agent_2,,construction equipment,crane,crane,False,True,True,True,0.734124347413384,4.0,0.8928571428571429
+agent_2,,container,crate,crate,False,True,True,True,0.7458021183156808,16.0,0.8571428571428571
+agent_2,,dessert,cake,cake,False,True,True,True,0.8737631416202845,1.0,1.0
+agent_2,,drink,coffee,coffee,False,True,True,True,0.812847866419295,2.0,0.9473684210526315
+agent_2,,electronic device,computer,computer,False,True,True,True,0.9308523409363746,1.0,1.0
+agent_2,,farm animal,cow,cow,False,True,True,True,0.8865107018417123,1.0,1.0
+agent_2,,fastener,clamp,clamp,False,True,False,False,,,
+agent_2,,food,cake,cake,False,True,True,True,0.7401508429458741,43.0,0.8576271186440678
+agent_2,,footwear,clogs,clogs,False,True,False,False,,,
+agent_2,,fruit,cantaloupe,cantaloupe,False,True,True,True,0.49411764705882355,18.0,0.5
+agent_2,,furniture,couch,couch,False,True,True,True,0.8864468864468863,1.0,1.0
+agent_2,,game,chess,chess,False,True,False,False,,,
+agent_2,,garden tool,cultivator,cultivator,False,True,False,False,,,
+agent_2,,hardware,cpu,cpu,False,True,False,False,,,
+agent_2,,headwear,cap,cap,False,True,False,False,,,
+agent_2,,home appliance,cooker,cooker,False,True,True,True,0.5461502782931354,17.0,0.5789473684210527
+agent_2,,home decor,curtains,curtains,False,True,False,False,,,
+agent_2,,insect,cricket,cricket,False,True,False,False,,,
+agent_2,,jewelry,charm,charm,False,True,False,False,,,
+agent_2,,kitchen appliance,coffee maker,coffee maker,False,True,False,False,,,
+agent_2,,kitchen tool,colander,colander,False,True,False,False,,,
+agent_2,,lighting,candle,candle,False,True,True,True,0.6003596841035265,5.0,0.75
+agent_2,,mammal,cat,cat,False,True,True,True,0.837763012181617,4.0,0.9659090909090909
+agent_2,,medical equipment,catheter,catheter,False,True,False,False,,,
+agent_2,,musical instrument,cello,cello,False,True,True,True,0.5340566606389391,14.0,0.6060606060606061
+agent_2,,office supply,calculator,calculator,False,True,False,False,,,
+agent_2,,outerwear,coat,coat,False,True,True,True,0.8989547038327527,1.0,1.0
+agent_2,,part of car,chassis,chassis,False,True,False,False,,,
+agent_2,,personal hygiene item,comb,comb,False,True,True,True,0.6571428571428571,8.0,0.7741935483870968
+agent_2,,plant,cactus,cactus,False,True,True,True,0.6073858114674441,13.0,0.7446808510638298
+agent_2,,protective clothing,coveralls,coveralls,False,True,False,False,,,
+agent_2,,safety equipment,cap,cap,False,True,False,False,,,
+agent_2,,school supply,calculator,calculator,False,True,True,True,0.48789748457522547,14.0,0.5
+agent_2,,scientific equipment,calipers,calipers,False,True,False,False,,,
+agent_2,,sea animal,crab,crab,False,True,True,True,0.6377551020408163,6.0,0.8333333333333334
+agent_2,,seafood,crab,crab,False,True,True,True,0.7776967930029155,4.0,0.875
+agent_2,,sports equipment,cleats,cleats,False,True,False,False,,,
+agent_2,,tool,chisel,chisel,False,True,True,True,0.7708719851576994,10.0,0.9158878504672897
+agent_2,,toy,car,car,False,True,False,False,,,
+agent_2,,vegetable,cauliflower,cauliflower,False,True,True,True,0.6727814721394176,11.0,0.7619047619047619
+agent_2,,vehicle,car,car,False,True,True,True,0.9568906214171061,1.0,1.0
+agent_2,,watercraft,cutter,cutter,False,True,False,False,,,
+agent_2,,weapon,cutlass,cutlass,False,True,False,False,,,
+agent_2,,women's clothing,coat,coat,False,True,False,False,,,
+agent_3,,animal,cat,cat,False,True,True,True,0.915282392026578,2.0,0.9943502824858758
+agent_3,,arts and crafts supply,clay,clay,False,True,True,True,0.6192115400377018,12.0,0.75
+agent_3,,bird,cardinal,cardinal,False,True,True,True,0.5042016806722689,14.0,0.5185185185185185
+agent_3,,body part,clavicle,clavicle,False,True,False,False,,,
+agent_3,,breakfast food,cereal,cereal,False,True,True,True,0.8239795918367346,3.0,0.9428571428571428
+agent_3,,candy,caramel,caramel,False,True,True,True,0.45789350222847747,7.0,0.625
+agent_3,,clothing,coat,coat,False,True,True,True,0.8526575465350975,7.0,0.9444444444444444
+agent_3,,clothing accessory,charm,charm,False,True,False,False,,,
+agent_3,,condiment,chutney,chutney,False,True,False,False,,,
+agent_3,,construction equipment,crane,crane,False,True,True,True,0.734124347413384,4.0,0.8928571428571429
+agent_3,,container,cup,cup,False,True,True,True,0.7783629580864603,9.0,0.9238095238095239
+agent_3,,dessert,cake,cake,False,True,True,True,0.8737631416202845,1.0,1.0
+agent_3,,drink,cola,cola,False,True,False,False,,,
+agent_3,,electronic device,camera,camera,False,True,True,True,0.6069538926681783,18.0,0.7702702702702703
+agent_3,,farm animal,cow,cow,False,True,True,True,0.8865107018417123,1.0,1.0
+agent_3,,fastener,clamp,clamp,False,True,False,False,,,
+agent_3,,food,cake,cake,False,True,True,True,0.7401508429458741,43.0,0.8576271186440678
+agent_3,,footwear,clogs,clogs,False,True,False,False,,,
+agent_3,,fruit,cantaloupe,cantaloupe,False,True,True,True,0.49411764705882355,18.0,0.5
+agent_3,,furniture,couch,couch,False,True,True,True,0.8864468864468863,1.0,1.0
+agent_3,,game,chess,chess,False,True,False,False,,,
+agent_3,,garden tool,cultivator,cultivator,False,True,False,False,,,
+agent_3,,hardware,chip,chip,False,True,False,False,,,
+agent_3,,headwear,cap,cap,False,True,False,False,,,
+agent_3,,home appliance,cooker,cooker,False,True,True,True,0.5461502782931354,17.0,0.5789473684210527
+agent_3,,home decor,curtains,curtains,False,True,False,False,,,
+agent_3,,insect,cricket,cricket,False,True,False,False,,,
+agent_3,,jewelry,charm,charm,False,True,False,False,,,
+agent_3,,kitchen appliance,coffee maker,coffee maker,False,True,False,False,,,
+agent_3,,kitchen tool,colander,colander,False,True,False,False,,,
+agent_3,,lighting,chandelier,chandelier,False,True,True,True,0.5749128919860628,6.0,0.6875
+agent_3,,mammal,camel,camel,False,True,True,True,0.48007774538386777,47.0,0.4772727272727273
+agent_3,,medical equipment,catheter,catheter,False,True,False,False,,,
+agent_3,,musical instrument,cello,cello,False,True,True,True,0.5340566606389391,14.0,0.6060606060606061
+agent_3,,office supply,calculator,calculator,False,True,False,False,,,
+agent_3,,outerwear,coat,coat,False,True,True,True,0.8989547038327527,1.0,1.0
+agent_3,,part of car,carburetor,carburetor,False,True,False,False,,,
+agent_3,,personal hygiene item,comb,comb,False,True,True,True,0.6571428571428571,8.0,0.7741935483870968
+agent_3,,plant,cactus,cactus,False,True,True,True,0.6073858114674441,13.0,0.7446808510638298
+agent_3,,protective clothing,coveralls,coveralls,False,True,False,False,,,
+agent_3,,safety equipment,cap,cap,False,True,False,False,,,
+agent_3,,school supply,calculator,calculator,False,True,True,True,0.48789748457522547,14.0,0.5
+agent_3,,scientific equipment,calipers,calipers,False,True,False,False,,,
+agent_3,,sea animal,crab,crab,False,True,True,True,0.6377551020408163,6.0,0.8333333333333334
+agent_3,,seafood,crab,crab,False,True,True,True,0.7776967930029155,4.0,0.875
+agent_3,,sports equipment,cleats,cleats,False,True,False,False,,,
+agent_3,,tool,clamp,clamp,False,True,False,False,,,
+agent_3,,toy,car,car,False,True,False,False,,,
+agent_3,,vegetable,cauliflower,cauliflower,False,True,True,True,0.6727814721394176,11.0,0.7619047619047619
+agent_3,,vehicle,car,car,False,True,True,True,0.9568906214171061,1.0,1.0
+agent_3,,watercraft,canoe,canoe,False,True,True,True,0.5769944341372913,8.0,0.631578947368421
+agent_3,,weapon,cutlass,cutlass,False,True,False,False,,,
+agent_3,,women's clothing,coat,coat,False,True,False,False,,,

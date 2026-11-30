@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,faisán,faisán,False,True,False,False,,,
+agent_0,,body part,fístula,fístula,False,True,False,False,,,
+agent_0,,clothing,faldilla,faldilla,False,True,False,False,,,
+agent_0,,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
+agent_0,,intelligence,física,física,False,True,False,False,,,
+agent_1,,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
+agent_1,,body part,férula,férula,False,True,False,False,,,
+agent_1,,clothing,faldilla,faldilla,False,True,False,False,,,
+agent_1,,furniture,escritorio,escritorio,False,False,False,False,,,
+agent_1,,intelligence,francotirador,francotirador,False,True,False,False,,,
+agent_2,,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
+agent_2,,body part,fosa nasal,fosa nasal,False,True,False,False,,,
+agent_2,,clothing,funda de almohada,funda de almohada,False,True,False,False,,,
+agent_2,,furniture,espejo,espejo,False,False,True,False,,,
+agent_2,,intelligence,filosofía,filosofía,False,True,True,True,0.6133333333333333,50.0,0.51
+agent_3,,animal,falsa,falsa,False,True,False,False,,,
+agent_3,,body part,falange,falange,False,True,True,True,0.2733333333333334,95.0,0.050505050505050504
+agent_3,,clothing,faja,faja,False,True,True,True,0.26666666666666666,74.0,0.265
+agent_3,,furniture,fileteador,fileteador,False,True,False,False,,,
+agent_3,,intelligence,filosofía,filosofía,False,True,True,True,0.6133333333333333,50.0,0.51

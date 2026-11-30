@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,rentier,rentier,False,True,True,True,0.7166666666666667,52.0,0.5229357798165137
+prototypical_agent,prototypical,bird,rebhuhn,rebhuhn,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,regal,regal,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,rübe,rübe,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,rolltreppe,rolltreppe,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,ranziau,ranziau,False,True,False,False,,,
+prototypical_agent,prototypical,profession,robotertechniker,robotertechniker,False,True,False,False,,,
+prototypical_agent,prototypical,sport,racquetball,racquetball,False,True,False,False,,,
+prototypical_agent,prototypical,tool,rührwerk,rührwerk,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+prototypical_agent,prototypical,vehicle,rennboot,rennboot,False,True,False,False,,,
+peripheral_agent,peripheral,animal,riesenfloh,riesenfloh,False,True,False,False,,,
+peripheral_agent,peripheral,bird,raufußhühnchen,raufußhühnchen,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,röcke,röcke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ronnebeck,ronnebeck,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,rostkorb,rostkorb,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,röhrenglockenspiel,röhrenglockenspiel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,räumer,räumer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,rodeo,rodeo,False,True,False,False,,,
+peripheral_agent,peripheral,tool,riffel,riffel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+peripheral_agent,peripheral,vehicle,raupenfahrzeug,raupenfahrzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,rabe,rabe,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,rohrmusik,rohrmusik,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,rucksack,rucksack,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,rübe,rübe,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,rolltreppe,rolltreppe,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ranziau,ranziau,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,räumer,räumer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,ringen,ringen,False,True,True,True,0.5833333333333334,58.0,0.41836734693877553
+frequency_based_agent,frequency_based,tool,rutsche,rutsche,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+frequency_based_agent,frequency_based,vehicle,restaurant,restaurant,False,True,False,False,,,
+neutral_agent,neutral,animal,rochen,rochen,False,True,False,False,,,
+neutral_agent,neutral,bird,reiher,reiher,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+neutral_agent,neutral,clothing,röck,röck,False,True,False,False,,,
+neutral_agent,neutral,fruit,roter apfel,roter apfel,False,True,False,False,,,
+neutral_agent,neutral,furniture,rollbett,rollbett,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ranziau,ranziau,False,True,False,False,,,
+neutral_agent,neutral,profession,rauchstapler,rauchstapler,False,True,False,False,,,
+neutral_agent,neutral,sport,racketball,racketball,False,True,False,False,,,
+neutral_agent,neutral,tool,ronge,ronge,False,True,False,False,,,
+neutral_agent,neutral,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+neutral_agent,neutral,vehicle,rennboot,rennboot,False,True,False,False,,,

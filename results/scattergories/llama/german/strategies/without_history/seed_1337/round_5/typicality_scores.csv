@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,echse,echse,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+prototypical_agent,prototypical,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
+prototypical_agent,prototypical,clothing,hemd,hemd,False,False,True,False,,,
+prototypical_agent,prototypical,fruit,elderbe,elderbe,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,esstisch,esstisch,False,True,True,True,0.9416666666666668,7.0,0.8823529411764706
+prototypical_agent,prototypical,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+prototypical_agent,prototypical,profession,elektriker,elektriker,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+prototypical_agent,prototypical,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
+prototypical_agent,prototypical,tool,eisenhammer,eisenhammer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,erbsen,erbsen,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,elektroauto,elektroauto,False,True,False,False,,,
+peripheral_agent,peripheral,animal,elefant,elefant,False,True,True,True,0.975,4.0,0.9724770642201835
+peripheral_agent,peripheral,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
+peripheral_agent,peripheral,clothing,eisenkette,eisenkette,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,elder,elder,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,esstisch,esstisch,False,True,True,True,0.9416666666666668,7.0,0.8823529411764706
+peripheral_agent,peripheral,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+peripheral_agent,peripheral,profession,ehefrau,ehefrau,False,True,False,False,,,
+peripheral_agent,peripheral,sport,eiskunstlauf,eiskunstlauf,False,True,True,True,0.8166666666666668,15.0,0.8520408163265306
+peripheral_agent,peripheral,tool,eisenbiege,eisenbiege,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,erbse,erbse,False,True,True,True,0.875,10.0,0.8137254901960784
+peripheral_agent,peripheral,vehicle,eisbrecher,eisbrecher,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,esel,esel,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
+frequency_based_agent,frequency_based,clothing,einkleidung,einkleidung,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+frequency_based_agent,frequency_based,furniture,esstisch,esstisch,False,True,True,True,0.9416666666666668,7.0,0.8823529411764706
+frequency_based_agent,frequency_based,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+frequency_based_agent,frequency_based,profession,einkäufer,einkäufer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
+frequency_based_agent,frequency_based,tool,eisenhammer,eisenhammer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,erdapfel,erdapfel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,elektroauto,elektroauto,False,True,False,False,,,
+neutral_agent,neutral,animal,echse,echse,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+neutral_agent,neutral,bird,eule,eule,False,True,True,True,0.7833333333333333,24.0,0.6617647058823529
+neutral_agent,neutral,clothing,hemd,hemd,False,False,True,False,,,
+neutral_agent,neutral,fruit,elderbe,elderbe,False,True,False,False,,,
+neutral_agent,neutral,furniture,esstisch,esstisch,False,True,True,True,0.9416666666666668,7.0,0.8823529411764706
+neutral_agent,neutral,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+neutral_agent,neutral,profession,elektriker,elektriker,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+neutral_agent,neutral,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
+neutral_agent,neutral,tool,eisenhammer,eisenhammer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,erbsen,erbsen,False,True,False,False,,,
+neutral_agent,neutral,vehicle,elefant,elefant,False,True,False,False,,,

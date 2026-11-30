@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ardilla,ardilla,False,True,True,True,0.5466666666666667,60.0,0.4
+prototypical_agent,prototypical,body part,antebrazo,antebrazo,False,True,True,True,0.52,65.0,0.35353535353535354
+prototypical_agent,prototypical,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+prototypical_agent,prototypical,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+prototypical_agent,prototypical,intelligence,algebrar,algebrar,False,True,False,False,,,
+peripheral_agent,peripheral,animal,alondra,alondra,False,True,False,False,,,
+peripheral_agent,peripheral,body part,aurícula,aurícula,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+peripheral_agent,peripheral,furniture,arcón,arcón,False,True,True,True,0.39999999999999997,57.0,0.43
+peripheral_agent,peripheral,intelligence,astucia,astucia,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ardilla,ardilla,False,True,True,True,0.5466666666666667,60.0,0.4
+frequency_based_agent,frequency_based,body part,ano,ano,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
+frequency_based_agent,frequency_based,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+frequency_based_agent,frequency_based,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+frequency_based_agent,frequency_based,intelligence,aptitud,aptitud,False,True,False,False,,,
+neutral_agent,neutral,animal,ardilla,ardilla,False,True,True,True,0.5466666666666667,60.0,0.4
+neutral_agent,neutral,body part,axila,axila,False,True,True,True,0.54,58.0,0.41414141414141414
+neutral_agent,neutral,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+neutral_agent,neutral,furniture,arcón,arcón,False,True,True,True,0.39999999999999997,57.0,0.43
+neutral_agent,neutral,intelligence,análisis,análisis,False,True,False,False,,,

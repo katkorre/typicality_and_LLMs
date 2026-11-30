@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+prototypical_agent,prototypical,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+prototypical_agent,prototypical,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+peripheral_agent,peripheral,animal,camello,camello,False,True,True,True,0.5333333333333333,64.0,0.36
+peripheral_agent,peripheral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+peripheral_agent,peripheral,clothing,calzado,calzado,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+peripheral_agent,peripheral,intelligence,conciencia,conciencia,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+frequency_based_agent,frequency_based,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+frequency_based_agent,frequency_based,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+neutral_agent,neutral,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
+neutral_agent,neutral,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+neutral_agent,neutral,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+neutral_agent,neutral,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+neutral_agent,neutral,intelligence,creatividad,creatividad,False,True,False,False,,,

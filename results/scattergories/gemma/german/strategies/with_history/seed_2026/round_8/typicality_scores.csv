@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+prototypical_agent,prototypical,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+prototypical_agent,prototypical,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+prototypical_agent,prototypical,fruit,rhabarber,rhabarber,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,regal,regal,False,True,True,True,0.8421052631578947,15.0,0.7254901960784313
+prototypical_agent,prototypical,musical instrument,rauchophon,rauchophon,False,True,False,False,,,
+prototypical_agent,prototypical,profession,radiologe,radiologe,False,True,True,True,0.6166666666666667,117.0,0.38341968911917096
+prototypical_agent,prototypical,sport,rudern,rudern,False,True,True,True,0.8416666666666667,14.0,0.8673469387755102
+prototypical_agent,prototypical,tool,rohrzange,rohrzange,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
+prototypical_agent,prototypical,vehicle,roller,roller,False,True,False,False,,,
+peripheral_agent,peripheral,animal,rochen,rochen,False,True,False,False,,,
+peripheral_agent,peripheral,bird,riesenvogel,riesenvogel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,regenschirm,regenschirm,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,rieslingtraube,rieslingtraube,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,reliquiar,reliquiar,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ranziau,ranziau,False,True,False,False,,,
+peripheral_agent,peripheral,profession,requisiteur,requisiteur,False,True,False,False,,,
+peripheral_agent,peripheral,sport,rodeo,rodeo,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ritzel,ritzel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,rucola,rucola,False,True,True,True,0.6754385964912281,39.0,0.2549019607843137
+peripheral_agent,peripheral,vehicle,raupe,raupe,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+frequency_based_agent,frequency_based,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+frequency_based_agent,frequency_based,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+frequency_based_agent,frequency_based,fruit,rhabarber,rhabarber,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,regal,regal,False,True,True,True,0.8421052631578947,15.0,0.7254901960784313
+frequency_based_agent,frequency_based,musical instrument,rhythmus,rhythmus,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,redakteur,redakteur,False,True,True,True,0.7000000000000001,79.0,0.582901554404145
+frequency_based_agent,frequency_based,sport,radfahren,radfahren,False,True,True,True,0.9,6.0,0.9438775510204082
+frequency_based_agent,frequency_based,tool,rohr,rohr,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+frequency_based_agent,frequency_based,vehicle,roller,roller,False,True,False,False,,,
+neutral_agent,neutral,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+neutral_agent,neutral,bird,rebhuhn,rebhuhn,False,True,False,False,,,
+neutral_agent,neutral,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+neutral_agent,neutral,fruit,rhabarber,rhabarber,False,True,False,False,,,
+neutral_agent,neutral,furniture,regal,regal,False,True,True,True,0.8421052631578947,15.0,0.7254901960784313
+neutral_agent,neutral,musical instrument,rhythmus,rhythmus,False,True,False,False,,,
+neutral_agent,neutral,profession,radiologe,radiologe,False,True,True,True,0.6166666666666667,117.0,0.38341968911917096
+neutral_agent,neutral,sport,radfahren,radfahren,False,True,True,True,0.9,6.0,0.9438775510204082
+neutral_agent,neutral,tool,rutsche,rutsche,False,True,False,False,,,
+neutral_agent,neutral,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
+neutral_agent,neutral,vehicle,roller,roller,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,gorilla,gorilla,False,True,False,False,,,
+prototypical_agent,prototypical,bird,greifvogel,greifvogel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jacke,jacke,False,False,True,False,,,
+prototypical_agent,prototypical,fruit,gurke,gurke,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,garderobe,garderobe,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
+prototypical_agent,prototypical,profession,geologe,geologe,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+prototypical_agent,prototypical,sport,gymnastik,gymnastik,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+prototypical_agent,prototypical,tool,g sledgehammer,g sledgehammer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,grünkohl,grünkohl,False,True,True,True,0.8416666666666667,16.0,0.7058823529411765
+prototypical_agent,prototypical,vehicle,gespann,gespann,False,True,False,False,,,
+peripheral_agent,peripheral,animal,gürteltier,gürteltier,False,True,False,False,,,
+peripheral_agent,peripheral,bird,goliathkrähe,goliathkrähe,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,galerie,galerie,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,guave,guave,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,gondel,gondel,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,glockenspiel,glockenspiel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,geologe,geologe,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+peripheral_agent,peripheral,sport,gymnastik,gymnastik,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+peripheral_agent,peripheral,tool,gipsformer,gipsformer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,garlic,garlic,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,goggomobil,goggomobil,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,gorilla,gorilla,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,gimpel,gimpel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,gelee,gelee,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,gurke,gurke,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,gepolsterte,gepolsterte,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
+frequency_based_agent,frequency_based,profession,gerüstbauer,gerüstbauer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,gymnastik,gymnastik,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+frequency_based_agent,frequency_based,tool,gummiband,gummiband,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,grünkohl,grünkohl,False,True,True,True,0.8416666666666667,16.0,0.7058823529411765
+frequency_based_agent,frequency_based,vehicle,gespann,gespann,False,True,False,False,,,
+neutral_agent,neutral,animal,gorilla,gorilla,False,True,False,False,,,
+neutral_agent,neutral,bird,gimpel,gimpel,False,True,False,False,,,
+neutral_agent,neutral,clothing,jacke,jacke,False,False,True,False,,,
+neutral_agent,neutral,fruit,guave,guave,False,True,False,False,,,
+neutral_agent,neutral,furniture,garderobe,garderobe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
+neutral_agent,neutral,profession,geologe,geologe,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+neutral_agent,neutral,sport,gymnastik,gymnastik,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+neutral_agent,neutral,tool,g sledgehammer,g sledgehammer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,grünkohl,grünkohl,False,True,True,True,0.8416666666666667,16.0,0.7058823529411765
+neutral_agent,neutral,vehicle,gespann,gespann,False,True,False,False,,,

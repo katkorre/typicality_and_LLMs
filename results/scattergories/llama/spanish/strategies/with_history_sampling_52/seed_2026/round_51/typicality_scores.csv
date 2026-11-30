@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,gallinaza,gallinaza,False,True,False,False,,,
+prototypical_agent,prototypical,body part,garganta,garganta,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,gorra,gorra,False,True,True,True,0.44,50.0,0.51
+prototypical_agent,prototypical,furniture,girador,girador,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
+peripheral_agent,peripheral,animal,gusanillo de seda,gusanillo de seda,False,True,False,False,,,
+peripheral_agent,peripheral,body part,germen,germen,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,gorra,gorra,False,True,True,True,0.44,50.0,0.51
+peripheral_agent,peripheral,furniture,gabinete,gabinete,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,glosolalia,glosolalia,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,gorrión,gorrión,False,True,True,True,0.48666666666666664,72.0,0.27
+frequency_based_agent,frequency_based,body part,garganta,garganta,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,gorra,gorra,False,True,True,True,0.44,50.0,0.51
+frequency_based_agent,frequency_based,furniture,gorrofa,gorrofa,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,gente,gente,False,True,False,False,,,
+neutral_agent,neutral,animal,gacela,gacela,False,True,False,False,,,
+neutral_agent,neutral,body part,genitalla,genitalla,False,True,False,False,,,
+neutral_agent,neutral,clothing,gorra,gorra,False,True,True,True,0.44,50.0,0.51
+neutral_agent,neutral,furniture,galerina,galerina,False,True,False,False,,,
+neutral_agent,neutral,intelligence,gnosia,gnosia,False,True,False,False,,,

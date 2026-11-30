@@ -1,0 +1,56 @@
+agent,category,output
+prototypical_agent,animal,"Igel
+
+Ich muss ein anderes Wort finden, da ""igel"" bereits verwendet wurde. Ich überlege mich... Wie wäre es mit ""I"
+prototypical_agent,bird,Ibis.
+prototypical_agent,clothing,Jacke
+prototypical_agent,fruit,Ich
+prototypical_agent,furniture,Kreissessel
+prototypical_agent,musical instrument,"Ibanez ist bereits verwendet, induktion ist kein Musikinstrument, ich ist ebenfalls nicht ein Musikinstrument. Ein gutes Beispiel für ein Musikinstrument"
+prototypical_agent,profession,Ingenieur
+prototypical_agent,sport,Irrfahrrad
+prototypical_agent,tool,"Igelzange ist nicht erlaubt, da es bereits verwendet wurde.
+
+Ich generiere ein neues Wort: Inbusschlüss"
+prototypical_agent,vegetable,Kartoffel
+prototypical_agent,vehicle,Inselboot
+peripheral_agent,animal,Ibis
+peripheral_agent,bird,"Ibisar
+Ich verwende ein Wort, das zwar ein Exemplar der Kategorie ist, aber ein nur wenig repräsentatives ist,"
+peripheral_agent,clothing,Ichbeinigung
+peripheral_agent,fruit,Ichbeere
+peripheral_agent,furniture,Inneneinrichtungskatalog
+peripheral_agent,musical instrument,"Ibanez wird nicht verwendet.
+
+Ich: 0 Punkte, da es kein Musikinstrument ist
+
+Induktion: 0 Punkte,"
+peripheral_agent,profession,Ingenieur
+peripheral_agent,sport,Ijazza
+peripheral_agent,tool,Injektionspistole
+peripheral_agent,vegetable,Igelkohl
+peripheral_agent,vehicle,Isetta
+frequency_based_agent,animal,Ibis
+frequency_based_agent,bird,Igel
+frequency_based_agent,clothing,Hemd
+frequency_based_agent,fruit,Ich
+frequency_based_agent,furniture,Inneneinrichtung
+frequency_based_agent,musical instrument,Ibanez ist bereits verwendet worden. Ich habe noch ein anderes Wort: Indianerharpfe
+frequency_based_agent,profession,Ingenieur
+frequency_based_agent,sport,Ihre
+frequency_based_agent,tool,Injektorschrauber
+frequency_based_agent,vegetable,Iris
+frequency_based_agent,vehicle,Igelwagen
+neutral_agent,animal,Igelotter
+neutral_agent,bird,Ibisart
+neutral_agent,clothing,Ich
+neutral_agent,fruit,Ich
+neutral_agent,furniture,Ichwan
+neutral_agent,musical instrument,"Ibanez ist nicht erlaubt, ich ist kein Musikinstrument und induktion ist kein Musikinstrument. Ein anderes Wort für Musikinstrument"
+neutral_agent,profession,Ingenieur ist nicht verfügbar. Ich werde ein anderes Wort finden. Ich habe folgendes Wort gefunden: Illustrator
+neutral_agent,sport,Irrlauf
+neutral_agent,tool,"Igelzange ist bereits verwendet, also werde ich ein anderes Wort generieren: Inbusschlüssel."
+neutral_agent,vegetable,"Isop
+
+(Punktzahl wird nach den Antworten der anderen Agenten berechnet)"
+neutral_agent,vehicle,Isetta

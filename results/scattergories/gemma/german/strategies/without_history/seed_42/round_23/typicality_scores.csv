@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,wolf,wolf,False,True,True,True,0.9,15.0,0.8623853211009175
+prototypical_agent,prototypical,bird,webfuß,webfuß,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+prototypical_agent,prototypical,fruit,weinrebe,weinrebe,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,wandregal,wandregal,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+prototypical_agent,prototypical,profession,weber,weber,False,True,False,False,,,
+prototypical_agent,prototypical,sport,wrestling,wrestling,False,True,False,False,,,
+prototypical_agent,prototypical,tool,werkzeug,werkzeug,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,wirsing,wirsing,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,wagen,wagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+peripheral_agent,peripheral,bird,wespenvogel,wespenvogel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,wampen,wampen,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,walnuss,walnuss,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,wandregal,wandregal,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,wandleuchte,wandleuchte,False,True,False,False,,,
+peripheral_agent,peripheral,profession,weber,weber,False,True,False,False,,,
+peripheral_agent,peripheral,sport,wasserski,wasserski,False,True,True,True,0.5701754385964912,59.0,0.40816326530612246
+peripheral_agent,peripheral,tool,wickel,wickel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,wurzelgemüse,wurzelgemüse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,wagenhoff,wagenhoff,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,wolf,wolf,False,True,True,True,0.9,15.0,0.8623853211009175
+frequency_based_agent,frequency_based,bird,wachtel,wachtel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+frequency_based_agent,frequency_based,fruit,waage,waage,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,wandregal,wandregal,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,weber,weber,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,wasserball,wasserball,False,True,True,True,0.7416666666666667,27.0,0.7244897959183674
+frequency_based_agent,frequency_based,tool,hammer,hammer,False,False,True,False,,,
+frequency_based_agent,frequency_based,vegetable,wirsing,wirsing,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,wagen,wagen,False,True,False,False,,,
+neutral_agent,neutral,animal,wolf,wolf,False,True,True,True,0.9,15.0,0.8623853211009175
+neutral_agent,neutral,bird,webfußhuhn,webfußhuhn,False,True,False,False,,,
+neutral_agent,neutral,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+neutral_agent,neutral,fruit,weinrebe,weinrebe,False,True,False,False,,,
+neutral_agent,neutral,furniture,wandregal,wandregal,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+neutral_agent,neutral,profession,weber,weber,False,True,False,False,,,
+neutral_agent,neutral,sport,wasserball,wasserball,False,True,True,True,0.7416666666666667,27.0,0.7244897959183674
+neutral_agent,neutral,tool,wickel,wickel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,wirsing,wirsing,False,True,False,False,,,
+neutral_agent,neutral,vehicle,wagen,wagen,False,True,False,False,,,

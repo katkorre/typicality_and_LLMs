@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,wolf,wolf,False,True,True,True,0.9,15.0,0.8623853211009175
+prototypical_agent,prototypical,bird,wellensittich,wellensittich,False,True,True,True,0.8583333333333334,16.0,0.7720588235294118
+prototypical_agent,prototypical,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+prototypical_agent,prototypical,fruit,walnuss,walnuss,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,wandtisch,wandtisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+prototypical_agent,prototypical,profession,wissenschaftler,wissenschaftler,False,True,False,False,,,
+prototypical_agent,prototypical,sport,weltmeisterschaft,weltmeisterschaft,False,True,False,False,,,
+prototypical_agent,prototypical,tool,werkzeugmaschine,werkzeugmaschine,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,wasserware,wasserware,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,wagen,wagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,wurm,wurm,False,True,True,True,0.5789473684210527,92.0,0.1651376146788991
+peripheral_agent,peripheral,bird,waldbaumläufer,waldbaumläufer,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,wampe,wampe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,walnuss,walnuss,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,wäscheschrank,wäscheschrank,False,True,True,True,0.775,18.0,0.6568627450980392
+peripheral_agent,peripheral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+peripheral_agent,peripheral,profession,wachmann,wachmann,False,True,False,False,,,
+peripheral_agent,peripheral,sport,waldbahnfahren,waldbahnfahren,False,True,False,False,,,
+peripheral_agent,peripheral,tool,wasserwaage,wasserwaage,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,wurzel,wurzel,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,wagenburg,wagenburg,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+frequency_based_agent,frequency_based,bird,wanderfalken,wanderfalken,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+frequency_based_agent,frequency_based,fruit,walnuss,walnuss,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,wandtisch,wandtisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,walze,walze,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,wirt,wirt,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,wassersport,wassersport,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,wagenheber,wagenheber,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,wasserwurzel,wasserwurzel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,wagen,wagen,False,True,False,False,,,
+neutral_agent,neutral,animal,wölfin,wölfin,False,True,False,False,,,
+neutral_agent,neutral,bird,waldbaumläufer,waldbaumläufer,False,True,False,False,,,
+neutral_agent,neutral,clothing,wäsche,wäsche,False,True,False,False,,,
+neutral_agent,neutral,fruit,walnuss,walnuss,False,True,False,False,,,
+neutral_agent,neutral,furniture,wandtisch,wandtisch,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+neutral_agent,neutral,profession,wissenschaftler,wissenschaftler,False,True,False,False,,,
+neutral_agent,neutral,sport,wasserspringen,wasserspringen,False,True,True,True,0.4215686274509804,76.0,0.23469387755102042
+neutral_agent,neutral,tool,wagenheber,wagenheber,False,True,False,False,,,
+neutral_agent,neutral,vegetable,wirsing,wirsing,False,True,False,False,,,
+neutral_agent,neutral,vehicle,wagen,wagen,False,True,False,False,,,

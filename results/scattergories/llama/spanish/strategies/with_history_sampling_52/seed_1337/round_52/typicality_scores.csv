@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ursus,ursus,False,True,False,False,,,
+prototypical_agent,prototypical,body part,ulna,ulna,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,ultraligero,ultraligero,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,unidad,unidad,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,universo,universo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,uracelo,uracelo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,umbilical,umbilical,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,uñas de gel,uñas de gel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,uñasier,uñasier,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,urbano,urbano,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,urea,urea,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
+frequency_based_agent,frequency_based,clothing,uniforme,uniforme,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,una,una,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,uso,uso,False,True,False,False,,,
+neutral_agent,neutral,animal,urogallos,urogallos,False,True,False,False,,,
+neutral_agent,neutral,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
+neutral_agent,neutral,clothing,uzbeki,uzbeki,False,True,False,False,,,
+neutral_agent,neutral,furniture,unidad,unidad,False,True,False,False,,,
+neutral_agent,neutral,intelligence,universitario,universitario,False,True,False,False,,,

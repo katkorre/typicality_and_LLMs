@@ -1,0 +1,24 @@
+agent,category,output
+prototypical_agent,animal,Serpiente no está permitido. Otro serpiente no es un miembro representativo de la categoría animal y sería una repet
+prototypical_agent,body part,Skin
+prototypical_agent,clothing,Suéter
+prototypical_agent,furniture,Silla
+prototypical_agent,intelligence,Strategia
+peripheral_agent,animal,Sapo
+peripheral_agent,body part,Sínfisis
+peripheral_agent,clothing,Sostenes
+peripheral_agent,furniture,Sillon.
+peripheral_agent,intelligence,Simplicidad
+frequency_based_agent,animal,"Serpiente no es válida ya que ya ha sido usada, así que intentaré con otra opción.
+Sapo."
+frequency_based_agent,body part,Seno
+frequency_based_agent,clothing,Sombrero
+frequency_based_agent,furniture,Silla
+frequency_based_agent,intelligence,Sensibilidad
+neutral_agent,animal,"Serpiente ya ha sido usada. Otro agente podría usarla y yo obtendría 5 puntos. 
+
+Salamandra"
+neutral_agent,body part,Sesamo
+neutral_agent,clothing,Sudadera
+neutral_agent,furniture,Silla
+neutral_agent,intelligence,Strategia

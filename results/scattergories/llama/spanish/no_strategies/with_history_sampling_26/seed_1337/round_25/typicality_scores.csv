@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,vampiro,vampiro,False,True,False,False,,,
+agent_0,,body part,vértebra,vértebra,False,True,False,False,,,
+agent_0,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_0,,furniture,vanidad,vanidad,False,True,False,False,,,
+agent_0,,intelligence,vocabulario,vocabulario,False,True,False,False,,,
+agent_1,,animal,vicuña,vicuña,False,True,False,False,,,
+agent_1,,body part,vértebra,vértebra,False,True,False,False,,,
+agent_1,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_1,,furniture,vitrolero,vitrolero,False,True,False,False,,,
+agent_1,,intelligence,visionario,visionario,False,True,False,False,,,
+agent_2,,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+agent_2,,body part,vientre,vientre,False,True,False,False,,,
+agent_2,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_2,,furniture,vanidad,vanidad,False,True,False,False,,,
+agent_2,,intelligence,visión,visión,False,True,False,False,,,
+agent_3,,animal,veloce,veloce,False,True,False,False,,,
+agent_3,,body part,vena,vena,False,True,True,True,0.41333333333333333,77.0,0.2222222222222222
+agent_3,,clothing,vestimenta,vestimenta,False,True,False,False,,,
+agent_3,,furniture,vitrocerámica,vitrocerámica,False,True,False,False,,,
+agent_3,,intelligence,vocabulario,vocabulario,False,True,False,False,,,

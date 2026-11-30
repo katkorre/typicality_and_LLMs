@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,águila,águila,False,False,True,False,,,
+prototypical_agent,prototypical,body part,articulación,articulación,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,americano,americano,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,aparador,aparador,False,True,True,True,0.4466666666666667,46.0,0.545
+prototypical_agent,prototypical,intelligence,análisis,análisis,False,True,False,False,,,
+peripheral_agent,peripheral,animal,albatros,albatros,False,True,False,False,,,
+peripheral_agent,peripheral,body part,aurícula,aurícula,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,albornoz,albornoz,False,True,True,True,0.3333333333333333,68.0,0.33
+peripheral_agent,peripheral,furniture,abanico,abanico,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,abstracción,abstracción,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,águila,águila,False,False,True,False,,,
+frequency_based_agent,frequency_based,body part,articulación,articulación,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,americana,americana,False,True,True,True,0.5266666666666667,37.0,0.635
+frequency_based_agent,frequency_based,furniture,alfombra,alfombra,False,True,True,True,0.39999999999999997,57.0,0.43
+frequency_based_agent,frequency_based,intelligence,análisis,análisis,False,True,False,False,,,
+neutral_agent,neutral,animal,alce,alce,False,True,False,False,,,
+neutral_agent,neutral,body part,aorta,aorta,False,True,False,False,,,
+neutral_agent,neutral,clothing,americana,americana,False,True,True,True,0.5266666666666667,37.0,0.635
+neutral_agent,neutral,furniture,aparador,aparador,False,True,True,True,0.4466666666666667,46.0,0.545
+neutral_agent,neutral,intelligence,análisis,análisis,False,True,False,False,,,

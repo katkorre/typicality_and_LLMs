@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
+prototypical_agent,prototypical,body part,hombro,hombro,False,True,True,True,0.7866666666666666,20.0,0.8080808080808081
+prototypical_agent,prototypical,clothing,hombrera,hombrera,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,helecho,helecho,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,habilidad,habilidad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
+peripheral_agent,peripheral,body part,hombro,hombro,False,True,True,True,0.7866666666666666,20.0,0.8080808080808081
+peripheral_agent,peripheral,clothing,habito,habito,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hamaca,hamaca,False,True,True,True,0.4066666666666667,53.0,0.465
+peripheral_agent,peripheral,intelligence,heurística,heurística,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
+frequency_based_agent,frequency_based,body part,hombro,hombro,False,True,True,True,0.7866666666666666,20.0,0.8080808080808081
+frequency_based_agent,frequency_based,clothing,hombrera,hombrera,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,hogar,hogar,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,habilidad,habilidad,False,True,False,False,,,
+neutral_agent,neutral,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
+neutral_agent,neutral,body part,hombro,hombro,False,True,True,True,0.7866666666666666,20.0,0.8080808080808081
+neutral_agent,neutral,clothing,hombrera,hombrera,False,True,False,False,,,
+neutral_agent,neutral,furniture,hilera,hilera,False,True,False,False,,,
+neutral_agent,neutral,intelligence,habilidad,habilidad,False,True,False,False,,,

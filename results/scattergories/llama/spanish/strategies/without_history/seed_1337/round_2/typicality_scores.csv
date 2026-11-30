@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,buey,buey,False,True,True,True,0.5666666666666668,56.0,0.45
+prototypical_agent,prototypical,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,blusa,blusa,False,True,True,True,0.7933333333333333,17.0,0.84
+prototypical_agent,prototypical,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
+prototypical_agent,prototypical,intelligence,branio,branio,False,True,False,False,,,
+peripheral_agent,peripheral,animal,bacterio,bacterio,False,True,False,False,,,
+peripheral_agent,peripheral,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+peripheral_agent,peripheral,clothing,bandera,bandera,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,bañera,bañera,False,True,True,True,0.43333333333333335,48.0,0.525
+peripheral_agent,peripheral,intelligence,bibliotecario,bibliotecario,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,burro,burro,False,True,True,True,0.7599999999999999,30.0,0.7
+frequency_based_agent,frequency_based,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,bolsillo,bolsillo,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
+frequency_based_agent,frequency_based,intelligence,brillante,brillante,False,True,False,False,,,
+neutral_agent,neutral,animal,ballena,ballena,False,True,True,True,0.6666666666666666,43.0,0.575
+neutral_agent,neutral,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+neutral_agent,neutral,clothing,blusa,blusa,False,True,True,True,0.7933333333333333,17.0,0.84
+neutral_agent,neutral,furniture,biblioteca,biblioteca,False,True,False,False,,,
+neutral_agent,neutral,intelligence,buceo,buceo,False,True,False,False,,,

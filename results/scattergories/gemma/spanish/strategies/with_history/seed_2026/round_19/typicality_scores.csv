@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+prototypical_agent,prototypical,body part,tobillo,tobillo,False,True,True,True,0.7266666666666667,30.0,0.6919191919191919
+prototypical_agent,prototypical,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+prototypical_agent,prototypical,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+prototypical_agent,prototypical,intelligence,talento,talento,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tamarro,tamarro,False,True,False,False,,,
+peripheral_agent,peripheral,body part,tarsiano,tarsiano,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,tutú,tutú,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,trípode,trípode,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,teoría,teoría,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+frequency_based_agent,frequency_based,body part,tobillo,tobillo,False,True,True,True,0.7266666666666667,30.0,0.6919191919191919
+frequency_based_agent,frequency_based,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+frequency_based_agent,frequency_based,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+frequency_based_agent,frequency_based,intelligence,talento,talento,False,True,False,False,,,
+neutral_agent,neutral,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+neutral_agent,neutral,body part,tobillo,tobillo,False,True,True,True,0.7266666666666667,30.0,0.6919191919191919
+neutral_agent,neutral,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+neutral_agent,neutral,furniture,trípode,trípode,False,True,False,False,,,
+neutral_agent,neutral,intelligence,teoría,teoría,False,True,False,False,,,

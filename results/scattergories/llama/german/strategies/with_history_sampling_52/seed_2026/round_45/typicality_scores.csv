@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,drahtwurm,drahtwurm,False,True,False,False,,,
+prototypical_agent,prototypical,bird,drosseln,drosseln,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,dresscode,dresscode,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,draupe,draupe,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,durchsichtshelfer,durchsichtshelfer,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,drehorgel,drehorgel,False,True,False,False,,,
+prototypical_agent,prototypical,profession,diplom,diplom,False,True,False,False,,,
+prototypical_agent,prototypical,sport,doping,doping,False,True,False,False,,,
+prototypical_agent,prototypical,tool,drehschraube,drehschraube,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,dinkel,dinkel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,dreiwheeler,dreiwheeler,False,True,False,False,,,
+peripheral_agent,peripheral,animal,draufgänger,draufgänger,False,True,False,False,,,
+peripheral_agent,peripheral,bird,drosselmöwe,drosselmöwe,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,dutt,dutt,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+peripheral_agent,peripheral,furniture,dachsparren,dachsparren,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,dirigierstab,dirigierstab,False,True,False,False,,,
+peripheral_agent,peripheral,profession,dompteur,dompteur,False,True,False,False,,,
+peripheral_agent,peripheral,sport,dressurreiten,dressurreiten,False,True,False,False,,,
+peripheral_agent,peripheral,tool,drahtzug,drahtzug,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,dunkeleiche,dunkeleiche,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,draisine,draisine,False,True,True,True,0.2333333333333334,41.0,0.09090909090909091
+frequency_based_agent,frequency_based,animal,dachs,dachs,False,True,True,True,0.6916666666666668,63.0,0.43119266055045874
+frequency_based_agent,frequency_based,bird,drosselsänger,drosselsänger,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,dresscode,dresscode,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+frequency_based_agent,frequency_based,furniture,dreieckssofa,dreieckssofa,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,drehbrett,drehbrett,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,dachdecker,dachdecker,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+frequency_based_agent,frequency_based,sport,dressur,dressur,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,drahtschneider,drahtschneider,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,dinkel,dinkel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,dampfer,dampfer,False,True,False,False,,,
+neutral_agent,neutral,animal,dingo,dingo,False,True,False,False,,,
+neutral_agent,neutral,bird,dohle,dohle,False,True,False,False,,,
+neutral_agent,neutral,clothing,dresscode,dresscode,False,True,False,False,,,
+neutral_agent,neutral,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+neutral_agent,neutral,furniture,dokumenthalter,dokumenthalter,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,daxophon,daxophon,False,True,False,False,,,
+neutral_agent,neutral,profession,diplomat,diplomat,False,True,False,False,,,
+neutral_agent,neutral,sport,dressur,dressur,False,True,False,False,,,
+neutral_agent,neutral,tool,dynamo,dynamo,False,True,False,False,,,
+neutral_agent,neutral,vegetable,spinat,spinat,False,False,True,False,,,
+neutral_agent,neutral,vehicle,draisine,draisine,False,True,True,True,0.2333333333333334,41.0,0.09090909090909091

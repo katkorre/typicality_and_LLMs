@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,maus,maus,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+prototypical_agent,prototypical,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+prototypical_agent,prototypical,fruit,melone,melone,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+prototypical_agent,prototypical,furniture,möbel,möbel,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+prototypical_agent,prototypical,profession,mechaniker,mechaniker,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+prototypical_agent,prototypical,sport,marathon,marathon,False,True,False,False,,,
+prototypical_agent,prototypical,tool,meißel,meißel,False,True,True,True,0.8333333333333334,9.0,0.8333333333333334
+prototypical_agent,prototypical,vegetable,mangold,mangold,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,motorrad,motorrad,False,True,True,True,0.7999999999999999,14.0,0.7045454545454546
+peripheral_agent,peripheral,animal,manati,manati,False,True,False,False,,,
+peripheral_agent,peripheral,bird,moa,moa,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,maske,maske,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,mangostan,mangostan,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,massagekamin,massagekamin,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,marimba,marimba,False,True,False,False,,,
+peripheral_agent,peripheral,profession,mönch,mönch,False,True,False,False,,,
+peripheral_agent,peripheral,sport,marathon,marathon,False,True,False,False,,,
+peripheral_agent,peripheral,tool,mikrofon,mikrofon,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,mangold,mangold,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,mofa,mofa,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,maus,maus,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+frequency_based_agent,frequency_based,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+frequency_based_agent,frequency_based,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+frequency_based_agent,frequency_based,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+frequency_based_agent,frequency_based,furniture,matratze,matratze,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+frequency_based_agent,frequency_based,profession,mechaniker,mechaniker,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+frequency_based_agent,frequency_based,sport,marathon,marathon,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,messer,messer,False,True,True,True,0.7647058823529411,14.0,0.7450980392156863
+frequency_based_agent,frequency_based,vegetable,mais,mais,False,True,True,True,0.7894736842105262,24.0,0.5490196078431373
+frequency_based_agent,frequency_based,vehicle,motor,motor,False,True,False,False,,,
+neutral_agent,neutral,animal,maus,maus,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+neutral_agent,neutral,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+neutral_agent,neutral,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+neutral_agent,neutral,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+neutral_agent,neutral,furniture,massivholzmöbel,massivholzmöbel,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+neutral_agent,neutral,profession,mechaniker,mechaniker,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+neutral_agent,neutral,sport,marathon,marathon,False,True,False,False,,,
+neutral_agent,neutral,tool,meißel,meißel,False,True,True,True,0.8333333333333334,9.0,0.8333333333333334
+neutral_agent,neutral,vegetable,mangold,mangold,False,True,False,False,,,
+neutral_agent,neutral,vehicle,motorrad,motorrad,False,True,True,True,0.7999999999999999,14.0,0.7045454545454546

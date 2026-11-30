@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,fox,fox,False,True,True,True,0.7647840531561461,23.0,0.8757062146892656
+prototypical_agent,prototypical,arts and crafts supply,felt,felt,False,True,False,False,,,
+prototypical_agent,prototypical,bird,falcon,falcon,False,True,False,False,,,
+prototypical_agent,prototypical,body part,finger,finger,False,True,True,True,0.7333180463196516,4.0,0.9117647058823529
+prototypical_agent,prototypical,breakfast food,fruit,fruit,False,True,False,False,,,
+prototypical_agent,prototypical,candy,fudge,fudge,False,True,True,True,0.35714285714285715,14.0,0.1875
+prototypical_agent,prototypical,clothing,fashion,fashion,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,fob,fob,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,franks,franks,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,forklift,forklift,False,True,False,False,,,
+prototypical_agent,prototypical,container,flask,flask,False,True,True,True,0.5655976676384838,39.0,0.638095238095238
+prototypical_agent,prototypical,dessert,fondant,fondant,False,True,False,False,,,
+prototypical_agent,prototypical,drink,fizzy,fizzy,False,True,False,False,,,
+prototypical_agent,prototypical,electronic device,flashdrive,flashdrive,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,fowl,fowl,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,fastener,fastener,False,True,False,False,,,
+prototypical_agent,prototypical,food,fruit,fruit,False,True,True,True,0.7860544217687074,30.0,0.9016949152542373
+prototypical_agent,prototypical,footwear,flip-flops,flip-flops,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,fig,fig,False,True,True,True,0.17711962833914047,33.0,0.058823529411764705
+prototypical_agent,prototypical,furniture,futon,futon,False,True,False,False,,,
+prototypical_agent,prototypical,game,fortnite,fortnite,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,fork,fork,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,fixture,fixture,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,fedora,fedora,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,freezer,freezer,False,True,True,True,0.6940652122918134,9.0,0.7894736842105263
+prototypical_agent,prototypical,home decor,furniture,furniture,False,True,False,False,,,
+prototypical_agent,prototypical,insect,firefly,firefly,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,filigree,filigree,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,freezer,freezer,False,True,True,True,0.5221483942414175,10.0,0.55
+prototypical_agent,prototypical,kitchen tool,fork,fork,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,floorlamp,floorlamp,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,fox,fox,False,True,True,True,0.6503401360544218,20.0,0.7840909090909091
+prototypical_agent,prototypical,medical equipment,forceps,forceps,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,flute,flute,False,True,True,True,0.7733398121153222,6.0,0.8484848484848485
+prototypical_agent,prototypical,office supply,file,file,False,True,True,True,0.6710963455149502,5.0,0.84
+prototypical_agent,prototypical,outerwear,fleece,fleece,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,fender,fender,False,True,False,False,,,
+prototypical_agent,prototypical,personal hygiene item,facial,facial,False,True,False,False,,,
+prototypical_agent,prototypical,plant,fern,fern,False,True,True,True,0.682593037214886,9.0,0.8297872340425532
+prototypical_agent,prototypical,protective clothing,flak jacket,flak jacket,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,fire extinguisher,fire extinguisher,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,folder,folder,False,True,True,True,0.58031212484994,10.0,0.6538461538461539
+prototypical_agent,prototypical,scientific equipment,flask,flask,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,fish,fish,False,True,True,True,0.8632569077013522,2.0,0.9666666666666667
+prototypical_agent,prototypical,seafood,flounder,flounder,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,football,football,False,True,True,True,0.8734539270253556,3.0,0.96875
+prototypical_agent,prototypical,tool,filet,filet,False,True,False,False,,,
+prototypical_agent,prototypical,toy,figurine,figurine,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,fennel,fennel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,ford,ford,False,True,False,False,,,
+prototypical_agent,prototypical,watercraft,ferry,ferry,False,True,True,True,0.4764739229024943,11.0,0.47368421052631576
+prototypical_agent,prototypical,weapon,flail,flail,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,frock,frock,False,True,False,False,,,
+peripheral_agent,peripheral,animal,flamingo,flamingo,False,True,True,True,0.4801525005606639,95.0,0.4689265536723164
+peripheral_agent,peripheral,arts and crafts supply,felt,felt,False,True,False,False,,,
+peripheral_agent,peripheral,bird,flamingo,flamingo,False,True,True,True,0.3910773611770289,19.0,0.3333333333333333
+peripheral_agent,peripheral,body part,fibula,fibula,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,fruit,fruit,False,True,False,False,,,
+peripheral_agent,peripheral,candy,fudge,fudge,False,True,True,True,0.35714285714285715,14.0,0.1875
+peripheral_agent,peripheral,clothing,flak jacket,flak jacket,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,fringe,fringe,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,fish sauce,fish sauce,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,float,float,False,True,False,False,,,
+peripheral_agent,peripheral,container,flask,flask,False,True,True,True,0.5655976676384838,39.0,0.638095238095238
+peripheral_agent,peripheral,dessert,flan,flan,False,True,True,True,0.2501186521120075,36.0,0.05405405405405406
+peripheral_agent,peripheral,drink,fizzy,fizzy,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,fax,fax,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,ferrets,ferrets,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,fuse,fuse,False,True,False,False,,,
+peripheral_agent,peripheral,food,foie gras,foie gras,False,True,False,False,,,
+peripheral_agent,peripheral,footwear,flip-flops,flip-flops,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,feijoa,feijoa,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,footstool,footstool,False,True,False,False,,,
+peripheral_agent,peripheral,game,fortnite,fortnite,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,fork,fork,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,fuse,fuse,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,fez,fez,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,freezer,freezer,False,True,True,True,0.6940652122918134,9.0,0.7894736842105263
+peripheral_agent,peripheral,home decor,figurine,figurine,False,True,True,True,0.586743415314844,17.0,0.6444444444444445
+peripheral_agent,peripheral,insect,firefly,firefly,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,filigree,filigree,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,food processor,food processor,False,True,True,True,0.4287296313874386,12.0,0.45
+peripheral_agent,peripheral,kitchen tool,fork,fork,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,flicker,flicker,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,ferret,ferret,False,True,True,True,0.3944914551186328,62.0,0.3068181818181818
+peripheral_agent,peripheral,medical equipment,forceps,forceps,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,flugelhorn,flugelhorn,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,file,file,False,True,True,True,0.6710963455149502,5.0,0.84
+peripheral_agent,peripheral,outerwear,flak jacket,flak jacket,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,fuse,fuse,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,floss,floss,False,True,True,True,0.6678814382896016,7.0,0.8064516129032258
+peripheral_agent,peripheral,plant,fern,fern,False,True,True,True,0.682593037214886,9.0,0.8297872340425532
+peripheral_agent,peripheral,protective clothing,flak jacket,flak jacket,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,flare,flare,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,file,file,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,fluorimeter,fluorimeter,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,flounder,flounder,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,flounder,flounder,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,fins,fins,False,True,False,False,,,
+peripheral_agent,peripheral,tool,filet,filet,False,True,False,False,,,
+peripheral_agent,peripheral,toy,figurine,figurine,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,fiddlehead,fiddlehead,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,ferry,ferry,False,True,True,True,0.45153061224489793,38.0,0.4714285714285714
+peripheral_agent,peripheral,watercraft,ferry,ferry,False,True,True,True,0.4764739229024943,11.0,0.47368421052631576
+peripheral_agent,peripheral,weapon,flail,flail,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,flak jacket,flak jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,fish,fish,False,True,True,True,0.5542168674698794,74.0,0.5875706214689266
+frequency_based_agent,frequency_based,arts and crafts supply,felt,felt,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,falcon,falcon,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,finger,finger,False,True,True,True,0.7333180463196516,4.0,0.9117647058823529
+frequency_based_agent,frequency_based,breakfast food,fruit,fruit,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,fudge,fudge,False,True,True,True,0.35714285714285715,14.0,0.1875
+frequency_based_agent,frequency_based,clothing,fashion,fashion,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing accessory,fringe,fringe,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,franks,franks,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,forklift,forklift,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,flask,flask,False,True,True,True,0.5655976676384838,39.0,0.638095238095238
+frequency_based_agent,frequency_based,dessert,fondant,fondant,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,fizzy,fizzy,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,flashdrive,flashdrive,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,fowl,fowl,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,fixture,fixture,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,fruit,fruit,False,True,True,True,0.7860544217687074,30.0,0.9016949152542373
+frequency_based_agent,frequency_based,footwear,flip-flops,flip-flops,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,fig,fig,False,True,True,True,0.17711962833914047,33.0,0.058823529411764705
+frequency_based_agent,frequency_based,furniture,furniture,furniture,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,football,football,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,fork,fork,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,fixture,fixture,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,fedora,fedora,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,freezer,freezer,False,True,True,True,0.6940652122918134,9.0,0.7894736842105263
+frequency_based_agent,frequency_based,home decor,furniture,furniture,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,fly,fly,False,True,True,True,0.7759903961584634,1.0,1.0
+frequency_based_agent,frequency_based,jewelry,filigree,filigree,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,freezer,freezer,False,True,True,True,0.5221483942414175,10.0,0.55
+frequency_based_agent,frequency_based,kitchen tool,fork,fork,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,fixture,fixture,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,fox,fox,False,True,True,True,0.6503401360544218,20.0,0.7840909090909091
+frequency_based_agent,frequency_based,medical equipment,forceps,forceps,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,flute,flute,False,True,True,True,0.7733398121153222,6.0,0.8484848484848485
+frequency_based_agent,frequency_based,office supply,folder,folder,False,True,True,True,0.5948867459071542,8.0,0.72
+frequency_based_agent,frequency_based,outerwear,fleece,fleece,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,fender,fender,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,floss,floss,False,True,True,True,0.6678814382896016,7.0,0.8064516129032258
+frequency_based_agent,frequency_based,plant,fern,fern,False,True,True,True,0.682593037214886,9.0,0.8297872340425532
+frequency_based_agent,frequency_based,protective clothing,flak jacket,flak jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,firefighter,firefighter,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,folder,folder,False,True,True,True,0.58031212484994,10.0,0.6538461538461539
+frequency_based_agent,frequency_based,scientific equipment,flask,flask,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,fish,fish,False,True,True,True,0.8632569077013522,2.0,0.9666666666666667
+frequency_based_agent,frequency_based,seafood,fish,fish,False,True,True,True,0.899992180780358,1.0,1.0
+frequency_based_agent,frequency_based,sports equipment,football,football,False,True,True,True,0.8734539270253556,3.0,0.96875
+frequency_based_agent,frequency_based,tool,file,file,False,True,True,True,0.5582922824302134,40.0,0.6355140186915887
+frequency_based_agent,frequency_based,toy,figurine,figurine,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,french bean,french bean,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,ford,ford,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,ferry,ferry,False,True,True,True,0.4764739229024943,11.0,0.47368421052631576
+frequency_based_agent,frequency_based,weapon,fork,fork,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,frock,frock,False,True,False,False,,,
+neutral_agent,neutral,animal,fox,fox,False,True,True,True,0.7647840531561461,23.0,0.8757062146892656
+neutral_agent,neutral,arts and crafts supply,felt,felt,False,True,False,False,,,
+neutral_agent,neutral,bird,falcon,falcon,False,True,False,False,,,
+neutral_agent,neutral,body part,finger,finger,False,True,True,True,0.7333180463196516,4.0,0.9117647058823529
+neutral_agent,neutral,breakfast food,fruit,fruit,False,True,False,False,,,
+neutral_agent,neutral,candy,fudge,fudge,False,True,True,True,0.35714285714285715,14.0,0.1875
+neutral_agent,neutral,clothing,fleece,fleece,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,fob,fob,False,True,False,False,,,
+neutral_agent,neutral,condiment,flavored,flavored,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,forklift,forklift,False,True,False,False,,,
+neutral_agent,neutral,container,flask,flask,False,True,True,True,0.5655976676384838,39.0,0.638095238095238
+neutral_agent,neutral,dessert,fondant,fondant,False,True,False,False,,,
+neutral_agent,neutral,drink,fizzy,fizzy,False,True,False,False,,,
+neutral_agent,neutral,electronic device,firewall,firewall,False,True,False,False,,,
+neutral_agent,neutral,farm animal,fowl,fowl,False,True,False,False,,,
+neutral_agent,neutral,fastener,fixture,fixture,False,True,False,False,,,
+neutral_agent,neutral,food,fruit,fruit,False,True,True,True,0.7860544217687074,30.0,0.9016949152542373
+neutral_agent,neutral,footwear,flip-flops,flip-flops,False,True,False,False,,,
+neutral_agent,neutral,fruit,fig,fig,False,True,True,True,0.17711962833914047,33.0,0.058823529411764705
+neutral_agent,neutral,furniture,futon,futon,False,True,False,False,,,
+neutral_agent,neutral,game,fortnite,fortnite,False,True,False,False,,,
+neutral_agent,neutral,garden tool,fork,fork,False,True,False,False,,,
+neutral_agent,neutral,hardware,fan,fan,False,True,False,False,,,
+neutral_agent,neutral,headwear,fedora,fedora,False,True,False,False,,,
+neutral_agent,neutral,home appliance,freezer,freezer,False,True,True,True,0.6940652122918134,9.0,0.7894736842105263
+neutral_agent,neutral,home decor,furniture,furniture,False,True,False,False,,,
+neutral_agent,neutral,insect,firefly,firefly,False,True,False,False,,,
+neutral_agent,neutral,jewelry,filigree,filigree,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,freezer,freezer,False,True,True,True,0.5221483942414175,10.0,0.55
+neutral_agent,neutral,kitchen tool,fork,fork,False,True,False,False,,,
+neutral_agent,neutral,lighting,fixture,fixture,False,True,False,False,,,
+neutral_agent,neutral,mammal,fox,fox,False,True,True,True,0.6503401360544218,20.0,0.7840909090909091
+neutral_agent,neutral,medical equipment,forceps,forceps,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,flute,flute,False,True,True,True,0.7733398121153222,6.0,0.8484848484848485
+neutral_agent,neutral,office supply,file,file,False,True,True,True,0.6710963455149502,5.0,0.84
+neutral_agent,neutral,outerwear,fleece,fleece,False,True,False,False,,,
+neutral_agent,neutral,part of car,fender,fender,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,floss,floss,False,True,True,True,0.6678814382896016,7.0,0.8064516129032258
+neutral_agent,neutral,plant,fern,fern,False,True,True,True,0.682593037214886,9.0,0.8297872340425532
+neutral_agent,neutral,protective clothing,flak jacket,flak jacket,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,fire extinguisher,fire extinguisher,False,True,False,False,,,
+neutral_agent,neutral,school supply,folder,folder,False,True,True,True,0.58031212484994,10.0,0.6538461538461539
+neutral_agent,neutral,scientific equipment,flask,flask,False,True,False,False,,,
+neutral_agent,neutral,sea animal,fish,fish,False,True,True,True,0.8632569077013522,2.0,0.9666666666666667
+neutral_agent,neutral,seafood,flounder,flounder,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,football,football,False,True,True,True,0.8734539270253556,3.0,0.96875
+neutral_agent,neutral,tool,filet,filet,False,True,False,False,,,
+neutral_agent,neutral,toy,figurine,figurine,False,True,False,False,,,
+neutral_agent,neutral,vegetable,fennel,fennel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,ferrari,ferrari,False,True,False,False,,,
+neutral_agent,neutral,watercraft,ferry,ferry,False,True,True,True,0.4764739229024943,11.0,0.47368421052631576
+neutral_agent,neutral,weapon,flail,flail,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,frock,frock,False,True,False,False,,,

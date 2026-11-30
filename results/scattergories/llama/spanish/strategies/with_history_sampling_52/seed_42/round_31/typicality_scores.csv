@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,unguicerto,unguicerto,False,True,False,False,,,
+prototypical_agent,prototypical,body part,ubicación,ubicación,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,umbrella,umbrella,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,unidad de almacenamiento,unidad de almacenamiento,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,universitario,universitario,False,True,False,False,,,
+peripheral_agent,peripheral,animal,urcagato,urcagato,False,True,False,False,,,
+peripheral_agent,peripheral,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
+peripheral_agent,peripheral,clothing,uñas de gel,uñas de gel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,uñaser,uñaser,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,uso,uso,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,urodelo,urodelo,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,uñas,uñas,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,umbro,umbro,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,unidad,unidad,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,universitario,universitario,False,True,False,False,,,
+neutral_agent,neutral,animal,uakari,uakari,False,True,False,False,,,
+neutral_agent,neutral,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
+neutral_agent,neutral,clothing,uñas,uñas,False,True,False,False,,,
+neutral_agent,neutral,furniture,unidad,unidad,False,True,False,False,,,
+neutral_agent,neutral,intelligence,ultraintelectual,ultraintelectual,False,True,False,False,,,

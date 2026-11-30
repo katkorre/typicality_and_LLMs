@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,koala,koala,False,True,True,True,0.5866666666666666,54.0,0.47
+prototypical_agent,prototypical,body part,kieno,kieno,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,kimonas,kimonas,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,kilómetro,kilómetro,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,kinesiografía,kinesiografía,False,True,False,False,,,
+peripheral_agent,peripheral,animal,komodo,komodo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,kómiso,kómiso,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,kalung,kalung,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,kiosquillo,kiosquillo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,kryptología,kryptología,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,koala,koala,False,True,True,True,0.5866666666666666,54.0,0.47
+frequency_based_agent,frequency_based,body part,kómplejo,kómplejo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,kamiseta,kamiseta,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,kilómetro,kilómetro,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,kinesiólogo,kinesiólogo,False,True,False,False,,,
+neutral_agent,neutral,animal,koati,koati,False,True,False,False,,,
+neutral_agent,neutral,body part,kómiso,kómiso,False,True,False,False,,,
+neutral_agent,neutral,clothing,kimonos,kimonos,False,True,False,False,,,
+neutral_agent,neutral,furniture,kilófono,kilófono,False,True,False,False,,,
+neutral_agent,neutral,intelligence,kinesiografía,kinesiografía,False,True,False,False,,,

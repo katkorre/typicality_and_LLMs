@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,python,python,False,True,False,False,,,
+prototypical_agent,prototypical,bird,phönix,phönix,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pyjama,pyjama,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
+prototypical_agent,prototypical,furniture,paravent,paravent,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,perkussion,perkussion,False,True,False,False,,,
+prototypical_agent,prototypical,profession,physiker,physiker,False,True,True,True,0.7000000000000001,79.0,0.582901554404145
+prototypical_agent,prototypical,sport,pfingsten,pfingsten,False,True,False,False,,,
+prototypical_agent,prototypical,tool,prügel,prügel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+prototypical_agent,prototypical,vehicle,prototyp,prototyp,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pongo,pongo,False,True,False,False,,,
+peripheral_agent,peripheral,bird,purpurhuhn,purpurhuhn,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,plüschstrick,plüschstrick,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
+peripheral_agent,peripheral,furniture,pouf,pouf,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,philharmonie,philharmonie,False,True,False,False,,,
+peripheral_agent,peripheral,profession,pfeifer,pfeifer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,petanque,petanque,False,True,False,False,,,
+peripheral_agent,peripheral,tool,punktierer,punktierer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,palmkohl,palmkohl,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,platform,platform,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pute,pute,False,True,True,True,0.7333333333333334,50.0,0.5504587155963303
+frequency_based_agent,frequency_based,bird,pute,pute,False,True,True,True,0.6333333333333333,61.0,0.11764705882352941
+frequency_based_agent,frequency_based,clothing,pyjama,pyjama,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
+frequency_based_agent,frequency_based,furniture,paravent,paravent,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,perkussion,perkussion,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,pädagoge,pädagoge,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+frequency_based_agent,frequency_based,sport,pyramide,pyramide,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,prügel,prügel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,pommes,pommes,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,personenwagen,personenwagen,False,True,False,False,,,
+neutral_agent,neutral,animal,python,python,False,True,False,False,,,
+neutral_agent,neutral,bird,purzelbaum,purzelbaum,False,True,False,False,,,
+neutral_agent,neutral,clothing,pyjama,pyjama,False,True,False,False,,,
+neutral_agent,neutral,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
+neutral_agent,neutral,furniture,paravent,paravent,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,perkussion,perkussion,False,True,False,False,,,
+neutral_agent,neutral,profession,physiker,physiker,False,True,True,True,0.7000000000000001,79.0,0.582901554404145
+neutral_agent,neutral,sport,pelota,pelota,False,True,False,False,,,
+neutral_agent,neutral,tool,prügel,prügel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+neutral_agent,neutral,vehicle,planetwagen,planetwagen,False,True,False,False,,,

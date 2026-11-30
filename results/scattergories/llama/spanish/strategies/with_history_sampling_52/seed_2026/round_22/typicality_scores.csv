@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,rana,rana,False,True,True,True,0.6333333333333333,49.0,0.52
+prototypical_agent,prototypical,body part,rabadilla,rabadilla,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,ropa,ropa,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,reclinable,reclinable,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,racionalidad,racionalidad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,rinoceronte,rinoceronte,False,True,True,True,0.7000000000000001,41.0,0.595
+peripheral_agent,peripheral,body part,rinón,rinón,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,róbalo,róbalo,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,radiador,radiador,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,rigidez,rigidez,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,rata,rata,False,True,True,True,0.7666666666666666,29.0,0.72
+frequency_based_agent,frequency_based,body part,relleno,relleno,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,ropa,ropa,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,radiador,radiador,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,realista,realista,False,True,False,False,,,
+neutral_agent,neutral,animal,rinoceronte,rinoceronte,False,True,True,True,0.7000000000000001,41.0,0.595
+neutral_agent,neutral,body part,relleno,relleno,False,True,False,False,,,
+neutral_agent,neutral,clothing,remera,remera,False,True,False,False,,,
+neutral_agent,neutral,furniture,radio,radio,False,True,True,True,0.2066666666666667,85.0,0.155
+neutral_agent,neutral,intelligence,razonadora,razonadora,False,True,False,False,,,

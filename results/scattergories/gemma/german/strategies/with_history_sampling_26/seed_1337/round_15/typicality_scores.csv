@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+prototypical_agent,prototypical,bird,colibri,colibri,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,coat,coat,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,citrone,citrone,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+prototypical_agent,prototypical,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+prototypical_agent,prototypical,profession,chirurg,chirurg,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+prototypical_agent,prototypical,sport,curling,curling,False,True,False,False,,,
+prototypical_agent,prototypical,tool,cutter,cutter,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,cucurbita,cucurbita,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,cabriolet,cabriolet,False,True,False,False,,,
+peripheral_agent,peripheral,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+peripheral_agent,peripheral,bird,casarca,casarca,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,cordjacke,cordjacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,cactusfeige,cactusfeige,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,chaise lounge,chaise lounge,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+peripheral_agent,peripheral,profession,calligraph,calligraph,False,True,False,False,,,
+peripheral_agent,peripheral,sport,curling,curling,False,True,False,False,,,
+peripheral_agent,peripheral,tool,crimpzange,crimpzange,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,chayote,chayote,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,cabby,cabby,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,katze,katze,False,False,True,False,,,
+frequency_based_agent,frequency_based,bird,chinchilla,chinchilla,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,collie,collie,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,clementine,clementine,False,True,True,True,0.7666666666666666,27.0,0.38095238095238093
+frequency_based_agent,frequency_based,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+frequency_based_agent,frequency_based,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+frequency_based_agent,frequency_based,profession,chefkoch,chefkoch,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,curling,curling,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,cutter,cutter,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,cucumbers,cucumbers,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,car,car,False,True,False,False,,,
+neutral_agent,neutral,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+neutral_agent,neutral,bird,colibri,colibri,False,True,False,False,,,
+neutral_agent,neutral,clothing,cardigan,cardigan,False,True,False,False,,,
+neutral_agent,neutral,fruit,clementine,clementine,False,True,True,True,0.7666666666666666,27.0,0.38095238095238093
+neutral_agent,neutral,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+neutral_agent,neutral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+neutral_agent,neutral,profession,chirurg,chirurg,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+neutral_agent,neutral,sport,curling,curling,False,True,False,False,,,
+neutral_agent,neutral,tool,cutter,cutter,False,True,False,False,,,
+neutral_agent,neutral,vegetable,chayote,chayote,False,True,False,False,,,
+neutral_agent,neutral,vehicle,cabriolet,cabriolet,False,True,False,False,,,

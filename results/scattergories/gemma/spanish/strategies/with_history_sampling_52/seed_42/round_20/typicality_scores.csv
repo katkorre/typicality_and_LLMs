@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,anaconda,anaconda,False,True,False,False,,,
+prototypical_agent,prototypical,body part,aorta,aorta,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,atuendo,atuendo,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,auxiliar,auxiliar,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,autoconciencia,autoconciencia,False,True,False,False,,,
+peripheral_agent,peripheral,animal,anguila,anguila,False,True,False,False,,,
+peripheral_agent,peripheral,body part,adrenalina,adrenalina,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,arnés,arnés,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,abanico,abanico,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,ambición,ambición,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,avestruz,avestruz,False,True,True,True,0.4466666666666667,81.0,0.2
+frequency_based_agent,frequency_based,body part,aorta,aorta,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,ajustado,ajustado,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,ajuste,ajuste,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,amplitud,amplitud,False,True,False,False,,,
+neutral_agent,neutral,animal,águila,águila,False,False,True,False,,,
+neutral_agent,neutral,body part,aorta,aorta,False,True,False,False,,,
+neutral_agent,neutral,clothing,ajustador,ajustador,False,True,False,False,,,
+neutral_agent,neutral,furniture,auxiliar,auxiliar,False,True,False,False,,,
+neutral_agent,neutral,intelligence,atención,atención,False,True,True,True,0.7333333333333334,28.0,0.725
