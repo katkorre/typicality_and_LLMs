@@ -27,6 +27,8 @@ human norms.
 | `notebooks` | One notebook per experiment, for the category check and for the evaluation. |
 | `results` | The outputs, one directory per experiment. |
 
+The `Dockerfile` at the root builds the environment for a GPU server.
+
 The project in `experiments` holds four packages. The package
 `configurations` registers one configuration per experiment and one per
 model. The package `components` holds the classes that the configurations
@@ -101,6 +103,46 @@ results. An omitted `--model` or filter selects every value. The option
 A run that stops resumes where it stopped when started again. A run stops
 when its results directory holds results of other settings, unless
 `--overwrite` discards them.
+
+## Running with Docker
+
+The `Dockerfile` builds the environment of the experiments, with JupyterLab,
+for a machine with an NVIDIA GPU. The image holds no code, since a container
+mounts the repository at `/workspace`. The dataset, the code and the results
+therefore stay on the host, and an edit needs no rebuild. The host needs the
+NVIDIA driver, with CUDA 13 support, and the NVIDIA Container Toolkit. Build
+the image from the repository root:
+
+```bash
+docker build -t typicality .
+```
+
+A container mounts the repository and the Hugging Face cache, which holds the
+token of `hf auth login` and the downloaded models. It runs with the user id of
+the host, so the results belong to the host user:
+
+```bash
+docker run --rm --gpus all --user "$(id -u):$(id -g)" \
+    -v "$PWD":/workspace -v "$HOME/.cache/huggingface":/hf_home \
+    -e OPENAI_API_KEY \
+    typicality python run.py rating --model llama --sanity-check
+```
+
+Any `run.py` command replaces the last line. The option `-e OPENAI_API_KEY`
+passes the key of the host shell, and only GPT needs it. Without a stored
+token, `-e HF_TOKEN` passes one for the gated models. To run the notebooks,
+publish the port of JupyterLab and open the address that it prints:
+
+```bash
+docker run --rm --gpus all --user "$(id -u):$(id -g)" -p 8888:8888 \
+    -v "$PWD":/workspace -v "$HOME/.cache/huggingface":/hf_home \
+    typicality jupyter lab --ip 0.0.0.0 --no-browser ../notebooks
+```
+
+Podman takes the same image and commands with three changes. The option
+`--device nvidia.com/gpu=all` replaces `--gpus all`, and `--userns=keep-id`
+replaces `--user`. On a host with SELinux, `--security-opt label=disable`
+lets the container read the mounted directories.
 
 ## Experiments
 
