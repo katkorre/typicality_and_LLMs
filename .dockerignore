@@ -1,0 +1,5 @@
+# The image needs only the dependency lock; the repository is mounted at run
+# time, which keeps the results out of the build context.
+*
+!experiments/pyproject.toml
+!experiments/uv.lock
