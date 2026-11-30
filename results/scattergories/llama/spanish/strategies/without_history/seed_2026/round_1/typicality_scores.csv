@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ave,ave,False,True,False,False,,,
+prototypical_agent,prototypical,body part,abdomen,abdomen,False,True,True,True,0.6533333333333333,42.0,0.5808080808080808
+prototypical_agent,prototypical,clothing,abaya,abaya,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,almohada,almohada,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,acarina,acarina,False,True,False,False,,,
+peripheral_agent,peripheral,body part,anca,anca,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,alpargata,alpargata,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,acuario,acuario,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,adaptabilidad,adaptabilidad,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,avispa,avispa,False,True,True,True,0.43333333333333335,84.0,0.165
+frequency_based_agent,frequency_based,body part,ancla,ancla,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,abadina,abadina,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,almohada,almohada,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,atención,atención,False,True,True,True,0.7333333333333334,28.0,0.725
+neutral_agent,neutral,animal,aguilucho,aguilucho,False,True,False,False,,,
+neutral_agent,neutral,body part,anca,anca,False,True,False,False,,,
+neutral_agent,neutral,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+neutral_agent,neutral,furniture,almohada,almohada,False,True,False,False,,,
+neutral_agent,neutral,intelligence,abierto,abierto,False,True,False,False,,,

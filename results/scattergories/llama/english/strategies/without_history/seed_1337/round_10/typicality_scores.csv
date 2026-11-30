@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jackal,jackal,False,True,False,False,,,
+prototypical_agent,prototypical,arts and crafts supply,jointer,jointer,False,True,False,False,,,
+prototypical_agent,prototypical,bird,jay,jay,False,True,False,False,,,
+prototypical_agent,prototypical,body part,jaw,jaw,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,jelly,jelly,False,True,False,False,,,
+prototypical_agent,prototypical,candy,jellybean,jellybean,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jeans,jeans,False,True,True,True,0.928631897203326,3.0,0.9814814814814815
+prototypical_agent,prototypical,clothing accessory,jewelry,jewelry,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,jelly,jelly,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,jcb,jcb,False,True,False,False,,,
+prototypical_agent,prototypical,container,jug,jug,False,True,True,True,0.7684117125110914,12.0,0.8952380952380953
+prototypical_agent,prototypical,dessert,jellybean,jellybean,False,True,False,False,,,
+prototypical_agent,prototypical,drink,juice,juice,False,True,True,True,0.7310249942673698,3.0,0.8947368421052632
+prototypical_agent,prototypical,electronic device,jukebox,jukebox,False,True,True,True,0.3448275862068965,58.0,0.22297297297297297
+prototypical_agent,prototypical,farm animal,jaguar,jaguar,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,jumper,jumper,False,True,False,False,,,
+prototypical_agent,prototypical,food,jellybeans,jellybeans,False,True,False,False,,,
+prototypical_agent,prototypical,footwear,jacket,jacket,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,jackfruit,jackfruit,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,jewelry armoire,jewelry armoire,False,True,False,False,,,
+prototypical_agent,prototypical,game,joker,joker,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,jackhammer,jackhammer,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,junction,junction,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,jacket,jacket,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,jockey box,jockey box,False,True,False,False,,,
+prototypical_agent,prototypical,home decor,jewelry box,jewelry box,False,True,False,False,,,
+prototypical_agent,prototypical,insect,jackalope,jackalope,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,jewelry,jewelry,False,True,True,True,0.705952380952381,5.0,0.7333333333333333
+prototypical_agent,prototypical,kitchen appliance,juicer,juicer,False,True,True,True,0.3279711884753901,14.0,0.35
+prototypical_agent,prototypical,kitchen tool,juicer,juicer,False,True,True,True,0.3095238095238095,23.0,0.18518518518518517
+prototypical_agent,prototypical,lighting,junction,junction,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,jaguar,jaguar,False,True,False,False,,,
+prototypical_agent,prototypical,medical equipment,jugular tonometer,jugular tonometer,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,jazz saxophone,jazz saxophone,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,jotter,jotter,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,jacket,jacket,False,True,True,True,0.8960753532182103,2.0,0.9375
+prototypical_agent,prototypical,part of car,junction,junction,False,True,False,False,,,
+prototypical_agent,prototypical,personal hygiene item,jawbrush,jawbrush,False,True,False,False,,,
+prototypical_agent,prototypical,plant,jasmine,jasmine,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,jacket,jacket,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,jacket,jacket,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,jacket,jacket,False,True,False,False,,,
+prototypical_agent,prototypical,scientific equipment,joulescope,joulescope,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,jellyfish,jellyfish,False,True,True,True,0.605911330049261,9.0,0.7333333333333333
+prototypical_agent,prototypical,seafood,jellyfish,jellyfish,False,True,True,True,0.20140640525873268,24.0,0.041666666666666664
+prototypical_agent,prototypical,sports equipment,javelin,javelin,False,True,True,True,0.3251700680272109,47.0,0.28125
+prototypical_agent,prototypical,tool,jigsaw,jigsaw,False,True,False,False,,,
+prototypical_agent,prototypical,toy,jigsaw,jigsaw,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,jerusalem artichoke,jerusalem artichoke,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,jeep,jeep,False,True,True,True,0.8532627865961199,6.0,0.9285714285714286
+prototypical_agent,prototypical,watercraft,jettie,jettie,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,javelin,javelin,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jellyfish,jellyfish,False,True,True,True,0.2705082032813125,147.0,0.1751412429378531
+peripheral_agent,peripheral,arts and crafts supply,jigsaw,jigsaw,False,True,False,False,,,
+peripheral_agent,peripheral,bird,jackdaw,jackdaw,False,True,False,False,,,
+peripheral_agent,peripheral,body part,jawbone,jawbone,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,jam,jam,False,True,True,True,0.43023255813953487,20.0,0.45714285714285713
+peripheral_agent,peripheral,candy,jelly,jelly,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,jockey,jockey,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,jester hat,jester hat,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,jellyfish relish,jellyfish relish,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,jukebox,jukebox,False,True,False,False,,,
+peripheral_agent,peripheral,container,jug,jug,False,True,True,True,0.7684117125110914,12.0,0.8952380952380953
+peripheral_agent,peripheral,dessert,jellyfish,jellyfish,False,True,False,False,,,
+peripheral_agent,peripheral,drink,juice,juice,False,True,True,True,0.7310249942673698,3.0,0.8947368421052632
+peripheral_agent,peripheral,electronic device,jukebox,jukebox,False,True,True,True,0.3448275862068965,58.0,0.22297297297297297
+peripheral_agent,peripheral,farm animal,jaguar,jaguar,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,jury,jury,False,True,False,False,,,
+peripheral_agent,peripheral,food,jellyfish,jellyfish,False,True,False,False,,,
+peripheral_agent,peripheral,footwear,jester,jester,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,jackfruit,jackfruit,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,jukebox,jukebox,False,True,False,False,,,
+peripheral_agent,peripheral,game,judge,judge,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,jigsaw,jigsaw,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,jigsaw,jigsaw,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,jester cap,jester cap,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,jukebox,jukebox,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,jug,jug,False,True,False,False,,,
+peripheral_agent,peripheral,insect,jellyfish,jellyfish,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,jukebox,jukebox,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,juicer,juicer,False,True,True,True,0.3279711884753901,14.0,0.35
+peripheral_agent,peripheral,kitchen tool,juicer,juicer,False,True,True,True,0.3095238095238095,23.0,0.18518518518518517
+peripheral_agent,peripheral,lighting,jellyfish,jellyfish,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,jellyfish,jellyfish,False,True,False,False,,,
+peripheral_agent,peripheral,medical equipment,jigsaw puzzle table,jigsaw puzzle table,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,jukebox,jukebox,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,journal,journal,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,jester hat,jester hat,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,junction,junction,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,javelin,javelin,False,True,False,False,,,
+peripheral_agent,peripheral,plant,juniper,juniper,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,jacket,jacket,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,jockey helmet,jockey helmet,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,journal,journal,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,juror,juror,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,jellyfish,jellyfish,False,True,True,True,0.605911330049261,9.0,0.7333333333333333
+peripheral_agent,peripheral,seafood,jellyfish,jellyfish,False,True,True,True,0.20140640525873268,24.0,0.041666666666666664
+peripheral_agent,peripheral,sports equipment,javelin,javelin,False,True,True,True,0.3251700680272109,47.0,0.28125
+peripheral_agent,peripheral,tool,jigsaw,jigsaw,False,True,False,False,,,
+peripheral_agent,peripheral,toy,jigsaw,jigsaw,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,jerusalem artichoke,jerusalem artichoke,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,jockey cart,jockey cart,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,jukebox,jukebox,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,javelin,javelin,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,jaguar,jaguar,False,True,False,False,,,
+frequency_based_agent,frequency_based,arts and crafts supply,jigsaw,jigsaw,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,jay,jay,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,jaw,jaw,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,jelly,jelly,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,jellybeans,jellybeans,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jeans,jeans,False,True,True,True,0.928631897203326,3.0,0.9814814814814815
+frequency_based_agent,frequency_based,clothing accessory,jacket,jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,jelly,jelly,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,jackhammer,jackhammer,False,True,True,True,0.7175450399940196,5.0,0.8571428571428571
+frequency_based_agent,frequency_based,container,jug,jug,False,True,True,True,0.7684117125110914,12.0,0.8952380952380953
+frequency_based_agent,frequency_based,dessert,jelly,jelly,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,juice,juice,False,True,True,True,0.7310249942673698,3.0,0.8947368421052632
+frequency_based_agent,frequency_based,electronic device,jukebox,jukebox,False,True,True,True,0.3448275862068965,58.0,0.22297297297297297
+frequency_based_agent,frequency_based,farm animal,jackass,jackass,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,jewelery clip,jewelery clip,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,jelly,jelly,False,True,False,False,,,
+frequency_based_agent,frequency_based,footwear,jogging shoe,jogging shoe,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,jackfruit,jackfruit,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,jewelry box,jewelry box,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,joystick,joystick,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,jigsaw,jigsaw,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,junction,junction,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,jacket,jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,jellyfisher,jellyfisher,False,True,False,False,,,
+frequency_based_agent,frequency_based,home decor,jewelry box,jewelry box,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,june beetle,june beetle,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,jade,jade,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,juicer,juicer,False,True,True,True,0.3279711884753901,14.0,0.35
+frequency_based_agent,frequency_based,kitchen tool,juicer,juicer,False,True,True,True,0.3095238095238095,23.0,0.18518518518518517
+frequency_based_agent,frequency_based,lighting,junction,junction,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,jackal,jackal,False,True,False,False,,,
+frequency_based_agent,frequency_based,medical equipment,jacket,jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,jazzbox,jazzbox,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,jotter,jotter,False,True,False,False,,,
+frequency_based_agent,frequency_based,outerwear,jacket,jacket,False,True,True,True,0.8960753532182103,2.0,0.9375
+frequency_based_agent,frequency_based,part of car,jackshaft,jackshaft,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,jewelry case,jewelry case,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,jasmine,jasmine,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,jacket,jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,jacket,jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,journal,journal,False,True,False,False,,,
+frequency_based_agent,frequency_based,scientific equipment,jeol,jeol,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,jellyfish,jellyfish,False,True,True,True,0.605911330049261,9.0,0.7333333333333333
+frequency_based_agent,frequency_based,seafood,jellyfish,jellyfish,False,True,True,True,0.20140640525873268,24.0,0.041666666666666664
+frequency_based_agent,frequency_based,sports equipment,javelin,javelin,False,True,True,True,0.3251700680272109,47.0,0.28125
+frequency_based_agent,frequency_based,tool,jigsaw,jigsaw,False,True,False,False,,,
+frequency_based_agent,frequency_based,toy,jigsaw,jigsaw,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,jicama,jicama,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,jeep,jeep,False,True,True,True,0.8532627865961199,6.0,0.9285714285714286
+frequency_based_agent,frequency_based,watercraft,junk,junk,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,javelin,javelin,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+neutral_agent,neutral,animal,jackal,jackal,False,True,False,False,,,
+neutral_agent,neutral,arts and crafts supply,jute,jute,False,True,False,False,,,
+neutral_agent,neutral,bird,jay,jay,False,True,False,False,,,
+neutral_agent,neutral,body part,jaw,jaw,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,jelly,jelly,False,True,False,False,,,
+neutral_agent,neutral,candy,jellybean,jellybean,False,True,False,False,,,
+neutral_agent,neutral,clothing,jeans,jeans,False,True,True,True,0.928631897203326,3.0,0.9814814814814815
+neutral_agent,neutral,clothing accessory,jacket,jacket,False,True,False,False,,,
+neutral_agent,neutral,condiment,jelly,jelly,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,jlg,jlg,False,True,False,False,,,
+neutral_agent,neutral,container,jug,jug,False,True,True,True,0.7684117125110914,12.0,0.8952380952380953
+neutral_agent,neutral,dessert,jellybean,jellybean,False,True,False,False,,,
+neutral_agent,neutral,drink,juice,juice,False,True,True,True,0.7310249942673698,3.0,0.8947368421052632
+neutral_agent,neutral,electronic device,jukebox,jukebox,False,True,True,True,0.3448275862068965,58.0,0.22297297297297297
+neutral_agent,neutral,farm animal,jackass,jackass,False,True,False,False,,,
+neutral_agent,neutral,fastener,jaw screw,jaw screw,False,True,False,False,,,
+neutral_agent,neutral,food,jam,jam,False,True,True,True,0.36115569823434995,204.0,0.31186440677966104
+neutral_agent,neutral,footwear,joggers,joggers,False,True,False,False,,,
+neutral_agent,neutral,fruit,jackfruit,jackfruit,False,True,False,False,,,
+neutral_agent,neutral,furniture,jogging desk,jogging desk,False,True,False,False,,,
+neutral_agent,neutral,game,jigsaw,jigsaw,False,True,False,False,,,
+neutral_agent,neutral,garden tool,jigger,jigger,False,True,False,False,,,
+neutral_agent,neutral,hardware,junction,junction,False,True,False,False,,,
+neutral_agent,neutral,headwear,jester,jester,False,True,False,False,,,
+neutral_agent,neutral,home appliance,juicer,juicer,False,True,True,True,0.43659711075441404,23.0,0.42105263157894735
+neutral_agent,neutral,home decor,jug,jug,False,True,False,False,,,
+neutral_agent,neutral,insect,june beetle,june beetle,False,True,False,False,,,
+neutral_agent,neutral,jewelry,jewel,jewel,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,juicer,juicer,False,True,True,True,0.3279711884753901,14.0,0.35
+neutral_agent,neutral,kitchen tool,juicer,juicer,False,True,True,True,0.3095238095238095,23.0,0.18518518518518517
+neutral_agent,neutral,lighting,jukebox,jukebox,False,True,False,False,,,
+neutral_agent,neutral,mammal,jaguar,jaguar,False,True,False,False,,,
+neutral_agent,neutral,medical equipment,jacket,jacket,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,jazz guitar,jazz guitar,False,True,False,False,,,
+neutral_agent,neutral,office supply,jotter,jotter,False,True,False,False,,,
+neutral_agent,neutral,outerwear,jacket,jacket,False,True,True,True,0.8960753532182103,2.0,0.9375
+neutral_agent,neutral,part of car,junction,junction,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,jawbone brush,jawbone brush,False,True,False,False,,,
+neutral_agent,neutral,plant,jasmine,jasmine,False,True,False,False,,,
+neutral_agent,neutral,protective clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,jacket,jacket,False,True,False,False,,,
+neutral_agent,neutral,school supply,jacket,jacket,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,joulescope,joulescope,False,True,False,False,,,
+neutral_agent,neutral,sea animal,jellyfish,jellyfish,False,True,True,True,0.605911330049261,9.0,0.7333333333333333
+neutral_agent,neutral,seafood,jellyfish,jellyfish,False,True,True,True,0.20140640525873268,24.0,0.041666666666666664
+neutral_agent,neutral,sports equipment,javelin,javelin,False,True,True,True,0.3251700680272109,47.0,0.28125
+neutral_agent,neutral,tool,jigsaw,jigsaw,False,True,False,False,,,
+neutral_agent,neutral,toy,jurassic,jurassic,False,True,False,False,,,
+neutral_agent,neutral,vegetable,jerusalem artichoke,jerusalem artichoke,False,True,False,False,,,
+neutral_agent,neutral,vehicle,jeep,jeep,False,True,True,True,0.8532627865961199,6.0,0.9285714285714286
+neutral_agent,neutral,watercraft,junk,junk,False,True,False,False,,,
+neutral_agent,neutral,weapon,javelin,javelin,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,jumpsuit,jumpsuit,False,True,False,False,,,

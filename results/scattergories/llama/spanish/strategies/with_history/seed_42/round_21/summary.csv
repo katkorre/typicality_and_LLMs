@@ -1,0 +1,5 @@
+agent,strategy,n_categories,n_valid,n_blank,n_wrong_letter,n_not_in_gold,mean_typicality,median_typicality,mean_typicality_percentile,mean_typicality_rank,validity_rate,penalized_mean_typicality,penalized_mean_percentile
+frequency_based_agent,frequency_based,5,2,0,0,3,0.6966666666666667,0.6966666666666667,0.7375,27.0,0.4,0.2786666666666667,0.29500000000000004
+neutral_agent,neutral,5,1,0,0,4,0.9533333333333333,0.9533333333333333,0.965,4.0,0.2,0.19066666666666665,0.193
+peripheral_agent,peripheral,5,1,0,0,4,0.43333333333333335,0.43333333333333335,0.485,51.0,0.2,0.08666666666666667,0.097
+prototypical_agent,prototypical,5,3,0,0,2,0.7533333333333333,0.8733333333333334,0.7999999999999999,20.0,0.6,0.45199999999999996,0.48

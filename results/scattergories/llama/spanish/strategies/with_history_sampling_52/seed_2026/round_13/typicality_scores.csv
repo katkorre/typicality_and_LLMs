@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+prototypical_agent,prototypical,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+prototypical_agent,prototypical,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+prototypical_agent,prototypical,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+prototypical_agent,prototypical,intelligence,tactil,tactil,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tarambulla,tarambulla,False,True,False,False,,,
+peripheral_agent,peripheral,body part,tegumento,tegumento,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,tanga,tanga,False,True,True,True,0.43333333333333335,51.0,0.485
+peripheral_agent,peripheral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+peripheral_agent,peripheral,intelligence,teoría,teoría,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+frequency_based_agent,frequency_based,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+frequency_based_agent,frequency_based,clothing,túnica,túnica,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+frequency_based_agent,frequency_based,intelligence,tacto,tacto,False,True,False,False,,,
+neutral_agent,neutral,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+neutral_agent,neutral,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+neutral_agent,neutral,clothing,traje de baño,traje de baño,False,True,False,False,,,
+neutral_agent,neutral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+neutral_agent,neutral,intelligence,táctico,táctico,False,True,False,False,,,

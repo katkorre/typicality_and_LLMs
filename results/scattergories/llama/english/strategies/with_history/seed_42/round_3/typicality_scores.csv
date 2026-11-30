@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,aardvark,aardvark,False,True,True,True,0.277408637873754,145.0,0.1864406779661017
+prototypical_agent,prototypical,arts and crafts supply,acrylic paint,acrylic paint,False,True,False,False,,,
+prototypical_agent,prototypical,bird,albatross,albatross,False,True,False,False,,,
+prototypical_agent,prototypical,body part,artery,artery,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,acai,acai,False,True,False,False,,,
+prototypical_agent,prototypical,candy,almond,almond,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,afghan,afghan,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,armband,armband,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,alder,alder,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,aerial lift,aerial lift,False,True,False,False,,,
+prototypical_agent,prototypical,container,armoire,armoire,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,angel food cake,angel food cake,False,True,False,False,,,
+prototypical_agent,prototypical,drink,absinthe,absinthe,False,True,False,False,,,
+prototypical_agent,prototypical,electronic device,air conditioner,air conditioner,False,True,True,True,0.5040341718082582,36.0,0.527027027027027
+prototypical_agent,prototypical,farm animal,ape,ape,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,alligator clip,alligator clip,False,True,False,False,,,
+prototypical_agent,prototypical,food,artichoke,artichoke,False,True,True,True,0.3545918367346938,206.0,0.3050847457627119
+prototypical_agent,prototypical,footwear,ankle,ankle,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,apple,apple,False,True,True,True,0.9376026272577996,1.0,1.0
+prototypical_agent,prototypical,furniture,armchair,armchair,False,True,False,False,,,
+prototypical_agent,prototypical,game,adventure,adventure,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,axe,axe,False,True,True,True,0.34295206454674887,11.0,0.4117647058823529
+prototypical_agent,prototypical,hardware,actuator,actuator,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,afghan,afghan,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,air conditioner,air conditioner,False,True,True,True,0.5952380952380952,14.0,0.6578947368421053
+prototypical_agent,prototypical,home decor,armoire,armoire,False,True,False,False,,,
+prototypical_agent,prototypical,insect,ant,ant,False,True,True,True,0.7589672232529373,2.0,0.9411764705882353
+prototypical_agent,prototypical,jewelry,amulet,amulet,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,air conditioner,air conditioner,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,axe,axe,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,arcade,arcade,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,aardvark,aardvark,False,True,True,True,0.1342512908777968,88.0,0.011363636363636364
+prototypical_agent,prototypical,medical equipment,ambulance,ambulance,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,acoustic guitar,acoustic guitar,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,amply,amply,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,abercrombie,abercrombie,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,airbag,airbag,False,True,True,True,0.40224089635854343,19.0,0.4
+prototypical_agent,prototypical,personal hygiene item,aftershave,aftershave,False,True,False,False,,,
+prototypical_agent,prototypical,plant,aloe,aloe,False,True,True,True,0.5653988868274583,15.0,0.7021276595744681
+prototypical_agent,prototypical,protective clothing,helmet,helmet,False,False,True,False,,,
+prototypical_agent,prototypical,safety equipment,airbag,airbag,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,aerosol,aerosol,False,True,False,False,,,
+prototypical_agent,prototypical,scientific equipment,accelerometer,accelerometer,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,aardvark,aardvark,False,True,False,False,,,
+prototypical_agent,prototypical,seafood,anchovy,anchovy,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,athletic shoe,athletic shoe,False,True,False,False,,,
+prototypical_agent,prototypical,tool,axe,axe,False,True,True,True,0.7819174181300427,9.0,0.9252336448598131
+prototypical_agent,prototypical,toy,action figure,action figure,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,artichoke,artichoke,False,True,True,True,0.36482458151800046,28.0,0.35714285714285715
+prototypical_agent,prototypical,vehicle,ambulance,ambulance,False,True,True,True,0.7482202183198862,12.0,0.8428571428571429
+prototypical_agent,prototypical,watercraft,aircraft carrier,aircraft carrier,False,True,True,True,0.2494387755102041,15.0,0.2631578947368421
+prototypical_agent,prototypical,weapon,ak-47,ak-47,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,a-line,a-line,False,True,False,False,,,
+peripheral_agent,peripheral,animal,aardvark,aardvark,False,True,True,True,0.277408637873754,145.0,0.1864406779661017
+peripheral_agent,peripheral,arts and crafts supply,accelerator,accelerator,False,True,False,False,,,
+peripheral_agent,peripheral,bird,auk,auk,False,True,False,False,,,
+peripheral_agent,peripheral,body part,ankle,ankle,False,True,True,True,0.4593066142119497,20.0,0.4411764705882353
+peripheral_agent,peripheral,breakfast food,arugula,arugula,False,True,False,False,,,
+peripheral_agent,peripheral,candy,aniseed,aniseed,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,amulet,amulet,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,armband,armband,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,aspic,aspic,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,acoustic analyzer,acoustic analyzer,False,True,False,False,,,
+peripheral_agent,peripheral,container,altar,altar,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,almond,almond,False,True,False,False,,,
+peripheral_agent,peripheral,drink,adipic acid,adipic acid,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,audiometer,audiometer,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,alpaca,alpaca,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,axe,axe,False,True,False,False,,,
+peripheral_agent,peripheral,food,artificial sweetener,artificial sweetener,False,True,False,False,,,
+peripheral_agent,peripheral,footwear,avalanche boot,avalanche boot,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,avocado,avocado,False,True,True,True,0.19926622334326982,32.0,0.08823529411764706
+peripheral_agent,peripheral,furniture,ashtray,ashtray,False,True,False,False,,,
+peripheral_agent,peripheral,game,airship,airship,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,apron,apron,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,airbrush,airbrush,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,amulet,amulet,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,air purifier,air purifier,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,alarm clock,alarm clock,False,True,False,False,,,
+peripheral_agent,peripheral,insect,ant,ant,False,True,True,True,0.7589672232529373,2.0,0.9411764705882353
+peripheral_agent,peripheral,jewelry,anchor,anchor,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,air conditioner,air conditioner,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,atlas,atlas,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,appliance,appliance,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,aardvark,aardvark,False,True,True,True,0.1342512908777968,88.0,0.011363636363636364
+peripheral_agent,peripheral,medical equipment,anemometer,anemometer,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,accordion,accordion,False,True,True,True,0.4333868378812199,18.0,0.48484848484848486
+peripheral_agent,peripheral,office supply,antenna,antenna,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,apron,apron,False,True,True,True,0.2242524916943521,16.0,0.0625
+peripheral_agent,peripheral,part of car,airbag,airbag,False,True,True,True,0.40224089635854343,19.0,0.4
+peripheral_agent,peripheral,personal hygiene item,aftershave,aftershave,False,True,False,False,,,
+peripheral_agent,peripheral,plant,alga,alga,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,apron,apron,False,True,True,True,0.4117647058823529,11.0,0.375
+peripheral_agent,peripheral,safety equipment,airbag,airbag,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,apron,apron,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,aquarium,aquarium,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,aardvark,aardvark,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,arugula,arugula,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,astragalus,astragalus,False,True,False,False,,,
+peripheral_agent,peripheral,tool,anvil,anvil,False,True,True,True,0.42751862649821826,61.0,0.4392523364485981
+peripheral_agent,peripheral,toy,airplane,airplane,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,artichoke,artichoke,False,True,True,True,0.36482458151800046,28.0,0.35714285714285715
+peripheral_agent,peripheral,vehicle,amphicar,amphicar,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,airship,airship,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,axe,axe,False,True,True,True,0.6171787396277192,13.0,0.75
+peripheral_agent,peripheral,women's clothing,apron,apron,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,aardvark,aardvark,False,True,True,True,0.277408637873754,145.0,0.1864406779661017
+frequency_based_agent,frequency_based,arts and crafts supply,acrylic paint,acrylic paint,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,albatross,albatross,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,ankle,ankle,False,True,True,True,0.4593066142119497,20.0,0.4411764705882353
+frequency_based_agent,frequency_based,breakfast food,american,american,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,almond,almond,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,apron,apron,False,True,True,True,0.49274376417233556,53.0,0.5185185185185185
+frequency_based_agent,frequency_based,clothing accessory,armband,armband,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,a1,a1,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,aerator,aerator,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,attic,attic,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,apple,apple,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,aquavit,aquavit,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,alarm,alarm,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,ape,ape,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,alligator clip,alligator clip,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,apple,apple,False,True,True,True,0.8336228108264583,17.0,0.9457627118644067
+frequency_based_agent,frequency_based,footwear,athletic,athletic,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,apple,apple,False,True,True,True,0.9376026272577996,1.0,1.0
+frequency_based_agent,frequency_based,furniture,armchair,armchair,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,adventure,adventure,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,axe,axe,False,True,True,True,0.34295206454674887,11.0,0.4117647058823529
+frequency_based_agent,frequency_based,hardware,amplifier,amplifier,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,apron,apron,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,air conditioner,air conditioner,False,True,True,True,0.5952380952380952,14.0,0.6578947368421053
+frequency_based_agent,frequency_based,home decor,area rug,area rug,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,ant,ant,False,True,True,True,0.7589672232529373,2.0,0.9411764705882353
+frequency_based_agent,frequency_based,jewelry,amulet,amulet,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,air conditioner,air conditioner,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,apeel,apeel,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,amp,amp,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,aardvark,aardvark,False,True,True,True,0.1342512908777968,88.0,0.011363636363636364
+frequency_based_agent,frequency_based,medical equipment,anesthesia machine,anesthesia machine,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,amp,amp,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,alphabet,alphabet,False,True,False,False,,,
+frequency_based_agent,frequency_based,outerwear,astronaut suit,astronaut suit,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,accelerator,accelerator,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,toothbrush,toothbrush,False,False,True,False,,,
+frequency_based_agent,frequency_based,plant,aloe,aloe,False,True,True,True,0.5653988868274583,15.0,0.7021276595744681
+frequency_based_agent,frequency_based,protective clothing,apron,apron,False,True,True,True,0.4117647058823529,11.0,0.375
+frequency_based_agent,frequency_based,safety equipment,airbag,airbag,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,algebra textbook,algebra textbook,False,True,False,False,,,
+frequency_based_agent,frequency_based,scientific equipment,accelerometer,accelerometer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,alligator,alligator,False,True,False,False,,,
+frequency_based_agent,frequency_based,seafood,anchovy,anchovy,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,athletic shoe,athletic shoe,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,axe,axe,False,True,True,True,0.7819174181300427,9.0,0.9252336448598131
+frequency_based_agent,frequency_based,toy,action,action,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,artichoke,artichoke,False,True,True,True,0.36482458151800046,28.0,0.35714285714285715
+frequency_based_agent,frequency_based,vehicle,ambulance,ambulance,False,True,True,True,0.7482202183198862,12.0,0.8428571428571429
+frequency_based_agent,frequency_based,watercraft,aberdeen,aberdeen,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,axe,axe,False,True,True,True,0.6171787396277192,13.0,0.75
+frequency_based_agent,frequency_based,women's clothing,apron,apron,False,True,False,False,,,
+neutral_agent,neutral,animal,aardvark,aardvark,False,True,True,True,0.277408637873754,145.0,0.1864406779661017
+neutral_agent,neutral,arts and crafts supply,acrylic paint,acrylic paint,False,True,False,False,,,
+neutral_agent,neutral,bird,albatross,albatross,False,True,False,False,,,
+neutral_agent,neutral,body part,ankle,ankle,False,True,True,True,0.4593066142119497,20.0,0.4411764705882353
+neutral_agent,neutral,breakfast food,acai,acai,False,True,False,False,,,
+neutral_agent,neutral,candy,aero bar,aero bar,False,True,False,False,,,
+neutral_agent,neutral,clothing,apron,apron,False,True,True,True,0.49274376417233556,53.0,0.5185185185185185
+neutral_agent,neutral,clothing accessory,armband,armband,False,True,False,False,,,
+neutral_agent,neutral,condiment,aioli,aioli,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,avalanche roller,avalanche roller,False,True,False,False,,,
+neutral_agent,neutral,container,armoire,armoire,False,True,False,False,,,
+neutral_agent,neutral,dessert,apple,apple,False,True,False,False,,,
+neutral_agent,neutral,drink,acai,acai,False,True,False,False,,,
+neutral_agent,neutral,electronic device,amplifier,amplifier,False,True,True,True,0.48883553421368553,41.0,0.4594594594594595
+neutral_agent,neutral,farm animal,alpaca,alpaca,False,True,False,False,,,
+neutral_agent,neutral,fastener,alligator clip,alligator clip,False,True,False,False,,,
+neutral_agent,neutral,food,artichoke,artichoke,False,True,True,True,0.3545918367346938,206.0,0.3050847457627119
+neutral_agent,neutral,footwear,adidas,adidas,False,True,False,False,,,
+neutral_agent,neutral,fruit,apple,apple,False,True,True,True,0.9376026272577996,1.0,1.0
+neutral_agent,neutral,furniture,armchair,armchair,False,True,False,False,,,
+neutral_agent,neutral,game,action,action,False,True,False,False,,,
+neutral_agent,neutral,garden tool,axe,axe,False,True,True,True,0.34295206454674887,11.0,0.4117647058823529
+neutral_agent,neutral,hardware,accelerator,accelerator,False,True,False,False,,,
+neutral_agent,neutral,headwear,akubra,akubra,False,True,False,False,,,
+neutral_agent,neutral,home appliance,air conditioner,air conditioner,False,True,True,True,0.5952380952380952,14.0,0.6578947368421053
+neutral_agent,neutral,home decor,area rug,area rug,False,True,False,False,,,
+neutral_agent,neutral,insect,ant,ant,False,True,True,True,0.7589672232529373,2.0,0.9411764705882353
+neutral_agent,neutral,jewelry,amulet,amulet,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,air fryer,air fryer,False,True,False,False,,,
+neutral_agent,neutral,kitchen tool,aerator,aerator,False,True,False,False,,,
+neutral_agent,neutral,lighting,arc lamp,arc lamp,False,True,False,False,,,
+neutral_agent,neutral,mammal,aardvark,aardvark,False,True,True,True,0.1342512908777968,88.0,0.011363636363636364
+neutral_agent,neutral,medical equipment,anesthesia machine,anesthesia machine,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,accordion,accordion,False,True,True,True,0.4333868378812199,18.0,0.48484848484848486
+neutral_agent,neutral,office supply,abrasives,abrasives,False,True,False,False,,,
+neutral_agent,neutral,outerwear,anorak,anorak,False,True,False,False,,,
+neutral_agent,neutral,part of car,airbag,airbag,False,True,True,True,0.40224089635854343,19.0,0.4
+neutral_agent,neutral,personal hygiene item,aftershave,aftershave,False,True,False,False,,,
+neutral_agent,neutral,plant,aloe,aloe,False,True,True,True,0.5653988868274583,15.0,0.7021276595744681
+neutral_agent,neutral,protective clothing,apron,apron,False,True,True,True,0.4117647058823529,11.0,0.375
+neutral_agent,neutral,safety equipment,airbag,airbag,False,True,False,False,,,
+neutral_agent,neutral,school supply,abacus,abacus,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,astronomical telescope,astronomical telescope,False,True,False,False,,,
+neutral_agent,neutral,sea animal,alligator,alligator,False,True,False,False,,,
+neutral_agent,neutral,seafood,anchovy,anchovy,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,athletic shoes,athletic shoes,False,True,False,False,,,
+neutral_agent,neutral,tool,auger,auger,False,True,False,False,,,
+neutral_agent,neutral,toy,action figure,action figure,False,True,False,False,,,
+neutral_agent,neutral,vegetable,artichoke,artichoke,False,True,True,True,0.36482458151800046,28.0,0.35714285714285715
+neutral_agent,neutral,vehicle,aeroplane,aeroplane,False,True,False,False,,,
+neutral_agent,neutral,watercraft,airboat,airboat,False,True,True,True,0.38372513562386984,14.0,0.3157894736842105
+neutral_agent,neutral,weapon,axe,axe,False,True,True,True,0.6171787396277192,13.0,0.75
+neutral_agent,neutral,women's clothing,apron,apron,False,True,False,False,,,

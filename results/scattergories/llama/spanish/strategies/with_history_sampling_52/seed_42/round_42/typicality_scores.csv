@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ballena,ballena,False,True,True,True,0.6666666666666666,43.0,0.575
+prototypical_agent,prototypical,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,blusa,blusa,False,True,True,True,0.7933333333333333,17.0,0.84
+prototypical_agent,prototypical,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
+prototypical_agent,prototypical,intelligence,brillante,brillante,False,True,False,False,,,
+peripheral_agent,peripheral,animal,bacalao,bacalao,False,True,False,False,,,
+peripheral_agent,peripheral,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+peripheral_agent,peripheral,clothing,bolsillo,bolsillo,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,búcaro,búcaro,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,botanista,botanista,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ballena,ballena,False,True,True,True,0.6666666666666666,43.0,0.575
+frequency_based_agent,frequency_based,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,bolsa,bolsa,False,True,True,True,0.06666666666666665,96.0,0.05
+frequency_based_agent,frequency_based,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
+frequency_based_agent,frequency_based,intelligence,básico,básico,False,True,False,False,,,
+neutral_agent,neutral,animal,ballena,ballena,False,True,True,True,0.6666666666666666,43.0,0.575
+neutral_agent,neutral,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+neutral_agent,neutral,clothing,bolsillo,bolsillo,False,True,False,False,,,
+neutral_agent,neutral,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
+neutral_agent,neutral,intelligence,biológica,biológica,False,True,False,False,,,

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,panda,panda,False,True,False,False,,,
+prototypical_agent,prototypical,body part,pulmón,pulmón,False,True,True,True,0.56,55.0,0.45454545454545453
+prototypical_agent,prototypical,clothing,pantalón,pantalón,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,puntero,puntero,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,psicólogo,psicólogo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pululador,pululador,False,True,False,False,,,
+peripheral_agent,peripheral,body part,pulmón,pulmón,False,True,True,True,0.56,55.0,0.45454545454545453
+peripheral_agent,peripheral,clothing,periagua,periagua,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pedestal,pedestal,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,precisión,precisión,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pescado,pescado,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,pómulo,pómulo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pantalón,pantalón,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,portal,portal,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,psicómetro,psicómetro,False,True,False,False,,,
+neutral_agent,neutral,animal,pájaro,pájaro,False,True,True,True,0.8533333333333334,16.0,0.845
+neutral_agent,neutral,body part,pulgares,pulgares,False,True,False,False,,,
+neutral_agent,neutral,clothing,polvo,polvo,False,True,False,False,,,
+neutral_agent,neutral,furniture,pregón,pregón,False,True,False,False,,,
+neutral_agent,neutral,intelligence,política,política,False,True,False,False,,,

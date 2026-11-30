@@ -1,0 +1,313 @@
+"""Chat models behind one interface, whatever serves the model.
+
+Each model is a component of configurations.models, which an experiment builds
+from its model key only when it has work left. Every model receives the prompt
+as a single user message. A model generates a list of prompts with the
+decoding of the experiment and returns one text per prompt, in order. A model
+can also return the log-probability of each of a few answers to one prompt.
+Libraries are imported inside each class, so a model needs only its own
+dependencies.
+"""
+
+import functools
+import logging
+import math
+import random
+import re
+from abc import ABC, abstractmethod
+from collections import Counter
+
+import pandas as pd
+
+logger = logging.getLogger(__name__)
+
+
+class ChatModel(ABC):
+    """A chat model shared by every experiment."""
+
+    def reseed(self, seed: int):
+        """Seed the sampling of the model. A model without a seed ignores it."""
+
+    @abstractmethod
+    def generate(
+        self,
+        prompts: list[str],
+        max_new_tokens: int,
+        temperature: float,
+        top_p: float,
+    ) -> list[str]:
+        """Return one text per prompt, in order.
+
+        A temperature of 0 decodes greedily.
+        """
+
+    def answer_logprobs(self, prompt: str, answers: list[list[str]]) -> list[float]:
+        """Return the log-probability that the model answers ``prompt`` with each
+        answer, an answer being the list of its spellings.
+
+        The probability of an answer sums over its spellings. NaN marks an
+        answer that the model cannot score.
+        """
+        raise NotImplementedError(f"{type(self).__name__} returns no probabilities")
+
+    @staticmethod
+    def logsumexp(values: list[float]) -> float:
+        """Return log(sum(exp(values))), or NaN for no values."""
+        if not values:
+            return math.nan
+        top = max(values)
+        return top + math.log(sum(math.exp(value - top) for value in values))
+
+
+class HFModel(ChatModel):
+    """A Hugging Face chat model on the local GPUs, in bfloat16.
+
+    Deterministic mode runs PyTorch deterministic algorithms, which slows
+    generation.
+    """
+
+    def __init__(
+        self, model_name: str, batch_size: int, deterministic: bool, seeded: bool
+    ):
+        import torch
+        from transformers import (
+            AutoModelForCausalLM,
+            AutoTokenizer,
+            enable_full_determinism,
+        )
+
+        if deterministic:
+            # Must run before CUDA starts, since it sets the cuBLAS workspace.
+            enable_full_determinism(0)
+        self.tokenizer = AutoTokenizer.from_pretrained(model_name, padding_side="left")
+        if self.tokenizer.pad_token is None:
+            self.tokenizer.pad_token = self.tokenizer.eos_token
+        self.add_bos = self.needs_bos(self.tokenizer)
+        self.model = AutoModelForCausalLM.from_pretrained(
+            model_name, device_map="auto", dtype=torch.bfloat16
+        )
+        self.batch_size = batch_size
+
+    @staticmethod
+    def needs_bos(tokenizer) -> bool:
+        """Tell whether the tokenizer must add the BOS token to a chat prompt.
+
+        A chat template that writes the BOS token of the tokenizer itself needs
+        no second one. A tokenizer without a BOS token adds none.
+        """
+        if tokenizer.bos_token is None:
+            return False
+        text = tokenizer.apply_chat_template(
+            [{"role": "user", "content": ""}],
+            add_generation_prompt=True,
+            tokenize=False,
+        )
+        return not text.startswith(tokenizer.bos_token)
+
+    def reseed(self, seed: int):
+        from transformers import set_seed
+
+        set_seed(seed)
+
+    def encode(self, prompts: list[str]):
+        """Return the padded chat inputs of ``prompts`` on the model device."""
+        texts = [
+            self.tokenizer.apply_chat_template(
+                [{"role": "user", "content": prompt}],
+                add_generation_prompt=True,
+                tokenize=False,
+            )
+            for prompt in prompts
+        ]
+        return self.tokenizer(
+            texts,
+            return_tensors="pt",
+            padding=True,
+            add_special_tokens=self.add_bos,
+        ).to(self.model.device)
+
+    def generate(self, prompts, max_new_tokens, temperature, top_p):
+        import torch
+
+        decoding = {"do_sample": temperature > 0}
+        if temperature > 0:
+            decoding |= {"temperature": temperature, "top_p": top_p}
+        outputs = []
+        for start in range(0, len(prompts), self.batch_size):
+            inputs = self.encode(prompts[start : start + self.batch_size])
+            with torch.inference_mode():
+                generated = self.model.generate(
+                    **inputs,
+                    max_new_tokens=max_new_tokens,
+                    pad_token_id=self.tokenizer.pad_token_id,
+                    **decoding,
+                )
+            outputs += self.tokenizer.batch_decode(
+                generated[:, inputs["input_ids"].shape[-1] :], skip_special_tokens=True
+            )
+        return outputs
+
+    @functools.cached_property
+    def output_weight(self):
+        """The weights of the output layer in float32.
+
+        The copy is made once, since every scored answer reads it. It takes 2
+        GB for Llama 3.1 8B and 4 GB for Gemma 3 12B. A model that transforms
+        its logits after the output layer is refused.
+        """
+        weight = self.model.get_output_embeddings().weight
+        if weight.device.type == "meta":
+            raise RuntimeError(
+                "the output layer is offloaded, but the float32 logits need its "
+                "weights in memory; use devices that hold the whole model"
+            )
+        text_config = self.model.config.get_text_config()
+        if getattr(text_config, "final_logit_softcapping", None) is not None:
+            raise RuntimeError("a model that soft-caps its logits is not supported")
+        return weight.float()
+
+    def next_token_logprobs(self, input_ids, positions: int):
+        """Return float32 next-token log-probabilities at the last ``positions``.
+
+        The logits come from the last hidden state in float32, because the
+        bfloat16 output layer would round them to a coarse grid.
+        """
+        import torch
+
+        weight = self.output_weight
+        with torch.inference_mode():
+            hidden = self.model.get_decoder()(input_ids).last_hidden_state
+            logits = hidden[0, -positions:].to(weight.device).float() @ weight.T
+        return logits.log_softmax(dim=-1)
+
+    def answer_logprobs(self, prompt: str, answers: list[list[str]]) -> list[float]:
+        """Score every spelling by teacher forcing its tokens after the prompt.
+
+        One forward pass over the prompt scores the first token of every
+        spelling. A spelling of several tokens needs one more pass, over the
+        prompt followed by all its tokens but the last.
+        """
+        import torch
+
+        input_ids = self.encode([prompt])["input_ids"]
+        first = self.next_token_logprobs(input_ids, 1)[0]
+        result = []
+        for spellings in answers:
+            logprobs = []
+            for spelling in spellings:
+                ids = self.tokenizer.encode(spelling, add_special_tokens=False)
+                logprob = first[ids[0]].item()
+                if len(ids) > 1:
+                    start = torch.tensor([ids[:-1]], device=input_ids.device)
+                    later = self.next_token_logprobs(
+                        torch.cat([input_ids, start], dim=1), len(ids) - 1
+                    )
+                    logprob += later[range(len(ids) - 1), ids[1:]].sum().item()
+                logprobs.append(logprob)
+            result.append(self.logsumexp(logprobs))
+        if not all(map(math.isfinite, result)):
+            raise RuntimeError(f"non-finite log-probabilities {result} for {prompt!r}")
+        return result
+
+
+class OpenAIModel(ChatModel):
+    """A model behind the OpenAI chat completions API.
+
+    The client reads ``OPENAI_API_KEY``, and ``OPENAI_BASE_URL`` when
+    ``base_url`` is ``None``. The API takes no seed, so a run with this model
+    does not repeat.
+    """
+
+    def __init__(
+        self,
+        model_name: str,
+        base_url: str | None,
+        reasoning_effort: str | None,
+        max_retries: int,
+        top_logprobs: int,
+        seeded: bool,
+    ):
+        from openai import OpenAI
+
+        self.client = OpenAI(base_url=base_url, max_retries=max_retries)
+        self.model_name = model_name
+        self.reasoning = (
+            {} if reasoning_effort is None else {"reasoning_effort": reasoning_effort}
+        )
+        self.top_logprobs = top_logprobs
+
+    @staticmethod
+    def report_stops(stops: Counter, expected: str):
+        """Log how many answers stopped for a reason other than ``expected``.
+
+        A refused or truncated answer reads as a blank, so the log keeps the
+        count.
+        """
+        unexpected = {reason: n for reason, n in stops.items() if reason != expected}
+        if unexpected:
+            logger.warning(f"Answers not ended by {expected}: {unexpected}")
+
+    def complete(self, prompt: str, temperature: float, **options):
+        return self.client.chat.completions.create(
+            model=self.model_name,
+            messages=[{"role": "user", "content": prompt}],
+            temperature=temperature,
+            **self.reasoning,
+            **options,
+        ).choices[0]
+
+    def generate(self, prompts, max_new_tokens, temperature, top_p):
+        """Answer every prompt in turn. The token budget and the nucleus
+        threshold are not sent, as GPT received neither before."""
+        outputs, stops = [], Counter()
+        for prompt in prompts:
+            choice = self.complete(prompt, temperature)
+            stops[choice.finish_reason] += 1
+            outputs.append(choice.message.content or "")
+        self.report_stops(stops, expected="stop")
+        return outputs
+
+    def answer_logprobs(self, prompt: str, answers: list[list[str]]) -> list[float]:
+        """Score every answer from the alternatives of the first answer token.
+
+        The API returns only the ``top_logprobs`` likeliest first tokens, at
+        temperature 0. A spelling counts when one of them equals it, so a
+        spelling of several tokens, or one outside the alternatives, is not
+        scored. An answer without a scored spelling is NaN.
+        """
+        choice = self.complete(
+            prompt, 0.0, logprobs=True, top_logprobs=self.top_logprobs
+        )
+        top = choice.logprobs.content[0].top_logprobs
+        return [
+            self.logsumexp([t.logprob for t in top if t.token.strip() in spellings])
+            for spellings in answers
+        ]
+
+
+class RandomModel(ChatModel):
+    """A local stand-in that plays Scattergories without a language model.
+
+    Each answer is a member of any category in the dataset, in any language,
+    drawn uniformly among the members that start with the letter of the
+    prompt. The letter is the first quoted single letter of the prompt, as in
+    the rule ``The word must start with the letter "c"``. A letter without
+    members gives a blank answer.
+    """
+
+    def __init__(self, dataset_path: str, seeded: bool):
+        df = pd.read_csv(dataset_path, index_col=0)
+        members = pd.concat([df[column] for column in ("english", "german", "spanish")])
+        self.words = sorted(set(members.dropna().str.strip().str.lower()))
+        self.rng = random.Random()
+
+    def reseed(self, seed: int):
+        self.rng.seed(seed)
+
+    def generate(self, prompts, max_new_tokens=None, temperature=None, top_p=None):
+        outputs = []
+        for prompt in prompts:
+            letter = re.search(r'"(\w)"', prompt).group(1).lower()
+            candidates = [word for word in self.words if word.startswith(letter)]
+            outputs.append(self.rng.choice(candidates) if candidates else "")
+        return outputs

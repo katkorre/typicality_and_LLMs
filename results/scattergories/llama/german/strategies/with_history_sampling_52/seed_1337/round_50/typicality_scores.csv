@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,uhu,uhu,False,True,False,False,,,
+prototypical_agent,prototypical,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,unterhemd,unterhemd,False,True,True,True,0.8250000000000001,16.0,0.7987012987012987
+prototypical_agent,prototypical,fruit,apfelu,apfelu,False,False,False,False,,,
+prototypical_agent,prototypical,furniture,umzugskiste,umzugskiste,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,ukulele,ukulele,False,True,False,False,,,
+prototypical_agent,prototypical,profession,unternehmer,unternehmer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,ultimabogenschießen,ultimabogenschießen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,universalzange,universalzange,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,kartoffel,kartoffel,False,False,True,False,,,
+prototypical_agent,prototypical,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+peripheral_agent,peripheral,animal,ungar,ungar,False,True,False,False,,,
+peripheral_agent,peripheral,bird,unterwasservogel,unterwasservogel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,umschlauch,umschlauch,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ugli,ugli,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,uhrenregal,uhrenregal,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ukulele,ukulele,False,True,False,False,,,
+peripheral_agent,peripheral,profession,unterhalter,unterhalter,False,True,False,False,,,
+peripheral_agent,peripheral,sport,ultimbonbien,ultimbonbien,False,True,False,False,,,
+peripheral_agent,peripheral,tool,uhrenkasten,uhrenkasten,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,umrübstange,umrübstange,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,unimog,unimog,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,uhu,uhu,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+frequency_based_agent,frequency_based,clothing,umstandskleidung,umstandskleidung,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,ugli,ugli,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,ummaßkasten,ummaßkasten,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ukulelen,ukulelen,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,unternehmer,unternehmer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,umweltsport,umweltsport,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,universalrechner,universalrechner,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,zwiebel,zwiebel,False,False,True,False,,,
+frequency_based_agent,frequency_based,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+neutral_agent,neutral,animal,ungar,ungar,False,True,False,False,,,
+neutral_agent,neutral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+neutral_agent,neutral,clothing,umschlauch,umschlauch,False,True,False,False,,,
+neutral_agent,neutral,fruit,ugli,ugli,False,True,False,False,,,
+neutral_agent,neutral,furniture,uhrentruhe,uhrentruhe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ukulele,ukulele,False,True,False,False,,,
+neutral_agent,neutral,profession,unterhalter,unterhalter,False,True,False,False,,,
+neutral_agent,neutral,sport,ultrakurzstreckenlauf,ultrakurzstreckenlauf,False,True,False,False,,,
+neutral_agent,neutral,tool,universalbit,universalbit,False,True,False,False,,,
+neutral_agent,neutral,vegetable,uchter,uchter,False,True,False,False,,,
+neutral_agent,neutral,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456

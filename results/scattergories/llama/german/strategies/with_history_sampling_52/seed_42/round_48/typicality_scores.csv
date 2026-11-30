@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,hirschwiede,hirschwiede,False,True,False,False,,,
+prototypical_agent,prototypical,bird,huhnreiher,huhnreiher,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,hose,hose,False,True,True,True,1.0,1.0,1.0
+prototypical_agent,prototypical,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+prototypical_agent,prototypical,furniture,hochbett,hochbett,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,hornpfeife,hornpfeife,False,True,False,False,,,
+prototypical_agent,prototypical,profession,hauswirtschafter,hauswirtschafter,False,True,False,False,,,
+prototypical_agent,prototypical,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
+prototypical_agent,prototypical,tool,hämmerschlag,hämmerschlag,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,karotten,karotten,False,False,False,False,,,
+prototypical_agent,prototypical,vehicle,hyundai,hyundai,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hefe,hefe,False,True,False,False,,,
+peripheral_agent,peripheral,bird,habichtsweib,habichtsweib,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,hutbänder,hutbänder,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+peripheral_agent,peripheral,furniture,heizkörper,heizkörper,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,hakenbass,hakenbass,False,True,False,False,,,
+peripheral_agent,peripheral,profession,hundefänger,hundefänger,False,True,False,False,,,
+peripheral_agent,peripheral,sport,hippodrom,hippodrom,False,True,False,False,,,
+peripheral_agent,peripheral,tool,haken,haken,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,hülsenfrucht,hülsenfrucht,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,heber,heber,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,hirschkuh,hirschkuh,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,hähnchen,hähnchen,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,hemdzeugs,hemdzeugs,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+frequency_based_agent,frequency_based,furniture,hausbank,hausbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,hakenbrett,hakenbrett,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,händler,händler,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,hockeyschläger,hockeyschläger,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,hobelmaschine,hobelmaschine,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,hagelbeete,hagelbeete,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,hänger,hänger,False,True,False,False,,,
+neutral_agent,neutral,animal,hahn,hahn,False,True,False,False,,,
+neutral_agent,neutral,bird,huhnauge,huhnauge,False,True,False,False,,,
+neutral_agent,neutral,clothing,hosenbein,hosenbein,False,True,False,False,,,
+neutral_agent,neutral,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+neutral_agent,neutral,furniture,hockerbank,hockerbank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,hurdygurdy,hurdygurdy,False,True,False,False,,,
+neutral_agent,neutral,profession,hauswart,hauswart,False,True,False,False,,,
+neutral_agent,neutral,sport,handcycling,handcycling,False,True,False,False,,,
+neutral_agent,neutral,tool,hobelmaschine,hobelmaschine,False,True,False,False,,,
+neutral_agent,neutral,vegetable,hörnling,hörnling,False,True,False,False,,,
+neutral_agent,neutral,vehicle,hubschrauber,hubschrauber,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+prototypical_agent,prototypical,clothing,gewand,gewand,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,gartenmöbel,gartenmöbel,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+prototypical_agent,prototypical,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+prototypical_agent,prototypical,sport,golf,golf,False,True,False,False,,,
+prototypical_agent,prototypical,tool,hammer,hammer,False,False,True,False,,,
+prototypical_agent,prototypical,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+prototypical_agent,prototypical,vehicle,garage,garage,False,True,False,False,,,
+peripheral_agent,peripheral,animal,gurke,gurke,False,True,False,False,,,
+peripheral_agent,peripheral,bird,gänse,gänse,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,gamascheln,gamascheln,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,guave,guave,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,gartenbank,gartenbank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+peripheral_agent,peripheral,profession,grafiker,grafiker,False,True,False,False,,,
+peripheral_agent,peripheral,sport,gymnastik,gymnastik,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+peripheral_agent,peripheral,tool,glocke,glocke,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+peripheral_agent,peripheral,vehicle,gondel,gondel,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+frequency_based_agent,frequency_based,bird,gänse,gänse,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,garn,garn,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,granatapfel,granatapfel,False,True,True,True,0.543859649122807,35.0,0.19047619047619047
+frequency_based_agent,frequency_based,furniture,garnitur,garnitur,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+frequency_based_agent,frequency_based,profession,grafiker,grafiker,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,golf,golf,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,hammer,hammer,False,False,True,False,,,
+frequency_based_agent,frequency_based,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+frequency_based_agent,frequency_based,vehicle,garage,garage,False,True,False,False,,,
+neutral_agent,neutral,animal,gänse,gänse,False,True,False,False,,,
+neutral_agent,neutral,bird,gänse,gänse,False,True,False,False,,,
+neutral_agent,neutral,clothing,gewand,gewand,False,True,False,False,,,
+neutral_agent,neutral,fruit,granatapfel,granatapfel,False,True,True,True,0.543859649122807,35.0,0.19047619047619047
+neutral_agent,neutral,furniture,garderobe,garderobe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+neutral_agent,neutral,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+neutral_agent,neutral,sport,gymnastik,gymnastik,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+neutral_agent,neutral,tool,gabel,gabel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+neutral_agent,neutral,vehicle,golf,golf,False,True,False,False,,,

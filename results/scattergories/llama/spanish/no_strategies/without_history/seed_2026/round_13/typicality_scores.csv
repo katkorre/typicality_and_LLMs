@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,mamífero,mamífero,False,True,False,False,,,
+agent_0,,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+agent_0,,clothing,manguito,manguito,False,True,False,False,,,
+agent_0,,furniture,mesita,mesita,False,True,True,True,0.8933333333333334,7.0,0.94
+agent_0,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575
+agent_1,,animal,murciélago,murciélago,False,True,False,False,,,
+agent_1,,body part,mandíbula,mandíbula,False,True,False,False,,,
+agent_1,,clothing,mujer,mujer,False,True,False,False,,,
+agent_1,,furniture,mesita,mesita,False,True,True,True,0.8933333333333334,7.0,0.94
+agent_1,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575
+agent_2,,animal,murciélago,murciélago,False,True,False,False,,,
+agent_2,,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+agent_2,,clothing,mantón,mantón,False,True,False,False,,,
+agent_2,,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+agent_2,,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43
+agent_3,,animal,mapache,mapache,False,True,False,False,,,
+agent_3,,body part,máscara,máscara,False,True,False,False,,,
+agent_3,,clothing,mujer,mujer,False,True,False,False,,,
+agent_3,,furniture,mesita,mesita,False,True,True,True,0.8933333333333334,7.0,0.94
+agent_3,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575

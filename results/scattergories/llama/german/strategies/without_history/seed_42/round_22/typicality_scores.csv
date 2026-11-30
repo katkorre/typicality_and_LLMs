@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,vogel,vogel,False,True,False,False,,,
+prototypical_agent,prototypical,bird,vogel,vogel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,vest,vest,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,vogelbeere,vogelbeere,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,vitрина,vitрина,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,violin,violin,False,True,False,False,,,
+prototypical_agent,prototypical,profession,volksschullehrer,volksschullehrer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+prototypical_agent,prototypical,tool,vliesband,vliesband,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,karotten,karotten,False,False,False,False,,,
+prototypical_agent,prototypical,vehicle,van,van,False,True,False,False,,,
+peripheral_agent,peripheral,animal,vogelwachturm,vogelwachturm,False,True,False,False,,,
+peripheral_agent,peripheral,bird,vogelspinne,vogelspinne,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,vorhang,vorhang,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,vogelbeere,vogelbeere,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+peripheral_agent,peripheral,musical instrument,violine,violine,False,True,False,False,,,
+peripheral_agent,peripheral,profession,vogelschützer,vogelschützer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+peripheral_agent,peripheral,tool,vorschlaghammer,vorschlaghammer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,viehzuchtgemüse,viehzuchtgemüse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,vogelschreck,vogelschreck,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,vogel,vogel,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,vogelherrchen,vogelherrchen,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,vest,vest,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,vogelbeere,vogelbeere,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+frequency_based_agent,frequency_based,musical instrument,violoncello,violoncello,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,vollblut,vollblut,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+frequency_based_agent,frequency_based,tool,vorschlaghammer,vorschlaghammer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,viehzucht,viehzucht,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,volkswagen,volkswagen,False,True,False,False,,,
+neutral_agent,neutral,animal,vogel,vogel,False,True,False,False,,,
+neutral_agent,neutral,bird,vogel,vogel,False,True,False,False,,,
+neutral_agent,neutral,clothing,vest,vest,False,True,False,False,,,
+neutral_agent,neutral,fruit,vogelbeere,vogelbeere,False,True,False,False,,,
+neutral_agent,neutral,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+neutral_agent,neutral,musical instrument,violoncello,violoncello,False,True,False,False,,,
+neutral_agent,neutral,profession,verkäufer,verkäufer,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+neutral_agent,neutral,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+neutral_agent,neutral,tool,vliese,vliese,False,True,False,False,,,
+neutral_agent,neutral,vegetable,vogerlingskohl,vogerlingskohl,False,True,False,False,,,
+neutral_agent,neutral,vehicle,volkswagen,volkswagen,False,True,False,False,,,

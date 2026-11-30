@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+prototypical_agent,prototypical,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+prototypical_agent,prototypical,clothing,terno,terno,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,trono,trono,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,técnica,técnica,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tiburón,tiburón,False,True,True,True,0.6666666666666666,43.0,0.575
+peripheral_agent,peripheral,body part,trompa,trompa,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,turbante,turbante,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,tostadora,tostadora,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,técnica,técnica,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+frequency_based_agent,frequency_based,body part,tendón,tendón,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
+frequency_based_agent,frequency_based,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+frequency_based_agent,frequency_based,furniture,taquilla,taquilla,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,tacto,tacto,False,True,False,False,,,
+neutral_agent,neutral,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+neutral_agent,neutral,body part,talón,talón,False,True,True,True,0.6,49.0,0.51010101010101
+neutral_agent,neutral,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+neutral_agent,neutral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+neutral_agent,neutral,intelligence,técnica,técnica,False,True,False,False,,,

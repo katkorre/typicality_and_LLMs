@@ -1,0 +1,78 @@
+"""Run directories of the rating, pairwise and logprob experiments.
+
+A model and a language write into ``results_dir/<model>/<language>``. The
+file ``results.csv`` holds the results, and ``metadata.json`` holds the run
+settings with the start of every run. A run resumes the rows that
+``results.csv`` lacks, so it stops when the recorded settings differ from its
+own. A run that overwrites the results skips this check.
+"""
+
+import importlib.metadata
+import json
+from datetime import UTC, datetime
+from pathlib import Path
+
+from cinnamon.registry import RegistrationKey, Registry
+
+# The libraries whose version can change an answer.
+LIBRARIES = ("torch", "transformers", "openai", "cinnamon-core")
+
+
+def model_tag(model: RegistrationKey) -> str:
+    """Return the name of a model key, such as ``llama``."""
+    return "-".join(sorted(model.tags))
+
+
+def model_settings(model: RegistrationKey) -> dict:
+    """Return the name and the configuration of a model, for the run record."""
+    config = Registry.retrieve_configuration(registration_key=model)
+    return {"model": model_tag(model), **config.model_dump(mode="json")}
+
+
+def run_dir(results_dir: str, model: RegistrationKey, language: str) -> Path:
+    return Path(results_dir) / model_tag(model) / language
+
+
+def library_versions() -> dict[str, str]:
+    """Return the version of every installed library of ``LIBRARIES``."""
+    versions = {}
+    for library in LIBRARIES:
+        try:
+            versions[library] = importlib.metadata.version(library)
+        except importlib.metadata.PackageNotFoundError:
+            pass
+    return versions
+
+
+def check_settings(directory: Path, settings: dict, overwrite: bool):
+    """Raise ValueError when ``directory`` holds results of other settings,
+    unless this run overwrites them."""
+    metadata = directory / "metadata.json"
+    if overwrite or not (directory / "results.csv").exists() or not metadata.exists():
+        return
+    recorded = json.loads(metadata.read_text())["settings"]
+    if recorded != json.loads(json.dumps(settings)):
+        raise ValueError(
+            f"{directory} holds results of other settings, recorded in {metadata}; "
+            "overwrite them to replace them"
+        )
+
+
+def record_run(directory: Path, settings: dict, overwrite: bool):
+    """Write the settings to ``metadata.json`` and add the start of this run.
+
+    An overwriting run starts a new list of runs.
+    """
+    directory.mkdir(parents=True, exist_ok=True)
+    path = directory / "metadata.json"
+    runs = []
+    if path.exists() and not overwrite:
+        runs = json.loads(path.read_text())["runs"]
+    runs.append(
+        {
+            "started": datetime.now(UTC).isoformat(timespec="seconds"),
+            "overwrite": overwrite,
+        }
+    )
+    metadata = {"settings": settings, "runs": runs}
+    path.write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n")

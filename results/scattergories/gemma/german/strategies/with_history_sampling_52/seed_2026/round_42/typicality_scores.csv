@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,krokodil,krokodil,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
+prototypical_agent,prototypical,bird,kiebitz,kiebitz,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+prototypical_agent,prototypical,fruit,kaktusfeige,kaktusfeige,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,kaminholzbank,kaminholzbank,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
+prototypical_agent,prototypical,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+prototypical_agent,prototypical,sport,kanufahren,kanufahren,False,True,True,True,0.5666666666666667,60.0,0.3979591836734694
+prototypical_agent,prototypical,tool,klinge,klinge,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,karotte,karotte,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,kraftwagen,kraftwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,krokodil,krokodil,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
+peripheral_agent,peripheral,bird,kiebitz,kiebitz,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,korsett,korsett,False,True,True,True,0.375,61.0,0.22077922077922077
+peripheral_agent,peripheral,fruit,kaktusfeige,kaktusfeige,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,klostertisch,klostertisch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,kora,kora,False,True,False,False,,,
+peripheral_agent,peripheral,profession,kartograf,kartograf,False,True,False,False,,,
+peripheral_agent,peripheral,sport,karate,karate,False,True,False,False,,,
+peripheral_agent,peripheral,tool,klemme,klemme,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
+peripheral_agent,peripheral,vehicle,kanu,kanu,False,True,True,True,0.3,38.0,0.1590909090909091
+frequency_based_agent,frequency_based,animal,kuh,kuh,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+frequency_based_agent,frequency_based,bird,kiebitz,kiebitz,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+frequency_based_agent,frequency_based,fruit,kaktusfeige,kaktusfeige,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,koffer,koffer,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
+frequency_based_agent,frequency_based,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+frequency_based_agent,frequency_based,sport,kanufahren,kanufahren,False,True,True,True,0.5666666666666667,60.0,0.3979591836734694
+frequency_based_agent,frequency_based,tool,klinge,klinge,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,karotte,karotte,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,krad,krad,False,True,False,False,,,
+neutral_agent,neutral,animal,krokodil,krokodil,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
+neutral_agent,neutral,bird,kiebitz,kiebitz,False,True,False,False,,,
+neutral_agent,neutral,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+neutral_agent,neutral,fruit,kaktusfeige,kaktusfeige,False,True,False,False,,,
+neutral_agent,neutral,furniture,koffer,koffer,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
+neutral_agent,neutral,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+neutral_agent,neutral,sport,karate,karate,False,True,False,False,,,
+neutral_agent,neutral,tool,klinge,klinge,False,True,False,False,,,
+neutral_agent,neutral,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
+neutral_agent,neutral,vehicle,kastenwagen,kastenwagen,False,True,False,False,,,

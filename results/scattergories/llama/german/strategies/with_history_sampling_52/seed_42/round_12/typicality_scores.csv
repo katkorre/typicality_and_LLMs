@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+prototypical_agent,prototypical,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+prototypical_agent,prototypical,clothing,nackenband,nackenband,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,nektarin,nektarin,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,nachtisch,nachtisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,nylongitarre,nylongitarre,False,True,False,False,,,
+prototypical_agent,prototypical,profession,näherin,näherin,False,True,False,False,,,
+prototypical_agent,prototypical,sport,leichtathletik,leichtathletik,False,False,True,False,,,
+prototypical_agent,prototypical,tool,nagel,nagel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,nachtshorn,nachtshorn,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,nissan,nissan,False,True,False,False,,,
+peripheral_agent,peripheral,animal,nematode,nematode,False,True,False,False,,,
+peripheral_agent,peripheral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+peripheral_agent,peripheral,clothing,nacktstrumpf,nacktstrumpf,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,nektarin,nektarin,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,nachtisch,nachtisch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,nachtigall,nachtigall,False,True,False,False,,,
+peripheral_agent,peripheral,profession,nudelmacher,nudelmacher,False,True,False,False,,,
+peripheral_agent,peripheral,sport,nordische kombination,nordische kombination,False,True,False,False,,,
+peripheral_agent,peripheral,tool,nägelset,nägelset,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,nelkenblätter,nelkenblätter,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,nussschale,nussschale,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+frequency_based_agent,frequency_based,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+frequency_based_agent,frequency_based,clothing,nacktstrumpf,nacktstrumpf,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,nektarin,nektarin,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,nachtkasten,nachtkasten,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,nylon-gitarre,nylon-gitarre,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,notar,notar,False,True,True,True,0.725,63.0,0.6709844559585493
+frequency_based_agent,frequency_based,sport,nordische-kombination,nordische-kombination,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,nagel,nagel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,narrebe,narrebe,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,navi,navi,False,True,False,False,,,
+neutral_agent,neutral,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+neutral_agent,neutral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+neutral_agent,neutral,clothing,näkelose,näkelose,False,True,False,False,,,
+neutral_agent,neutral,fruit,nektarin,nektarin,False,True,False,False,,,
+neutral_agent,neutral,furniture,nachtisch,nachtisch,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,nachtigall,nachtigall,False,True,False,False,,,
+neutral_agent,neutral,profession,narren,narren,False,True,False,False,,,
+neutral_agent,neutral,sport,nordische kombination,nordische kombination,False,True,False,False,,,
+neutral_agent,neutral,tool,nagel,nagel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,narbe,narbe,False,True,False,False,,,
+neutral_agent,neutral,vehicle,nebelkerfer,nebelkerfer,False,True,False,False,,,

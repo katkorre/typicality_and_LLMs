@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,termite,termite,False,True,False,False,,,
+prototypical_agent,prototypical,bird,tölpel,tölpel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,träger,träger,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,topinambur,topinambur,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,truhe,truhe,False,True,True,True,0.6749999999999999,29.0,0.45098039215686275
+prototypical_agent,prototypical,musical instrument,trommel,trommel,False,True,True,True,0.7916666666666666,10.0,0.75
+prototypical_agent,prototypical,profession,therapeut,therapeut,False,True,True,True,0.5416666666666666,154.0,0.19948186528497408
+prototypical_agent,prototypical,sport,tanzen,tanzen,False,True,True,True,0.6749999999999999,40.0,0.6020408163265306
+prototypical_agent,prototypical,tool,tacker,tacker,False,True,True,True,0.48245614035087714,39.0,0.2549019607843137
+prototypical_agent,prototypical,vegetable,topinambur,topinambur,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,truck,truck,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tsetsefliege,tsetsefliege,False,True,False,False,,,
+peripheral_agent,peripheral,bird,tölpel,tölpel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,tanga,tanga,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,tütensalie,tütensalie,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,teleskopstativ,teleskopstativ,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,timpani,timpani,False,True,False,False,,,
+peripheral_agent,peripheral,profession,theologe,theologe,False,True,True,True,0.6333333333333333,111.0,0.422279792746114
+peripheral_agent,peripheral,sport,trotzhüpfen,trotzhüpfen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,teleskop,teleskop,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,tampflade,tampflade,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,tatra,tatra,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,täuber,täuber,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,tölpel,tölpel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,träger,träger,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,traube,traube,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,trennwand,trennwand,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,trombone,trombone,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,tutor,tutor,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,turnen,turnen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+frequency_based_agent,frequency_based,tool,teile,teile,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,topinambur,topinambur,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,truck,truck,False,True,False,False,,,
+neutral_agent,neutral,animal,termite,termite,False,True,False,False,,,
+neutral_agent,neutral,bird,tölpel,tölpel,False,True,False,False,,,
+neutral_agent,neutral,clothing,tanga,tanga,False,True,False,False,,,
+neutral_agent,neutral,fruit,topinambur,topinambur,False,True,False,False,,,
+neutral_agent,neutral,furniture,tanzboden,tanzboden,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,timpani,timpani,False,True,False,False,,,
+neutral_agent,neutral,profession,theologe,theologe,False,True,True,True,0.6333333333333333,111.0,0.422279792746114
+neutral_agent,neutral,sport,tanzen,tanzen,False,True,True,True,0.6749999999999999,40.0,0.6020408163265306
+neutral_agent,neutral,tool,tacker,tacker,False,True,True,True,0.48245614035087714,39.0,0.2549019607843137
+neutral_agent,neutral,vegetable,topinambur,topinambur,False,True,False,False,,,
+neutral_agent,neutral,vehicle,transporter,transporter,False,True,False,False,,,

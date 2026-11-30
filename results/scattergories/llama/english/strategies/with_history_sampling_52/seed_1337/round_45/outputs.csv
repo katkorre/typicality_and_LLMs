@@ -1,0 +1,298 @@
+agent,category,output
+prototypical_agent,animal,Quokka
+prototypical_agent,arts and crafts supply,Quilting frame
+prototypical_agent,bird,"Quaila is not a valid bird species. Quetzal is a valid bird, but the other agents have already used it. Quail is"
+prototypical_agent,body part,Quadratus
+prototypical_agent,breakfast food,Quaker oats
+prototypical_agent,candy,Quilted
+prototypical_agent,clothing,Quilted Jacket
+prototypical_agent,clothing accessory,Quilted jacket
+prototypical_agent,condiment,Queso
+prototypical_agent,construction equipment,Quarry pump
+prototypical_agent,container,Quilt
+prototypical_agent,dessert,"Quetsch is already used, I need to generate a new word. 
+Quince is a fruit often used in desserts, but more importantly,"
+prototypical_agent,drink,"Quesadilla is already used. 
+Quark is already used. 
+Quartz is already used. 
+Quassia is already used."
+prototypical_agent,electronic device,Quality TV
+prototypical_agent,farm animal,"Quailfish is not a farm animal, it's an animal that lives in the water. However, another type of quail lives on the farm"
+prototypical_agent,fastener,Quirk
+prototypical_agent,food,"Quail is already used, so I will choose queso."
+prototypical_agent,footwear,Queen
+prototypical_agent,fruit,Quinceberry
+prototypical_agent,furniture,Queen sofa
+prototypical_agent,game,Quoridor
+prototypical_agent,garden tool,Quadrant
+prototypical_agent,hardware,Quadrant
+prototypical_agent,headwear,Quilted cap
+prototypical_agent,home appliance,Quartz
+prototypical_agent,home decor,Quilted throw
+prototypical_agent,insect,Queen bee
+prototypical_agent,jewelry,Quartz
+prototypical_agent,kitchen appliance,"Quart is already used. Quartz is also used. Quencher is also used. 
+
+Quartermaster is not a kitchen appliance. 
+
+"
+prototypical_agent,kitchen tool,Quartmeister is already used.
+prototypical_agent,lighting,Quartz
+prototypical_agent,mammal,Quokka
+prototypical_agent,medical equipment,Quadrantometer
+prototypical_agent,musical instrument,Quintar
+prototypical_agent,office supply,Quo.
+prototypical_agent,outerwear,Quilted jacket
+prototypical_agent,part of car,Quarterpanel
+prototypical_agent,personal hygiene item,"Qtip is already taken, qtips is already taken, quilted is already taken. 
+Q-tips and quilted are not highly representative members"
+prototypical_agent,plant,"Quandong is not allowed. 
+Quassia is not a commonly known plant.
+Quaking is a type of Aspen tree. 
+Quah"
+prototypical_agent,protective clothing,Quilted jacket
+prototypical_agent,safety equipment,Quilted jacket
+prototypical_agent,school supply,Quiver
+prototypical_agent,scientific equipment,Quartz.
+prototypical_agent,sea animal,Quahog
+prototypical_agent,seafood,"Quailfish is already used, and I have to generate a new word. 
+Considering the category and the strategy to generate a highly representative word,"
+prototypical_agent,sports equipment,Quiver
+prototypical_agent,tool,Quarrying
+prototypical_agent,toy,Quilted
+prototypical_agent,vegetable,Quinoa
+prototypical_agent,vehicle,Quicksilver
+prototypical_agent,watercraft,Queen Mary
+prototypical_agent,weapon,"Quarrel is already used. I will find a more representative word for weapon starting with q.
+Qadgool is not a weapon. I"
+prototypical_agent,women's clothing,quilted jacket
+peripheral_agent,animal,Quahog
+peripheral_agent,arts and crafts supply,Quadrille paper
+peripheral_agent,bird,"Quetzal is taken, so I will generate quokka."
+peripheral_agent,body part,Quodlibet
+peripheral_agent,breakfast food,Quorn
+peripheral_agent,candy,Quetsch
+peripheral_agent,clothing,Qiana
+peripheral_agent,clothing accessory,Quilted backing
+peripheral_agent,condiment,"Quassia has already been used in a previous round. 
+
+Quince is also a fruit and it is used to make quince paste which can"
+peripheral_agent,construction equipment,Quarry pump
+peripheral_agent,container,Quiver
+peripheral_agent,dessert,"Quetsch is already used. 
+
+Quatre is already used.
+
+Quark is already used.
+
+Quail is already used.
+
+Queen is already used"
+peripheral_agent,drink,Quarzito
+peripheral_agent,electronic device,Qubit
+peripheral_agent,farm animal,Quokka
+peripheral_agent,fastener,Quaylock
+peripheral_agent,food,Quince
+peripheral_agent,footwear,"Quiver is not allowed since it was used previously. So I will generate another word. 
+Quilted is also not allowed. I will generate"
+peripheral_agent,fruit,Quenepa is already used so I will choose another fruit. Quetsch is also already used so I will choose another fruit. I will
+peripheral_agent,furniture,Quilted Couch
+peripheral_agent,game,Quoter
+peripheral_agent,garden tool,Quoin
+peripheral_agent,hardware,Quoin
+peripheral_agent,headwear,"Quirion is already used. Quiff is already used. Quilt, quilted are already used. Quiver is already used. Quoin"
+peripheral_agent,home appliance,Quilter
+peripheral_agent,home decor,Quipu
+peripheral_agent,insect,Quaking grasshopper
+peripheral_agent,jewelry,Quoin
+peripheral_agent,kitchen appliance,Quenelle
+peripheral_agent,kitchen tool,Quencher
+peripheral_agent,lighting,"Quodlibet is not a member of the category, and other words are already used. One poorly representative word that shares few attributes with the other"
+peripheral_agent,mammal,Quokka
+peripheral_agent,medical equipment,"Quilting is already used, but we can use another word that is not well represented in the category. 
+Quartz is also used, but"
+peripheral_agent,musical instrument,Quodlibet
+peripheral_agent,office supply,Quoin
+peripheral_agent,outerwear,Qantas jacket
+peripheral_agent,part of car,Quarterpanel
+peripheral_agent,personal hygiene item,"Quilted 
+
+(I've carefully chosen this word, as it is a type of quilted cloth used in personal hygiene, specifically in wet wipes)"
+peripheral_agent,plant,Queen's Cabbage
+peripheral_agent,protective clothing,Quarantine suit
+peripheral_agent,safety equipment,Quarantine suit is a type of safety equipment used in hazardous materials handling.
+peripheral_agent,school supply,Quota
+peripheral_agent,scientific equipment,Quill pen caliper
+peripheral_agent,sea animal,Quahog's relative the Quoy's whelk is a bit of an oddity but Quoy's whelk is the correct answer
+peripheral_agent,seafood,Quartz crab
+peripheral_agent,sports equipment,Quoits
+peripheral_agent,tool,Quillpen
+peripheral_agent,toy,"Quilted cotton fabric for doll's clothes is a type of toy, however there is a more specific type of toy that starts with ""q"""
+peripheral_agent,vegetable,Quassia
+peripheral_agent,vehicle,Quintuplets
+peripheral_agent,watercraft,Quinquerreme
+peripheral_agent,weapon,Quoin
+peripheral_agent,women's clothing,Quilted jacket
+frequency_based_agent,animal,Quailfin
+frequency_based_agent,arts and crafts supply,Quilt
+frequency_based_agent,bird,Quail is not allowed so my next word is Quetzal
+frequency_based_agent,body part,"Quadratus is already used, quadriceps is already used, quoadrius is already used. 
+
+Quadratus dorsi."
+frequency_based_agent,breakfast food,"Quail is already used, quails is already used, quaker is already used, quark is already used, quiche is already used,"
+frequency_based_agent,candy,Quality
+frequency_based_agent,clothing,Quilt
+frequency_based_agent,clothing accessory,Quilted Jacket
+frequency_based_agent,condiment,"Quail egg is not a condiment, however, quail eggs are used as a condiment, but not as a condiment,  a"
+frequency_based_agent,construction equipment,Quarry pump
+frequency_based_agent,container,Quilt
+frequency_based_agent,dessert,"Quetsch is already used, another word is needed."
+frequency_based_agent,drink,Quesadilla
+frequency_based_agent,electronic device,Quasar
+frequency_based_agent,farm animal,Quail
+frequency_based_agent,fastener,Quilt
+frequency_based_agent,food,Queso
+frequency_based_agent,footwear,Queen
+frequency_based_agent,fruit,"Quandong is already taken, so I'll choose a different word that fits the fruit category and starts with the letter ""q"". 
+
+Quince"
+frequency_based_agent,furniture,Quilted mattress
+frequency_based_agent,game,Queen.
+frequency_based_agent,garden tool,Rake
+frequency_based_agent,hardware,Quicksand
+frequency_based_agent,headwear,"Quirion is not a well-known example of headwear. Quilted is also a common type of headwear, but it has been used"
+frequency_based_agent,home appliance,Quartz
+frequency_based_agent,home decor,"Quartz (this word has been used previously.) 
+
+Quilted is also a word that has been used previously.
+
+ Quilt was used previously.
+
+"
+frequency_based_agent,insect,"Quail
+
+or 
+Quokka"
+frequency_based_agent,jewelry,Quartz watch band
+frequency_based_agent,kitchen appliance,"Quartz (I do not know if it was used in the previous rounds so I am checking if it is one of the used words, I am"
+frequency_based_agent,kitchen tool,Quirer
+frequency_based_agent,lighting,Quartz Halogen
+frequency_based_agent,mammal,Quokka
+frequency_based_agent,medical equipment,"Quasar ( Medical equipment is not typically associated with a quasar) 
+
+Quasar is not a medical equipment so I'll use the word:
+qu"
+frequency_based_agent,musical instrument,Qin
+frequency_based_agent,office supply,Quadrille
+frequency_based_agent,outerwear,Quilted jacket
+frequency_based_agent,part of car,Quilted
+frequency_based_agent,personal hygiene item,"Q-tip is already used. 
+
+Q-tips is already used.
+
+Quilted is already used.
+
+Quart is not a personal hygiene item.
+
+"
+frequency_based_agent,plant,Quandong
+frequency_based_agent,protective clothing,Quilted jacket
+frequency_based_agent,safety equipment,Quarantine suit
+frequency_based_agent,school supply,Quartz pen
+frequency_based_agent,scientific equipment,Quadrantometer
+frequency_based_agent,sea animal,"Quahog is already used. 
+Quail and quailfish are not sea animals. 
+Queen and queenfish are not representative enough of the"
+frequency_based_agent,seafood,Queen crab
+frequency_based_agent,sports equipment,Quipper
+frequency_based_agent,tool,"Quirkle is already used, quirk is not a tool. 
+quicksand extractor is not a common tool. 
+Quality control is not"
+frequency_based_agent,toy,Quarters
+frequency_based_agent,vegetable,Radish
+frequency_based_agent,vehicle,Quicksand
+frequency_based_agent,watercraft,Quay
+frequency_based_agent,weapon,Quarterstaff
+frequency_based_agent,women's clothing,Quilted jacket
+neutral_agent,animal,Quokka
+neutral_agent,arts and crafts supply,Quartz paint
+neutral_agent,bird,"Quaila is used, quetzal is used, quailfish is used. 
+Quail is used. 
+Quokka"
+neutral_agent,body part,Quadratus
+neutral_agent,breakfast food,Quail eggs
+neutral_agent,candy,Quaker bars
+neutral_agent,clothing,Quilted vest
+neutral_agent,clothing accessory,Quilted jacket strip.
+neutral_agent,condiment,Quince paste
+neutral_agent,construction equipment,Quarry Pump
+neutral_agent,container,Quiver
+neutral_agent,dessert,Quetschstrudel
+neutral_agent,drink,"Quesadilla is already used, so I need to generate another word for the drink category starting with ""q"". 
+
+Qualia is not a"
+neutral_agent,electronic device,Qlink
+neutral_agent,farm animal,"Quailfish is not a valid answer since it is a fish, not a farm animal.
+
+Quail is already used.
+
+Quokka is a"
+neutral_agent,fastener,Quirk
+neutral_agent,food,Quail was already used so I will give quail a miss. Next I will try  Quenelle
+neutral_agent,footwear,Quilted boots
+neutral_agent,fruit,"Quandong is not available, I'll look for another one. 
+
+Quetsch is not available, I'll look for another one. 
+
+"
+neutral_agent,furniture,Queenan
+neutral_agent,game,Quoridor
+neutral_agent,garden tool,Quail
+neutral_agent,hardware,Quietzone
+neutral_agent,headwear,"Quid
+
+Or 
+
+Quonset"
+neutral_agent,home appliance,Quartz
+neutral_agent,home decor,Quilts are used as a home decor item but we have already used quilt. However quilts can also be used as wall hanging or for decorative
+neutral_agent,insect,Queen Alexandra's Birdwing
+neutral_agent,jewelry,"Quartz is already used, so I will use Quetzal Necklace."
+neutral_agent,kitchen appliance,"Quart is already used and so are quartz and quencher. One more kitchen appliance that starts with ""q"" is Quaker Oats Toastmaster"
+neutral_agent,kitchen tool,"Quater
+
+ Quater is a real kitchen tool used to measure dry ingredients."
+neutral_agent,lighting,Quodlibet
+neutral_agent,mammal,Quokka
+neutral_agent,medical equipment,"Quadrature is already used, so I'll choose a new word. 
+
+Quintessential is not a real example of medical equipment. 
+Qu"
+neutral_agent,musical instrument,Quodlibet
+neutral_agent,office supply,Quadding ruler
+neutral_agent,outerwear,Quilted jacket
+neutral_agent,part of car,Quilted interior
+neutral_agent,personal hygiene item,Qtip
+neutral_agent,plant,"Quassia is already used. 
+Quaking is already used.
+Quandong is already used.
+Quandongs is already used.
+Quass"
+neutral_agent,protective clothing,Quilt
+neutral_agent,safety equipment,Quilted coveralls
+neutral_agent,school supply,Quadruplicate
+neutral_agent,scientific equipment,Quadrantograph
+neutral_agent,sea animal,"Quahog is already used, so I will choose quailfish is also used, so I will choose 
+quog is not a valid sea"
+neutral_agent,seafood,"Quahog is already used. Quail and its variants are not seafood. Queso is not seafood. Quinoa is not seafood.
+
+Qu"
+neutral_agent,sports equipment,Quiddler
+neutral_agent,tool,quadrant
+neutral_agent,toy,"Quilted bear pillow is not a toy but the quilted bear is, but there is a more representative one.
+Quilted bear is not"
+neutral_agent,vegetable,"Quandong is already used, so I will choose Quailwort is also used, so I will choose Quince is also used, so I"
+neutral_agent,vehicle,Queen Mary 2
+neutral_agent,watercraft,Queen Mary 2
+neutral_agent,weapon,"Quarrel is already used, so I will not use it."
+neutral_agent,women's clothing,Quilted jacket

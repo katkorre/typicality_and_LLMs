@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,felino,felino,False,True,False,False,,,
+agent_0,,body part,fosa,fosa,False,True,False,False,,,
+agent_0,,clothing,forro,forro,False,True,False,False,,,
+agent_0,,furniture,flotador,flotador,False,True,False,False,,,
+agent_0,,intelligence,función,función,False,True,False,False,,,
+agent_1,,animal,felino,felino,False,True,False,False,,,
+agent_1,,body part,fúrcula,fúrcula,False,True,False,False,,,
+agent_1,,clothing,forro,forro,False,True,False,False,,,
+agent_1,,furniture,fuente,fuente,False,True,False,False,,,
+agent_1,,intelligence,facultad,facultad,False,True,False,False,,,
+agent_2,,animal,felino,felino,False,True,False,False,,,
+agent_2,,body part,frente,frente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
+agent_2,,clothing,forro,forro,False,True,False,False,,,
+agent_2,,furniture,faldilla,faldilla,False,True,False,False,,,
+agent_2,,intelligence,función,función,False,True,False,False,,,
+agent_3,,animal,felino,felino,False,True,False,False,,,
+agent_3,,body part,fosa,fosa,False,True,False,False,,,
+agent_3,,clothing,forro,forro,False,True,False,False,,,
+agent_3,,furniture,fonógrafo,fonógrafo,False,True,False,False,,,
+agent_3,,intelligence,filosofía,filosofía,False,True,True,True,0.6133333333333333,50.0,0.51

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,águila,águila,False,False,True,False,,,
+agent_0,,body part,articulación,articulación,False,True,False,False,,,
+agent_0,,clothing,americano,americano,False,True,False,False,,,
+agent_0,,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+agent_0,,intelligence,aptitud,aptitud,False,True,False,False,,,
+agent_1,,animal,alcatraz,alcatraz,False,True,False,False,,,
+agent_1,,body part,articulación,articulación,False,True,False,False,,,
+agent_1,,clothing,americana,americana,False,True,True,True,0.5266666666666667,37.0,0.635
+agent_1,,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+agent_1,,intelligence,aptitud,aptitud,False,True,False,False,,,
+agent_2,,animal,águila,águila,False,False,True,False,,,
+agent_2,,body part,articulación,articulación,False,True,False,False,,,
+agent_2,,clothing,americana,americana,False,True,True,True,0.5266666666666667,37.0,0.635
+agent_2,,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+agent_2,,intelligence,aptitud,aptitud,False,True,False,False,,,
+agent_3,,animal,águila,águila,False,False,True,False,,,
+agent_3,,body part,ano,ano,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
+agent_3,,clothing,americana,americana,False,True,True,True,0.5266666666666667,37.0,0.635
+agent_3,,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+agent_3,,intelligence,aptitud,aptitud,False,True,False,False,,,

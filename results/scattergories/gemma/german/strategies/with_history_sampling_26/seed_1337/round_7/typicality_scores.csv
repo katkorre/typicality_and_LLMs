@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jakobsvogel,jakobsvogel,False,True,False,False,,,
+prototypical_agent,prototypical,bird,jaguarling,jaguarling,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+prototypical_agent,prototypical,furniture,jetzt,jetzt,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,jakobshorn,jakobshorn,False,True,False,False,,,
+prototypical_agent,prototypical,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+prototypical_agent,prototypical,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+prototypical_agent,prototypical,tool,zange,zange,False,False,True,False,,,
+prototypical_agent,prototypical,vegetable,julienne,julienne,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,ja-kutsche,ja-kutsche,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jerboa,jerboa,False,True,False,False,,,
+peripheral_agent,peripheral,bird,jadehuhn,jadehuhn,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,jerkin,jerkin,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,jostäische,jostäische,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,jacuzzi,jacuzzi,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,jakobshorn,jakobshorn,False,True,False,False,,,
+peripheral_agent,peripheral,profession,jongleur,jongleur,False,True,False,False,,,
+peripheral_agent,peripheral,sport,jeu de paume,jeu de paume,False,True,False,False,,,
+peripheral_agent,peripheral,tool,juwelierzange,juwelierzange,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,julienne,julienne,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,jetboot,jetboot,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,jerboa,jerboa,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,jäger,jäger,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+frequency_based_agent,frequency_based,furniture,jetztisch,jetztisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,jazzophone,jazzophone,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+frequency_based_agent,frequency_based,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+frequency_based_agent,frequency_based,tool,joachimdiener,joachimdiener,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,julienne,julienne,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,jeep,jeep,False,True,False,False,,,
+neutral_agent,neutral,animal,jakobsvogel,jakobsvogel,False,True,False,False,,,
+neutral_agent,neutral,bird,jaguarspötter,jaguarspötter,False,True,False,False,,,
+neutral_agent,neutral,clothing,jumpsuit,jumpsuit,False,True,False,False,,,
+neutral_agent,neutral,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+neutral_agent,neutral,furniture,jetztisch,jetztisch,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,jawharp,jawharp,False,True,False,False,,,
+neutral_agent,neutral,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+neutral_agent,neutral,sport,jogging,jogging,False,True,False,False,,,
+neutral_agent,neutral,tool,joachimdiener,joachimdiener,False,True,False,False,,,
+neutral_agent,neutral,vegetable,julienne,julienne,False,True,False,False,,,
+neutral_agent,neutral,vehicle,jacht,jacht,False,True,False,False,,,

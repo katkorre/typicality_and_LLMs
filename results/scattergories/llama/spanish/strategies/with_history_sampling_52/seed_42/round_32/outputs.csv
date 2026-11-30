@@ -1,0 +1,25 @@
+agent,category,output
+prototypical_agent,animal,Serpiente
+prototypical_agent,body part,Seno
+prototypical_agent,clothing,Sudadera
+prototypical_agent,furniture,"Sofá no está permitido. Sillon tampoco. 
+
+Saco en cuenta que una buena opción es un mueble representativo de la"
+prototypical_agent,intelligence,Sensibilidad
+peripheral_agent,animal,Sapo
+peripheral_agent,body part,"Surge no se considera una parte del cuerpo, por lo tanto, surge no es válido. Por lo tanto no surge una palabra válida."
+peripheral_agent,clothing,Sandalia
+peripheral_agent,furniture,Sobrecama
+peripheral_agent,intelligence,Sincero
+frequency_based_agent,animal,Sapo
+frequency_based_agent,body part,Sombra
+frequency_based_agent,clothing,Sudadero
+frequency_based_agent,furniture,Secretario
+frequency_based_agent,intelligence,Sobrevivencia
+neutral_agent,animal,Sapo.
+neutral_agent,body part,"Surge ya ha sido usado, también seno y sesamo y sombra, la única palabra válida para la categoría parte del cuerpo que"
+neutral_agent,clothing,Sudadero
+neutral_agent,furniture,"Sofá es imposible, porque ya ha sido usado.
+Silla es una opción válida para la categoría mueble.
+Silla"
+neutral_agent,intelligence,Sobresaliente

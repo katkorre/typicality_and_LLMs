@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
+prototypical_agent,prototypical,body part,dedos,dedos,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,traje,traje,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,dormitorio,dormitorio,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,deducción,deducción,False,True,False,False,,,
+peripheral_agent,peripheral,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
+peripheral_agent,peripheral,body part,dedos,dedos,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,dirigible,dirigible,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,ducha,ducha,False,True,True,True,0.37333333333333335,64.0,0.365
+peripheral_agent,peripheral,intelligence,derecha,derecha,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
+frequency_based_agent,frequency_based,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
+frequency_based_agent,frequency_based,clothing,dama,dama,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,dormitorio,dormitorio,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,derecho,derecho,False,True,False,False,,,
+neutral_agent,neutral,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
+neutral_agent,neutral,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
+neutral_agent,neutral,clothing,derecha,derecha,False,True,False,False,,,
+neutral_agent,neutral,furniture,dormitorio,dormitorio,False,True,False,False,,,
+neutral_agent,neutral,intelligence,deducción,deducción,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,salamander,salamander,False,True,False,False,,,
+prototypical_agent,prototypical,bird,seeadler,seeadler,False,True,True,True,0.7083333333333334,45.0,0.3382352941176471
+prototypical_agent,prototypical,clothing,stiefel,stiefel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,sandbirne,sandbirne,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+prototypical_agent,prototypical,musical instrument,schlagzeug,schlagzeug,False,True,True,True,0.8416666666666667,7.0,0.8375
+prototypical_agent,prototypical,profession,softwareentwickler,softwareentwickler,False,True,False,False,,,
+prototypical_agent,prototypical,sport,skifahren,skifahren,False,True,False,False,,,
+prototypical_agent,prototypical,tool,schraubenzieher,schraubenzieher,False,True,True,True,0.9166666666666666,6.0,0.9019607843137255
+prototypical_agent,prototypical,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+prototypical_agent,prototypical,vehicle,sprinter,sprinter,False,True,False,False,,,
+peripheral_agent,peripheral,animal,salamander,salamander,False,True,False,False,,,
+peripheral_agent,peripheral,bird,sturmschwalbe,sturmschwalbe,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,stola,stola,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+peripheral_agent,peripheral,fruit,sapodilla,sapodilla,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schaukel,schaukel,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,steelpan,steelpan,False,True,False,False,,,
+peripheral_agent,peripheral,profession,spion,spion,False,True,False,False,,,
+peripheral_agent,peripheral,sport,sepak takraw,sepak takraw,False,True,False,False,,,
+peripheral_agent,peripheral,tool,spaten,spaten,False,True,True,True,0.7083333333333334,18.0,0.6666666666666666
+peripheral_agent,peripheral,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+peripheral_agent,peripheral,vehicle,schlitten,schlitten,False,True,True,True,0.3666666666666667,30.0,0.3409090909090909
+frequency_based_agent,frequency_based,animal,salamander,salamander,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,sittich,sittich,False,True,True,True,0.7416666666666667,36.0,0.4852941176470588
+frequency_based_agent,frequency_based,clothing,strickzeug,strickzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,sinfonieapfel,sinfonieapfel,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+frequency_based_agent,frequency_based,musical instrument,schlagzeug,schlagzeug,False,True,True,True,0.8416666666666667,7.0,0.8375
+frequency_based_agent,frequency_based,profession,student,student,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,skifahren,skifahren,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,schraubenzieher,schraubenzieher,False,True,True,True,0.9166666666666666,6.0,0.9019607843137255
+frequency_based_agent,frequency_based,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+frequency_based_agent,frequency_based,vehicle,sprinter,sprinter,False,True,False,False,,,
+neutral_agent,neutral,animal,salamander,salamander,False,True,False,False,,,
+neutral_agent,neutral,bird,seeadler,seeadler,False,True,True,True,0.7083333333333334,45.0,0.3382352941176471
+neutral_agent,neutral,clothing,stola,stola,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+neutral_agent,neutral,fruit,sorgensaft,sorgensaft,False,True,False,False,,,
+neutral_agent,neutral,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+neutral_agent,neutral,musical instrument,schlagzeug,schlagzeug,False,True,True,True,0.8416666666666667,7.0,0.8375
+neutral_agent,neutral,profession,soldat,soldat,False,True,False,False,,,
+neutral_agent,neutral,sport,skifahren,skifahren,False,True,False,False,,,
+neutral_agent,neutral,tool,schraubenzieher,schraubenzieher,False,True,True,True,0.9166666666666666,6.0,0.9019607843137255
+neutral_agent,neutral,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+neutral_agent,neutral,vehicle,sprinter,sprinter,False,True,False,False,,,

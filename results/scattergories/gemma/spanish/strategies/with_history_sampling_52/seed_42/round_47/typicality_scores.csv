@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,condor,condor,False,True,False,False,,,
+prototypical_agent,prototypical,body part,corazón,corazón,False,True,True,True,0.7266666666666667,30.0,0.6919191919191919
+prototypical_agent,prototypical,clothing,cárdigan,cárdigan,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sillón,sillón,False,False,True,False,,,
+prototypical_agent,prototypical,intelligence,conocimiento,conocimiento,False,True,True,True,0.8466666666666667,11.0,0.9
+peripheral_agent,peripheral,animal,culebrilla,culebrilla,False,True,False,False,,,
+peripheral_agent,peripheral,body part,cúpula,cúpula,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,cazadora,cazadora,False,True,True,True,0.8333333333333334,13.0,0.875
+peripheral_agent,peripheral,furniture,cofre,cofre,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,cálculo,cálculo,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cuervo,cuervo,False,True,True,True,0.4266666666666667,86.0,0.15
+frequency_based_agent,frequency_based,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+frequency_based_agent,frequency_based,clothing,calcetín,calcetín,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,sillón,sillón,False,False,True,False,,,
+frequency_based_agent,frequency_based,intelligence,cálculo,cálculo,False,True,False,False,,,
+neutral_agent,neutral,animal,chacal,chacal,False,True,False,False,,,
+neutral_agent,neutral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+neutral_agent,neutral,clothing,cárdigan,cárdigan,False,True,False,False,,,
+neutral_agent,neutral,furniture,cofre,cofre,False,True,False,False,,,
+neutral_agent,neutral,intelligence,criterio,criterio,False,True,False,False,,,

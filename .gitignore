@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.venv
+.ruff_cache/
+.pytest_cache/
+
+# Sanity-check and debug output, and the Apptainer image with its Slurm logs.
+results/sanity_check/
+results/debug/
+logs/
+*.sif
+
+# Jupyter autosaves.
+.ipynb_checkpoints/

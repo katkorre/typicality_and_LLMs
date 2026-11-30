@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,python,python,False,True,False,False,,,
+prototypical_agent,prototypical,bird,phaläne,phaläne,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pailletten,pailletten,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,physalis,physalis,False,True,True,True,0.4537037037037037,39.0,0.09523809523809523
+prototypical_agent,prototypical,furniture,paravent,paravent,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,percussion,percussion,False,True,False,False,,,
+prototypical_agent,prototypical,profession,pädagoge,pädagoge,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+prototypical_agent,prototypical,sport,polo,polo,False,True,False,False,,,
+prototypical_agent,prototypical,tool,planlimax,planlimax,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+prototypical_agent,prototypical,vehicle,platform,platform,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pilztaucher,pilztaucher,False,True,False,False,,,
+peripheral_agent,peripheral,bird,perlhuhn,perlhuhn,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,pluderhose,pluderhose,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,pflaumchen,pflaumchen,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pouf,pouf,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,petri-fingerglas,petri-fingerglas,False,True,False,False,,,
+peripheral_agent,peripheral,profession,pfeifer,pfeifer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,palettenhockey,palettenhockey,False,True,False,False,,,
+peripheral_agent,peripheral,tool,pfeilspitzen,pfeilspitzen,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,pommes,pommes,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,platform,platform,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pelikan,pelikan,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,pfaue,pfaue,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pantalons,pantalons,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,pflaumchen,pflaumchen,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,polster,polster,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,pfeife,pfeife,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,pädagoge,pädagoge,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+frequency_based_agent,frequency_based,sport,polo,polo,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,planetarget,planetarget,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,petersilie,petersilie,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,personenwagen,personenwagen,False,True,False,False,,,
+neutral_agent,neutral,animal,python,python,False,True,False,False,,,
+neutral_agent,neutral,bird,phönix,phönix,False,True,False,False,,,
+neutral_agent,neutral,clothing,pyjama,pyjama,False,True,False,False,,,
+neutral_agent,neutral,fruit,physalis,physalis,False,True,True,True,0.4537037037037037,39.0,0.09523809523809523
+neutral_agent,neutral,furniture,paravent,paravent,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,perkussion,perkussion,False,True,False,False,,,
+neutral_agent,neutral,profession,physiker,physiker,False,True,True,True,0.7000000000000001,79.0,0.582901554404145
+neutral_agent,neutral,sport,pelota,pelota,False,True,False,False,,,
+neutral_agent,neutral,tool,pfeil,pfeil,False,True,False,False,,,
+neutral_agent,neutral,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+neutral_agent,neutral,vehicle,platform,platform,False,True,False,False,,,

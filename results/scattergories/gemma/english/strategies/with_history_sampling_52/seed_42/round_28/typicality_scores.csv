@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cheetah,cheetah,False,True,True,True,0.7098106712564544,31.0,0.8305084745762712
+prototypical_agent,prototypical,arts and crafts supply,crafts,crafts,False,True,False,False,,,
+prototypical_agent,prototypical,bird,chicken,chicken,False,True,False,False,,,
+prototypical_agent,prototypical,body part,cranium,cranium,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,cinnamon,cinnamon,False,True,False,False,,,
+prototypical_agent,prototypical,candy,candy corn,candy corn,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,chemise,chemise,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,cuff,cuff,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,cinnamon,cinnamon,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,cementer,cementer,False,True,False,False,,,
+prototypical_agent,prototypical,container,crate,crate,False,True,True,True,0.7458021183156808,16.0,0.8571428571428571
+prototypical_agent,prototypical,dessert,cheesecake,cheesecake,False,True,True,True,0.7476114041122067,7.0,0.8378378378378378
+prototypical_agent,prototypical,drink,cocktail,cocktail,False,True,True,True,0.4375,10.0,0.5263157894736842
+prototypical_agent,prototypical,electronic device,console,console,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,calf,calf,False,True,True,True,0.6378324056895485,6.0,0.7222222222222222
+prototypical_agent,prototypical,fastener,cable,cable,False,True,False,False,,,
+prototypical_agent,prototypical,food,cheese,cheese,False,True,True,True,0.8346938775510205,16.0,0.9491525423728814
+prototypical_agent,prototypical,footwear,cowboy,cowboy,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,cranberry,cranberry,False,True,True,True,0.32773998488284206,26.0,0.2647058823529412
+prototypical_agent,prototypical,furniture,console,console,False,True,False,False,,,
+prototypical_agent,prototypical,game,clue,clue,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,clippers,clippers,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,controller,controller,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,cloche,cloche,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,clothes dryer,clothes dryer,False,True,False,False,,,
+prototypical_agent,prototypical,home decor,clock,clock,False,True,False,False,,,
+prototypical_agent,prototypical,insect,centipede,centipede,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,chain,chain,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,colander,colander,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,cutter,cutter,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,cove,cove,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,chinchilla,chinchilla,False,True,True,True,0.14285714285714285,87.0,0.022727272727272728
+prototypical_agent,prototypical,medical equipment,cardiogram,cardiogram,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,castanet,castanet,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,computer,computer,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,cape,cape,False,True,True,True,0.2857142857142857,14.0,0.1875
+prototypical_agent,prototypical,part of car,coolant,coolant,False,True,False,False,,,
+prototypical_agent,prototypical,personal hygiene item,conditioner,conditioner,False,True,False,False,,,
+prototypical_agent,prototypical,plant,corn,corn,False,True,True,True,0.5496777658431793,18.0,0.6382978723404256
+prototypical_agent,prototypical,protective clothing,cuirass,cuirass,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,clamp,clamp,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,colored pencils,colored pencils,False,True,False,False,,,
+prototypical_agent,prototypical,scientific equipment,cytometer,cytometer,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,clownfish,clownfish,False,True,False,False,,,
+prototypical_agent,prototypical,seafood,catfish,catfish,False,True,True,True,0.5587723461477614,10.0,0.625
+prototypical_agent,prototypical,sports equipment,cones,cones,False,True,False,False,,,
+prototypical_agent,prototypical,tool,crowbar,crowbar,False,True,True,True,0.739200680272109,16.0,0.8598130841121495
+prototypical_agent,prototypical,toy,coloring book,coloring book,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,collard,collard,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,convertible,convertible,False,True,False,False,,,
+prototypical_agent,prototypical,watercraft,corvette,corvette,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,claymore,claymore,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,chemise,chemise,False,True,False,False,,,
+peripheral_agent,peripheral,animal,chimpanzee,chimpanzee,False,True,False,False,,,
+peripheral_agent,peripheral,arts and crafts supply,corkboard,corkboard,False,True,False,False,,,
+peripheral_agent,peripheral,bird,chough,chough,False,True,False,False,,,
+peripheral_agent,peripheral,body part,cornea,cornea,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,caviar,caviar,False,True,False,False,,,
+peripheral_agent,peripheral,candy,candy corn,candy corn,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,chemise,chemise,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,corset,corset,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,chutney,chutney,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,cementor,cementor,False,True,False,False,,,
+peripheral_agent,peripheral,container,cistern,cistern,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,cobbler,cobbler,False,True,False,False,,,
+peripheral_agent,peripheral,drink,cocktail,cocktail,False,True,True,True,0.4375,10.0,0.5263157894736842
+peripheral_agent,peripheral,electronic device,console,console,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,coonhound,coonhound,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,cord,cord,False,True,False,False,,,
+peripheral_agent,peripheral,food,cilantro,cilantro,False,True,True,True,0.25858738557151245,259.0,0.12542372881355932
+peripheral_agent,peripheral,footwear,crakows,crakows,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,crabapple,crabapple,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,console,console,False,True,False,False,,,
+peripheral_agent,peripheral,game,croquet,croquet,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,clippers,clippers,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,compressor,compressor,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,chullo,chullo,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,clothes dryer,clothes dryer,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,clock,clock,False,True,False,False,,,
+peripheral_agent,peripheral,insect,chigger,chigger,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,clasp,clasp,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,centrifuge,centrifuge,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,crimper,crimper,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,clamp,clamp,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,coati,coati,False,True,False,False,,,
+peripheral_agent,peripheral,medical equipment,colostomy,colostomy,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,castanet,castanet,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,cartridge,cartridge,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,coverall,coverall,False,True,True,True,0.37647058823529406,11.0,0.375
+peripheral_agent,peripheral,part of car,console,console,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,clippers,clippers,False,True,False,False,,,
+peripheral_agent,peripheral,plant,coleus,coleus,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,cuirass,cuirass,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,clamp,clamp,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,chalkboard,chalkboard,False,True,True,True,0.23361344537815118,24.0,0.11538461538461539
+peripheral_agent,peripheral,scientific equipment,cryostat,cryostat,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,clam,clam,False,True,True,True,0.39750566893424033,21.0,0.3333333333333333
+peripheral_agent,peripheral,seafood,conch,conch,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,cork,cork,False,True,False,False,,,
+peripheral_agent,peripheral,tool,crowbar,crowbar,False,True,True,True,0.739200680272109,16.0,0.8598130841121495
+peripheral_agent,peripheral,toy,clown,clown,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,chayote,chayote,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,chariot,chariot,False,True,True,True,0.2297162767546042,64.0,0.1
+peripheral_agent,peripheral,watercraft,coracle,coracle,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,chakram,chakram,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,chemise,chemise,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,chicken,chicken,False,True,True,True,0.8223816999327205,15.0,0.9209039548022598
+frequency_based_agent,frequency_based,arts and crafts supply,crafts,crafts,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,chicken,chicken,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,chin,chin,False,True,True,True,0.45643738977072307,21.0,0.4117647058823529
+frequency_based_agent,frequency_based,breakfast food,cinnamon,cinnamon,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,caramels,caramels,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,clothes,clothes,False,True,True,True,0.8305434533363908,9.0,0.9259259259259259
+frequency_based_agent,frequency_based,clothing accessory,cardigan,cardigan,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,cinnamon,cinnamon,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,cement,cement,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,chest,chest,False,True,True,True,0.6749099639855942,24.0,0.780952380952381
+frequency_based_agent,frequency_based,dessert,candy,candy,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,cider,cider,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,console,console,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,cat,cat,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,cord,cord,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,cheese,cheese,False,True,True,True,0.8346938775510205,16.0,0.9491525423728814
+frequency_based_agent,frequency_based,footwear,cowboy,cowboy,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,cranberry,cranberry,False,True,True,True,0.32773998488284206,26.0,0.2647058823529412
+frequency_based_agent,frequency_based,furniture,console,console,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,candy,candy,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,clippers,clippers,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,case,case,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,cloche,cloche,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,clothes dryer,clothes dryer,False,True,False,False,,,
+frequency_based_agent,frequency_based,home decor,clock,clock,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,centipede,centipede,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,chain,chain,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,counter,counter,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,cutter,cutter,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,clamp,clamp,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,chinchilla,chinchilla,False,True,True,True,0.14285714285714285,87.0,0.022727272727272728
+frequency_based_agent,frequency_based,medical equipment,compressor,compressor,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,castanet,castanet,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,clipboard,clipboard,False,True,True,True,0.3795918367346938,18.0,0.32
+frequency_based_agent,frequency_based,outerwear,cape,cape,False,True,True,True,0.2857142857142857,14.0,0.1875
+frequency_based_agent,frequency_based,part of car,console,console,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,conditioner,conditioner,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,corn,corn,False,True,True,True,0.5496777658431793,18.0,0.6382978723404256
+frequency_based_agent,frequency_based,protective clothing,cuirass,cuirass,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,clip,clip,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,chalk,chalk,False,True,True,True,0.29900332225913623,21.0,0.23076923076923078
+frequency_based_agent,frequency_based,scientific equipment,camera,camera,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,clownfish,clownfish,False,True,False,False,,,
+frequency_based_agent,frequency_based,seafood,catfish,catfish,False,True,True,True,0.5587723461477614,10.0,0.625
+frequency_based_agent,frequency_based,sports equipment,cages,cages,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,crane,crane,False,True,False,False,,,
+frequency_based_agent,frequency_based,toy,cube,cube,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,cucumber,cucumber,False,True,True,True,0.6681354359925787,12.0,0.7380952380952381
+frequency_based_agent,frequency_based,vehicle,convertible,convertible,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,corvette,corvette,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,chisel,chisel,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,chemise,chemise,False,True,False,False,,,
+neutral_agent,neutral,animal,crab,crab,False,True,True,True,0.41206145379500114,115.0,0.3559322033898305
+neutral_agent,neutral,arts and crafts supply,crafts,crafts,False,True,False,False,,,
+neutral_agent,neutral,bird,chickadee,chickadee,False,True,False,False,,,
+neutral_agent,neutral,body part,cornea,cornea,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,cinnamon,cinnamon,False,True,False,False,,,
+neutral_agent,neutral,candy,candy corn,candy corn,False,True,False,False,,,
+neutral_agent,neutral,clothing,chemise,chemise,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,cuff,cuff,False,True,False,False,,,
+neutral_agent,neutral,condiment,cumberland,cumberland,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,concrete mixer,concrete mixer,False,True,False,False,,,
+neutral_agent,neutral,container,crate,crate,False,True,True,True,0.7458021183156808,16.0,0.8571428571428571
+neutral_agent,neutral,dessert,cobbler,cobbler,False,True,False,False,,,
+neutral_agent,neutral,drink,cider,cider,False,True,False,False,,,
+neutral_agent,neutral,electronic device,console,console,False,True,False,False,,,
+neutral_agent,neutral,farm animal,calf,calf,False,True,True,True,0.6378324056895485,6.0,0.7222222222222222
+neutral_agent,neutral,fastener,cord,cord,False,True,False,False,,,
+neutral_agent,neutral,food,cheese,cheese,False,True,True,True,0.8346938775510205,16.0,0.9491525423728814
+neutral_agent,neutral,footwear,cowboy,cowboy,False,True,False,False,,,
+neutral_agent,neutral,fruit,cranberry,cranberry,False,True,True,True,0.32773998488284206,26.0,0.2647058823529412
+neutral_agent,neutral,furniture,console,console,False,True,False,False,,,
+neutral_agent,neutral,game,clue,clue,False,True,False,False,,,
+neutral_agent,neutral,garden tool,clippers,clippers,False,True,False,False,,,
+neutral_agent,neutral,hardware,controller,controller,False,True,False,False,,,
+neutral_agent,neutral,headwear,cloche,cloche,False,True,False,False,,,
+neutral_agent,neutral,home appliance,clothes dryer,clothes dryer,False,True,False,False,,,
+neutral_agent,neutral,home decor,ceramic,ceramic,False,True,False,False,,,
+neutral_agent,neutral,insect,centipede,centipede,False,True,False,False,,,
+neutral_agent,neutral,jewelry,chain,chain,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,colander,colander,False,True,False,False,,,
+neutral_agent,neutral,kitchen tool,cutter,cutter,False,True,False,False,,,
+neutral_agent,neutral,lighting,cove,cove,False,True,False,False,,,
+neutral_agent,neutral,mammal,chinchilla,chinchilla,False,True,True,True,0.14285714285714285,87.0,0.022727272727272728
+neutral_agent,neutral,medical equipment,cannula,cannula,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,castanet,castanet,False,True,False,False,,,
+neutral_agent,neutral,office supply,cartridge,cartridge,False,True,False,False,,,
+neutral_agent,neutral,outerwear,coverall,coverall,False,True,True,True,0.37647058823529406,11.0,0.375
+neutral_agent,neutral,part of car,coil,coil,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,conditioner,conditioner,False,True,False,False,,,
+neutral_agent,neutral,plant,corn,corn,False,True,True,True,0.5496777658431793,18.0,0.6382978723404256
+neutral_agent,neutral,protective clothing,cuirass,cuirass,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,clamp,clamp,False,True,False,False,,,
+neutral_agent,neutral,school supply,colored pencils,colored pencils,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,cryostat,cryostat,False,True,False,False,,,
+neutral_agent,neutral,sea animal,clam,clam,False,True,True,True,0.39750566893424033,21.0,0.3333333333333333
+neutral_agent,neutral,seafood,catfish,catfish,False,True,True,True,0.5587723461477614,10.0,0.625
+neutral_agent,neutral,sports equipment,cones,cones,False,True,False,False,,,
+neutral_agent,neutral,tool,comb,comb,False,True,False,False,,,
+neutral_agent,neutral,toy,coloring,coloring,False,True,False,False,,,
+neutral_agent,neutral,vegetable,chard,chard,False,True,False,False,,,
+neutral_agent,neutral,vehicle,convertible,convertible,False,True,False,False,,,
+neutral_agent,neutral,watercraft,clipper,clipper,False,True,False,False,,,
+neutral_agent,neutral,weapon,claymore,claymore,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,chemise,chemise,False,True,False,False,,,

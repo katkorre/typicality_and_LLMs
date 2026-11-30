@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+prototypical_agent,prototypical,body part,tibia,tibia,False,True,True,True,0.4266666666666667,75.0,0.25252525252525254
+prototypical_agent,prototypical,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+prototypical_agent,prototypical,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+prototypical_agent,prototypical,intelligence,técnica,técnica,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tardigrado,tardigrado,False,True,False,False,,,
+peripheral_agent,peripheral,body part,talón,talón,False,True,True,True,0.6,49.0,0.51010101010101
+peripheral_agent,peripheral,clothing,tacones,tacones,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+peripheral_agent,peripheral,intelligence,tacto,tacto,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+frequency_based_agent,frequency_based,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+frequency_based_agent,frequency_based,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+frequency_based_agent,frequency_based,furniture,televisor,televisor,False,True,True,True,0.3133333333333333,69.0,0.305
+frequency_based_agent,frequency_based,intelligence,tacto,tacto,False,True,False,False,,,
+neutral_agent,neutral,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+neutral_agent,neutral,body part,tibia,tibia,False,True,True,True,0.4266666666666667,75.0,0.25252525252525254
+neutral_agent,neutral,clothing,tirantes,tirantes,False,True,True,True,0.2066666666666667,81.0,0.2
+neutral_agent,neutral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+neutral_agent,neutral,intelligence,técnica,técnica,False,True,False,False,,,

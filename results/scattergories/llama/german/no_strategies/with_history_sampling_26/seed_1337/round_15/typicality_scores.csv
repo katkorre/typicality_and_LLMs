@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,kaninchen,kaninchen,False,False,False,False,,,
+agent_0,,bird,kranich,kranich,False,False,True,False,,,
+agent_0,,clothing,cocktailkleid,cocktailkleid,False,True,False,False,,,
+agent_0,,fruit,cherry,cherry,False,True,False,False,,,
+agent_0,,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+agent_0,,musical instrument,klavier,klavier,False,False,True,False,,,
+agent_0,,profession,chef,chef,False,True,False,False,,,
+agent_0,,sport,cyclismus,cyclismus,False,True,False,False,,,
+agent_0,,tool,kraftfahrzeug,kraftfahrzeug,False,False,False,False,,,
+agent_0,,vegetable,karotten,karotten,False,False,False,False,,,
+agent_0,,vehicle,cabrio,cabrio,False,True,False,False,,,
+agent_1,,animal,katze,katze,False,False,True,False,,,
+agent_1,,bird,cranes,cranes,False,True,False,False,,,
+agent_1,,clothing,chaussette,chaussette,False,True,False,False,,,
+agent_1,,fruit,cherry,cherry,False,True,False,False,,,
+agent_1,,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+agent_1,,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+agent_1,,profession,chirurg,chirurg,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+agent_1,,sport,curling,curling,False,True,False,False,,,
+agent_1,,tool,drechsler,drechsler,False,False,False,False,,,
+agent_1,,vegetable,karotten,karotten,False,False,False,False,,,
+agent_1,,vehicle,cadillac,cadillac,False,True,False,False,,,
+agent_2,,animal,katze,katze,False,False,True,False,,,
+agent_2,,bird,krähe,krähe,False,False,True,False,,,
+agent_2,,clothing,hemd,hemd,False,False,True,False,,,
+agent_2,,fruit,citrone,citrone,False,True,False,False,,,
+agent_2,,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+agent_2,,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+agent_2,,profession,chef,chef,False,True,False,False,,,
+agent_2,,sport,curling,curling,False,True,False,False,,,
+agent_2,,tool,kraftschraube,kraftschraube,False,False,False,False,,,
+agent_2,,vegetable,karotten,karotten,False,False,False,False,,,
+agent_2,,vehicle,cabrio,cabrio,False,True,False,False,,,
+agent_3,,animal,cobra,cobra,False,True,False,False,,,
+agent_3,,bird,krähe,krähe,False,False,True,False,,,
+agent_3,,clothing,hemd,hemd,False,False,True,False,,,
+agent_3,,fruit,cherry,cherry,False,True,False,False,,,
+agent_3,,furniture,chaise,chaise,False,True,False,False,,,
+agent_3,,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+agent_3,,profession,chauffeur,chauffeur,False,True,True,True,0.5666666666666667,147.0,0.23575129533678757
+agent_3,,sport,cycling,cycling,False,True,False,False,,,
+agent_3,,tool,cutter,cutter,False,True,False,False,,,
+agent_3,,vegetable,karotten,karotten,False,False,False,False,,,
+agent_3,,vehicle,cabrio,cabrio,False,True,False,False,,,

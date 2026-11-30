@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+prototypical_agent,prototypical,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+prototypical_agent,prototypical,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+prototypical_agent,prototypical,furniture,sofá,sofá,False,False,True,False,,,
+prototypical_agent,prototypical,intelligence,talento,talento,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tilápia,tilápia,False,True,False,False,,,
+peripheral_agent,peripheral,body part,talón,talón,False,True,True,True,0.6,49.0,0.51010101010101
+peripheral_agent,peripheral,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+peripheral_agent,peripheral,furniture,tallarín,tallarín,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,tacto,tacto,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,toro,toro,False,True,True,True,0.9133333333333334,10.0,0.9
+frequency_based_agent,frequency_based,body part,talón,talón,False,True,True,True,0.6,49.0,0.51010101010101
+frequency_based_agent,frequency_based,clothing,túnica,túnica,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+frequency_based_agent,frequency_based,intelligence,tacto,tacto,False,True,False,False,,,
+neutral_agent,neutral,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+neutral_agent,neutral,body part,tibia,tibia,False,True,True,True,0.4266666666666667,75.0,0.25252525252525254
+neutral_agent,neutral,clothing,talón,talón,False,True,False,False,,,
+neutral_agent,neutral,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+neutral_agent,neutral,intelligence,técnica,técnica,False,True,False,False,,,

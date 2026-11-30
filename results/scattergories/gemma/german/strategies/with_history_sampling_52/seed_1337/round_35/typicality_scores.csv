@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,falke,falke,False,True,False,False,,,
+prototypical_agent,prototypical,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+prototypical_agent,prototypical,clothing,faltenrock,faltenrock,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,frucht,frucht,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,frisiertisch,frisiertisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+prototypical_agent,prototypical,profession,fotograf,fotograf,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+prototypical_agent,prototypical,sport,formel 1,formel 1,False,True,False,False,,,
+prototypical_agent,prototypical,tool,fräse,fräse,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,fungus,fungus,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,flugzeug,flugzeug,False,True,True,True,1.0,1.0,0.9772727272727273
+peripheral_agent,peripheral,animal,flamingo,flamingo,False,True,False,False,,,
+peripheral_agent,peripheral,bird,flughuhn,flughuhn,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,faja,faja,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,fasanenbohne,fasanenbohne,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,fensterbank,fensterbank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+peripheral_agent,peripheral,profession,forensiker,forensiker,False,True,False,False,,,
+peripheral_agent,peripheral,sport,fliegenfischen,fliegenfischen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,fibel,fibel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,faserananas,faserananas,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,fahrmoped,fahrmoped,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,falke,falke,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+frequency_based_agent,frequency_based,clothing,frottee,frottee,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,frucht,frucht,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,frisiertisch,frisiertisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,fanfare,fanfare,False,True,True,True,0.4561403508771929,35.0,0.15
+frequency_based_agent,frequency_based,profession,fischer,fischer,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+frequency_based_agent,frequency_based,sport,fitness,fitness,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,fräse,fräse,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,futterkohl,futterkohl,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,fahrzeug,fahrzeug,False,True,False,False,,,
+neutral_agent,neutral,animal,flamingo,flamingo,False,True,False,False,,,
+neutral_agent,neutral,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+neutral_agent,neutral,clothing,faltenrock,faltenrock,False,True,False,False,,,
+neutral_agent,neutral,fruit,felsenbirne,felsenbirne,False,True,False,False,,,
+neutral_agent,neutral,furniture,frisiertisch,frisiertisch,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+neutral_agent,neutral,profession,fotograf,fotograf,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+neutral_agent,neutral,sport,fitness,fitness,False,True,False,False,,,
+neutral_agent,neutral,tool,fräse,fräse,False,True,False,False,,,
+neutral_agent,neutral,vegetable,fettich,fettich,False,True,False,False,,,
+neutral_agent,neutral,vehicle,ferry,ferry,False,True,False,False,,,

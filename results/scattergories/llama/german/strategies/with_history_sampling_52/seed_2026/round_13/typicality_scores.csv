@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tauben,tauben,False,True,False,False,,,
+prototypical_agent,prototypical,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
+prototypical_agent,prototypical,clothing,tunik,tunik,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,traube,traube,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,tür,tür,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,trommel,trommel,False,True,True,True,0.7916666666666666,10.0,0.75
+prototypical_agent,prototypical,profession,techniker,techniker,False,True,True,True,0.6916666666666668,85.0,0.5569948186528497
+prototypical_agent,prototypical,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+prototypical_agent,prototypical,tool,tapezierung,tapezierung,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,taro,taro,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,tunnelbahn,tunnelbahn,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tapir,tapir,False,True,False,False,,,
+peripheral_agent,peripheral,bird,tukan,tukan,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,trikot,trikot,False,True,True,True,0.4000000000000001,60.0,0.23376623376623376
+peripheral_agent,peripheral,fruit,tamaronkel,tamaronkel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,tür,tür,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,turnschlag,turnschlag,False,True,False,False,,,
+peripheral_agent,peripheral,profession,taxateur,taxateur,False,True,False,False,,,
+peripheral_agent,peripheral,sport,tanzsport,tanzsport,False,True,False,False,,,
+peripheral_agent,peripheral,tool,tiegel,tiegel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,taro,taro,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,tandem,tandem,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tukan,tukan,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,taucher,taucher,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,tasche,tasche,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,tange,tange,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,tür,tür,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+frequency_based_agent,frequency_based,profession,techniker,techniker,False,True,True,True,0.6916666666666668,85.0,0.5569948186528497
+frequency_based_agent,frequency_based,sport,turnier,turnier,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,taschenrechner,taschenrechner,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,thymian,thymian,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,taxi,taxi,False,True,True,True,0.9500000000000001,8.0,0.8409090909090909
+neutral_agent,neutral,animal,takin,takin,False,True,False,False,,,
+neutral_agent,neutral,bird,taucherfisch,taucherfisch,False,True,False,False,,,
+neutral_agent,neutral,clothing,tuchrock,tuchrock,False,True,False,False,,,
+neutral_agent,neutral,fruit,traubenfalterpflaume,traubenfalterpflaume,False,True,False,False,,,
+neutral_agent,neutral,furniture,tür,tür,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,tuba,tuba,False,True,True,True,0.5833333333333334,26.0,0.3625
+neutral_agent,neutral,profession,taxexperte,taxexperte,False,True,False,False,,,
+neutral_agent,neutral,sport,tischtennis,tischtennis,False,True,True,True,0.7666666666666666,24.0,0.7602040816326531
+neutral_agent,neutral,tool,trockner,trockner,False,True,False,False,,,
+neutral_agent,neutral,vegetable,tau-schnitte,tau-schnitte,False,True,False,False,,,
+neutral_agent,neutral,vehicle,taxi,taxi,False,True,True,True,0.9500000000000001,8.0,0.8409090909090909
