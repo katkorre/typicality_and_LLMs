@@ -1,9 +1,10 @@
 import re
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import pandas as pd
 
-from components.agent import AgentAnswer
+if TYPE_CHECKING:
+    from components.agent import AgentAnswer
 
 
 def normalize_text(value: str) -> str:
@@ -16,7 +17,7 @@ def normalize_text(value: str) -> str:
 
 
 def score_answers(
-    agent_answers: list[AgentAnswer],
+    agent_answers: list["AgentAnswer"],
     categories: list[str],
     members: dict[str, set[str]],
     round_letter: str,
@@ -101,7 +102,7 @@ def prepare_gold(gold: pd.DataFrame) -> pd.DataFrame:
 
 
 def score_answers_with_typicality(
-    agent_answers: list[AgentAnswer],
+    agent_answers: list["AgentAnswer"],
     gold: pd.DataFrame,
     letter: str,
     categories: list[str],

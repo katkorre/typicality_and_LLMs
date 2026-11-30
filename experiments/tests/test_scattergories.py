@@ -1,17 +1,20 @@
+"""Tests of experiment 4, Scattergories."""
+
+import logging
 from pathlib import Path
 
 import pandas as pd
 import pytest
 
 from components import models
-from components.agent import Agent, AgentAnswer, parse_output
+from components.agent import Agent, AgentAnswer
 from components.game import Scattergories, load_gold
-from components.scoring import score_answers, score_answers_with_typicality
+from utility.scoring import score_answers, score_answers_with_typicality
 
-DATASET = "data/typicalities_dataset.csv"
+DATASET = "../data/typicalities_dataset.csv"
 
 
-class ScriptedModel(models.ScattergoriesModel):
+class ScriptedModel(models.ChatModel):
     """Answers every prompt with the next scripted output."""
 
     def __init__(self, outputs):
@@ -44,37 +47,6 @@ def make_game(**overrides) -> Scattergories:
         model_name="unused",
     )
     return Scattergories(**params | overrides)
-
-
-def test_parse_output_reads_the_first_word():
-    assert parse_output("Cat.") == "cat"
-    assert parse_output('"Bär" ist ein Tier') == "bär"
-    assert parse_output("t-shirt") == "t-shirt"
-    assert parse_output("  ") == ""
-    assert parse_output('" cat') == "cat"
-
-
-def test_parse_output_keeps_a_compound_on_the_first_line():
-    assert parse_output("Ice cream") == "ice cream"
-    assert parse_output("Ice cream scoop") == "ice cream scoop"
-    assert parse_output('"Toaster oven"') == "toaster oven"
-    assert parse_output("Zig Zag\n\nI am at 1545 points.") == "zig zag"
-    assert parse_output("Xenopus is an insect.") == "xenopus"
-    assert parse_output("Ivory soap is used, so I choose Irrigator") == "ivory"
-    assert parse_output("fruit: Fuji") == "fuji"
-    assert parse_output("Werkzeug: Wasserwaage") == "wasserwaage"
-    assert parse_output("Comb\n\nScore: 10 points") == "comb"
-
-
-def test_parse_output_keeps_digits_hyphens_and_trailing_periods():
-    assert parse_output("Queen Mary 2") == "queen mary 2"
-    assert parse_output("MP3 player") == "mp3 player"
-    assert parse_output("Board game.") == "board game"
-    assert parse_output("No. 2 pencil") == "no 2 pencil"
-    assert parse_output("Peanut M&M's") == "peanut mms"
-    assert parse_output("U-Boot") == "u-boot"
-    assert parse_output("X-ray machine") == "x-ray machine"
-    assert parse_output("Yo-yo is a toy I like a lot.") == "yo-yo"
 
 
 def test_prompts_name_the_category_in_their_language():
@@ -208,38 +180,6 @@ def test_every_letter_is_played_once(rounds):
     assert len(game.letter_sequence(1)) == 5
 
 
-def test_random_model_answers_with_the_letter_of_the_prompt():
-    model = models.RandomModel(DATASET)
-    prompts = [
-        Agent("a", None, ["animal"], language, None).build_prompt(letter, "animal")
-        for language in ("english", "german", "spanish")
-        for letter in "cbx"
-    ]
-    model.reseed(1)
-    first = model.generate(prompts)
-    model.reseed(1)
-    assert model.generate(prompts) == first
-    assert all(not word or word[0] == "cbx"[i % 3] for i, word in enumerate(first))
-    assert all(word in model.words for word in first if word)
-
-
-class TemplateTokenizer:
-    """Writes ``prefix`` before every chat prompt."""
-
-    def __init__(self, bos_token, prefix):
-        self.bos_token = bos_token
-        self.prefix = prefix
-
-    def apply_chat_template(self, messages, **kwargs):
-        return self.prefix + messages[0]["content"]
-
-
-def test_bos_is_added_only_when_the_template_lacks_it():
-    assert not models.needs_bos(TemplateTokenizer("<bos>", "<bos><user>"))
-    assert models.needs_bos(TemplateTokenizer("<bos>", "<user>"))
-    assert not models.needs_bos(TemplateTokenizer(None, "<user>"))
-
-
 def test_a_random_game_runs_end_to_end(tmp_path):
     make_game(
         results_dir=str(tmp_path),
@@ -256,7 +196,8 @@ def test_a_random_game_runs_end_to_end(tmp_path):
     assert len(list(games[0].parent.glob("round_*/scores.csv"))) == 4
 
 
-def test_a_finished_game_is_skipped(tmp_path, monkeypatch, capsys):
+def test_a_finished_game_is_skipped(tmp_path, monkeypatch, caplog):
+    caplog.set_level(logging.INFO)
     for seed in (1, 2):
         path = tmp_path / "llama" / "english" / "strategies" / "with_history"
         path = path / f"seed_{seed}"
@@ -273,24 +214,26 @@ def test_a_finished_game_is_skipped(tmp_path, monkeypatch, capsys):
         rounds="with_history",
         seeds=[1, 2],
     ).run()
-    assert "2 already played" in capsys.readouterr().out
+    assert "2 already played" in caplog.text
 
 
 def test_every_condition_is_registered_and_selectable():
     from cinnamon.registry import Registry
 
-    from configurations.keys import GAMES
-    from run import select_keys
+    from run import models_of, select_keys
 
-    valid, invalid = Registry.build(directory=Path.cwd())
-    assert len(invalid) == len(GAMES) * 3 * 2 * 2
+    _, invalid = Registry.build(directory=Path.cwd())
+    models = models_of("scattergories")
+    assert models == {"llama", "gemma", "gpt", "random"}
+    invalid = [key for key in invalid if key.name == "scattergories"]
+    assert len(invalid) == len(models) * 3 * 2 * 2
     assert all(
         "num_rounds=52" in key.tags and "rounds=with_history_sampling" not in key.tags
         for key in invalid
     )
     no_filter = dict.fromkeys(["language", "rounds", "use_strategies", "num_rounds"])
-    for model in GAMES:
-        keys = select_keys([model], no_filter)
+    for model in models:
+        keys = select_keys("scattergories", [model], no_filter)
         assert len(keys) == 3 * 2 * 4
         game = Registry.from_key(keys[0])
         assert isinstance(game, Scattergories) and game.model_tag == model
@@ -301,8 +244,11 @@ def test_every_condition_is_registered_and_selectable():
         "use_strategies": ["false"],
         "num_rounds": ["26"],
     }
-    assert select_keys(["llama"], defaults) == [GAMES["llama"]]
-    german = select_keys(["llama", "gemma"], no_filter | {"language": ["german"]})
+    (default,) = select_keys("scattergories", ["llama"], defaults)
+    assert default.tags == {"llama"}
+    german = select_keys(
+        "scattergories", ["llama", "gemma"], no_filter | {"language": ["german"]}
+    )
     assert len(german) == 2 * 2 * 4
     assert all(Registry.from_key(key).language == "german" for key in german)
 
@@ -327,15 +273,6 @@ def test_summary_averages_the_finished_games_over_seeds(tmp_path):
     assert summary.loc[row, ("count", "english")] == 2
     assert summarize(tmp_path, "valid").loc[row, ("mean", "english")] == 10
     assert format_cells(summary).loc[row, "english"] == "40.0 ± 28.3 (2)"
-
-
-def test_unexpected_stops_are_reported(capsys):
-    from collections import Counter
-
-    models.report_stops(Counter({"end_turn": 5}), expected="end_turn")
-    assert capsys.readouterr().out == ""
-    models.report_stops(Counter({"end_turn": 3, "max_tokens": 2}), expected="end_turn")
-    assert "{'max_tokens': 2}" in capsys.readouterr().out
 
 
 def test_an_interrupted_game_resumes_exactly(tmp_path):
@@ -365,122 +302,6 @@ def test_an_interrupted_game_resumes_exactly(tmp_path):
         for round_idx in range(1, 7):
             path = f"round_{round_idx}/{name}.csv"
             assert (full / path).read_text() == (resumed / path).read_text(), path
-
-
-def fake_sdk(monkeypatch, module, client_class, create):
-    """Install a fake SDK ``module`` whose client records its kwargs."""
-    import sys
-    import types
-    from types import SimpleNamespace
-
-    created = {}
-
-    def make_client(**kwargs):
-        created.update(kwargs)
-        return SimpleNamespace(
-            chat=SimpleNamespace(completions=SimpleNamespace(create=create)),
-            messages=SimpleNamespace(create=create),
-        )
-
-    monkeypatch.setitem(
-        sys.modules, module, types.SimpleNamespace(**{client_class: make_client})
-    )
-    return created
-
-
-def test_openai_model_sends_the_sampling_and_reports_stops(monkeypatch, capsys):
-    from types import SimpleNamespace
-
-    requests = []
-
-    def create(**kwargs):
-        requests.append(kwargs)
-        reason = "length" if len(requests) == 2 else "stop"
-        message = SimpleNamespace(content=None if reason == "length" else "Cat")
-        return SimpleNamespace(
-            choices=[SimpleNamespace(finish_reason=reason, message=message)]
-        )
-
-    created = fake_sdk(monkeypatch, "openai", "OpenAI", create)
-    model = models.OpenAIModel(
-        model_name="gpt", temperature=0.9, base_url=None, reasoning_effort="none"
-    )
-    assert created["max_retries"] == models.API_RETRIES
-    assert model.generate(["a", "b"]) == ["Cat", ""]
-    assert requests[0]["temperature"] == 0.9
-    assert requests[0]["reasoning_effort"] == "none"
-    assert "{'length': 1}" in capsys.readouterr().out
-
-    requests.clear()
-    models.OpenAIModel(
-        model_name="gpt", temperature=None, base_url=None, reasoning_effort=None
-    ).generate(["a"])
-    assert "temperature" not in requests[0] and "reasoning_effort" not in requests[0]
-
-
-def test_claude_model_keeps_the_text_and_reports_stops(monkeypatch, capsys):
-    from types import SimpleNamespace
-
-    requests = []
-
-    def create(**kwargs):
-        requests.append(kwargs)
-        if len(requests) == 2:
-            return SimpleNamespace(stop_reason="refusal", content=[])
-        content = [
-            SimpleNamespace(type="thinking", text="ignored"),
-            SimpleNamespace(type="text", text="Cow"),
-        ]
-        return SimpleNamespace(stop_reason="end_turn", content=content)
-
-    created = fake_sdk(monkeypatch, "anthropic", "Anthropic", create)
-    model = models.ClaudeModel(model_name="claude", max_new_tokens=100, effort="low")
-    assert created["max_retries"] == models.API_RETRIES
-    assert model.generate(["a", "b"]) == ["Cow", ""]
-    assert requests[0]["output_config"] == {"effort": "low"}
-    assert "temperature" not in requests[0]
-    assert "{'refusal': 1}" in capsys.readouterr().out
-
-    requests.clear()
-    models.ClaudeModel(model_name="claude", max_new_tokens=100, effort=None).generate(
-        ["a"]
-    )
-    assert "output_config" not in requests[0]
-
-
-def test_run_applies_the_filters_and_overrides(monkeypatch, capsys):
-    import sys
-
-    import run
-
-    played = []
-
-    class Game:
-        def __init__(self, key, overrides):
-            self.key, self.overrides = key, overrides
-
-        def run(self):
-            played.append(self)
-
-    monkeypatch.setattr(
-        run.Registry, "from_key", lambda key, **overrides: Game(key, overrides)
-    )
-    argv = ["run.py", "--model", "random", "--language", "spanish", "--rounds"]
-    argv += ["with_history", "--use-strategies", "false", "--seeds", "7", "8"]
-    monkeypatch.setattr(sys, "argv", argv + ["--sanity-check"])
-    run.main()
-    assert len(played) == 1
-    assert played[0].overrides == {
-        "seeds": [7, 8],
-        "limit": 3,
-        "results_dir": "results/sanity_check",
-    }
-
-    played.clear()
-    monkeypatch.setattr(sys, "argv", ["run.py", "--model", "random", "--list"])
-    run.main()
-    assert not played
-    assert "24 matching configurations" in capsys.readouterr().out
 
 
 def test_analysis_needs_a_finished_game(tmp_path, monkeypatch, capsys):

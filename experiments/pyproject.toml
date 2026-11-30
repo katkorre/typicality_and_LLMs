@@ -12,9 +12,10 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
-    "cinnamon-core>=2.3.0,<3",
-    "pandas>=2.0",
+    "cinnamon-core>=3.1,<4",
+    "pandas>=3.1",
     "pydantic>=2",
+    "scipy>=1.11",
 ]
 
 [project.optional-dependencies]
@@ -26,7 +27,6 @@ gpu = [
 ]
 # What the API models need.
 api = [
-    "anthropic>=1.9,<2",
     "openai>=3,<4",
 ]
 dev = [
@@ -35,7 +35,7 @@ dev = [
 ]
 
 [tool.setuptools.packages.find]
-include = ["components*", "configurations*"]
+include = ["components*", "configurations*", "utility*"]
 
 [tool.ruff]
 target-version = "py311"

@@ -1,25 +1,107 @@
-# Scattergories with LLMs
+# Typicality experiments with LLMs
 
-This project plays Scattergories with instruction models to probe category
-typicality. In each round, every agent receives a letter and a list of
-categories. It answers each category with one word that starts with the
-letter. The models are Llama 3.1 8B Instruct, Gemma 3 12B Instruct, GPT 5.4
-and Claude Opus 5.5. The games run in English, German and Spanish.
+This project probes whether instruction models judge category typicality like
+humans. Four experiments compare the models with human typicality norms in
+English, German and Spanish. The models are Llama 3.1 8B Instruct, Gemma 3 12B
+Instruct and GPT-5.4.
+
+1. In `rating`, a model rates how typical a member is of its category, from 1
+   to 7.
+2. In `pairwise`, a model chooses the more typical of two members of a
+   category.
+3. In `logprob`, a model answers whether a member is a prototypical example of
+   its category, and the probabilities of yes and no score the member.
+4. In `scattergories`, agents that share one model play Scattergories.
+
+The repository holds three directories. `data` holds the dataset, and
+`experiments` holds this project. `results` holds one subdirectory of outputs
+per experiment. Every command below runs from the `experiments` directory.
+
+The project holds four packages. The package `configurations` registers one
+configuration per experiment and model. The package `components` holds the
+classes that the configurations build. The package `utility` holds the dataset
+loader, the prompts, the answer parsers, the Scattergories scoring and the run
+records. The package `tests` holds one test file per experiment, and further
+files for the models, the utilities and `run.py`.
 
 ## Data
 
-`data/typicalities_dataset.csv` lists category members with their typicality.
-The `concept` column names the category in English. The `english`, `german`
-and `spanish` columns hold a member in each language, and `typ_en`, `typ_de`
-and `typ_es` hold its typicality. A language plays only the categories with
-members in it: 53 in English, 11 in German and 5 in Spanish. The prompt names
-the category in its own language, for example `Möbel` for `furniture`. The
-English name stays the key of the gold members and of the result files.
+`../data/typicalities_dataset.csv` lists category members with their
+typicality. The `concept` column names the category in English. The
+`english`, `german` and `spanish` columns hold a member in each language, and
+`typ_en`, `typ_de` and `typ_es` hold its typicality. An experiment uses only
+the categories with members in its language: 53 in English, 11 in German and
+5 in Spanish. The prompt names the category in its own language, for example
+`Möbel` for `furniture`. The English name stays the key of the members and of
+the result files.
 
-## Games
+## Experiments 1 to 3: rating, pairwise and logprob
 
-Each registered configuration is one experimental condition: a model, a
-language, the use of strategies, and a round setting. The model is a tag of
+These experiments write one directory per model and language, at
+`../results/<experiment>/<model>/<language>`. The file `results.csv` holds the
+results, and `metadata.json` holds the run settings. The rating and logprob
+results copy the dataset rows of the language, indexed by their dataset row
+in the column `row`, and add the model columns. The pairwise results hold one
+row per pair of members.
+
+1. A rating row adds the rating and the raw answer. The answer must be a single
+   digit from 1 to 7, possibly with punctuation around it. Any other answer
+   keeps an empty rating.
+2. A pairwise row holds the dataset rows of the two members, the category,
+   the two members, the winner and the raw answer. Every pair of members of a category is asked once, the member that
+   comes first in the dataset as option A. The answer must be the single
+   letter A or B. A Bradley-Terry model fitted on the winners then scores each
+   member, outside this project.
+3. A logprob row adds the probability and the log-probability of the yes and
+   of the no answer. The log-odds `logp_yes - logp_no` rank the members
+   without the saturation of `p_yes / (p_yes + p_no)`. An answer sums the
+   probabilities of its spellings, such as `Sí` and `Si`.
+
+The logprob scores of a Hugging Face model use float32 logits, projected from
+its last hidden state. Its bfloat16 output layer would round the logits to a
+coarse grid. The whole model must fit on the GPUs, because an offloaded output layer
+holds no weights to read. GPT returns only the 20 likeliest first answer
+tokens, so its probability of an answer can be missing. The run reports how
+many are missing.
+
+The settings in `metadata.json` include the parameters, the prompt and the
+library versions, and the file lists the start of every run. A run resumes
+the rows that `results.csv` lacks. It stops when the recorded settings differ
+from its own, unless the option `--overwrite` discards the results. An answer
+that cannot be parsed is final. A parser accepts an answer only when it is the
+expected choice alone, possibly surrounded by punctuation or markdown, so the
+rating and pairwise answers follow the same rule.
+
+The rating experiment samples every answer with the seed plus the dataset row
+of the member, so an answer does not depend on the order of the members. The
+Hugging Face models of every experiment run PyTorch deterministic algorithms,
+so a rerun on the same hardware, software and seed repeats every answer.
+Deterministic mode changes no sampling distribution, but it slows
+generation. The rating experiment keeps the default sampling of each model, and
+the pairwise experiment decodes greedily. GPT answers with temperature 0.
+
+## Evaluation
+
+The command `uv run python run.py evaluation` compares the rating and logprob
+results with the human norms. For every model and language, it reports the
+Pearson and Spearman correlations with their p-values. A rating correlates
+directly, and a logprob member correlates its log-odds.
+
+The evaluation also maps both scores to the interval from 0 to 1. A rating `r` becomes
+`(r - 1) / 6`, and logprob uses `p_yes / (p_yes + p_no)`. It reports the mean
+and median of the model and of the humans, and their mean difference. It also
+reports that difference per quartile of human typicality, and the share of
+values above 0.9 and below 0.1.
+
+The table goes to
+`../results/<experiment>/evaluation.csv`, one row per model and language.
+
+## Experiment 4: Scattergories
+
+In each round, every agent receives a letter and a list of categories. It
+answers each category with one word that starts with the letter. Each
+registered configuration is one experimental condition: a model, a language,
+the use of strategies, and a round setting. The model is a tag of
 the key, and the other three are variants of a configuration parameter.
 
 A game is either without or with strategies. A game
@@ -73,7 +155,7 @@ member. An output that explains its choice, such as
 
 A configuration plays one game per seed, and the seeds are 42, 2026 and 1337.
 The directory of a game is
-`results/scattergories/<model>/<language>/<strategies or no_strategies>/<setting>/seed_<seed>`,
+`../results/scattergories/<model>/<language>/<strategies or no_strategies>/<setting>/seed_<seed>`,
 with one subdirectory per round. A game with sampling names its setting
 `with_history_sampling_26` or `with_history_sampling_52`.
 
@@ -97,9 +179,10 @@ API models take no seed, so their answers do not repeat exactly.
 
 The cluster runs the Hugging Face models inside an Apptainer image built from
 `cluster/env.def`. Clone the repository on scratch, then submit every job from
-the `llms` directory. The first argument of `cluster/run.sbatch` names the
-model, and the other arguments are the filters of `run.py`. Two jobs must not
-select the same configuration, since both would write the same game.
+the `experiments` directory. The first argument of `cluster/run.sbatch` names
+the experiment and the second the model. The other arguments are the options
+of `run.py`. Two jobs must not select the same configuration, since both would
+write the same table or game.
 
 Both models are gated. Accept their licences on Hugging Face, then store a
 token before the build with `HF_HOME=$SCRATCH/hf_home hf auth login`.
@@ -109,70 +192,91 @@ offline. The models run in bfloat16. Gemma needs about 24 GB of GPU memory.
 
 ## Debugging locally
 
-The model `random` plays without a language model, so a game runs in seconds on
-any machine. It serves only for debugging, and its games go to `results/debug`.
-Each answer is a dataset member, in any language, that starts with the letter
-of the round. The seed fixes the answers. Every round setting is available.
+The model `random` plays Scattergories without a language model, so a game
+runs in seconds on any machine. It serves only for debugging, and its games go
+to `../results/debug`. Each answer is a dataset member, in any language, that
+starts with the letter of the round. The seed fixes the answers. Every round
+setting is available.
 
 ```bash
-uv run python run.py --model random
-uv run python -m components.analysis --results-dir results/debug
+uv run python run.py scattergories --model random
+uv run python -m components.analysis --results-dir ../results/debug
 ```
 
-## Running the API models
+## Running the API model
 
-GPT and Claude need no GPU and run outside the cluster, through
-[uv](https://docs.astral.sh/uv/), with `uv sync --extra api`. A model sends one
-request per agent, category and round, one after another. An English game of
-26 rounds therefore sends 5,512 requests. The clients retry a failed request
-eight times. The log counts the answers that ended for another reason than a
-normal stop, such as a refusal or the token limit, since these read as blanks.
+GPT needs no GPU and runs outside the cluster, through
+[uv](https://docs.astral.sh/uv/), with `uv sync --extra api`. It sends one
+request per prompt, one after another. An English Scattergories game of 26
+rounds therefore sends 5,512 requests, and the English pairwise experiment
+sends one request per pair. The client retries a failed request eight times.
+The log counts the answers that ended for another reason than a normal stop,
+such as a refusal or the token limit, since these read as blanks.
 
 The OpenAI client reads `OPENAI_API_KEY`, and `OPENAI_BASE_URL` for an
-OpenAI-compatible endpoint. The configuration pins the reasoning effort of
-GPT-5.4 to `none`, its documented default, because GPT-5.4 is reported to
-accept a temperature only without reasoning. The Claude client reads `ANTHROPIC_API_KEY`, or
-the profile that `ant auth login` stores. Claude Opus 5.5 accepts no
-temperature and always thinks before it answers. The configuration sets its
-effort to `low`, which keeps the thinking short. A request that Claude refuses
-returns no text, and the game scores it as a blank answer.
+OpenAI-compatible endpoint. Never write a key into a file of the repository.
+The configurations pin the reasoning effort of GPT-5.4 to `none`, its
+documented default, because GPT-5.4 is reported to accept a temperature only
+without reasoning.
 
 ## Reproducing the experiments
 
-Every model plays 24 configurations: 3 languages, 2 strategy settings and 4
-round settings. Each configuration plays 3 seeds. On the cluster, run from the
-`llms` directory:
+On the cluster, build the image once, then check every experiment on 3
+categories into `../results/sanity_check`:
 
 ```bash
 mkdir -p logs
 sbatch cluster/build.sbatch
-sbatch cluster/run.sbatch llama --sanity-check
-sbatch cluster/run.sbatch gemma --sanity-check
-for model in llama gemma; do
-  sbatch cluster/run.sbatch "$model" --rounds without_history
-  sbatch cluster/run.sbatch "$model" --rounds with_history
-  sbatch cluster/run.sbatch "$model" --rounds with_history_sampling --num-rounds 26
-  sbatch cluster/run.sbatch "$model" --rounds with_history_sampling --num-rounds 52
+for experiment in rating pairwise logprob scattergories; do
+  sbatch cluster/run.sbatch "$experiment" llama --sanity-check
+  sbatch cluster/run.sbatch "$experiment" gemma --sanity-check
 done
 ```
 
-The build runs once, before the first job. The sanity checks play every
-configuration with 3 categories into `results/sanity_check`. Each of the eight
-jobs plays one round setting of one model, so the jobs never share a game. A
-job that reaches its time limit continues when the same command is submitted
-again.
+Experiments 1 to 3 run one job per experiment and model, each covering the
+three languages:
 
-The API models play one seed and the three settings of 26 rounds, which keeps
-their cost bounded. They run on a local machine, from the `llms` directory:
+```bash
+for experiment in rating pairwise logprob; do
+  for model in llama gemma; do
+    sbatch cluster/run.sbatch "$experiment" "$model"
+  done
+done
+```
+
+Every model plays 24 Scattergories configurations: 3 languages, 2 strategy
+settings and 4 round settings. Each configuration plays 3 seeds. Each of the
+eight jobs below plays one round setting of one model, so the jobs never share
+a game:
+
+```bash
+for model in llama gemma; do
+  sbatch cluster/run.sbatch scattergories "$model" --rounds without_history
+  sbatch cluster/run.sbatch scattergories "$model" --rounds with_history
+  sbatch cluster/run.sbatch scattergories "$model" \
+    --rounds with_history_sampling --num-rounds 26
+  sbatch cluster/run.sbatch scattergories "$model" \
+    --rounds with_history_sampling --num-rounds 52
+done
+```
+
+A job that reaches its time limit continues when the same command is
+submitted again. GPT runs on a local machine. It plays one Scattergories seed
+and the three settings of 26 rounds, which keeps its cost bounded:
 
 ```bash
 uv sync --extra api
-uv run python run.py --model gpt claude --seeds 42 --sanity-check
-uv run python run.py --model gpt claude --seeds 42 --num-rounds 26 \
+for experiment in rating pairwise logprob; do
+  uv run python run.py "$experiment" --model gpt --sanity-check
+  uv run python run.py "$experiment" --model gpt
+done
+uv run python run.py scattergories --model gpt --seeds 42 --sanity-check
+uv run python run.py scattergories --model gpt --seeds 42 --num-rounds 26 \
     --rounds without_history with_history with_history_sampling
 ```
 
-After every game has finished, the summary reports the points per agent:
+After every game has finished, the summary reports the Scattergories points
+per agent:
 
 ```bash
 uv run python -m components.analysis
@@ -185,33 +289,40 @@ A local run of a Hugging Face model needs a GPU with enough memory for it:
 
 ```bash
 uv sync --extra gpu --extra dev
-uv run python run.py --model llama --sanity-check
+uv run python run.py rating --model llama --sanity-check
 uv run pytest -q
 ```
 
 ## Configuration
 
-The models are registered with
-[cinnamon](https://github.com/nlp-unibo/cinnamon). Each key has the name
-`scattergories`, the namespace `typicality`, and the model as its first tag. A
+The experiments are registered with
+[cinnamon](https://github.com/nlp-unibo/cinnamon). Each configuration registers
+itself with the name of its experiment, the namespace `typicality`, and the
+model as its tag. The evaluation has one key per evaluated experiment. A
 variant adds a tag, such as `language=german` or `rounds=with_history`. A
-default value adds no tag, so the key of English games without strategies and
-without history carries only the model tag.
+default value adds no tag, so the key of the English rating experiment carries
+only the model tag.
 
-The script `run.py` plays every configuration that matches its filters. The
-option `--model` is required. The options `--language`, `--rounds`,
-`--use-strategies` and `--num-rounds` each take one or more values. An omitted
-option matches every value. A key search finds the configurations of each
-model. The filters then compare their values, so a default value is selected
-like any other.
+The script `run.py` runs every configuration of one experiment that matches
+its filters. An omitted `--model` selects every model. The option `--language` takes
+one or more values, and so do the Scattergories filters `--rounds`,
+`--use-strategies` and `--num-rounds`. An omitted option matches every value.
+The registry records the value of every variant of a key, defaults included,
+so a filter selects a default value like any other.
 
 A condition excludes 52 rounds outside `with_history_sampling`, so those
-combinations are never registered. The option `--list` prints the matching keys without playing them.
+combinations are never registered. The option `--list` prints the matching
+keys without running them.
 
-The file `configurations/scattergories.py` sets the dataset, the language,
-the use of strategies, the round setting, the number of agents, the letters
-and the seeds. It also sets each model's name and decoding. The Hugging Face
-models always sample, with temperature 0.8 and top-p 0.9 by default. Sampling
-is what distinguishes the agents of a game without strategies, which share one
-prompt. GPT samples with temperature 0.9. Every model receives the
-prompt as one user message through its chat template.
+The file `configurations/base.py` sets the dataset, the language and the model
+parameters that every experiment shares, deterministic mode included. Each
+experiment has its own file in `configurations`, which also sets each model's
+name and decoding. Each GPT configuration also sets the retries of a failed
+request. The
+Scattergories Hugging Face models sample with temperature 0.8 and top-p 0.9.
+Sampling is what distinguishes the agents of a game without strategies, which
+share one prompt. GPT samples with temperature 0.9 in Scattergories. Every
+model receives the prompt as one user message through its chat template.
+
+The components log their progress through the standard `logging` module, and
+`run.py` prints the log at the INFO level.

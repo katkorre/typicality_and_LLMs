@@ -81,7 +81,7 @@ def main():
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    parser.add_argument("--results-dir", default="results/scattergories", type=Path)
+    parser.add_argument("--results-dir", default="../results/scattergories", type=Path)
     parser.add_argument("--points", choices=COLUMNS, default="game")
     args = parser.parse_args()
     print(format_cells(summarize(args.results_dir, args.points)).to_string())

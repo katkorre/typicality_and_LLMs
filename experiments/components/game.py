@@ -14,6 +14,7 @@ used in an earlier round with the same letter and category then scores 0
 points, and the prompt lists these words.
 """
 
+import logging
 import random
 from collections import defaultdict
 from pathlib import Path
@@ -21,25 +22,24 @@ from pathlib import Path
 import pandas as pd
 
 from components.agent import Agent, AgentAnswer
-from components.models import BACKENDS, ScattergoriesModel
-from components.prompts import STRATEGIES
-from components.scoring import score_answers, score_answers_with_typicality
+from components.models import BACKENDS, ChatModel
+from utility.dataset import load_members, typicality_column
+from utility.prompts import STRATEGIES
+from utility.scoring import score_answers, score_answers_with_typicality
 
-LANGUAGE_CODES = {"english": "en", "german": "de", "spanish": "es"}
+logger = logging.getLogger(__name__)
 
 
 def load_gold(dataset_path: str, language: str) -> pd.DataFrame:
     """Return the members of every category in ``language``, with typicality."""
-    df = pd.read_csv(dataset_path, index_col=0)
-    gold = df[["concept", language, f"typ_{LANGUAGE_CODES[language]}"]].dropna(
-        subset=[language]
-    )
+    members = load_members(dataset_path, language)
+    gold = members[["concept", language, typicality_column(language)]]
     gold.columns = ["category", "member", "typicality"]
     return gold.reset_index(drop=True)
 
 
 def build_agents(
-    llm: ScattergoriesModel,
+    llm: ChatModel,
     categories: list[str],
     language: str,
     use_strategies: bool,
@@ -105,7 +105,7 @@ class Scattergories:
 
     def play_game(
         self,
-        llm: ScattergoriesModel,
+        llm: ChatModel,
         gold: pd.DataFrame,
         categories: list[str],
         letters: str,
@@ -145,7 +145,7 @@ class Scattergories:
             f"Categories: {len(categories)}\n"
             f"Valid words: {sum(len(words) for words in members.values())}\n"
         )
-        print(game_info, flush=True)
+        logger.info(game_info)
 
         totals = {agent.name: 0 for agent in agents}
         used: defaultdict[tuple[str, str], set[str]] = defaultdict(set)
@@ -161,7 +161,7 @@ class Scattergories:
         for round_idx, letter in enumerate(letters, start=1):
             round_path = save_path / f"round_{round_idx}"
             if (round_path / "summary.csv").exists():
-                print(f"Round #{round_idx} - Letter {letter}, already played")
+                logger.info("Round #%d - Letter %s, already played", round_idx, letter)
                 scores_df = pd.read_csv(
                     round_path / "scores.csv", keep_default_na=False, dtype=str
                 )
@@ -172,7 +172,7 @@ class Scattergories:
                 record(scores_df, answers, letter)
                 continue
 
-            print(f"Round #{round_idx} - Letter {letter}", flush=True)
+            logger.info("Round #%d - Letter %s", round_idx, letter)
             llm.reseed(seed * 100 + round_idx)
             used_words = {category: used[letter, category] for category in categories}
             answers, outputs = [], []
@@ -229,12 +229,12 @@ class Scattergories:
         games = [(seed, game_dir / f"seed_{seed}") for seed in self.seeds]
         pending = [game for game in games if not (game[1] / "game_info.txt").exists()]
         done = len(games) - len(pending)
-        print(f"{len(games)} games, {done} already played", flush=True)
+        logger.info("%d games, %d already played", len(games), done)
         if not pending:
             return
 
         llm = BACKENDS[self.backend](dataset_path=self.dataset_path, **self.model_args)
-        print(f"Model loaded: {self.model_args['model_name']}", flush=True)
+        logger.info("Model loaded: %s", self.model_args["model_name"])
 
         gold = load_gold(self.dataset_path, self.language)
         categories = gold["category"].unique().tolist()[: self.limit]
@@ -247,4 +247,4 @@ class Scattergories:
                 seed=seed,
                 save_path=save_path,
             )
-            print(f"Game written to {save_path}", flush=True)
+            logger.info("Game written to %s", save_path)

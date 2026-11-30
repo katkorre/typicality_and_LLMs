@@ -1,14 +1,14 @@
-import re
 from dataclasses import dataclass
 
-from components.models import ScattergoriesModel
-from components.prompts import (
-    CATEGORY_NAMES,
+from components.models import ChatModel
+from utility.parsing import parse_word
+from utility.prompts import (
     SCORES,
     STRATEGIES,
     STRATEGY_HEADER,
     USED_WORDS,
     build_prompt,
+    category_name,
 )
 
 
@@ -21,46 +21,11 @@ class AgentAnswer:
     strategy: str = ""
 
 
-# One to three words. A word starts with a letter or digit and may hold
-# hyphens, apostrophes, ampersands and periods, as in ``No. 2`` or ``M&M's``.
-WORD = r"[^\W_](?:[^\W_]|['&.-])*"
-COMPOUND = rf"{WORD}(?: {WORD}){{0,2}}"
-# A compound, optionally after a label such as the category name and a colon.
-LABELLED_COMPOUND = re.compile(rf"(?:{COMPOUND}: *)?({COMPOUND})")
-
-
-def normalize_word(token: str) -> str:
-    """Keep the letters, digits and inner hyphens of a word, lowercased."""
-    return "".join(ch for ch in token if ch.isalnum() or ch == "-").strip("-").lower()
-
-
-def parse_output(text: str) -> str:
-    """Return the answer in a model output.
-
-    When the first line of the output holds one to three words and nothing
-    else, the answer is that whole line, so ``Ice cream`` reads as
-    ``ice cream`` and ``Queen Mary 2`` as ``queen mary 2``. A label before a
-    colon is dropped, so ``fruit: Fuji`` reads as ``fuji``. Otherwise the
-    answer is the first word of the output, and tokens without a letter or
-    digit, such as an opening quote, are skipped. Each word keeps its
-    letters, digits and inner hyphens, so ``T-shirt.`` reads as ``t-shirt``,
-    as in the gold members.
-    """
-    lines = text.strip().splitlines() or [""]
-    line = " ".join(lines[0].strip().strip("\"'").split())
-    match = LABELLED_COMPOUND.fullmatch(line)
-    if match:
-        tokens = match.group(1).split()
-    else:
-        tokens = [next((t for t in text.split() if normalize_word(t)), "")]
-    return " ".join(w for w in map(normalize_word, tokens) if w)
-
-
 class Agent:
     def __init__(
         self,
         name: str,
-        llm: ScattergoriesModel,
+        llm: ChatModel,
         categories: list[str],
         language: str,
         strategy: str | None = None,
@@ -85,7 +50,7 @@ class Agent:
         with this letter used for this category.
         """
         language = self.language.capitalize()
-        name = CATEGORY_NAMES.get(language, {}).get(category, category)
+        name = category_name(category, language)
         blocks = []
         if self.strategy is not None:
             blocks.append(
@@ -128,7 +93,7 @@ class Agent:
         answer = AgentAnswer(
             agent_name=self.name,
             answers={
-                category: parse_output(out)
+                category: parse_word(out)
                 for category, out in zip(self.categories, outputs)
             },
             strategy=self.strategy or "",
