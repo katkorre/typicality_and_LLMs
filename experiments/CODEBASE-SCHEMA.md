@@ -70,7 +70,7 @@ pandas.
 `FillGap.run` calls `utility.records.check_settings` and
 `utility.dataset.load_members`. Then it calls `Registry.from_key` on its model
 key and `utility.records.record_run`. For every pending member, it calls
-`utility.prompts.category_name`, `utility.prompts.indefinite_article` and the
+`utility.prompts.category_name` and the
 `completion_logprob` method of the model. The module depends on pandas.
 
 ## components.evaluation
@@ -153,7 +153,7 @@ The function `scoring.score_answers_with_typicality` calls
 function `prepare_gold` calls `scoring.normalize_text`. The module `prompts` holds the category
 names with `category_name`, then one section of prompts per experiment:
 `RATING_PROMPTS` by setting with `YES_NO_ANSWERS`, `PAIRWISE_PROMPTS`,
-`FILL_GAP_PROMPTS` by template with `indefinite_article`, and the tables of
+`FILL_GAP_PROMPTS` by template, and the tables of
 Scattergories.
 
 ## tests

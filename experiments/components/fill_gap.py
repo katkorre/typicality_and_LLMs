@@ -1,7 +1,8 @@
 """Experiment 3: score each member as the completion of a sentence with a gap.
 
 A template holds an incomplete sentence about the category, such as
-``One example of a bird is ___.``, and the model receives it as the prompt.
+``One example of the category bird is ___.``, and the model receives it as
+the prompt.
 Each member is scored by teacher forcing its tokens as the answer, so nothing
 is generated or sampled. ``results.csv`` holds the dataset rows of the
 language with the log-probability of the member, its number of tokens, and
@@ -24,7 +25,6 @@ from utility.prompts import (
     CATEGORY_NAMES,
     FILL_GAP_PROMPTS,
     category_name,
-    indefinite_article,
 )
 from utility.records import (
     check_settings,
@@ -88,9 +88,7 @@ class FillGap:
         record_run(self.directory, self.settings, self.overwrite)
         for row, item in pending.iterrows():
             category = category_name(item["concept"], self.language)
-            prompt = self.prompt.format(
-                category=category, article=indefinite_article(category)
-            )
+            prompt = self.prompt.format(category=category)
             logprob, tokens = llm.completion_logprob(prompt, item[self.language])
             df.loc[row, ["scored", *COLUMNS]] = (
                 True,

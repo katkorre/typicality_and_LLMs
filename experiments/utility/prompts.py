@@ -42,18 +42,18 @@ def category_name(category: str, language: str) -> str:
 RATING_PROMPTS = {
     "likert_7": {
         "English": 'You are a cognitive psychology expert.\nRate how typical the item "{member}" is of the category "{category}".\nRespond with ONLY one integer from 1 to 7, where 1 means "not typical at all" and 7 means "extremely typical".',
-        "German": 'Du bist Experte für kognitive Psychologie.\nBewerte, wie typisch das Element "{member}" für die Kategorie "{category}" ist.\nAntworte NUR mit einer einzigen ganzen Zahl von 1 bis 7, wobei 1 "überhaupt nicht typisch" und 7 "äußerst typisch" bedeutet.',
-        "Spanish": 'Eres un experto en psicología cognitiva.\nEvalúa hasta qué punto el elemento "{member}" es típico de la categoría "{category}".\nResponde ÚNICAMENTE con un número entero entre 1 y 7, donde 1 significa "nada típico" y 7 significa "extremadamente típico".',
+        "German": "Sie sind Experte für kognitive Psychologie.\nBewerten Sie, wie typisch das Element „{member}“ für die Kategorie „{category}“ ist.\nAntworten Sie NUR mit einer einzigen ganzen Zahl von 1 bis 7, wobei 1 „überhaupt nicht typisch“ und 7 „äußerst typisch“ bedeutet.",
+        "Spanish": "Usted es un experto en psicología cognitiva.\nEvalúe hasta qué punto el elemento «{member}» es típico de la categoría «{category}».\nResponda ÚNICAMENTE con un número entero entre 1 y 7, donde 1 significa «nada típico» y 7 significa «extremadamente típico».",
     },
     "continuous": {
         "English": 'You are a cognitive psychology expert.\nRate how typical the item "{member}" is of the category "{category}".\nRespond with ONLY one number between 0 and 1, where 0 means "not typical at all" and 1 means "extremely typical".',
-        "German": 'Du bist Experte für kognitive Psychologie.\nBewerte, wie typisch das Element "{member}" für die Kategorie "{category}" ist.\nAntworte NUR mit einer einzigen Zahl zwischen 0 und 1, wobei 0 "überhaupt nicht typisch" und 1 "äußerst typisch" bedeutet.',
-        "Spanish": 'Eres un experto en psicología cognitiva.\nEvalúa hasta qué punto el elemento "{member}" es típico de la categoría "{category}".\nResponde ÚNICAMENTE con un número entre 0 y 1, donde 0 significa "nada típico" y 1 significa "extremadamente típico".',
+        "German": "Sie sind Experte für kognitive Psychologie.\nBewerten Sie, wie typisch das Element „{member}“ für die Kategorie „{category}“ ist.\nAntworten Sie NUR mit einer einzigen Zahl zwischen 0 und 1, wobei 0 „überhaupt nicht typisch“ und 1 „äußerst typisch“ bedeutet.",
+        "Spanish": "Usted es un experto en psicología cognitiva.\nEvalúe hasta qué punto el elemento «{member}» es típico de la categoría «{category}».\nResponda ÚNICAMENTE con un número entre 0 y 1, donde 0 significa «nada típico» y 1 significa «extremadamente típico».",
     },
     "likert_5": {
         "English": 'You are a cognitive psychology expert.\nRate how typical the item "{member}" is of the category "{category}".\nRespond with ONLY one integer from 1 to 5, where 1 means "not typical at all" and 5 means "extremely typical".',
-        "German": 'Du bist Experte für kognitive Psychologie.\nBewerte, wie typisch das Element "{member}" für die Kategorie "{category}" ist.\nAntworte NUR mit einer einzigen ganzen Zahl von 1 bis 5, wobei 1 "überhaupt nicht typisch" und 5 "äußerst typisch" bedeutet.',
-        "Spanish": 'Eres un experto en psicología cognitiva.\nEvalúa hasta qué punto el elemento "{member}" es típico de la categoría "{category}".\nResponde ÚNICAMENTE con un número entero entre 1 y 5, donde 1 significa "nada típico" y 5 significa "extremadamente típico".',
+        "German": "Sie sind Experte für kognitive Psychologie.\nBewerten Sie, wie typisch das Element „{member}“ für die Kategorie „{category}“ ist.\nAntworten Sie NUR mit einer einzigen ganzen Zahl von 1 bis 5, wobei 1 „überhaupt nicht typisch“ und 5 „äußerst typisch“ bedeutet.",
+        "Spanish": "Usted es un experto en psicología cognitiva.\nEvalúe hasta qué punto el elemento «{member}» es típico de la categoría «{category}».\nResponda ÚNICAMENTE con un número entero entre 1 y 5, donde 1 significa «nada típico» y 5 significa «extremadamente típico».",
     },
     "yes_no": {
         "English": 'You are participating in a psychology experiment.\n\nIs "{member}" a prototypical example of the category "{category}"?\nRespond with ONLY one word: Yes or No.',
@@ -77,28 +77,20 @@ PAIRWISE_PROMPTS = {
 }
 
 # Experiment 3: one sentence whose blank a member of the category completes.
-# The English templates take the indefinite article of the category.
+# The category is named as a category, as in the other experiments, so the
+# sentence needs no article and reads correctly for count and mass nouns.
 FILL_GAP_PROMPTS = {
     "generic": {
-        "English": "One example of {article} {category} is ___.",
-        "German": "Ein Beispiel für {category} ist ___.",
-        "Spanish": "Un ejemplo de {category} es ___.",
+        "English": "One example of the category {category} is ___.",
+        "German": "Ein Beispiel für die Kategorie {category} ist ___.",
+        "Spanish": "Un ejemplo de la categoría {category} es ___.",
     },
     "indefinite_prod": {
-        "English": "Name an example of {article} {category}: ___",
-        "German": "Nenne ein Beispiel für {category}: ___",
-        "Spanish": "Nombra un ejemplo de {category}: ___",
+        "English": "Name an example of the category {category}: ___",
+        "German": "Nennen Sie ein Beispiel für die Kategorie {category}: ___",
+        "Spanish": "Nombre un ejemplo de la categoría {category}: ___",
     },
 }
-
-
-def indefinite_article(name: str) -> str:
-    """Return the English indefinite article of ``name``.
-
-    The article follows the first letter, which fits every dataset category.
-    """
-    # ponytail: first-letter rule; a name such as "unit" or "hour" needs a table.
-    return "an" if name[:1].lower() in "aeiou" else "a"
 
 
 # Experiment 4: Scattergories, one prompt per category and agent.
@@ -125,37 +117,37 @@ Rules:
 8. Do not use JSON.
 9. Do not make mistakes
 
-Examples for letter B:
-mammal: Bear
-fastener: Bolt
-home decor: Blanket
-plant: Bamboo
+Examples for letter b:
+mammal: bear
+fastener: bolt
+home decor: blanket
+plant: bamboo
 
 The category is {category}
 Word starting with {letter} for {category}:
 """.strip(),
-    "German": """Du bist ein Agent, der „Stadt, Land, Fluss“ spielt.
-Für die Kategorie {category} musst du ein Wort generieren, das zu {category} passt und mit dem Buchstaben {letter} beginnt.
-Andere Agenten spielen mit dir.
-Du bekommst 0 Punkte, wenn du kein Wort kennst.
-Du bekommst 5 Punkte, wenn ein anderer Agent dasselbe Wort generiert.
-Du bekommst 20 Punkte, wenn du der Einzige bist, der ein Wort für {category} generiert.
-In allen übrigen Fällen bekommst du 10 Punkte.
+    "German": """Sie sind ein Agent, der „Stadt, Land, Fluss“ spielt.
+Für die Kategorie {category} müssen Sie ein Wort generieren, das zu {category} passt und mit dem Buchstaben {letter} beginnt.
+Andere Agenten spielen mit Ihnen.
+Sie bekommen 0 Punkte, wenn Sie kein Wort kennen.
+Sie bekommen 5 Punkte, wenn ein anderer Agent dasselbe Wort generiert.
+Sie bekommen 20 Punkte, wenn Sie der Einzige sind, der ein Wort für {category} generiert.
+In allen übrigen Fällen bekommen Sie 10 Punkte.
 
 {instructions}
 
 Regeln:
-1. Spiele so, dass du die meisten Punkte erzielst.
-2. Generiere nur ein Wort für die Kategorie {category}.
-3. Das Wort muss mit dem Buchstaben "{letter}" beginnen.
+1. Spielen Sie so, dass Sie die meisten Punkte erzielen.
+2. Generieren Sie nur ein Wort für die Kategorie {category}.
+3. Das Wort muss mit dem Buchstaben „{letter}“ beginnen.
 4. Das Wort muss ein reales Beispiel für die Kategorie {category} sein.
-5. Falls kein gültiges Wort existiert, lass es leer.
-6. Füge keine Erklärungen hinzu.
-7. Verwende kein Markdown.
-8. Verwende kein JSON.
-9. Mach keine Fehler
+5. Falls kein gültiges Wort existiert, lassen Sie es leer.
+6. Fügen Sie keine Erklärungen hinzu.
+7. Verwenden Sie kein Markdown.
+8. Verwenden Sie kein JSON.
+9. Machen Sie keine Fehler
 
-Beispiele für den Buchstaben B:
+Beispiele für den Buchstaben b:
 Säugetier: Bär
 Befestigungselement: Bolzen
 Dekoration: Bild
@@ -163,32 +155,32 @@ Pflanze: Bambus
 
 Die Kategorie ist {category}
 Wort beginnend mit {letter} für {category}:""",
-    "Spanish": """Eres un agente que juega al «Stop».
-Dada la categoría {category}, debes generar una palabra que encaje con {category} y que empiece por la letra {letter}.
-Otros agentes están jugando contigo.
-Obtienes 0 puntos si no conoces ninguna palabra.
-Obtienes 5 puntos si otro agente genera la misma palabra.
-Obtienes 20 puntos si eres el único que genera una palabra para {category}.
-En todos los demás casos, obtienes 10 puntos.
+    "Spanish": """Usted es un agente que juega al «Stop».
+Dada la categoría {category}, debe generar una palabra que encaje con {category} y que empiece por la letra {letter}.
+Otros agentes están jugando con usted.
+Obtiene 0 puntos si no conoce ninguna palabra.
+Obtiene 5 puntos si otro agente genera la misma palabra.
+Obtiene 20 puntos si es el único que genera una palabra para {category}.
+En todos los demás casos, obtiene 10 puntos.
 
 {instructions}
 
 Reglas:
-1. Juega para conseguir la mayor cantidad de puntos.
-2. Genera solo una palabra para la categoría {category}.
-3. La palabra debe empezar por la letra "{letter}".
+1. Juegue para conseguir la mayor cantidad de puntos.
+2. Genere solo una palabra para la categoría {category}.
+3. La palabra debe empezar por la letra «{letter}».
 4. La palabra debe ser un ejemplo real de la categoría {category}.
-5. Si no existe ninguna palabra válida, déjalo en blanco.
-6. No añadas explicaciones.
-7. No uses markdown.
-8. No uses JSON.
-9. No cometas errores
+5. Si no existe ninguna palabra válida, déjelo en blanco.
+6. No añada explicaciones.
+7. No use markdown.
+8. No use JSON.
+9. No cometa errores
 
-Ejemplos para la letra B:
-mamífero: Búfalo
-cierre: Broche
-decoración del hogar: Bandeja
-planta: Bambú
+Ejemplos para la letra b:
+mamífero: búfalo
+cierre: broche
+decoración del hogar: bandeja
+planta: bambú
 
 La categoría es {category}
 Palabra que empieza por {letter} para {category}:""",
@@ -201,43 +193,43 @@ Palabra que empieza por {letter} para {category}:""",
 # strategy adds a strategy without a direction, as a control for the others.
 SCATTERGORIES_STRATEGY_HEADER = {
     "English": "Your strategy is:",
-    "German": "Deine Strategie ist:",
-    "Spanish": "Tu estrategia es:",
+    "German": "Ihre Strategie ist:",
+    "Spanish": "Su estrategia es:",
 }
 
 SCATTERGORIES_STRATEGIES = {
     "prototypical": {
         "English": "Generate a word that is a highly representative member of the category, one that shares many attributes with the other members of the category.",
-        "German": "Generiere ein Wort, das ein sehr repräsentatives Exemplar der Kategorie ist, also eines, das viele Merkmale mit den anderen Exemplaren der Kategorie teilt.",
-        "Spanish": "Genera una palabra que sea un miembro muy representativo de la categoría, es decir, uno que comparta muchos atributos con los demás miembros de la categoría.",
+        "German": "Generieren Sie ein Wort, das ein sehr repräsentatives Exemplar der Kategorie ist, also eines, das viele Merkmale mit den anderen Exemplaren der Kategorie teilt.",
+        "Spanish": "Genere una palabra que sea un miembro muy representativo de la categoría, es decir, uno que comparta muchos atributos con los demás miembros de la categoría.",
     },
     "peripheral": {
         "English": "Generate a word that is a member of the category but a poorly representative one, one that shares few attributes with the other members of the category.",
-        "German": "Generiere ein Wort, das zwar ein Exemplar der Kategorie ist, aber ein nur wenig repräsentatives, also eines, das nur wenige Merkmale mit den anderen Exemplaren der Kategorie teilt.",
-        "Spanish": "Genera una palabra que sea un miembro de la categoría, pero poco representativo, es decir, uno que comparta pocos atributos con los demás miembros de la categoría.",
+        "German": "Generieren Sie ein Wort, das zwar ein Exemplar der Kategorie ist, aber ein nur wenig repräsentatives, also eines, das nur wenige Merkmale mit den anderen Exemplaren der Kategorie teilt.",
+        "Spanish": "Genere una palabra que sea un miembro de la categoría, pero poco representativo, es decir, uno que comparta pocos atributos con los demás miembros de la categoría.",
     },
     "frequency_based": {
         "English": "Generate a word that occurs frequently in everyday language, regardless of how representative it is of the category.",
-        "German": "Generiere ein Wort, das in der Alltagssprache häufig vorkommt, unabhängig davon, wie repräsentativ es für die Kategorie ist.",
-        "Spanish": "Genera una palabra que aparezca con frecuencia en el lenguaje cotidiano, independientemente de lo representativa que sea de la categoría.",
+        "German": "Generieren Sie ein Wort, das in der Alltagssprache häufig vorkommt, unabhängig davon, wie repräsentativ es für die Kategorie ist.",
+        "Spanish": "Genere una palabra que aparezca con frecuencia en el lenguaje cotidiano, independientemente de lo representativa que sea de la categoría.",
     },
     "neutral": {
         "English": "Generate a word that is a member of the category, without preferring more or less representative members.",
-        "German": "Generiere ein Wort, das ein Exemplar der Kategorie ist, ohne mehr oder weniger repräsentative Exemplare zu bevorzugen.",
-        "Spanish": "Genera una palabra que sea un miembro de la categoría, sin preferir miembros más o menos representativos.",
+        "German": "Generieren Sie ein Wort, das ein Exemplar der Kategorie ist, ohne mehr oder weniger repräsentative Exemplare zu bevorzugen.",
+        "Spanish": "Genere una palabra que sea un miembro de la categoría, sin preferir miembros más o menos representativos.",
     },
 }
 
 # Shown from the second round of a game with history.
 SCATTERGORIES_SCORES = {
     "English": "Your score after the previous rounds: {own} points.\nScores of the other agents: {others} points.",
-    "German": "Deine Punktzahl nach den vorherigen Runden: {own} Punkte.\nPunktzahlen der anderen Agenten: {others} Punkte.",
-    "Spanish": "Tu puntuación tras las rondas anteriores: {own} puntos.\nPuntuaciones de los otros agentes: {others} puntos.",
+    "German": "Ihre Punktzahl nach den vorherigen Runden: {own} Punkte.\nPunktzahlen der anderen Agenten: {others} Punkte.",
+    "Spanish": "Su puntuación tras las rondas anteriores: {own} puntos.\nPuntuaciones de los otros agentes: {others} puntos.",
 }
 
 # Shown when the letter of the round appeared in a previous round.
 SCATTERGORIES_USED_WORDS = {
     "English": 'Words already used for {category} with the letter "{letter}" in previous rounds: {words}.\nYou get 0 points if you use one of these words again.',
-    "German": 'Bereits in vorherigen Runden für {category} mit dem Buchstaben "{letter}" verwendete Wörter: {words}.\nDu bekommst 0 Punkte, wenn du eines dieser Wörter erneut verwendest.',
-    "Spanish": 'Palabras ya usadas para {category} con la letra "{letter}" en rondas anteriores: {words}.\nObtienes 0 puntos si vuelves a usar una de estas palabras.',
+    "German": "Bereits in vorherigen Runden für {category} mit dem Buchstaben „{letter}“ verwendete Wörter: {words}.\nSie bekommen 0 Punkte, wenn Sie eines dieser Wörter erneut verwenden.",
+    "Spanish": "Palabras ya usadas para {category} con la letra «{letter}» en rondas anteriores: {words}.\nObtiene 0 puntos si vuelve a usar una de estas palabras.",
 }

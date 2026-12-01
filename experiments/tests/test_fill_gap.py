@@ -7,7 +7,6 @@ import pytest
 
 import run
 from conftest import FakeModel
-from utility.prompts import indefinite_article
 
 
 def test_fill_gap_scores_every_member_as_the_completion(dataset, backend, build):
@@ -27,7 +26,7 @@ def test_fill_gap_scores_every_member_as_the_completion(dataset, backend, build)
         -4.0,
     ]
     assert results["scored"].all()
-    assert backend.model.prompts[0] == "Nombra un ejemplo de ropa: ___"
+    assert backend.model.prompts[0] == "Nombre un ejemplo de la categoría ropa: ___"
     assert not backend.model.decodings, "fill_gap generates nothing"
     metadata = json.loads((fill_gap.directory / "metadata.json").read_text())
     assert metadata["settings"]["template"] == "indefinite_prod"
@@ -37,13 +36,12 @@ def test_fill_gap_scores_every_member_as_the_completion(dataset, backend, build)
     assert backend.loads == 1, "finished results build no model"
 
 
-def test_english_templates_take_the_article_of_the_category(dataset, backend, build):
-    """The English templates put the indefinite article before the category."""
+def test_templates_name_the_category_without_an_article(dataset, backend, build):
+    """The templates name the category as a category, so a mass noun such as
+    clothing takes no article."""
     backend.model = FakeModel(completion=lambda prompt, member: (-1.0, 1))
     build("fill_gap", dataset, template="generic", language="english").run()
-    assert "One example of a clothing is ___." in backend.model.prompts
-    assert indefinite_article("animal") == "an"
-    assert indefinite_article("insect") == "an" and indefinite_article("bird") == "a"
+    assert "One example of the category clothing is ___." in backend.model.prompts
 
 
 def test_gpt_does_not_run_fill_gap():
