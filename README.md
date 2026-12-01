@@ -17,9 +17,8 @@ three languages.
 4. **Scattergories.** Agents that share one model play Scattergories, with or
    without a strategy that favors typical or atypical answers.
 
-A category check measures whether the language of the category name changes
-the answers. An evaluation correlates the scores of experiments 1 and 3 with
-the human norms.
+An evaluation compares the results of every experiment with the
+human norms.
 
 | Key | Model | Parameters | GPU memory |
 |---|---|---|---|
@@ -40,7 +39,7 @@ add a float32 copy of the output layer, between 2 and 5 GB.
 |---|---|
 | `data` | The dataset of category members and their human typicality. |
 | `experiments` | The [cinnamon](https://github.com/nlp-unibo/cinnamon) project that runs every experiment. |
-| `notebooks` | One notebook per experiment, for the category check and for the evaluation. |
+| `notebooks` | One notebook per experiment, and one for the evaluation. |
 | `results` | The outputs, one directory per experiment. |
 
 The `Dockerfile` at the root builds the environment for a GPU server.
@@ -49,7 +48,8 @@ The project in `experiments` holds four packages. The package
 `configurations` registers one configuration per experiment and one per
 model. The package `components` holds the classes that the configurations
 build, and `utility` holds the prompts, the dataset loader, the parsers and
-the run records. The package `tests` holds one test file per experiment. The
+the run records. The package `tests` holds one test file per experiment and
+one for the evaluation, the models, the utilities and run.py. The
 file `experiments/CODEBASE-SCHEMA.md` maps the calls between modules.
 
 ## Setup
@@ -109,10 +109,10 @@ uv run python run.py evaluation
 uv run python run.py scattergories --model gpt --list
 ```
 
-The experiments are `rating`, `pairwise`, `fill_gap`, `scattergories` and
-`category_check`. The commands `evaluation` and `analysis` summarize the
-results. The option `--setting` selects the settings of `rating` and
-`category_check`, and `--template` the templates of `fill_gap`. An omitted
+The experiments are `rating`, `pairwise`, `fill_gap` and `scattergories`.
+The command `evaluation` summarizes the results. The option `--setting`
+selects the settings of `rating`, and `--template` the templates of
+`fill_gap`. An omitted
 `--model` or filter selects every value, and a filter that the experiment
 lacks is an error. The option
 `--list` prints the matching configurations without running them. The option
@@ -181,9 +181,10 @@ parameters, the prompt, the model configuration and the library versions.
    of yes and of no. The log-odds `logp_yes - logp_no` rank the members
    without the saturation of `p_yes / (p_yes + p_no)`.
 2. A pairwise row holds the two members of a pair, their dataset rows, the
-   winner and the raw answer. Every pair of a category is asked once, the
-   member that comes first in the dataset as option A. The answer must be the
-   letter A or B.
+   winner and the raw answer. Every pair of a category is asked once. The
+   configuration `seed` and the dataset rows of the two members draw which
+   member is option A, so a resumed run asks every pair in the same order. The
+   answer must be the letter A or B.
 3. A fill-in-the-gap row copies the dataset row of the member. It adds the
    log-probability of the member as the answer to the template, its number of
    tokens, and the mean log-probability per token. The template `generic`
@@ -203,28 +204,34 @@ grid. The whole model must then fit on the GPUs. An answer is scored on the
 tokens that follow the chat text, as the model would generate them. GPT returns only the 20 likeliest first
 answer tokens, so its probability of an answer can be missing.
 
-### Category check
-
-The prompts name each category in their own language, for example `Möbel` for
-`furniture`, while the first runs of experiment 1 named it in English. The
-experiment `category_check` asks the prompt of each setting of experiment 1
-with both names, in German and Spanish. Its `summary.csv` compares the answers
-over the members whose name changes: the ratings, or the log-odds of
-`yes_no`.
-
 ### Evaluation
 
-The evaluation compares the results of `rating` and `fill_gap` with the human
-norms. For every setting or template, model and language, it reports the
-Pearson and Spearman correlations with their p-values. It correlates the
-ratings, the log-odds of `yes_no`, and both the total and the mean
-log-probability of `fill_gap`.
+The evaluation compares the results of every experiment with the human norms,
+for every model and language with results. One configuration evaluates each
+experiment, and an experiment without results is skipped with a warning. The
+table of each experiment goes to `results/<experiment>/evaluation.csv`.
 
-For `rating`, the evaluation also reports the bias of the model on the scale
-from 0 to 1, per quartile of human typicality. A rating from 1 to 7 maps to
-that scale as `(r - 1) / 6`, and a rating from 1 to 5 as `(r - 1) / 4`. The
-setting `yes_no` uses `p_yes / (p_yes + p_no)`. The table goes to
-`results/<experiment>/evaluation.csv`.
+For `rating` and `fill_gap`, the evaluation reports the Pearson and Spearman
+correlations with their p-values, for every setting or template. It correlates
+the ratings, the log-odds of `yes_no`, and both the total and the mean
+log-probability of `fill_gap`. For `rating`, it also reports the bias of the
+model on the scale from 0 to 1, per quartile of human typicality. A rating
+from 1 to 7 maps to that scale as `(r - 1) / 6`, and a rating from 1 to 5 as
+`(r - 1) / 4`. The setting `yes_no` uses `p_yes / (p_yes + p_no)`.
+
+For `pairwise`, a Bradley-Terry model fitted per category on the winners gives
+every member a strength, and the evaluation correlates that strength with the
+human norms. It also reports the unparsed pairs and the share of pairs that
+option A wins, with the share of pairs in which A is more typical by the
+human norms. A gap between the two shows a preference for a position.
+
+For `scattergories`, the evaluation compares the typicality of the members
+that the agents produced with that of the other members with the same initial,
+with the rank-biserial correlation. It also reports the share of valid
+answers, their mean typicality percentile and the points of the agents. A row
+covers all agents of a game, and a game with strategies adds one row per
+agent. Every value is averaged over the seeds, and
+`evaluation_by_seed.csv` holds the values of every game.
 
 ### Scattergories
 
@@ -234,6 +241,13 @@ and a word already used score 0 points. Among the other answers, a shared
 answer scores 5 points and a unique one 10 points. The only scoring answer of
 a category scores 20 points. The valid points count only the answers that are
 members of their own category.
+
+An accented initial vowel counts as its plain
+vowel, so `Águila` starts with A, while `ñ` stays apart from `n`. Some
+members carry a sense in brackets or a slash in the dataset, such as
+`hook (hanging)` or `mono/s`. Such a member answers to the spellings of the
+table `SPELLINGS` in `utility/dataset.py`. The senses of one word in a
+category merge into one member with their mean typicality.
 
 A game without strategies has four agents with the same prompt. A game with
 strategies has one agent per strategy: prototypical, peripheral, frequency
@@ -249,8 +263,8 @@ Every model samples at temperature 0.8, and the open models also with top-p
 0.9. A configuration plays the seeds 42, 2026 and 1337, and GPT, which takes
 no seed, plays only the first. The games go to
 `results/scattergories/<model>/<language>/<strategies>/<rounds>/seed_<seed>`,
-one directory per round. The command `analysis` reports the points per agent,
-averaged over the seeds.
+one directory per round. The command `evaluation` reports the points of the
+agents, averaged over the seeds.
 
 ## Reproducing the paper
 
@@ -287,13 +301,12 @@ write the same results. GPT runs on a local machine, with three settings of
 26 rounds to bound its cost:
 
 ```bash
-for experiment in rating pairwise category_check; do
+for experiment in rating pairwise; do
   uv run python run.py "$experiment" --model gpt
 done
 uv run python run.py scattergories --model gpt --num-rounds 26 \
     --rounds without_history with_history with_history_sampling
 uv run python run.py evaluation
-uv run python run.py analysis
 ```
 
 ## Configuration

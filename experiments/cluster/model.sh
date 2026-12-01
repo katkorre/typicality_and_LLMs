@@ -55,7 +55,7 @@ echo "download $download" >&2
 
 after_download=(--dependency="afterok:$download" --kill-on-invalid-dep=yes)
 jobs=()
-for experiment in rating pairwise fill_gap category_check; do
+for experiment in rating pairwise fill_gap; do
   jobs+=("$(submit "${after_download[@]}" cluster/run.sbatch "$experiment" "$MODEL")")
 done
 for rounds in without_history with_history; do

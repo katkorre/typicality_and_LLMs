@@ -27,7 +27,11 @@ from components.models import ChatModel
 from utility.dataset import load_gold
 from utility.prompts import SCATTERGORIES_STRATEGIES
 from utility.records import model_tag
-from utility.scoring import score_answers, score_answers_with_typicality
+from utility.scoring import (
+    initial,
+    score_answers,
+    score_answers_with_typicality,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -131,8 +135,8 @@ class Scattergories:
         history = self.rounds != "without_history"
         agents = self.build_agents(llm, categories)
         members = {
-            category: set(words.str.strip().str.lower())
-            for category, words in gold.groupby("category")["member"]
+            category: {word for words in spellings for word in words}
+            for category, spellings in gold.groupby("category")["spellings"]
         }
 
         game_info = (
@@ -158,7 +162,7 @@ class Scattergories:
                 totals[agent_name] += int(points)
             for answer in answers:
                 for category, word in answer.answers.items():
-                    if word.startswith(letter.lower()):
+                    if initial(word) == letter.lower():
                         used[letter, category].add(word)
 
         for round_idx, letter in enumerate(letters, start=1):

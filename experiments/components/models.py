@@ -20,6 +20,8 @@ from collections import Counter
 
 import pandas as pd
 
+from utility.scoring import initial
+
 logger = logging.getLogger(__name__)
 
 
@@ -369,6 +371,6 @@ class RandomModel(ChatModel):
         outputs = []
         for prompt in prompts:
             letter = re.search(r'"(\w)"', prompt).group(1).lower()
-            candidates = [word for word in self.words if word.startswith(letter)]
+            candidates = [word for word in self.words if initial(word) == letter]
             outputs.append(self.rng.choice(candidates) if candidates else "")
         return outputs

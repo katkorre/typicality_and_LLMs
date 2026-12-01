@@ -2,39 +2,47 @@
 
 ## run.py
 
-`main` calls `setup` and `experiments`, parses the command line, and calls
-`prepare` with `--list` or `run_experiment` otherwise. The function `setup`
-configures `logging` and calls `Registry.build`. The function `prepare` checks
+The cinnamon decorator `setup` builds the registry over the working directory
+before every call of `main`, and calls `main` when run.py is the script being
+run. `main` calls `configure_logging` and `experiments`, parses the command
+line, and calls `prepare` with `--list` or `run_experiment` otherwise. The
+function `build_registry` calls `configure_logging` and `Registry.build`. The
+function `prepare` checks
 the options with `models_of`, `as_values` and `Registry.retrieve_variant_values`,
 then calls `select_keys`. The
 function `run_experiment` calls `prepare` and `Registry.from_key(key).run()`
 for every selected key, and returns the components. The notebooks call
-`setup`, `prepare` and `run_experiment`.
+`build_registry`, `prepare` and `run_experiment`.
 
 The function `model_repository` calls
 `Registry.retrieve_configuration`, and the cluster scripts `download.sbatch`
-and `remove.sbatch` call it. The functions `models_of` and
-`select_keys` call `Registry.retrieve_keys` and `model_of`, which calls
-`Registry.retrieve_variant_values` and `utility.records.model_tag`. The module
+and `remove.sbatch` call it. The function `models_of` calls
+`Registry.retrieve_keys` and `model_of`, which calls
+`Registry.retrieve_variant_values` and `utility.records.model_tag`. The
+function `select_keys` calls `Registry.retrieve_keys` with variant values, and
+`Registry.retrieve_variant_values` to read the values of each filter. The module
 depends on `configurations.base`.
 
 ## configurations
 
-The module `base` names the namespace of every key in `NAMESPACE`, and
-declares the key of every model, with the open models in `OPEN_MODELS`. Its
+The module `base` declares the cinnamon `Namespace` of every key in
+`NAMESPACE`, and every key with `NAMESPACE.key`: one per model, with the open
+models in `OPEN_MODELS`, and one per experiment and evaluation. Every module
+registers its configurations with these keys. Its
 class `ExperimentConfig` holds the dataset, the language and the `model`
 field, whose variants are the model keys. Its subclass `GenerationConfig` adds the decoding of the experiments
 that generate.
 
 The module `models` registers one configuration per model key, bound to
 `components.models.HFModel`, `OpenAIModel` or `RandomModel`. The modules
-`rating`, `pairwise`, `fill_gap`, `category_check` and `scattergories` each
+`rating`, `pairwise`, `fill_gap` and `scattergories` each
 register one configuration, bound to the component of the experiment. The
-`CategoryCheckConfig` of `category_check` subclasses the `RatingConfig` of
-`rating`. The
-`ScattergoriesConfig` method `model_post_init` adds the condition that limits
-`num_rounds` to games with sampling. The modules `evaluation` and `analysis`
-register `EvaluationConfig` and `AnalysisConfig`.
+`ScattergoriesConfig` method `default` adds the condition that limits
+`num_rounds` to games with sampling. The module `evaluation` registers one
+key named `evaluation` per experiment, tagged with the experiment.
+`CorrelationConfig` registers the keys of `rating` and `fill_gap` through two
+class methods. `PairwiseEvaluationConfig` subclasses it, and
+`ScattergoriesEvaluationConfig` subclasses `EvaluationConfig`.
 
 ## components.rating
 
@@ -50,7 +58,8 @@ The module holds `SCALES`, and depends on pandas.
 ## components.pairwise
 
 `Pairwise.run` calls `utility.records.check_settings`,
-`utility.dataset.load_members` and `Pairwise.pairs`. Then it calls
+`utility.dataset.load_members` and `Pairwise.pairs`, which seeds one
+`random.Random` per pair. Then it calls
 `Registry.from_key` on its model key and `utility.records.record_run`. For
 every batch of pairs, it calls `utility.prompts.category_name`, the `generate`
 method of the model and `utility.parsing.parse_choice`. The module depends on
@@ -64,31 +73,29 @@ key and `utility.records.record_run`. For every pending member, it calls
 `utility.prompts.category_name`, `utility.prompts.indefinite_article` and the
 `completion_logprob` method of the model. The module depends on pandas.
 
-## components.category_check
-
-`CategoryCheck` subclasses `components.rating.Rating`. `CategoryCheck.run`
-calls `utility.records.check_settings`, `Rating.load` and
-`utility.prompts.category_name`. Then it calls `Registry.from_key` on its
-model key and `utility.records.record_run`. For every pending member, it calls
-`Rating.ask` once per name. The run ends with `CategoryCheck.summarize`. The
-method `summarize` calls `scores`, `same` or `flipped`, and `spearman`. The module depends on
-numpy, pandas and scipy.
-
 ## components.evaluation
 
-`Evaluation.run` calls `utility.dataset.typicality_column` and
-`Evaluation.scores` for the results of every setting, model and language, and
-`Evaluation.agreement` for every score. The method `scores` reads
-`components.rating.SCALES`. The method `agreement` calls the scipy functions
-`pearsonr` and `spearmanr`. The module depends on numpy, pandas and scipy.
+`Evaluation.run` calls the `evaluate` method of its subclass.
+`CorrelationEvaluation` subclasses `Evaluation`, and its method `agreement`
+calls the scipy functions `pearsonr` and `spearmanr`. `RatingEvaluation`
+subclasses `CorrelationEvaluation`, and `FillGapEvaluation` subclasses
+`RatingEvaluation`. `RatingEvaluation.evaluate` calls
+`utility.dataset.typicality_column`, the `scores` method of its class for the
+results of every setting, model and language, and `agreement` for every score.
+`RatingEvaluation.scores` reads `components.rating.SCALES`.
 
-## components.analysis
+`PairwiseEvaluation` subclasses `CorrelationEvaluation`. Its method
+`evaluate` calls `PairwiseEvaluation.strengths`,
+`utility.dataset.load_members`, `utility.dataset.typicality_column` and
+`agreement`. The method `strengths` calls `bradley_terry`.
 
-`Analysis.run` calls `Analysis.summarize` and `Analysis.format_cells`. The
-method `summarize` reads the `scores.csv` files of every finished game. The module depends on
-pandas.
+`ScattergoriesEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
+`utility.dataset.load_gold` once per language, and `game_answers`,
+`game_points` and `game_row` for every finished game. The method `game_row`
+calls `utility.scoring.initial` and `rank_biserial`, which calls the scipy function
+`mannwhitneyu`. The module depends on numpy, pandas and scipy.
 
-## components.game
+## components.scattergories
 
 `Scattergories.__init__` calls `Registry.retrieve_configuration` on its model
 key, to read its name and whether it takes a seed. `Scattergories.run` calls
@@ -97,7 +104,8 @@ key, to read its name and whether it takes a seed. `Scattergories.run` calls
 `Scattergories.play_game` for every unfinished game.
 
 `Scattergories.play_game` reads back finished rounds through its local
-`record` and reseeds the model every round. It calls
+`record`, which calls `utility.scoring.initial`, and reseeds the model every
+round. It calls
 `Scattergories.build_agents`, `components.agent.Agent.play`,
 `utility.scoring.score_answers` and
 `utility.scoring.score_answers_with_typicality`. The module depends on
@@ -129,18 +137,20 @@ calls `HFModel.encode`, `HFModel.answer_ids` and
 `OpenAIModel.generate` calls `OpenAIModel.complete` and
 `OpenAIModel.report_stops`. The method `OpenAIModel.answer_logprobs` calls
 `OpenAIModel.complete` and `logsumexp`. `RandomModel` reads the dataset with
-pandas.
+pandas, and `RandomModel.generate` calls `utility.scoring.initial`.
 
 ## utility
 
 `dataset.load_gold` calls `dataset.load_members`, which reads the dataset
-with pandas. `records.check_settings` and `records.record_run` read and write
+with pandas, and `scoring.normalize_text`, and reads `dataset.SPELLINGS`. `records.check_settings` and `records.record_run` read and write
 `metadata.json`. The function `records.model_settings` calls
 `Registry.retrieve_configuration` and `records.model_tag`, and
 `records.library_versions` reads the installed versions. The function
 `parsing.parse_word` calls `parsing.normalize_word`. The function
-`scoring.score_answers_with_typicality` calls `scoring.prepare_gold`, which
-calls `scoring.normalize_text`. The module `prompts` holds the category
+`scoring.score_answers` calls `scoring.normalize_text` and `scoring.initial`.
+The function `scoring.score_answers_with_typicality` calls
+`scoring.prepare_gold`, `scoring.normalize_text` and `scoring.initial`. The
+function `prepare_gold` calls `scoring.normalize_text`. The module `prompts` holds the category
 names with `category_name`, then one section of prompts per experiment:
 `RATING_PROMPTS` by setting with `YES_NO_ANSWERS`, `PAIRWISE_PROMPTS`,
 `FILL_GAP_PROMPTS` by template with `indefinite_article`, and the tables of
@@ -150,10 +160,11 @@ Scattergories.
 
 `tests/conftest.py` builds the registry once, and holds `FakeModel` and the
 fixtures that build a registered experiment with a fake model. The files
-`test_rating.py`, `test_pairwise.py`, `test_fill_gap.py`,
-`test_category_check.py`, `test_scattergories.py` and `test_evaluation.py`
-test one experiment each, and call the `run` method of its component. Every
-test states what it checks in its docstring. The
+`test_rating.py`, `test_pairwise.py`, `test_fill_gap.py` and
+`test_scattergories.py` test one experiment each,
+and call the `run` method of its component. The file `test_evaluation.py`
+tests the evaluation of the four experiments. Every test states what it checks
+in its docstring. The
 file `test_models.py` tests the models, and compares
 `HFModel.answer_logprobs` and `HFModel.completion_logprob` with tiny Llama
 and Gemma 3 models when torch is

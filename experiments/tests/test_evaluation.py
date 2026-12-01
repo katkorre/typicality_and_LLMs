@@ -1,4 +1,4 @@
-"""Tests of the evaluation of experiments 1 and 3."""
+"""Tests of the evaluation of the four experiments."""
 
 import math
 
@@ -7,16 +7,27 @@ import pandas as pd
 import pytest
 from scipy.stats import pearsonr, spearmanr
 
-from components.evaluation import Evaluation
+from components.evaluation import (
+    FillGapEvaluation,
+    PairwiseEvaluation,
+    RatingEvaluation,
+    ScattergoriesEvaluation,
+    bradley_terry,
+    rank_biserial,
+)
 
 QUARTILES = ["low", "mid_low", "mid_high", "high"]
+DATASET = "../data/typicalities_dataset.csv"
+RATING = ("likert_7", "continuous", "likert_5", "yes_no")
 
 
 def agreement(df, setting, score=None):
     """Return the agreement of the first score, or of ``score``, of ``setting``."""
-    scores = Evaluation.scores(df, setting)
+    evaluation = (RatingEvaluation if setting in RATING else FillGapEvaluation)(
+        "unused", QUARTILES
+    )
+    scores = evaluation.scores(df, setting)
     score, unit = scores[score or next(iter(scores))]
-    evaluation = Evaluation("unused", "rating", QUARTILES)
     return evaluation.agreement(score, unit, df["typ_en"])
 
 
@@ -86,18 +97,20 @@ def test_fill_gap_correlates_both_scores_without_a_scale():
     row = agreement(df, "generic", "mean_logprob")
     assert row["spearman_r"] == pytest.approx(spearmanr(df.mean_logprob, df.typ_en)[0])
     assert "model_mean" not in row
-    assert list(Evaluation.scores(df, "generic")) == ["logprob", "mean_logprob"]
+    assert list(FillGapEvaluation.scores(df, "generic")) == ["logprob", "mean_logprob"]
 
 
-def test_evaluation_writes_one_row_per_setting_score_model_and_language(tmp_path):
-    """The evaluation writes one row per results directory and score, and fails
-    without any."""
+def test_evaluation_writes_one_row_per_setting_score_model_and_language(
+    tmp_path, caplog
+):
+    """The evaluation writes one row per results directory and score, and skips an
+    experiment without results with a warning."""
     for setting in ("likert_7", "yes_no"):
         for model in ("gemma", "llama"):
             directory = tmp_path / "rating" / setting / model / "english"
             directory.mkdir(parents=True)
             results(seed=len(model)).to_csv(directory / "results.csv")
-    Evaluation(str(tmp_path), "rating", QUARTILES).run()
+    RatingEvaluation(str(tmp_path), QUARTILES).run()
     table = pd.read_csv(tmp_path / "rating" / "evaluation.csv")
     assert table[["setting", "score", "model"]].values.tolist() == [
         ["likert_7", "rating", "gemma"],
@@ -105,8 +118,9 @@ def test_evaluation_writes_one_row_per_setting_score_model_and_language(tmp_path
         ["yes_no", "log_odds", "gemma"],
         ["yes_no", "log_odds", "llama"],
     ]
-    with pytest.raises(FileNotFoundError):
-        Evaluation(str(tmp_path), "fill_gap", QUARTILES).run()
+    FillGapEvaluation(str(tmp_path), QUARTILES).run()
+    assert "no results under" in caplog.text
+    assert not (tmp_path / "fill_gap" / "evaluation.csv").exists()
 
 
 def test_too_few_scores_report_only_their_number():
@@ -144,3 +158,146 @@ def test_a_tie_on_a_quartile_edge_leaves_that_quartile_empty():
     assert math.isfinite(row["difference_low"]) and math.isfinite(
         row["difference_high"]
     )
+
+
+def test_bradley_terry_orders_the_members_by_their_wins():
+    """Bradley-Terry orders the members by how often they win, and the prior keeps
+    a member that wins every pair finite."""
+    a = np.array([0, 0, 1, 0, 0, 1])
+    b = np.array([1, 2, 2, 1, 2, 2])
+    a_wins = np.array([True, True, True, True, True, True])
+    strength = bradley_terry(a, b, a_wins, prior=1.0)
+    assert strength[0] > strength[1] > strength[2]
+    assert np.isfinite(strength).all()
+    assert strength.sum() == pytest.approx(0)
+
+
+def test_rank_biserial_is_one_when_every_produced_member_is_more_typical():
+    """The rank-biserial correlation is 1 when the produced members are the most
+    typical, -1 when they are the least, and NaN without both groups."""
+    assert rank_biserial([0.8, 0.9], [0.1, 0.2, 0.3])["rank_biserial"] == 1
+    assert rank_biserial([0.1], [0.5, 0.9])["rank_biserial"] == -1
+    assert math.isnan(rank_biserial([], [0.5])["rank_biserial"])
+
+
+def test_pairwise_correlates_the_strengths_and_counts_the_pairs(tmp_path):
+    """Pairwise correlates the Bradley-Terry strength with the norms, ignores pairs
+    without a winner, and reports the share of pairs that A wins."""
+    from utility.dataset import load_members
+
+    members = load_members(DATASET, "english", limit=2)
+    rows = []
+    for category, group in members.groupby("concept", sort=False):
+        ranked = list(group["english"].items())
+        for i, (row_a, a) in enumerate(ranked):
+            for row_b, b in ranked[i + 1 :]:
+                human = members["typ_en"]
+                winner = a if human[row_a] >= human[row_b] else b
+                rows.append((row_a, row_b, category, a, b, winner, "A"))
+    rows[0] = rows[0][:5] + (None, "?")
+    directory = tmp_path / "pairwise" / "llama" / "english"
+    directory.mkdir(parents=True)
+    columns = ["row_a", "row_b", "category", "item_a", "item_b", "winner", "response"]
+    pd.DataFrame(rows, columns=columns).to_csv(directory / "results.csv", index=False)
+
+    PairwiseEvaluation(str(tmp_path), QUARTILES, DATASET, prior=0.1).run()
+    row = pd.read_csv(tmp_path / "pairwise" / "evaluation.csv").iloc[0]
+    assert (row["pairs"], row["unparsed"]) == (len(rows), 1)
+    assert row["n"] == members["typ_en"].notna().sum()
+    assert row["spearman_r"] > 0.95
+    answered = pd.DataFrame(rows[1:], columns=columns)
+    assert row["share_a_wins"] == pytest.approx(
+        (answered["winner"] == answered["item_a"]).mean()
+    )
+    human = members["typ_en"]
+    a_typical = human[answered["row_a"]].values > human[answered["row_b"]].values
+    assert row["share_a_more_typical"] == pytest.approx(a_typical.mean())
+
+
+def write_game(directory, rounds, finished=True):
+    """Write a Scattergories game with one round per ``(letter, answers)``.
+
+    ``answers`` maps an agent to its category, normalized answer, validity,
+    percentile and points.
+    """
+    for index, (letter, answers) in enumerate(rounds, start=1):
+        round_dir = directory / f"round_{index}"
+        round_dir.mkdir(parents=True)
+        (round_dir / "round_info.txt").write_text(f"Round #{index} - Letter {letter}")
+        columns = ["category", "answer_norm", "is_valid", "typicality_percentile"]
+        typicality = pd.DataFrame(
+            [(agent, *values[:4]) for agent, values in answers.items()],
+            columns=["agent", *columns],
+        )
+        typicality.to_csv(round_dir / "typicality_scores.csv", index=False)
+        scores = pd.DataFrame(
+            [(agent, *values[4:]) for agent, values in answers.items()],
+            columns=["agent", "total", "total_valid"],
+        )
+        scores.to_csv(round_dir / "scores.csv", index=False)
+    if finished:
+        (directory / "game_info.txt").write_text("done")
+
+
+def test_scattergories_compares_the_produced_candidates_and_averages_the_seeds(
+    tmp_path, monkeypatch
+):
+    """A game compares the typicality of the produced candidates with the others,
+    gives one row for all agents and one per agent with strategies, and the
+    evaluation averages the finished games over seeds."""
+    candidates = pd.DataFrame(
+        {
+            "category": ["fruit"] * 4,
+            "member": ["apple", "apricot", "avocado", "banana"],
+            "typicality": [0.9, 0.5, 0.2, 0.8],
+        }
+    )
+    candidates["spellings"] = candidates["member"].map(lambda member: (member,))
+    monkeypatch.setattr(
+        "components.evaluation.load_gold", lambda path, language: candidates
+    )
+    game = tmp_path / "scattergories" / "llama" / "english" / "strategies" / "w"
+    for seed, points, finished in ((1, 10, True), (2, 30, True), (3, 99, False)):
+        write_game(
+            game / f"seed_{seed}",
+            [
+                (
+                    "A",
+                    {
+                        "a": ("fruit", "apple", True, 1.0, points, 5),
+                        "b": ("fruit", "axe", False, math.nan, 0, 0),
+                    },
+                )
+            ],
+            finished,
+        )
+
+    ScattergoriesEvaluation(str(tmp_path), DATASET).run()
+    by_seed = pd.read_csv(tmp_path / "scattergories" / "evaluation_by_seed.csv")
+    assert len(by_seed) == 2 * 3
+    table = pd.read_csv(tmp_path / "scattergories" / "evaluation.csv")
+    table = table.set_index("agent")
+    assert table.loc["all", "rank_biserial_mean"] == 1
+    assert table.loc["all", "validity_rate_mean"] == 0.5
+    assert table.loc["all", "points_mean"] == (10 + 30) / 2 / 2
+    assert table.loc["a", "points_mean"] == 20
+    assert table.loc["a", "points_std"] == pytest.approx(14.14, abs=0.01)
+    assert table.loc["a", "valid_points_mean"] == 5
+    assert table.loc["b", "validity_rate_mean"] == 0
+    assert (table["seeds"] == 2).all()
+
+
+def test_scattergories_without_strategies_gives_one_row_per_game(tmp_path):
+    """A game without strategies gives only the row of all its agents, on the real
+    candidates of the dataset."""
+    game = tmp_path / "scattergories" / "random" / "english" / "no_strategies"
+    answers = {
+        "a": ("bird", "rooster", True, 1.0, 3, 3),
+        "b": ("bird", "", False, math.nan, 0, 0),
+    }
+    write_game(game / "without_history" / "seed_1", [("R", answers)])
+    ScattergoriesEvaluation(str(tmp_path), DATASET).run()
+    table = pd.read_csv(tmp_path / "scattergories" / "evaluation.csv")
+    assert table["agent"].tolist() == ["all"]
+    assert table.loc[0, "produced_mean"] == 1
+    assert table.loc[0, "points_mean"] == 1.5

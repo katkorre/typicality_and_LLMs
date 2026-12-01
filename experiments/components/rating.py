@@ -49,6 +49,12 @@ logger = logging.getLogger(__name__)
 
 #: The lowest and the highest rating of each setting that asks for a rating.
 SCALES = {"likert_7": (1, 7), "likert_5": (1, 5), "continuous": (0, 1)}
+#: The columns of results.csv for the rating and the raw answer, in every
+#: setting but yes_no.
+RATING_COLUMNS = ["rating", "response"]
+#: The columns of results.csv for the probability of yes and of no, then their
+#: log-probabilities, in the yes_no setting.
+YES_NO_COLUMNS = ["p_yes", "p_no", "logp_yes", "logp_no"]
 
 
 class Rating:
@@ -64,8 +70,6 @@ class Rating:
         max_new_tokens: int,
         setting: str,
         overwrite: bool,
-        rating_columns: list[str],
-        yes_no_columns: list[str],
     ):
         self.dataset_path = dataset_path
         self.directory = run_dir(str(Path(results_dir) / setting), model, language)
@@ -81,7 +85,7 @@ class Rating:
         self.overwrite = overwrite
         self.prompt = RATING_PROMPTS[setting][language.capitalize()]
         self.answers = YES_NO_ANSWERS[language.capitalize()]
-        self.columns = yes_no_columns if setting == "yes_no" else rating_columns
+        self.columns = YES_NO_COLUMNS if setting == "yes_no" else RATING_COLUMNS
         self.settings = {
             "dataset_path": dataset_path,
             "language": language,
@@ -113,12 +117,13 @@ class Rating:
         response = llm.generate([prompt], **self.decoding)[0]
         return [self.parse(response), response]
 
-    def load(self, results: Path, columns: list[str]) -> pd.DataFrame:
+    def load(self, results: Path) -> pd.DataFrame:
         """Return the results to resume, or the members with empty ``columns``.
 
         The column ``scored`` marks the members with final answers. A column
         whose name holds ``response`` holds text.
         """
+        columns = self.columns
         responses = [column for column in columns if "response" in column]
         if results.exists() and not self.overwrite:
             return pd.read_csv(
@@ -133,7 +138,7 @@ class Rating:
     def run(self):
         check_settings(self.directory, self.settings, self.overwrite)
         results = self.directory / "results.csv"
-        df = self.load(results, self.columns)
+        df = self.load(results)
         pending = df[~df["scored"]]
         logger.info(f"{len(df)} members, {len(pending)} to rate")
         if not pending.empty:

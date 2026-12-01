@@ -34,7 +34,7 @@
 
 set -euo pipefail
 
-EXPERIMENT=${1:?name an experiment: rating, pairwise, fill_gap, category_check or scattergories}
+EXPERIMENT=${1:?name an experiment: rating, pairwise, fill_gap or scattergories}
 MODEL=${2:?name a model: llama, gemma, qwen, ministral, eurollm or salamandra}
 case "$MODEL" in
   llama|gemma|qwen|ministral|eurollm|salamandra) ;;

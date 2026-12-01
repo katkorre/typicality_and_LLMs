@@ -8,13 +8,11 @@ import pytest
 from cinnamon.registry import Registry
 
 import run
-from components.analysis import Analysis
-from components.category_check import CategoryCheck
 from components.evaluation import Evaluation
 from components.fill_gap import FillGap
-from components.game import Scattergories
 from components.pairwise import Pairwise
 from components.rating import Rating
+from components.scattergories import Scattergories
 
 CLASSES = {
     "rating": Rating,
@@ -22,8 +20,6 @@ CLASSES = {
     "fill_gap": FillGap,
     "scattergories": Scattergories,
     "evaluation": Evaluation,
-    "category_check": CategoryCheck,
-    "analysis": Analysis,
 }
 
 
@@ -51,9 +47,7 @@ def test_every_key_builds_the_component_of_its_experiment():
         "salamandra",
         "gpt",
     }
-    assert len(run.select_keys("category_check", None, {})) == 2 * 4 * 7
-    assert len(run.select_keys("evaluation", None, {})) == 2
-    assert len(run.select_keys("analysis", None, {})) == 2
+    assert len(run.select_keys("evaluation", None, {})) == 4
 
 
 def test_every_open_model_names_its_repository():
@@ -167,7 +161,7 @@ def test_run_experiment_takes_python_values(monkeypatch):
     )
     assert components == built and len(built) == 1
     assert built[0].overrides == {"seeds": [7]}
-    run.run_experiment("analysis", overrides={"results_dir": "elsewhere"})
+    run.run_experiment("evaluation", overrides={"results_dir": "elsewhere"})
     assert all(c.overrides == {"results_dir": "elsewhere"} for c in built[1:])
     with pytest.raises(ValueError, match="scattergories only"):
         run.prepare("rating", seeds=[1])

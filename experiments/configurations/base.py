@@ -1,25 +1,36 @@
 from typing import Literal
 
 from cinnamon.configuration import Configuration, Param
-from cinnamon.registry import RegistrationKey
+from cinnamon.registry import Namespace, RegistrationKey
 
 #: The namespace of every registered configuration.
-NAMESPACE = "typicality"
+NAMESPACE = Namespace("typicality")
 
 #: The key of every model, registered in configurations.models. An experiment
 #: selects one through its model field.
-LLAMA = RegistrationKey(name="model", namespace=NAMESPACE, tags={"llama"})
-GEMMA = RegistrationKey(name="model", namespace=NAMESPACE, tags={"gemma"})
-QWEN = RegistrationKey(name="model", namespace=NAMESPACE, tags={"qwen"})
-MINISTRAL = RegistrationKey(name="model", namespace=NAMESPACE, tags={"ministral"})
-EUROLLM = RegistrationKey(name="model", namespace=NAMESPACE, tags={"eurollm"})
-SALAMANDRA = RegistrationKey(name="model", namespace=NAMESPACE, tags={"salamandra"})
-GPT = RegistrationKey(name="model", namespace=NAMESPACE, tags={"gpt"})
-RANDOM = RegistrationKey(name="model", namespace=NAMESPACE, tags={"random"})
+LLAMA = NAMESPACE.key("model", "llama")
+GEMMA = NAMESPACE.key("model", "gemma")
+QWEN = NAMESPACE.key("model", "qwen")
+MINISTRAL = NAMESPACE.key("model", "ministral")
+EUROLLM = NAMESPACE.key("model", "eurollm")
+SALAMANDRA = NAMESPACE.key("model", "salamandra")
+GPT = NAMESPACE.key("model", "gpt")
+RANDOM = NAMESPACE.key("model", "random")
 
 #: The open models, which run on local GPUs. Llama is the default of every
 #: experiment, so the variants of the model field list the others.
 OPEN_MODELS = [LLAMA, GEMMA, QWEN, MINISTRAL, EUROLLM, SALAMANDRA]
+
+#: The key of every experiment, registered in the module named after it. The
+#: evaluation registers one key per experiment, tagged with the experiment.
+RATING = NAMESPACE.key("rating")
+PAIRWISE = NAMESPACE.key("pairwise")
+FILL_GAP = NAMESPACE.key("fill_gap")
+SCATTERGORIES = NAMESPACE.key("scattergories")
+RATING_EVALUATION = NAMESPACE.key("evaluation", "rating")
+PAIRWISE_EVALUATION = NAMESPACE.key("evaluation", "pairwise")
+FILL_GAP_EVALUATION = NAMESPACE.key("evaluation", "fill_gap")
+SCATTERGORIES_EVALUATION = NAMESPACE.key("evaluation", "scattergories")
 
 Language = Literal["english", "german", "spanish"]
 
