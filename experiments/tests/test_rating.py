@@ -30,8 +30,8 @@ def test_rating_decodes_greedily_and_resumes_without_rescoring(dataset, backend,
         "temperature": 0.0,
         "top_p": 0.9,
     }
-    assert '"ropa"' in backend.model.prompts[0]
-    assert '"parte del cuerpo"' in backend.model.prompts[2]
+    assert "«ropa»" in backend.model.prompts[0]
+    assert "«parte del cuerpo»" in backend.model.prompts[2]
 
     build("rating", dataset, setting="likert_7").run()
     assert backend.loads == 1, "finished results build no model"

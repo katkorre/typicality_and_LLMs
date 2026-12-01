@@ -354,8 +354,8 @@ class RandomModel(ChatModel):
     Each answer is a member of any category in the dataset, in any language,
     drawn uniformly among the members that start with the letter of the
     prompt. The letter is the first quoted single letter of the prompt, as in
-    the rule ``The word must start with the letter "c"``. A letter without
-    members gives a blank answer.
+    the rule ``The word must start with the letter "c"``, with the quotes of
+    any prompt language. A letter without members gives a blank answer.
     """
 
     def __init__(self, dataset_path: str, seeded: bool):
@@ -370,7 +370,7 @@ class RandomModel(ChatModel):
     def generate(self, prompts, max_new_tokens=None, temperature=None, top_p=None):
         outputs = []
         for prompt in prompts:
-            letter = re.search(r'"(\w)"', prompt).group(1).lower()
+            letter = re.search(r'["„«](\w)["“»]', prompt).group(1).lower()
             candidates = [word for word in self.words if initial(word) == letter]
             outputs.append(self.rng.choice(candidates) if candidates else "")
         return outputs

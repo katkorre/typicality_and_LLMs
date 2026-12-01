@@ -188,8 +188,8 @@ parameters, the prompt, the model configuration and the library versions.
 3. A fill-in-the-gap row copies the dataset row of the member. It adds the
    log-probability of the member as the answer to the template, its number of
    tokens, and the mean log-probability per token. The template `generic`
-   states "One example of a bird is ___.", and `indefinite_prod` asks "Name an
-   example of a bird: ___". The mean corrects for the length of the member,
+   states "One example of the category bird is ___.", and `indefinite_prod`
+   asks "Name an example of the category bird: ___". The mean corrects for the length of the member,
    since every further token lowers the total. GPT does not run this
    experiment, since its API scores only the first token of an answer.
 
