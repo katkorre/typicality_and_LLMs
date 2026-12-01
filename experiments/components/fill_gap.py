@@ -36,6 +36,10 @@ from utility.records import (
 
 logger = logging.getLogger(__name__)
 
+#: The columns of results.csv: the total log-probability of the member, its
+#: number of tokens and their ratio.
+COLUMNS = ["logprob", "tokens", "mean_logprob"]
+
 
 class FillGap:
     def __init__(
@@ -47,7 +51,6 @@ class FillGap:
         model: RegistrationKey,
         template: str,
         overwrite: bool,
-        columns: list[str],
     ):
         self.dataset_path = dataset_path
         self.directory = run_dir(str(Path(results_dir) / template), model, language)
@@ -56,7 +59,6 @@ class FillGap:
         self.model = model
         self.template = template
         self.overwrite = overwrite
-        self.columns = columns
         self.prompt = FILL_GAP_PROMPTS[template][language.capitalize()]
         self.settings = {
             "dataset_path": dataset_path,
@@ -76,7 +78,7 @@ class FillGap:
             df = pd.read_csv(results, index_col="row")
         else:
             df = load_members(self.dataset_path, self.language, self.limit)
-            df = df.assign(scored=False, **dict.fromkeys(self.columns, math.nan))
+            df = df.assign(scored=False, **dict.fromkeys(COLUMNS, math.nan))
         pending = df[~df["scored"]]
         logger.info(f"{len(df)} members, {len(pending)} to score")
         if pending.empty:
@@ -90,7 +92,7 @@ class FillGap:
                 category=category, article=indefinite_article(category)
             )
             logprob, tokens = llm.completion_logprob(prompt, item[self.language])
-            df.loc[row, ["scored", *self.columns]] = (
+            df.loc[row, ["scored", *COLUMNS]] = (
                 True,
                 logprob,
                 tokens,

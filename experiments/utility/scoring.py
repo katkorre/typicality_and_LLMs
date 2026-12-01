@@ -1,4 +1,5 @@
 import re
+import unicodedata
 from typing import TYPE_CHECKING, Any
 
 import pandas as pd
@@ -14,6 +15,18 @@ def normalize_text(value: str) -> str:
     value = re.sub(r"\s+", " ", value)
     value = re.sub(r"^[\"']|[\"']$", "", value)
     return value
+
+
+def initial(word: str) -> str:
+    """Return the first letter of ``word``, lowercased.
+
+    An accented vowel reads as its plain vowel, so ``Águila`` starts with
+    ``a`` and ``Ärmel`` with ``a``. Any other letter stays, so ``ñ`` is not
+    ``n``.
+    """
+    first = word[:1].lower()
+    plain = unicodedata.normalize("NFD", first)[:1]
+    return plain if plain in "aeiou" else first
 
 
 def score_answers(
@@ -37,7 +50,7 @@ def score_answers(
     used_words = used_words or {}
 
     def scores_points(value: str, category: str) -> bool:
-        return value.startswith(round_letter) and value not in used_words.get(
+        return initial(value) == round_letter and value not in used_words.get(
             category, set()
         )
 
@@ -50,13 +63,13 @@ def score_answers(
 
         for category in categories:
             raw_value = answer.answers.get(category, "")
-            value = raw_value.strip().lower()
+            value = normalize_text(raw_value)
 
             scoring_values = [
                 v
                 for a in agent_answers
                 if scores_points(
-                    v := a.answers.get(category, "").strip().lower(), category
+                    v := normalize_text(a.answers.get(category, "")), category
                 )
             ]
 
@@ -85,20 +98,19 @@ def score_answers(
 
 
 def prepare_gold(gold: pd.DataFrame) -> pd.DataFrame:
-    """Add the rank and the percentile of each member within its category.
+    """Add the rank and the percentile of each member within its category, and
+    give each spelling of a member its own row, in ``member_norm``.
 
-    ``gold`` holds the columns ``category``, ``member`` and ``typicality``.
-    Rank 1 is the most typical member, and a percentile close to 1 is typical.
+    ``gold`` holds the columns of ``utility.dataset.load_gold``. Rank 1 is the
+    most typical member, and a percentile close to 1 is typical.
     """
-    gold = gold.assign(
-        category_norm=gold["category"].map(normalize_text),
-        member_norm=gold["member"].map(normalize_text),
-    )
+    gold = gold.assign(category_norm=gold["category"].map(normalize_text))
     by_category = gold.groupby("category_norm")["typicality"]
-    return gold.assign(
+    gold = gold.assign(
         typicality_rank=by_category.rank(ascending=False, method="min"),
         typicality_percentile=by_category.rank(pct=True),
     )
+    return gold.explode("spellings").rename(columns={"spellings": "member_norm"})
 
 
 def score_answers_with_typicality(
@@ -124,7 +136,7 @@ def score_answers_with_typicality(
             answer_norm = normalize_text(raw_answer)
 
             is_blank = answer_norm == ""
-            starts_with_letter = not is_blank and answer_norm.startswith(letter.lower())
+            starts_with_letter = not is_blank and initial(answer_norm) == letter.lower()
             match = gold[
                 (gold["category_norm"] == normalize_text(category))
                 & (gold["member_norm"] == answer_norm)

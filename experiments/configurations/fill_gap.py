@@ -3,12 +3,10 @@ from typing import Literal
 from cinnamon.configuration import Param
 from cinnamon.registry import RegistrationKey, register_class
 
-from configurations.base import LLAMA, NAMESPACE, OPEN_MODELS, ExperimentConfig
-
-FILL_GAP = "components.fill_gap.FillGap"
+from configurations.base import FILL_GAP, LLAMA, OPEN_MODELS, ExperimentConfig
 
 
-@register_class(name="fill_gap", namespace=NAMESPACE, component=FILL_GAP)
+@register_class(key=FILL_GAP, component="components.fill_gap.FillGap")
 class FillGapConfig(ExperimentConfig):
     results_dir: str = Param(
         "../results/fill_gap",
@@ -31,10 +29,4 @@ class FillGapConfig(ExperimentConfig):
         False,
         description="Discard the results of the template, model and language, and "
         "score again.",
-    )
-    columns: list[str] = Param(
-        ["logprob", "tokens", "mean_logprob"],
-        description="Columns of results.csv for the total log-probability of the "
-        "member, its number of tokens and their ratio. The evaluation reads the "
-        "first and the last by these names.",
     )

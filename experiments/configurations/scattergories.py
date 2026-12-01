@@ -7,19 +7,17 @@ from pydantic import Field
 from configurations.base import (
     GPT,
     LLAMA,
-    NAMESPACE,
     OPEN_MODELS,
     RANDOM,
+    SCATTERGORIES,
     GenerationConfig,
 )
 
 Letter = Annotated[str, Field(pattern=r"^[a-z]$")]
 Rounds = Literal["without_history", "with_history", "with_history_sampling"]
 
-SCATTERGORIES = "components.game.Scattergories"
 
-
-@register_class(name="scattergories", namespace=NAMESPACE, component=SCATTERGORIES)
+@register_class(key=SCATTERGORIES, component="components.scattergories.Scattergories")
 class ScattergoriesConfig(GenerationConfig):
     results_dir: str = Param(
         "../results/scattergories",
@@ -82,9 +80,10 @@ class ScattergoriesConfig(GenerationConfig):
     )
     max_new_tokens: int = Param(30, ge=1)
 
-    def model_post_init(self, context) -> None:
-        super().model_post_init(context)
-        self.add_condition(
+    @classmethod
+    def default(cls) -> "ScattergoriesConfig":
+        config = super().default()
+        config.add_condition(
             name="num_rounds_only_with_sampling",
             condition=lambda config: (
                 config.rounds == "with_history_sampling" or config.num_rounds == 26
@@ -92,3 +91,4 @@ class ScattergoriesConfig(GenerationConfig):
             description="Only a with_history_sampling game has a free number of "
             "rounds; the other settings play one round per letter",
         )
+        return config

@@ -21,11 +21,29 @@ def pair_dataset(tmp_path):
     return path
 
 
-def test_pairs_follow_the_dataset_order(dataset, build):
-    """Pairs are formed within each category, the earlier dataset member as option A."""
+def test_pairs_are_formed_within_each_category(dataset, build):
+    """Pairs are formed within each category, once per pair of members."""
     pairwise = build("pairwise", dataset, language="english")
     members = load_members(str(dataset), "english")
-    assert pairwise.pairs(members) == [(9, 11, "clothing", "poncho", "trousers")]
+    ((row_a, row_b, category, a, b),) = pairwise.pairs(members)
+    assert {row_a, row_b} == {9, 11} and category == "clothing"
+    assert {a, b} == {"poncho", "trousers"}
+
+
+def test_the_seed_draws_the_order_of_every_pair(build):
+    """The seed and the dataset rows draw option A, so the same seed gives the same
+    order and about half the pairs put the later dataset member first."""
+    members = load_members("../data/typicalities_dataset.csv", "english", limit=3)
+    first = build("pairwise", "../data/typicalities_dataset.csv", language="english")
+    again = build("pairwise", "../data/typicalities_dataset.csv", language="english")
+    other = build(
+        "pairwise", "../data/typicalities_dataset.csv", language="english", seed=7
+    )
+    pairs = first.pairs(members)
+    assert pairs == again.pairs(members)
+    assert pairs != other.pairs(members)
+    swapped = sum(row_a > row_b for row_a, row_b, *_ in pairs) / len(pairs)
+    assert 0.45 < swapped < 0.55
 
 
 def test_pairwise_asks_every_pair_once_and_resumes(pair_dataset, backend, build):
@@ -35,12 +53,9 @@ def test_pairwise_asks_every_pair_once_and_resumes(pair_dataset, backend, build)
     pairwise = build("pairwise", pair_dataset, batch_size=2)
     pairwise.run()
     results = pd.read_csv(pairwise.directory / "results.csv", keep_default_na=False)
-    assert results[["row_a", "row_b", "item_a", "item_b"]].values.tolist() == [
-        [0, 3, "Poncho", "Gorro"],
-        [1, 4, "Silla", "Mesa"],
-        [2, 5, "Mano", "Pie"],
-    ]
-    assert results["winner"].tolist() == ["", "Mesa", ""]
+    pairs = [{a, b} for a, b in results[["row_a", "row_b"]].values.tolist()]
+    assert pairs == [{0, 3}, {1, 4}, {2, 5}]
+    assert results["winner"].tolist() == ["", results.loc[1, "item_b"], ""]
     assert "«ropa»" in backend.model.prompts[0]
     assert backend.model.decodings[0]["temperature"] == 0.0
 

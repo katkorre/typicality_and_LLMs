@@ -1,12 +1,10 @@
 from cinnamon.configuration import Param
 from cinnamon.registry import register_class
 
-from configurations.base import NAMESPACE, GenerationConfig
-
-PAIRWISE = "components.pairwise.Pairwise"
+from configurations.base import PAIRWISE, GenerationConfig
 
 
-@register_class(name="pairwise", namespace=NAMESPACE, component=PAIRWISE)
+@register_class(key=PAIRWISE, component="components.pairwise.Pairwise")
 class PairwiseConfig(GenerationConfig):
     results_dir: str = Param(
         "../results/pairwise",
@@ -16,13 +14,10 @@ class PairwiseConfig(GenerationConfig):
         False,
         description="Discard the results of the model and language, and ask again.",
     )
-    choices: str = Param(
-        "AB",
-        description="The answers that name the first and the second member.",
-    )
-    columns: list[str] = Param(
-        ["row_a", "row_b", "category", "item_a", "item_b", "winner", "response"],
-        description="Columns of results.csv. The first two identify a pair.",
+    seed: int = Param(
+        42,
+        description="Seed of the order of every pair. With the dataset rows of "
+        "its two members, it draws which member is option A.",
     )
     batch_size: int = Param(
         64,

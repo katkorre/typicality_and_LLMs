@@ -9,15 +9,13 @@ from cinnamon.registry import Registry
 
 from components import models
 from components.agent import Agent, AgentAnswer
-from components.analysis import Analysis
-from components.game import Scattergories
+from components.scattergories import Scattergories
 from configurations.base import GPT, LLAMA, RANDOM
-from utility.dataset import load_gold
+from utility.dataset import load_gold, load_members
 from utility.records import model_tag
-from utility.scoring import score_answers, score_answers_with_typicality
+from utility.scoring import initial, score_answers, score_answers_with_typicality
 
 DATASET = "../data/typicalities_dataset.csv"
-COLUMNS = {"game": "total", "valid": "total_valid"}
 
 
 class ScriptedModel(models.ChatModel):
@@ -67,12 +65,45 @@ def test_prompts_name_the_category_in_their_language():
 def test_load_gold_keeps_the_members_of_one_language():
     """The gold members of a language keep only the categories with members in it."""
     gold = load_gold(DATASET, "german")
-    assert list(gold.columns) == ["category", "member", "typicality"]
+    assert list(gold.columns) == ["category", "member", "typicality", "spellings"]
     assert gold["member"].notna().all()
     assert "Bär" in set(gold["member"])
     # Categories without German members are not played in German.
     assert "profession" in set(gold["category"])
     assert "jewelry" not in set(gold["category"])
+
+
+def test_a_member_answers_to_every_spelling_of_the_table():
+    """A member that the dataset spells with a sense in brackets or a slash answers
+    to the spellings of the table, and the senses of one word merge into one
+    member with their mean typicality."""
+    english = load_gold(DATASET, "english").set_index(["category", "member"])
+    hook = english.loc[("hardware", "hook")]
+    assert hook["spellings"] == ("hook",)
+    members = load_members(DATASET, "english").set_index("english")
+    senses = members.loc[["hook (door catch)", "hook (hanging)"], "typ_en"]
+    assert hook["typicality"] == pytest.approx(senses.mean())
+    spanish = load_gold(DATASET, "spanish").set_index(["category", "member"])
+    assert spanish.loc[("animal", "mono"), "spellings"] == ("mono", "monos")
+    assert not any("(" in m or "/" in m for m in english.index.get_level_values(1))
+
+
+def test_an_accented_vowel_starts_with_its_plain_vowel():
+    """An accented initial vowel matches the plain letter of the round, and ñ does
+    not match n."""
+    assert [initial(w) for w in ("Águila", "ärmel", "ñandú", "", "Bär")] == [
+        "a",
+        "a",
+        "ñ",
+        "",
+        "b",
+    ]
+    answers = [
+        AgentAnswer("a", {"animal": "águila"}),
+        AgentAnswer("b", {"animal": "ñu"}),
+    ]
+    scores = score_answers(answers, ["animal"], {"animal": {"águila"}}, "a")
+    assert scores["animal_points"].tolist() == [20, 0]
 
 
 def test_score_answers_follows_the_rules():
@@ -128,6 +159,7 @@ def test_typicality_is_read_within_the_category():
             "category": ["animal", "animal", "tool"],
             "member": ["Cat", "Cow", "Chisel"],
             "typicality": [0.9, 0.5, 0.7],
+            "spellings": [("cat",), ("cow",), ("chisel",)],
         }
     )
     answers = [AgentAnswer("a", {"animal": "cow", "tool": "cat"}, "neutral")]
@@ -279,28 +311,6 @@ def test_every_condition_is_registered_and_selectable():
     assert all(Registry.from_key(key).language == "german" for key in german)
 
 
-def test_summary_averages_the_finished_games_over_seeds(tmp_path):
-    """The analysis averages finished games over seeds and ignores unfinished ones."""
-    for seed, points, finished in ((1, 10, True), (2, 30, True), (3, 99, False)):
-        game = tmp_path / "llama" / "english" / "strategies" / "with_history"
-        game = game / f"seed_{seed}"
-        for round_idx in (1, 2):
-            (game / f"round_{round_idx}").mkdir(parents=True)
-            pd.DataFrame(
-                {"agent": ["a", "b"], "total": [points, 0], "total_valid": [5, 0]}
-            ).to_csv(game / f"round_{round_idx}" / "scores.csv", index=False)
-        if finished:
-            (game / "game_info.txt").write_text("done")
-    summary = Analysis(str(tmp_path), "game", COLUMNS).summarize()
-    row = ("llama", "strategies", "with_history", "a")
-    assert summary.loc[row, ("mean", "english")] == 40
-    assert summary.loc[row, ("std", "english")] == pytest.approx(28.28, abs=0.01)
-    assert summary.loc[row, ("count", "english")] == 2
-    valid = Analysis(str(tmp_path), "valid", COLUMNS).summarize()
-    assert valid.loc[row, ("mean", "english")] == 10
-    assert Analysis.format_cells(summary).loc[row, "english"] == "40.0 ± 28.3 (2)"
-
-
 def test_an_interrupted_game_resumes_exactly(tmp_path):
     """A game interrupted mid-round resumes with the same answers as an uninterrupted
     one."""
@@ -329,23 +339,6 @@ def test_an_interrupted_game_resumes_exactly(tmp_path):
         for round_idx in range(1, 7):
             path = f"round_{round_idx}/{name}.csv"
             assert (full / path).read_text() == (resumed / path).read_text(), path
-
-
-def test_analysis_needs_a_finished_game(tmp_path, caplog):
-    """The analysis fails without a finished game, and logs and writes the summary
-    otherwise."""
-    caplog.set_level(logging.INFO)
-    with pytest.raises(FileNotFoundError):
-        Analysis(str(tmp_path), "game", COLUMNS).run()
-    game = tmp_path / "random/english/no_strategies/without_history/seed_1"
-    (game / "round_1").mkdir(parents=True)
-    pd.DataFrame({"agent": ["a"], "total": [5], "total_valid": [0]}).to_csv(
-        game / "round_1/scores.csv", index=False
-    )
-    (game / "game_info.txt").write_text("done")
-    Analysis(str(tmp_path), "game", COLUMNS).run()
-    assert "5.0 ± - (1)" in caplog.text
-    assert (tmp_path / "summary_game.csv").exists()
 
 
 def test_a_model_without_a_seed_plays_only_the_first():

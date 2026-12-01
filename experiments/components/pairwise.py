@@ -1,11 +1,15 @@
 """Experiment 2: choose the more typical of two members of one category.
 
-Every pair of members of a category is asked once, the member that comes first
-in the dataset as option A. The answer must be one of ``choices``, A or B.
-``results.csv`` holds one row per pair, in the order of ``columns``: the
-dataset rows of both members, the category, both members, the winner and the
-raw answer. A Bradley-Terry model fitted on the winners gives each member a
-typicality score; the fit is not part of this component.
+Every pair of members of a category is asked once. Each pair draws which
+member is option A from ``seed`` and the dataset rows of both members, so a
+preference for a position spreads over the members instead of favoring those
+that come first in the dataset. The draw depends on nothing else, so a run
+that resumes asks every pair in the same order. The answer must be one of
+``CHOICES``. ``results.csv`` holds one row per pair, in the order of
+``COLUMNS``: the dataset rows of option A and option B, the category, both
+members, the winner and the raw answer.
+``components.evaluation.PairwiseEvaluation`` fits a Bradley-Terry model on the
+winners, which gives each member a typicality score.
 
 The results grow by one batch of pairs at a time, so a run that stops resumes
 at its first missing pair. An answer that cannot be parsed is final and keeps
@@ -14,6 +18,7 @@ an empty winner.
 
 import itertools
 import logging
+import random
 
 import pandas as pd
 from cinnamon.registry import RegistrationKey, Registry
@@ -31,6 +36,11 @@ from utility.records import (
 
 logger = logging.getLogger(__name__)
 
+#: The answers that name option A and option B, as the prompts ask for them.
+CHOICES = "AB"
+#: The columns of results.csv. The first two identify a pair.
+COLUMNS = ["row_a", "row_b", "category", "item_a", "item_b", "winner", "response"]
+
 
 class Pairwise:
     def __init__(
@@ -44,8 +54,7 @@ class Pairwise:
         top_p: float,
         max_new_tokens: int,
         overwrite: bool,
-        choices: str,
-        columns: list[str],
+        seed: int,
         batch_size: int,
     ):
         self.dataset_path = dataset_path
@@ -59,8 +68,7 @@ class Pairwise:
             "top_p": top_p,
         }
         self.overwrite = overwrite
-        self.choices = choices
-        self.columns = columns
+        self.seed = seed
         self.batch_size = batch_size
         self.prompt = PAIRWISE_PROMPTS[language.capitalize()]
         self.settings = {
@@ -68,7 +76,8 @@ class Pairwise:
             "language": language,
             "limit": limit,
             **self.decoding,
-            "choices": choices,
+            "choices": CHOICES,
+            "seed": seed,
             **model_settings(model),
             "prompt": self.prompt,
             "category_names": CATEGORY_NAMES.get(language.capitalize()),
@@ -77,21 +86,29 @@ class Pairwise:
 
     def pairs(self, members: pd.DataFrame) -> list[tuple]:
         """Return the dataset rows, category and members of every pair of
-        members of each category, in dataset order."""
-        return [
-            (row_a, row_b, category, a, b)
-            for category, group in members.groupby("concept", sort=False)
-            for (row_a, a), (row_b, b) in itertools.combinations(
+        members of each category, option A first.
+
+        A string seeds the draw of each pair, and Python hashes a string seed
+        with SHA-512, so the draw repeats in every process.
+        """
+        pairs = []
+        for category, group in members.groupby("concept", sort=False):
+            for first, second in itertools.combinations(
                 group[self.language].items(), 2
-            )
-        ]
+            ):
+                draw = random.Random(f"{self.seed}:{first[0]}:{second[0]}").random()
+                (row_a, a), (row_b, b) = (
+                    (second, first) if draw < 0.5 else (first, second)
+                )
+                pairs.append((row_a, row_b, category, a, b))
+        return pairs
 
     def run(self):
         check_settings(self.directory, self.settings, self.overwrite)
         results = self.directory / "results.csv"
         done = set()
         if results.exists() and not self.overwrite:
-            asked = pd.read_csv(results, usecols=self.columns[:2])
+            asked = pd.read_csv(results, usecols=COLUMNS[:2])
             done = set(asked.itertuples(index=False, name=None))
         members = load_members(self.dataset_path, self.language, self.limit)
         todo = [pair for pair in self.pairs(members) if pair[:2] not in done]
@@ -114,11 +131,11 @@ class Pairwise:
             ]
             rows = []
             for pair, response in zip(batch, llm.generate(prompts, **self.decoding)):
-                choice = parse_choice(response, self.choices)
+                choice = parse_choice(response, CHOICES)
                 failures += choice is None
-                winner = dict(zip(self.choices, pair[3:5])).get(choice)
+                winner = dict(zip(CHOICES, pair[3:5])).get(choice)
                 rows.append((*pair, winner, response))
-            pd.DataFrame(rows, columns=self.columns).to_csv(
+            pd.DataFrame(rows, columns=COLUMNS).to_csv(
                 results, mode="a", header=not results.exists(), index=False
             )
         logger.info(f"{failures} of {len(todo)} answers could not be parsed")

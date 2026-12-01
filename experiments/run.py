@@ -10,19 +10,15 @@
     python run.py scattergories --model gemma --rounds with_history_sampling \\
         --num-rounds 52 --seeds 42
     python run.py scattergories --model llama --list    # list the matches
-    python run.py evaluation                            # rating and fill_gap
-    python run.py analysis                              # Scattergories points
-    python run.py category_check --model llama gemma    # translated vs English
+    python run.py evaluation                            # every experiment
 
 The experiments are rating (1), pairwise (2), fill_gap (3) and scattergories
 (4). Rating has four settings: likert_7, continuous, likert_5 and yes_no, the
 probabilities of yes and no. Fill_gap has the templates generic and
-indefinite_prod. The evaluation compares the rating and fill_gap results with
-the human norms, and category_check compares the rating answers to translated
-and English category names. The analysis summarizes the points of the
-Scattergories games. A filter that is not given matches every value, and a
-filter that an experiment lacks is an error. Rating, pairwise, fill_gap and
-category_check resume their results, unless --overwrite discards them. The
+indefinite_prod. The evaluation compares the results of every experiment with
+the human norms. A filter that is not given matches every value, and a filter
+that an experiment lacks is an error. Rating, pairwise and fill_gap resume
+their results, unless --overwrite discards them. The
 option --seeds replaces the seeds of the Scattergories games, and a seed names
 its game directory. A model without a seed, such as GPT, plays only the first.
 A sanity check uses the first 3 categories and writes under
@@ -34,7 +30,7 @@ import argparse
 import logging
 from pathlib import Path
 
-from cinnamon.registry import RegistrationKey, Registry
+from cinnamon.registry import Registry, setup
 
 from configurations.base import NAMESPACE
 from utility.records import model_tag
@@ -50,7 +46,7 @@ FILTERS = {
     "num_rounds": ["26", "52"],
 }
 #: The experiments that write results tables, which resume or overwrite.
-TABLES = ("rating", "pairwise", "fill_gap", "category_check")
+TABLES = ("rating", "pairwise", "fill_gap")
 
 
 def model_of(key) -> str | None:
@@ -61,7 +57,7 @@ def model_of(key) -> str | None:
 
 def model_repository(model: str) -> str:
     """Return the Hugging Face repository of the open model named ``model``."""
-    key = RegistrationKey(name="model", namespace=NAMESPACE, tags={model})
+    key = NAMESPACE.key("model", model)
     return Registry.retrieve_configuration(registration_key=key).model_name
 
 
@@ -76,29 +72,41 @@ def select_keys(
 ) -> list:
     """Return the keys of ``experiment`` and ``models`` that match ``filters``.
 
-    ``None`` selects every model. The registry records the value of every
-    variant parameter of a key, its default included, so the model and the
-    filters compare those values without building a configuration.
+    ``None`` selects every model or value. A filter value is the lowercase
+    text of a variant value, such as ``"true"`` for ``True``. The registry
+    searches the values of every variant parameter, defaults included, without
+    building a configuration.
     """
     keys = Registry.retrieve_keys(names=experiment, namespaces=NAMESPACE)
-    return [
-        key
-        for key in sorted(keys, key=str)
-        if (models is None or model_of(key) in models)
-        and all(
-            values is None
-            or str(Registry.retrieve_variant_values(key)[name]).lower() in values
-            for name, values in filters.items()
-        )
-    ]
+    if models is not None:
+        keys = [
+            key
+            for model in models
+            for key in Registry.retrieve_keys(
+                keys=keys, variants={"model": NAMESPACE.key("model", model)}
+            )
+        ]
+    for name, values in filters.items():
+        if values is None:
+            continue
+        known = {
+            str(value).lower(): value
+            for value in (Registry.retrieve_variant_values(key)[name] for key in keys)
+        }
+        keys = [
+            key
+            for text in values
+            if text in known
+            for key in Registry.retrieve_keys(keys=keys, variants={name: known[text]})
+        ]
+    return sorted(keys, key=str)
 
 
-def setup(directory: Path):
-    """Log at the INFO level and build the registry over ``directory``.
+def configure_logging():
+    """Log at the INFO level.
 
     The registry logs the timing of every build step at the INFO level, so its
-    own logger stays at WARNING. Invalid keys are the variant combinations that
-    a condition excludes.
+    own logger stays at WARNING.
     """
     logging.basicConfig(
         level=logging.INFO,
@@ -106,6 +114,12 @@ def setup(directory: Path):
         force=True,
     )
     logging.getLogger("cinnamon").setLevel(logging.WARNING)
+
+
+def build_registry(directory: Path):
+    """Configure the logging and build the registry over ``directory``, for a
+    notebook. The command line builds it through ``setup``."""
+    configure_logging()
     Registry.build(directory=directory)
 
 
@@ -183,7 +197,7 @@ def run_experiment(
     return their components.
 
     ``overrides`` replaces further parameters of every configuration, such as
-    the results directory of the analysis.
+    the results directory of the evaluation.
     """
     keys, prepared = prepare(experiment, models, **options)
     overrides = prepared | (overrides or {})
@@ -197,8 +211,14 @@ def run_experiment(
     return components
 
 
+@setup(logging_level=None)
 def main():
-    setup(Path.cwd())
+    """Parse the command line and run, or list, the matching configurations.
+
+    ``setup`` builds the registry over the working directory before every
+    call, and calls this function when run.py is the script being run.
+    """
+    configure_logging()
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
@@ -226,7 +246,3 @@ def main():
             run_experiment(args.experiment, args.model, **options)
     except ValueError as error:
         parser.error(str(error))
-
-
-if __name__ == "__main__":
-    main()
