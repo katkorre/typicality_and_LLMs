@@ -268,14 +268,71 @@ agents, averaged over the seeds.
 
 ## Reproducing the paper
 
-The cluster runs the open models inside an Apptainer image. Clone the
-repository on scratch, store a Hugging Face token with
-`HF_HOME=$SCRATCH/hf_home hf auth login`, and submit every job from the
-`experiments` directory:
+The open models run on a Slurm cluster inside an Apptainer image. GPT runs on
+a local machine. The scripts in `experiments/cluster` request the partition
+`sbuild` for the build, the downloads and the removals, and `l40s` for the
+experiments. Another cluster needs its own names in the `#SBATCH --partition`
+line of each script.
+
+### Setting up the cluster
+
+The jobs keep the image in `experiments` and the Hugging Face cache under
+`$SCRATCH/hf_home`. The scripts set `SCRATCH` to `/scratch.hpc/$USER` when the
+cluster does not set it. Set up the cluster once, from a login node:
+
+1. Export `SCRATCH`, since the commands below read it.
+2. Install uv and clone the repository on scratch.
+3. Accept the licences of Llama and Gemma on their Hugging Face pages.
+4. Store a Hugging Face token in the cache that the jobs read.
+
+```bash
+export SCRATCH=${SCRATCH:-/scratch.hpc/$USER}
+curl -LsSf https://astral.sh/uv/install.sh | sh
+git clone https://github.com/katkorre/typicality_and_LLMs.git \
+    "$SCRATCH/typicality_and_LLMs"
+cd "$SCRATCH/typicality_and_LLMs/experiments"
+HF_HOME="$SCRATCH/hf_home" uvx --from huggingface_hub hf auth login
+```
+
+Apptainer exists only on the compute nodes, so `hf` runs through uv on the
+login node. The download jobs read the token from `$SCRATCH/hf_home`, not from
+the default cache in the home directory.
+
+### Building the image
+
+Submit every job from the `experiments` directory. A job writes its log into
+`experiments/logs`. The build job builds the image `env.sif` and checks that
+the registry holds valid configurations:
 
 ```bash
 mkdir -p logs
 sbatch cluster/build.sbatch
+```
+
+Wait until `squeue -u "$USER"` no longer lists the job. The log
+`logs/build_<job id>.log` then ends with `done`. Every other job stops at once
+when `env.sif` is missing.
+
+### Running a sanity check
+
+A sanity check downloads Llama and runs experiment 1 on 3 categories. The
+experiment job starts once the download succeeds:
+
+```bash
+download=$(sbatch --parsable cluster/download.sbatch llama | cut -d ';' -f 1)
+sbatch --dependency="afterok:$download" --kill-on-invalid-dep=yes \
+    cluster/run.sbatch rating llama --sanity-check
+```
+
+The results go to `results/sanity_check`, and the log of the experiment to
+`logs/typicality_<job id>.log`. Llama stays in the cache, so the full run does
+not download it again.
+
+### Running the open models
+
+The full run submits one chain of jobs per model:
+
+```bash
 after=
 for model in llama gemma qwen ministral eurollm salamandra; do
   after=$(cluster/model.sh "$model" ${after:+--after "$after"} | tail -n 1)
@@ -289,16 +346,29 @@ jobs. A job on the build partition downloads the model into
 in parallel. Once every experiment job succeeds, a last job removes the model
 from the cache, and the next model starts downloading.
 
-A job that fails or
-reaches its time limit cancels the jobs that wait for it, and the model stays
-on disk. Running the loop again from that model resumes its unfinished
-experiments.
+A job that fails or reaches its time limit of 24 hours cancels the jobs that
+wait for it, including those of the later models. The model stays on disk, and
+the end of the job log states the reason. Start the loop again with the list
+from that model, such as `for model in qwen ministral eurollm salamandra`. The
+unfinished experiments of that model then resume.
 
 The script `cluster/run.sbatch` also runs one experiment of a downloaded
 model, and `cluster/download.sbatch` and `cluster/remove.sbatch` take a model
 key alone. Two jobs must not select the same configuration, since both would
-write the same results. GPT runs on a local machine, with three settings of
-26 rounds to bound its cost:
+write the same results.
+
+### Running GPT and the evaluation
+
+The cluster writes the results into the `results` directory of the clone on
+scratch. Copy them from the repository root of the local machine, where
+`<cluster>` is the login node and `<scratch>` the value of `$SCRATCH`:
+
+```bash
+rsync -av <cluster>:<scratch>/typicality_and_LLMs/results/ results/
+```
+
+GPT runs from the `experiments` directory, with three settings of 26 rounds to
+bound its cost. The evaluation then covers every model:
 
 ```bash
 for experiment in rating pairwise; do
