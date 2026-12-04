@@ -1,8 +1,9 @@
 from cinnamon.configuration import Configuration, Param
-from cinnamon.registry import register_class, register_method
+from cinnamon.registry import RegistrationKey, register_class, register_method
 
 from configurations.base import (
     FILL_GAP_EVALUATION,
+    MIXED_EFFECTS_EVALUATION,
     PAIRWISE_EVALUATION,
     RATING_EVALUATION,
     SCATTERGORIES_EVALUATION,
@@ -24,13 +25,6 @@ class CorrelationConfig(EvaluationConfig):
 
     @classmethod
     @register_method(
-        key=RATING_EVALUATION, component="components.evaluation.RatingEvaluation"
-    )
-    def rating(cls) -> "CorrelationConfig":
-        return cls.default()
-
-    @classmethod
-    @register_method(
         key=FILL_GAP_EVALUATION, component="components.evaluation.FillGapEvaluation"
     )
     def fill_gap(cls) -> "CorrelationConfig":
@@ -38,9 +32,21 @@ class CorrelationConfig(EvaluationConfig):
 
 
 @register_class(
+    key=RATING_EVALUATION, component="components.evaluation.RatingEvaluation"
+)
+class ParsedCorrelationConfig(CorrelationConfig):
+    first_line_models: list[str] = Param(
+        ["llama"],
+        description="Models whose answers also count when only their first line "
+        "parses, since these models follow a valid answer with an explanation. "
+        "The answers of the other models count only when they parse whole.",
+    )
+
+
+@register_class(
     key=PAIRWISE_EVALUATION, component="components.evaluation.PairwiseEvaluation"
 )
-class PairwiseEvaluationConfig(CorrelationConfig):
+class PairwiseEvaluationConfig(ParsedCorrelationConfig):
     dataset_path: str = Param(
         "../data/typicalities_dataset.csv",
         description="CSV file with the category members and their human typicality.",
@@ -62,4 +68,33 @@ class ScattergoriesEvaluationConfig(EvaluationConfig):
     dataset_path: str = Param(
         "../data/typicalities_dataset.csv",
         description="CSV file with the category members and their human typicality.",
+    )
+
+
+@register_class(
+    key=MIXED_EFFECTS_EVALUATION,
+    component="components.evaluation.MixedEffectsEvaluation",
+)
+class MixedEffectsConfig(EvaluationConfig):
+    dataset_path: str = Param(
+        "../data/typicalities_dataset.csv",
+        description="CSV file with the category members and their human typicality.",
+    )
+    evaluations: dict[str, RegistrationKey] = Param(
+        {
+            "rating": RATING_EVALUATION,
+            "pairwise": PAIRWISE_EVALUATION,
+            "fill_gap": FILL_GAP_EVALUATION,
+        },
+        description="The evaluation of each experiment, which supplies the "
+        "scores of its members.",
+    )
+    scores: dict[str, list[str]] = Param(
+        {
+            "rating": ["likert_7", "rating"],
+            "pairwise": ["pairwise", "bradley_terry_position"],
+            "fill_gap": ["generic", "logprob"],
+        },
+        description="The setting and the score of each experiment that the "
+        "mixed models fit, as named in its evaluation.csv.",
     )

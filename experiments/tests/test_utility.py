@@ -4,7 +4,7 @@ import pytest
 
 from configurations.base import LLAMA
 from utility.dataset import load_members
-from utility.parsing import parse_choice, parse_number, parse_word
+from utility.parsing import parse_answer, parse_choice, parse_number, parse_word
 from utility.records import check_settings, record_run, run_dir
 
 
@@ -38,6 +38,23 @@ def test_parse_number_accepts_a_lone_number_in_range():
         assert parse_number(text, 0, 1) == number
     for text in ["-0.2", "1.5", "0.8 (typical)", "about 0.8", "", "0..8"]:
         assert parse_number(text, 0, 1) is None
+
+
+def test_parse_answer_tells_parser_errors_from_generation_errors():
+    """A whole answer parses exactly, an answer followed by an explanation parses on
+    its first line, and an answer without a valid first line is invalid."""
+
+    def likert(text):
+        return parse_choice(text, [str(n) for n in range(1, 8)])
+
+    assert parse_answer("5\n", likert) == ("5", "exact")
+    assert parse_answer('5\n\nDie Kategorie "Beruf" um', likert) == ("5", "first_line")
+    assert parse_answer("No puedo responder a esa pregunta.", likert) == (
+        None,
+        "invalid",
+    )
+    assert parse_answer("8\n\nToo high", likert) == (None, "invalid")
+    assert parse_answer("", likert) == (None, "invalid")
 
 
 def test_the_record_keeps_settings_and_runs(tmp_path):

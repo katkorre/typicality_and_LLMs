@@ -47,7 +47,7 @@ def test_every_key_builds_the_component_of_its_experiment():
         "salamandra",
         "gpt",
     }
-    assert len(run.select_keys("evaluation", None, {})) == 4
+    assert len(run.select_keys("evaluation", None, {})) == 5
 
 
 def test_every_open_model_names_its_repository():

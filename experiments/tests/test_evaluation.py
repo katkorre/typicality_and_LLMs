@@ -5,6 +5,7 @@ import math
 import numpy as np
 import pandas as pd
 import pytest
+from cinnamon.registry import Registry
 from scipy.stats import pearsonr, spearmanr
 
 from components.evaluation import (
@@ -13,8 +14,11 @@ from components.evaluation import (
     RatingEvaluation,
     ScattergoriesEvaluation,
     bradley_terry,
+    mixed_effects,
     rank_biserial,
 )
+from configurations.base import MIXED_EFFECTS_EVALUATION
+from utility.dataset import load_members, typicality_column
 
 QUARTILES = ["low", "mid_low", "mid_high", "high"]
 DATASET = "../data/typicalities_dataset.csv"
@@ -23,8 +27,10 @@ RATING = ("likert_7", "continuous", "likert_5", "yes_no")
 
 def agreement(df, setting, score=None):
     """Return the agreement of the first score, or of ``score``, of ``setting``."""
-    evaluation = (RatingEvaluation if setting in RATING else FillGapEvaluation)(
-        "unused", QUARTILES
+    evaluation = (
+        RatingEvaluation("unused", QUARTILES, [])
+        if setting in RATING
+        else FillGapEvaluation("unused", QUARTILES)
     )
     scores = evaluation.scores(df, setting)
     score, unit = scores[score or next(iter(scores))]
@@ -37,10 +43,13 @@ def results(n=40, seed=0):
     human = rng.uniform(0, 1, n)
     logodds = 12 * (human - 0.5) + rng.normal(0, 1, n)
     p_yes = 1 / (1 + np.exp(-logodds))
+    rating = np.clip(np.round(1 + 6 * human + rng.normal(0, 0.5, n)), 1, 7)
     return pd.DataFrame(
         {
+            "concept": "bird",
             "typ_en": human,
-            "rating": np.clip(np.round(1 + 6 * human + rng.normal(0, 0.5, n)), 1, 7),
+            "rating": rating,
+            "response": [f"{r:.0f}" for r in rating],
             "p_yes": p_yes,
             "p_no": 1 - p_yes,
             "logp_yes": np.log(p_yes),
@@ -110,7 +119,7 @@ def test_evaluation_writes_one_row_per_setting_score_model_and_language(
             directory = tmp_path / "rating" / setting / model / "english"
             directory.mkdir(parents=True)
             results(seed=len(model)).to_csv(directory / "results.csv")
-    RatingEvaluation(str(tmp_path), QUARTILES).run()
+    RatingEvaluation(str(tmp_path), QUARTILES, []).run()
     table = pd.read_csv(tmp_path / "rating" / "evaluation.csv")
     assert table[["setting", "score", "model"]].values.tolist() == [
         ["likert_7", "rating", "gemma"],
@@ -121,6 +130,26 @@ def test_evaluation_writes_one_row_per_setting_score_model_and_language(
     FillGapEvaluation(str(tmp_path), QUARTILES).run()
     assert "no results under" in caplog.text
     assert not (tmp_path / "fill_gap" / "evaluation.csv").exists()
+
+
+def test_only_first_line_models_keep_answers_followed_by_an_explanation(tmp_path):
+    """The evaluation parses the raw answers again: every model keeps its exact
+    answers, a first-line model also keeps an answer followed by an explanation,
+    and the row counts the answers of each parse status."""
+    df = results()
+    df["rating"] = math.nan
+    df.loc[:9, "response"] = df.loc[:9, "response"] + "\n\nThis rating is based on"
+    df.loc[10, "response"] = "No puedo responder a esa pregunta."
+    for model in ("gemma", "llama"):
+        directory = tmp_path / "rating" / "likert_7" / model / "english"
+        directory.mkdir(parents=True)
+        df.to_csv(directory / "results.csv")
+    RatingEvaluation(str(tmp_path), QUARTILES, ["llama"]).run()
+    table = pd.read_csv(tmp_path / "rating" / "evaluation.csv").set_index("model")
+    counts = ["exact", "first_line", "invalid"]
+    assert table.loc["gemma", counts].tolist() == [29, 10, 1]
+    assert table.loc["llama", counts].tolist() == [29, 10, 1]
+    assert (table.loc["gemma", "n"], table.loc["llama", "n"]) == (29, 39)
 
 
 def test_too_few_scores_report_only_their_number():
@@ -166,10 +195,29 @@ def test_bradley_terry_orders_the_members_by_their_wins():
     a = np.array([0, 0, 1, 0, 0, 1])
     b = np.array([1, 2, 2, 1, 2, 2])
     a_wins = np.array([True, True, True, True, True, True])
-    strength = bradley_terry(a, b, a_wins, prior=1.0)
+    strength, advantage = bradley_terry(a, b, a_wins, prior=1.0)
     assert strength[0] > strength[1] > strength[2]
     assert np.isfinite(strength).all()
     assert strength.sum() == pytest.approx(0)
+    assert advantage == 1.0
+
+
+def test_bradley_terry_with_position_recovers_the_advantage_of_option_a():
+    """When option A wins more often than its strength explains, the position fit
+    recovers that advantage, and its strengths follow the true ones more closely
+    than those of the plain fit."""
+    rng = np.random.default_rng(0)
+    true = rng.normal(0, 1, 30)
+    pairs = np.array([(i, j) for i in range(30) for j in range(30) if i != j])
+    a, b = pairs[rng.permutation(len(pairs))[:400]].T
+    theta = 3.0
+    odds = theta * np.exp(true[a] - true[b])
+    a_wins = rng.random(len(a)) < odds / (1 + odds)
+    plain, one = bradley_terry(a, b, a_wins, prior=0.1)
+    fitted, advantage = bradley_terry(a, b, a_wins, prior=0.1, position=True)
+    assert one == 1.0
+    assert advantage == pytest.approx(theta, rel=0.3)
+    assert np.corrcoef(fitted, true)[0, 1] >= np.corrcoef(plain, true)[0, 1]
 
 
 def test_rank_biserial_is_one_when_every_produced_member_is_more_typical():
@@ -193,16 +241,21 @@ def test_pairwise_correlates_the_strengths_and_counts_the_pairs(tmp_path):
             for row_b, b in ranked[i + 1 :]:
                 human = members["typ_en"]
                 winner = a if human[row_a] >= human[row_b] else b
-                rows.append((row_a, row_b, category, a, b, winner, "A"))
+                response = "A" if winner == a else "B\n\nBecause"
+                rows.append((row_a, row_b, category, a, b, winner, response))
     rows[0] = rows[0][:5] + (None, "?")
     directory = tmp_path / "pairwise" / "llama" / "english"
     directory.mkdir(parents=True)
     columns = ["row_a", "row_b", "category", "item_a", "item_b", "winner", "response"]
     pd.DataFrame(rows, columns=columns).to_csv(directory / "results.csv", index=False)
 
-    PairwiseEvaluation(str(tmp_path), QUARTILES, DATASET, prior=0.1).run()
-    row = pd.read_csv(tmp_path / "pairwise" / "evaluation.csv").iloc[0]
-    assert (row["pairs"], row["unparsed"]) == (len(rows), 1)
+    PairwiseEvaluation(str(tmp_path), QUARTILES, DATASET, 1.0, ["llama"]).run()
+    table = pd.read_csv(tmp_path / "pairwise" / "evaluation.csv")
+    assert table["score"].tolist() == ["bradley_terry", "bradley_terry_position"]
+    row = table.iloc[0]
+    first_line = sum(response.startswith("B") for *_, response in rows)
+    assert row["pairs"] == len(rows)
+    assert (row["first_line"], row["invalid"]) == (first_line, 1)
     assert row["n"] == members["typ_en"].notna().sum()
     assert row["spearman_r"] > 0.95
     answered = pd.DataFrame(rows[1:], columns=columns)
@@ -301,3 +354,71 @@ def test_scattergories_without_strategies_gives_one_row_per_game(tmp_path):
     assert table["agent"].tolist() == ["all"]
     assert table.loc[0, "produced_mean"] == 1
     assert table.loc[0, "points_mean"] == 1.5
+
+
+def mixed_data(slopes: dict, n=300, seed=0, spread=0.5) -> pd.DataFrame:
+    """Members of 10 concepts per language, whose norms follow the score with the
+    slope of their language, plus an intercept per concept with SD ``spread``."""
+    rng = np.random.default_rng(seed)
+    parts = []
+    for language, slope in slopes.items():
+        score = rng.normal(size=n)
+        concept = rng.integers(0, 10, n)
+        human = slope * score + rng.normal(0, spread, 10)[concept] + rng.normal(size=n)
+        parts.append(
+            pd.DataFrame({"score": score, "human": human, "concept": concept}).assign(
+                language=language
+            )
+        )
+    return pd.concat(parts, ignore_index=True)
+
+
+def test_mixed_effects_recovers_the_slopes_and_tests_their_difference():
+    """Standardized slopes follow the order of the true slopes, and the
+    likelihood-ratio test separates different slopes from equal ones."""
+    row = mixed_effects(
+        mixed_data({"english": 2.0, "german": 1.0, "spanish": 0.2}), True
+    )
+    assert row["n"] == 900 and row["converged"]
+    assert row["slope_english"] > row["slope_german"] > row["slope_spanish"] > 0
+    assert row["lr_p"] < 0.001
+    equal = mixed_effects(
+        mixed_data({"english": 1.0, "german": 1.0, "spanish": 1.0}), True
+    )
+    assert equal["lr_p"] > 0.01
+
+
+def test_mixed_effects_evaluation_fits_every_member_and_the_shared_ones(tmp_path):
+    """The evaluation fits the selected score of every model with all three
+    languages, on every member and on the members rated in every language, and
+    skips a model that lacks a language."""
+    rng = np.random.default_rng(0)
+    for model, languages in (
+        ("llama", ["english", "german", "spanish"]),
+        ("gemma", ["english"]),
+    ):
+        for language in languages:
+            df = load_members(DATASET, language)
+            human = df[typicality_column(language)].fillna(0.5)
+            rating = np.clip(np.round(1 + 6 * human + rng.normal(0, 1, len(df))), 1, 7)
+            df = df.assign(rating=rating, response=[f"{r:.0f}" for r in rating])
+            directory = tmp_path / "rating" / "likert_7" / model / language
+            directory.mkdir(parents=True)
+            df.to_csv(directory / "results.csv")
+    Registry.from_key(MIXED_EFFECTS_EVALUATION, results_dir=str(tmp_path)).run()
+    table = pd.read_csv(tmp_path / "mixed_effects" / "evaluation.csv")
+    assert table[["experiment", "model", "subset"]].values.tolist() == [
+        ["rating", "llama", "all"],
+        ["rating", "llama", "shared"],
+    ]
+    all_members, shared = table["n"]
+    assert shared < all_members
+    assert table["category_intercepts"].tolist() == ["random", "fixed"]
+    assert (table[["slope_english", "slope_german", "slope_spanish"]] > 0).all().all()
+
+
+def test_a_group_variance_on_the_boundary_does_not_converge():
+    """Without any concept intercept, the group variance lies on zero, and the fit
+    reports no convergence although statsmodels marks it converged."""
+    data = mixed_data({"english": 1.0, "german": 1.0, "spanish": 1.0}, spread=0)
+    assert not mixed_effects(data, True)["converged"]

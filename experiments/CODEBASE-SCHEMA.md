@@ -39,10 +39,13 @@ The module `models` registers one configuration per model key, bound to
 register one configuration, bound to the component of the experiment. The
 `ScattergoriesConfig` method `default` adds the condition that limits
 `num_rounds` to games with sampling. The module `evaluation` registers one
-key named `evaluation` per experiment, tagged with the experiment.
-`CorrelationConfig` registers the keys of `rating` and `fill_gap` through two
-class methods. `PairwiseEvaluationConfig` subclasses it, and
-`ScattergoriesEvaluationConfig` subclasses `EvaluationConfig`.
+key named `evaluation` per experiment, tagged with the experiment, and one
+tagged `mixed_effects`. `CorrelationConfig` registers the key of `fill_gap`
+through a class method. Its subclass `ParsedCorrelationConfig` registers the
+key of `rating`, and `PairwiseEvaluationConfig` subclasses it.
+`ScattergoriesEvaluationConfig` and `MixedEffectsConfig` subclass
+`EvaluationConfig`. The field `evaluations` of `MixedEffectsConfig` holds the
+keys of the rating, pairwise and fill_gap evaluations.
 
 ## components.rating
 
@@ -51,7 +54,7 @@ calls `utility.dataset.load_members`. Then it calls `Registry.from_key` on its
 model key and `utility.records.record_run`. For every pending member, it calls
 `utility.prompts.category_name` and `Rating.ask`. The method `ask` calls the
 `answer_logprobs` method of the model in the `yes_no` setting. In the other
-settings, it calls the `generate` method of the model and `Rating.parse`,
+settings, it calls the `generate` method of the model and `parse_rating`,
 which calls `utility.parsing.parse_choice` or `utility.parsing.parse_number`.
 The module holds `SCALES`, and depends on pandas.
 
@@ -76,24 +79,36 @@ key and `utility.records.record_run`. For every pending member, it calls
 ## components.evaluation
 
 `Evaluation.run` calls the `evaluate` method of its subclass.
-`CorrelationEvaluation` subclasses `Evaluation`, and its method `agreement`
-calls the scipy functions `pearsonr` and `spearmanr`. `RatingEvaluation`
-subclasses `CorrelationEvaluation`, and `FillGapEvaluation` subclasses
-`RatingEvaluation`. `RatingEvaluation.evaluate` calls
-`utility.dataset.typicality_column`, the `scores` method of its class for the
-results of every setting, model and language, and `agreement` for every score.
-`RatingEvaluation.scores` reads `components.rating.SCALES`.
+`CorrelationEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
+the `members` method of its subclass and `agreement` for every entry, and
+`agreement` calls the scipy functions `pearsonr` and `spearmanr`. The
+function `reparse` calls `utility.parsing.parse_answer` for every raw answer.
+`RatingEvaluation` subclasses `CorrelationEvaluation`, and `FillGapEvaluation`
+subclasses `RatingEvaluation`. `RatingEvaluation.members` calls `reparse` with
+`components.rating.parse_rating` in the settings of
+`components.rating.SCALES`, `utility.dataset.typicality_column`, and the
+`scores` method of its class for the results of every setting, model and
+language. `RatingEvaluation.scores` reads `components.rating.SCALES`.
 
 `PairwiseEvaluation` subclasses `CorrelationEvaluation`. Its method
-`evaluate` calls `PairwiseEvaluation.strengths`,
-`utility.dataset.load_members`, `utility.dataset.typicality_column` and
-`agreement`. The method `strengths` calls `bradley_terry`.
+`members` calls `reparse` with `utility.parsing.parse_choice` and
+`components.pairwise.CHOICES`, `utility.dataset.load_members`,
+`utility.dataset.typicality_column`, and `PairwiseEvaluation.strengths` without
+and with the position advantage. The method `strengths` calls
+`bradley_terry`.
+
+`MixedEffectsEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
+`Registry.from_keys` on its `evaluations`, their `members` methods, and
+`mixed_effects` for every model, on all members and on the shared ones. The
+function `mixed_effects` calls the statsmodels functions `mixedlm` and `ols`,
+and the scipy function `chi2.sf`.
 
 `ScattergoriesEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
 `utility.dataset.load_gold` once per language, and `game_answers`,
 `game_points` and `game_row` for every finished game. The method `game_row`
 calls `utility.scoring.initial` and `rank_biserial`, which calls the scipy function
-`mannwhitneyu`. The module depends on numpy, pandas and scipy.
+`mannwhitneyu`. The module depends on cinnamon, numpy, pandas, scipy and
+statsmodels.
 
 ## components.scattergories
 
@@ -146,7 +161,8 @@ with pandas, and `scoring.normalize_text`, and reads `dataset.SPELLINGS`. `recor
 `metadata.json`. The function `records.model_settings` calls
 `Registry.retrieve_configuration` and `records.model_tag`, and
 `records.library_versions` reads the installed versions. The function
-`parsing.parse_word` calls `parsing.normalize_word`. The function
+`parsing.parse_word` calls `parsing.normalize_word`, and `parsing.parse_answer`
+calls the parser that it receives. The function
 `scoring.score_answers` calls `scoring.normalize_text` and `scoring.initial`.
 The function `scoring.score_answers_with_typicality` calls
 `scoring.prepare_gold`, `scoring.normalize_text` and `scoring.initial`. The
