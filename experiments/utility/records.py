@@ -44,11 +44,21 @@ def library_versions() -> dict[str, str]:
     return versions
 
 
-def check_settings(directory: Path, settings: dict, overwrite: bool):
+def check_settings(
+    directory: Path,
+    settings: dict,
+    overwrite: bool,
+    results: str | None = "results.csv",
+):
     """Raise ValueError when ``directory`` holds results of other settings,
-    unless this run overwrites them."""
+    unless this run overwrites them.
+
+    The results are the file ``results`` of the directory. With None, every
+    recorded run counts as results, as for a run that writes many files.
+    """
     metadata = directory / "metadata.json"
-    if overwrite or not (directory / "results.csv").exists() or not metadata.exists():
+    missing = results is not None and not (directory / results).exists()
+    if overwrite or missing or not metadata.exists():
         return
     recorded = json.loads(metadata.read_text())["settings"]
     if recorded != json.loads(json.dumps(settings)):

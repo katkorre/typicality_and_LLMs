@@ -107,3 +107,52 @@ def test_parse_word_keeps_digits_hyphens_and_trailing_periods():
     assert parse_word("U-Boot") == "u-boot"
     assert parse_word("X-ray machine") == "x-ray machine"
     assert parse_word("Yo-yo is a toy I like a lot.") == "yo-yo"
+
+
+def test_wikipedia_sample_keeps_long_articles_only(monkeypatch):
+    """The sample reads the creation log of the drawn days, skips the pages that
+    are missing, redirects, disambiguation pages or short, and keeps the
+    first long ones with their revision."""
+    from datetime import date
+
+    from utility import wikipedia
+
+    texts = {1: "w " * 600, 2: "w " * 600, 3: "w " * 10, 4: "w " * 600, 5: "w " * 600}
+    pages = {
+        1: {"length": 5000},
+        2: {"length": 5000, "redirect": True},
+        3: {"length": 5000},
+        4: {"length": 100},
+        5: {"length": 5000},
+    }
+
+    def api(code, **params):
+        assert code == "de"
+        if params.get("list") == "logevents":
+            entries = [
+                {"pageid": n, "title": f"T{n}", "timestamp": params["lestart"]}
+                for n in (1, 2, 3, 4, 5)
+            ]
+            return {"query": {"logevents": entries + [{"pageid": 0}]}}
+        if params["prop"] == "info|pageprops":
+            ids = map(int, params["pageids"].split("|"))
+            return {"query": {"pages": [{"pageid": n} | pages[n] for n in ids]}}
+        n = params["pageids"]
+        return {
+            "query": {
+                "pages": [{"revisions": [{"revid": 10 * n}], "extract": texts[n]}]
+            }
+        }
+
+    monkeypatch.setattr(wikipedia, "api", api)
+    monkeypatch.setattr(wikipedia, "DAYS", 1)
+    articles = wikipedia.sample(
+        "german", date(2025, 1, 1), date(2025, 1, 1), 2, 512, 42
+    )
+    assert sorted(a["pageid"] for a in articles) == [1, 5]
+    assert {a["url"] for a in articles} == {
+        "https://de.wikipedia.org/w/index.php?oldid=10",
+        "https://de.wikipedia.org/w/index.php?oldid=50",
+    }
+    with pytest.raises(RuntimeError, match="only 2 german articles"):
+        wikipedia.sample("german", date(2025, 1, 1), date(2025, 1, 1), 3, 512, 42)

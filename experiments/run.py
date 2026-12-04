@@ -10,15 +10,17 @@
     python run.py scattergories --model gemma --rounds with_history_sampling \\
         --num-rounds 52 --seeds 42
     python run.py scattergories --model llama --list    # list the matches
+    python run.py neurons --model gemma                 # the neuron analysis
     python run.py evaluation                            # every experiment
 
 The experiments are rating (1), pairwise (2), fill_gap (3) and scattergories
-(4). Rating has four settings: likert_7, continuous, likert_5 and yes_no, the
-probabilities of yes and no. Fill_gap has the templates generic and
+(4), and neurons runs the neuron analysis of Llama or Gemma. Rating has four
+settings: likert_7, continuous, likert_5 and yes_no, the probabilities of yes
+and no. Fill_gap has the templates generic and
 indefinite_prod. The evaluation compares the results of every experiment with
 the human norms. A filter that is not given matches every value, and a filter
-that an experiment lacks is an error. Rating, pairwise and fill_gap resume
-their results, unless --overwrite discards them. The
+that an experiment lacks is an error. Rating, pairwise, fill_gap and neurons
+resume their results, unless --overwrite discards them. The
 option --seeds replaces the seeds of the Scattergories games, and a seed names
 its game directory. A model without a seed, such as GPT, plays only the first.
 A sanity check uses the first 3 categories and writes under
@@ -46,7 +48,7 @@ FILTERS = {
     "num_rounds": ["26", "52"],
 }
 #: The experiments that write results tables, which resume or overwrite.
-TABLES = ("rating", "pairwise", "fill_gap")
+TABLES = ("rating", "pairwise", "fill_gap", "neurons")
 
 
 def model_of(key) -> str | None:

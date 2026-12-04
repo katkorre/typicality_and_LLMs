@@ -66,6 +66,11 @@ for num_rounds in 26 52; do
   jobs+=("$(submit "${after_download[@]}" cluster/run.sbatch scattergories "$MODEL" \
     --rounds with_history_sampling --num-rounds "$num_rounds")")
 done
+# The neuron analysis reads the neurons of Llama and Gemma only.
+case "$MODEL" in
+  llama|gemma)
+    jobs+=("$(submit "${after_download[@]}" cluster/run.sbatch neurons "$MODEL")") ;;
+esac
 echo "experiments ${jobs[*]}" >&2
 
 remove=$(submit --dependency="afterok:$(IFS=:; echo "${jobs[*]}")" \
