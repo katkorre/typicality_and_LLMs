@@ -29,32 +29,49 @@ logger = logging.getLogger(__name__)
 
 
 def bradley_terry(
-    a: np.ndarray, b: np.ndarray, a_wins: np.ndarray, prior: float
-) -> np.ndarray:
+    a: np.ndarray,
+    b: np.ndarray,
+    a_wins: np.ndarray,
+    prior: float,
+    position: bool = False,
+) -> tuple[np.ndarray, float]:
     """Return the log-strength of every member from the pairs (a, b), centred
-    on 0, by the minorization-maximization algorithm of Hunter (2004).
+    on 0, and the advantage of option A, by the minorization-maximization
+    algorithm of Hunter (2004).
 
     ``a`` and ``b`` hold member indices from 0, and ``a_wins`` whether a won.
     Every member also wins and loses ``prior`` games against a virtual member
-    of strength 1.
+    of strength 1, which take no position. With ``position``, option A wins
+    with probability theta * s_a / (theta * s_a + s_b), as a home team does in
+    the model of Hunter (2004), and theta is fitted. The strengths then do not
+    absorb a preference for a position. Without ``position``, theta stays 1.
     """
     n = max(a.max(), b.max()) + 1
     wins = np.bincount(np.where(a_wins, a, b), minlength=n) + prior
-    strength = np.ones(n)
-    for _ in range(10_000):
-        inverse = 1 / (strength[a] + strength[b])
+    strength, theta = np.ones(n), 1.0
+    # The algorithm converges linearly, in several thousand iterations on the
+    # pairs of one model and language.
+    for _ in range(100_000):
+        inverse = 1 / (theta * strength[a] + strength[b])
         games = (
-            np.bincount(a, inverse, n)
+            np.bincount(a, theta * inverse, n)
             + np.bincount(b, inverse, n)
             + 2 * prior / (strength + 1)
         )
         updated = wins / games
         done = np.allclose(updated, strength, rtol=1e-10, atol=0)
         strength = updated
+        if position:
+            expected = strength[a] / (theta * strength[a] + strength[b])
+            updated_theta = a_wins.sum() / expected.sum()
+            done = done and np.isclose(updated_theta, theta, rtol=1e-10, atol=0)
+            theta = updated_theta
         if done:
             break
+    else:
+        logger.warning("Bradley-Terry did not converge in 100000 iterations")
     log_strength = np.log(strength)
-    return log_strength - log_strength.mean()
+    return log_strength - log_strength.mean(), float(theta)
 
 
 def reparse(
@@ -285,11 +302,15 @@ class FillGapEvaluation(RatingEvaluation):
 
 
 class PairwiseEvaluation(CorrelationEvaluation):
-    """Experiment 2, one row per model and language.
+    """Experiment 2, one row per score, model and language.
 
     The results lie in ``results_dir/pairwise/<model>/<language>``. A
-    Bradley-Terry model, fitted per category on the winners, gives every member
-    a strength, which the evaluation correlates with the human typicality. A
+    Bradley-Terry model, fitted on the winners, gives every member a strength
+    within its category, which the evaluation correlates with the human
+    typicality. The score ``bradley_terry`` comes from the plain model, and
+    ``bradley_terry_position`` from a model that also fits the advantage of
+    option A, reported as ``a_advantage``, so a preference for a position does
+    not move the strengths. A
     pair without a winner does not count. The evaluation parses every raw
     answer again, as ``RatingEvaluation`` does, so a model of
     ``first_line_models`` also keeps the choices on the first line of an
@@ -314,20 +335,36 @@ class PairwiseEvaluation(CorrelationEvaluation):
         self.prior = prior
         self.first_line_models = first_line_models
 
-    def strengths(self, df: pd.DataFrame) -> pd.Series:
+    def strengths(self, df: pd.DataFrame, position: bool) -> tuple[pd.Series, float]:
         """Return the Bradley-Terry log-strength of every member, indexed by
-        its dataset row, fitted per category on the pairs with a winner."""
-        parts = []
-        for _, pairs in df.groupby("category", sort=False):
-            rows = pd.Index(sorted(set(pairs["row_a"]) | set(pairs["row_b"])))
-            log_strength = bradley_terry(
-                rows.get_indexer(pairs["row_a"]),
-                rows.get_indexer(pairs["row_b"]),
-                (pairs["winner"] == pairs["item_a"]).to_numpy(),
-                self.prior,
+        its dataset row and centred within its category, and the advantage of
+        option A, fitted on the pairs with a winner.
+
+        One fit covers every category, which share no pair, so their strengths
+        equal those of one fit per category. With ``position``, the categories
+        share a single advantage of option A.
+        """
+        rows = pd.Index(sorted(set(df["row_a"]) | set(df["row_b"])))
+        log_strength, advantage = bradley_terry(
+            rows.get_indexer(df["row_a"]),
+            rows.get_indexer(df["row_b"]),
+            (df["winner"] == df["item_a"]).to_numpy(),
+            self.prior,
+            position,
+        )
+        category = (
+            pd.concat(
+                [
+                    df[["row_a", "category"]].set_axis(["row", "category"], axis=1),
+                    df[["row_b", "category"]].set_axis(["row", "category"], axis=1),
+                ]
             )
-            parts.append(pd.Series(log_strength, index=rows))
-        return pd.concat(parts)
+            .drop_duplicates("row")
+            .set_index("row")["category"]
+        )
+        strength = pd.Series(log_strength, index=rows)
+        centre = strength.groupby(category.reindex(rows)).transform("mean")
+        return strength - centre, advantage
 
     def members(self) -> list[dict]:
         entries = []
@@ -342,41 +379,43 @@ class PairwiseEvaluation(CorrelationEvaluation):
             option_b = df["item_b"].where(choices.eq(CHOICES[1]))
             df["winner"] = df["item_a"].where(choices.eq(CHOICES[0]), option_b)
             answered = df[df["winner"].notna()]
-            strength = (
-                self.strengths(answered) if len(answered) else pd.Series(dtype=float)
-            )
             members = load_members(self.dataset_path, language)
             norms = members[typicality_column(language)]
             a_typical = (
                 norms[answered["row_a"]].to_numpy()
                 > norms[answered["row_b"]].to_numpy()
             )
-            table = pd.DataFrame(
-                {
-                    "score": strength,
-                    "human": norms.reindex(strength.index),
-                    "concept": members["concept"].reindex(strength.index),
-                }
-            )
-            entries.append(
-                {
-                    "setting": "pairwise",
-                    "score": "bradley_terry",
-                    "model": model,
-                    "language": language,
-                    "table": table,
-                    "counts": {
-                        "pairs": len(df),
-                        **counts,
-                        "share_a_wins": (
-                            answered["winner"] == answered["item_a"]
-                        ).mean(),
-                        "share_a_more_typical": a_typical.mean()
-                        if len(a_typical)
-                        else None,
-                    },
-                }
-            )
+            counts |= {
+                "pairs": len(df),
+                "share_a_wins": (answered["winner"] == answered["item_a"]).mean(),
+                "share_a_more_typical": a_typical.mean() if len(a_typical) else None,
+            }
+            for score, position in (
+                ("bradley_terry", False),
+                ("bradley_terry_position", True),
+            ):
+                strength, advantage = (
+                    self.strengths(answered, position)
+                    if len(answered)
+                    else (pd.Series(dtype=float), 1.0)
+                )
+                table = pd.DataFrame(
+                    {
+                        "score": strength,
+                        "human": norms.reindex(strength.index),
+                        "concept": members["concept"].reindex(strength.index),
+                    }
+                )
+                entries.append(
+                    {
+                        "setting": "pairwise",
+                        "score": score,
+                        "model": model,
+                        "language": language,
+                        "table": table,
+                        "counts": counts | {"a_advantage": advantage},
+                    }
+                )
         return entries
 
 

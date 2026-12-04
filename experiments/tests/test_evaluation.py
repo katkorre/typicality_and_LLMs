@@ -195,10 +195,29 @@ def test_bradley_terry_orders_the_members_by_their_wins():
     a = np.array([0, 0, 1, 0, 0, 1])
     b = np.array([1, 2, 2, 1, 2, 2])
     a_wins = np.array([True, True, True, True, True, True])
-    strength = bradley_terry(a, b, a_wins, prior=1.0)
+    strength, advantage = bradley_terry(a, b, a_wins, prior=1.0)
     assert strength[0] > strength[1] > strength[2]
     assert np.isfinite(strength).all()
     assert strength.sum() == pytest.approx(0)
+    assert advantage == 1.0
+
+
+def test_bradley_terry_with_position_recovers_the_advantage_of_option_a():
+    """When option A wins more often than its strength explains, the position fit
+    recovers that advantage, and its strengths follow the true ones more closely
+    than those of the plain fit."""
+    rng = np.random.default_rng(0)
+    true = rng.normal(0, 1, 30)
+    pairs = np.array([(i, j) for i in range(30) for j in range(30) if i != j])
+    a, b = pairs[rng.permutation(len(pairs))[:400]].T
+    theta = 3.0
+    odds = theta * np.exp(true[a] - true[b])
+    a_wins = rng.random(len(a)) < odds / (1 + odds)
+    plain, one = bradley_terry(a, b, a_wins, prior=0.1)
+    fitted, advantage = bradley_terry(a, b, a_wins, prior=0.1, position=True)
+    assert one == 1.0
+    assert advantage == pytest.approx(theta, rel=0.3)
+    assert np.corrcoef(fitted, true)[0, 1] >= np.corrcoef(plain, true)[0, 1]
 
 
 def test_rank_biserial_is_one_when_every_produced_member_is_more_typical():
@@ -230,8 +249,10 @@ def test_pairwise_correlates_the_strengths_and_counts_the_pairs(tmp_path):
     columns = ["row_a", "row_b", "category", "item_a", "item_b", "winner", "response"]
     pd.DataFrame(rows, columns=columns).to_csv(directory / "results.csv", index=False)
 
-    PairwiseEvaluation(str(tmp_path), QUARTILES, DATASET, 0.1, ["llama"]).run()
-    row = pd.read_csv(tmp_path / "pairwise" / "evaluation.csv").iloc[0]
+    PairwiseEvaluation(str(tmp_path), QUARTILES, DATASET, 1.0, ["llama"]).run()
+    table = pd.read_csv(tmp_path / "pairwise" / "evaluation.csv")
+    assert table["score"].tolist() == ["bradley_terry", "bradley_terry_position"]
+    row = table.iloc[0]
     first_line = sum(response.startswith("B") for *_, response in rows)
     assert row["pairs"] == len(rows)
     assert (row["first_line"], row["invalid"]) == (first_line, 1)

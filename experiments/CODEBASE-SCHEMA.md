@@ -92,9 +92,10 @@ language. `RatingEvaluation.scores` reads `components.rating.SCALES`.
 
 `PairwiseEvaluation` subclasses `CorrelationEvaluation`. Its method
 `members` calls `reparse` with `utility.parsing.parse_choice` and
-`components.pairwise.CHOICES`, `PairwiseEvaluation.strengths`,
-`utility.dataset.load_members` and `utility.dataset.typicality_column`. The
-method `strengths` calls `bradley_terry`.
+`components.pairwise.CHOICES`, `utility.dataset.load_members`,
+`utility.dataset.typicality_column`, and `PairwiseEvaluation.strengths` without
+and with the position advantage. The method `strengths` calls
+`bradley_terry`.
 
 `MixedEffectsEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
 `Registry.from_keys` on its `evaluations`, their `members` methods, and

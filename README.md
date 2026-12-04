@@ -230,16 +230,21 @@ model on the scale from 0 to 1, per quartile of human typicality. A rating
 from 1 to 7 maps to that scale as `(r - 1) / 6`, and a rating from 1 to 5 as
 `(r - 1) / 4`. The setting `yes_no` uses `p_yes / (p_yes + p_no)`.
 
-For `pairwise`, a Bradley-Terry model fitted per category on the winners gives
-every member a strength, and the evaluation correlates that strength with the
-human norms. It also reports the share of pairs that option A wins, with the
-share of pairs in which A is more typical by the human norms. A gap between
-the two shows a preference for a position.
+For `pairwise`, a Bradley-Terry model fitted on the winners gives every
+member a strength within its category, and the evaluation correlates that
+strength with the human norms. It also reports the share of pairs that option
+A wins, with the share of pairs in which A is more typical by the human norms.
+A gap between the two shows a preference for a position. The score
+`bradley_terry` comes from the plain model. The score `bradley_terry_position`
+comes from a model that also fits a factor on the odds that option A wins,
+reported as `a_advantage`. A preference for a position then does not move the
+strengths.
 
 The evaluation `mixed_effects` fits the human typicality on the model score
 with one slope per language. It fits every experiment and model with results
 in the three languages. It uses the 1 to 7 ratings, the Bradley-Terry
-strengths and the total log-probability of the template `generic`. Both
+strengths with the position factor, and the total log-probability of the
+template `generic`. Both
 values are standardized within each language. A likelihood-ratio test
 compares the slopes per language with a single shared slope.
 

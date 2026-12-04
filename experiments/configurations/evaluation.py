@@ -92,7 +92,7 @@ class MixedEffectsConfig(EvaluationConfig):
     scores: dict[str, list[str]] = Param(
         {
             "rating": ["likert_7", "rating"],
-            "pairwise": ["pairwise", "bradley_terry"],
+            "pairwise": ["pairwise", "bradley_terry_position"],
             "fill_gap": ["generic", "logprob"],
         },
         description="The setting and the score of each experiment that the "
