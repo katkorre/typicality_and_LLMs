@@ -1,6 +1,8 @@
 """Parsers that read the answer out of a model output."""
 
 import re
+from collections.abc import Callable
+from typing import Any
 
 # One to three words. A word starts with a letter or digit and may hold
 # hyphens, apostrophes, ampersands and periods, as in ``No. 2`` or ``M&M's``.
@@ -36,6 +38,27 @@ def parse_number(text: str, low: float, high: float) -> float | None:
         return None
     number = float(match.group(1).replace(",", "."))
     return number if low <= number <= high else None
+
+
+#: How an answer parses: as a whole, on its first line only, or not at all.
+PARSE_STATUSES = ("exact", "first_line", "invalid")
+
+
+def parse_answer(text: str, parse: Callable[[str], Any]) -> tuple[Any, str]:
+    """Return the value that ``parse`` reads from ``text`` and its status.
+
+    The status is ``exact`` when the whole text parses. It is ``first_line``
+    when only the first line parses, as when a model follows its answer with
+    an explanation on later lines. The strict parsers reject such an answer
+    although it holds a valid value. Otherwise the status is ``invalid`` and
+    the value is None, since the model gave no valid answer.
+    """
+    value = parse(text)
+    if value is not None:
+        return value, "exact"
+    lines = text.strip().splitlines()
+    value = parse(lines[0]) if lines else None
+    return (value, "invalid") if value is None else (value, "first_line")
 
 
 def normalize_word(token: str) -> str:

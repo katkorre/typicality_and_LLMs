@@ -7,14 +7,22 @@ every experiment that has run.
 """
 
 import logging
+import warnings
+from collections.abc import Callable
+from functools import partial
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import mannwhitneyu, pearsonr, spearmanr
+import statsmodels.formula.api as smf
+from cinnamon.registry import RegistrationKey, Registry
+from scipy.stats import chi2, mannwhitneyu, pearsonr, spearmanr
+from statsmodels.tools.sm_exceptions import ConvergenceWarning
 
-from components.rating import SCALES
-from utility.dataset import load_gold, load_members, typicality_column
+from components.pairwise import CHOICES
+from components.rating import SCALES, parse_rating
+from utility.dataset import LANGUAGE_CODES, load_gold, load_members, typicality_column
+from utility.parsing import PARSE_STATUSES, parse_answer, parse_choice
 from utility.scoring import initial
 
 logger = logging.getLogger(__name__)
@@ -49,6 +57,24 @@ def bradley_terry(
     return log_strength - log_strength.mean()
 
 
+def reparse(
+    responses: pd.Series, parse: Callable[[str], object], first_line: bool
+) -> tuple[pd.Series, dict]:
+    """Parse every raw answer again, and return the values and the number of
+    answers of each status of ``PARSE_STATUSES``.
+
+    An exact answer keeps its value. A first-line answer keeps its value only
+    when ``first_line`` holds, and an invalid answer, a generation error,
+    never has one. A missing answer is invalid.
+    """
+    parsed = [parse_answer(text, parse) for text in responses.fillna("").astype(str)]
+    values = pd.Series([value for value, _ in parsed], index=responses.index)
+    status = pd.Series([status for _, status in parsed], index=responses.index)
+    keep = status.eq("exact") | (status.eq("first_line") & first_line)
+    counts = {name: int(status.eq(name).sum()) for name in PARSE_STATUSES}
+    return values.where(keep), counts
+
+
 def rank_biserial(produced: list[float], others: list[float]) -> dict:
     """Return the rank-biserial correlation and the one-sided p-value of
     ``produced`` being more typical than ``others``."""
@@ -75,6 +101,7 @@ class Evaluation:
             logger.warning(f"no results under {self.directory}, nothing to evaluate")
             return
         path = self.directory / "evaluation.csv"
+        self.directory.mkdir(parents=True, exist_ok=True)
         table.to_csv(path, index=False)
         logger.info(f"{path}\n{table.to_string()}")
 
@@ -132,6 +159,31 @@ class CorrelationEvaluation(Evaluation):
             "human_below_0.1": (human < 0.1).mean(),
         }
 
+    def members(self) -> list[dict]:
+        """Return one entry per setting, score, model and language.
+
+        An entry holds those four names, a ``table`` and its ``counts``. The
+        table is indexed by dataset row and holds the model ``score``, the
+        ``human`` typicality and the ``concept`` of every member, and the
+        ``unit`` value of the score between 0 and 1 when it has one. The counts
+        are further fields of the evaluation row.
+        """
+        raise NotImplementedError
+
+    def evaluate(self) -> pd.DataFrame:
+        rows = []
+        for entry in self.members():
+            table = entry["table"]
+            rows.append(
+                {
+                    name: entry[name]
+                    for name in ("setting", "score", "model", "language")
+                }
+                | self.agreement(table["score"], table.get("unit"), table["human"])
+                | entry["counts"]
+            )
+        return pd.DataFrame(rows)
+
 
 class RatingEvaluation(CorrelationEvaluation):
     """Experiment 1, one row per setting, score, model and language.
@@ -148,9 +200,21 @@ class RatingEvaluation(CorrelationEvaluation):
     difference between the model and the humans, and that difference per
     quartile of human typicality. It also reports the share of values above 0.9
     and below 0.1.
+
+    The evaluation parses every raw answer again, rather than reading the
+    stored rating, and counts the answers of each status of
+    ``utility.parsing.parse_answer``. A model of ``first_line_models`` also
+    keeps the ratings on the first line of an answer, since it follows them
+    with an explanation. Every other model keeps the exact answers only.
     """
 
     experiment = "rating"
+
+    def __init__(
+        self, results_dir: str, quartiles: list[str], first_line_models: list[str]
+    ):
+        super().__init__(results_dir, quartiles)
+        self.first_line_models = first_line_models
 
     @staticmethod
     def scores(df: pd.DataFrame, setting: str) -> dict:
@@ -162,23 +226,40 @@ class RatingEvaluation(CorrelationEvaluation):
         low, high = SCALES[setting]
         return {"rating": (df["rating"], (df["rating"] - low) / (high - low))}
 
-    def evaluate(self) -> pd.DataFrame:
-        rows = []
+    def members(self) -> list[dict]:
+        entries = []
         for path in sorted(self.directory.glob("*/*/*/results.csv")):
             setting, model, language = path.parts[-4:-1]
             df = pd.read_csv(path, index_col="row")
-            human = df[typicality_column(language)]
+            counts = {}
+            if setting in SCALES:
+                ratings, counts = reparse(
+                    df["response"],
+                    partial(parse_rating, setting=setting),
+                    model in self.first_line_models,
+                )
+                df["rating"] = pd.to_numeric(ratings)
             for name, (score, unit) in self.scores(df, setting).items():
-                rows.append(
+                table = pd.DataFrame(
+                    {
+                        "score": score,
+                        "human": df[typicality_column(language)],
+                        "concept": df["concept"],
+                    }
+                )
+                if unit is not None:
+                    table["unit"] = unit
+                entries.append(
                     {
                         "setting": setting,
                         "score": name,
                         "model": model,
                         "language": language,
-                        **self.agreement(score, unit, human),
+                        "table": table,
+                        "counts": counts,
                     }
                 )
-        return pd.DataFrame(rows)
+        return entries
 
 
 class FillGapEvaluation(RatingEvaluation):
@@ -191,6 +272,9 @@ class FillGapEvaluation(RatingEvaluation):
     """
 
     experiment = "fill_gap"
+
+    def __init__(self, results_dir: str, quartiles: list[str]):
+        super().__init__(results_dir, quartiles, first_line_models=[])
 
     @staticmethod
     def scores(df: pd.DataFrame, setting: str) -> dict:
@@ -206,21 +290,29 @@ class PairwiseEvaluation(CorrelationEvaluation):
     The results lie in ``results_dir/pairwise/<model>/<language>``. A
     Bradley-Terry model, fitted per category on the winners, gives every member
     a strength, which the evaluation correlates with the human typicality. A
-    pair without a winner, an answer that could not be parsed, does not count.
-    The row also reports the number of pairs, the unparsed ones, and the share
-    of pairs that option A wins, with the share of pairs in which A is more
-    typical by the human norms. A gap between the two shows a preference for a
-    position.
+    pair without a winner does not count. The evaluation parses every raw
+    answer again, as ``RatingEvaluation`` does, so a model of
+    ``first_line_models`` also keeps the choices on the first line of an
+    answer. The row also reports the number of pairs and the answers of each
+    parse status, and the share of pairs that option A wins, with the share of
+    pairs in which A is more typical by the human norms. A gap between the two
+    shows a preference for a position.
     """
 
     experiment = "pairwise"
 
     def __init__(
-        self, results_dir: str, quartiles: list[str], dataset_path: str, prior: float
+        self,
+        results_dir: str,
+        quartiles: list[str],
+        dataset_path: str,
+        prior: float,
+        first_line_models: list[str],
     ):
         super().__init__(results_dir, quartiles)
         self.dataset_path = dataset_path
         self.prior = prior
+        self.first_line_models = first_line_models
 
     def strengths(self, df: pd.DataFrame) -> pd.Series:
         """Return the Bradley-Terry log-strength of every member, indexed by
@@ -237,36 +329,55 @@ class PairwiseEvaluation(CorrelationEvaluation):
             parts.append(pd.Series(log_strength, index=rows))
         return pd.concat(parts)
 
-    def evaluate(self) -> pd.DataFrame:
-        rows = []
+    def members(self) -> list[dict]:
+        entries = []
         for path in sorted(self.directory.glob("*/*/results.csv")):
             model, language = path.parts[-3:-1]
             df = pd.read_csv(path)
+            choices, counts = reparse(
+                df["response"],
+                partial(parse_choice, choices=CHOICES),
+                model in self.first_line_models,
+            )
+            option_b = df["item_b"].where(choices.eq(CHOICES[1]))
+            df["winner"] = df["item_a"].where(choices.eq(CHOICES[0]), option_b)
             answered = df[df["winner"].notna()]
-            strength = self.strengths(answered) if len(answered) else pd.Series()
+            strength = (
+                self.strengths(answered) if len(answered) else pd.Series(dtype=float)
+            )
             members = load_members(self.dataset_path, language)
             norms = members[typicality_column(language)]
-            human = norms.reindex(strength.index)
             a_typical = (
                 norms[answered["row_a"]].to_numpy()
                 > norms[answered["row_b"]].to_numpy()
             )
-            rows.append(
+            table = pd.DataFrame(
+                {
+                    "score": strength,
+                    "human": norms.reindex(strength.index),
+                    "concept": members["concept"].reindex(strength.index),
+                }
+            )
+            entries.append(
                 {
                     "setting": "pairwise",
                     "score": "bradley_terry",
                     "model": model,
                     "language": language,
-                    **self.agreement(strength, None, human),
-                    "pairs": len(df),
-                    "unparsed": len(df) - len(answered),
-                    "share_a_wins": (answered["winner"] == answered["item_a"]).mean(),
-                    "share_a_more_typical": a_typical.mean()
-                    if len(a_typical)
-                    else None,
+                    "table": table,
+                    "counts": {
+                        "pairs": len(df),
+                        **counts,
+                        "share_a_wins": (
+                            answered["winner"] == answered["item_a"]
+                        ).mean(),
+                        "share_a_more_typical": a_typical.mean()
+                        if len(a_typical)
+                        else None,
+                    },
                 }
             )
-        return pd.DataFrame(rows)
+        return entries
 
 
 class ScattergoriesEvaluation(Evaluation):
@@ -399,3 +510,129 @@ class ScattergoriesEvaluation(Evaluation):
         summary = by_seed.groupby(keys)[self.values].agg(["mean", "std"])
         summary.columns = [f"{value}_{stat}" for value, stat in summary.columns]
         return summary.assign(seeds=by_seed.groupby(keys).size()).reset_index()
+
+
+def mixed_effects(data: pd.DataFrame, random_categories: bool) -> dict:
+    """Fit the human typicality on the model score with one slope per language,
+    and test whether the slopes differ.
+
+    ``data`` holds the ``score``, ``human``, ``concept`` and ``language`` of
+    every member. Both values are standardized within each language, so a
+    slope is in standard deviations of the norms per standard deviation of the
+    score. Every concept, a category of the dataset, has its own intercept: a
+    random intercept of a linear mixed model when ``random_categories`` holds,
+    and otherwise a fixed one of an ordinary least-squares model, for data with
+    too few categories to estimate their variance. The likelihood-ratio test
+    compares the model with one that shares a single slope across the
+    languages, both fitted by maximum likelihood. A mixed fit converges when
+    statsmodels warns of no convergence problem and its likelihood is finite,
+    which fails when the category variance lies on the boundary of zero.
+    """
+    data = data.copy()
+    for column in ("score", "human"):
+        grouped = data.groupby("language")[column]
+        mean, std = grouped.transform("mean"), grouped.transform("std")
+        data[column] = (data[column] - mean) / std
+    languages = sorted(data["language"].unique())
+
+    def fit(slopes: str):
+        formula = f"human ~ 0 + C(language) + {slopes}"
+        if not random_categories:
+            return smf.ols(f"{formula} + C(concept)", data).fit(), True
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always", ConvergenceWarning)
+            model = smf.mixedlm(formula, data, groups=data["concept"])
+            # BFGS, the default, stops short on some of these fits, where
+            # Powell converges.
+            result = model.fit(reml=False, method=["powell", "lbfgs"])
+        problems = any(issubclass(w.category, ConvergenceWarning) for w in caught)
+        return result, result.converged and not problems and np.isfinite(result.llf)
+
+    per_language, per_language_ok = fit("C(language):score")
+    common, common_ok = fit("score")
+    lr = 2 * (per_language.llf - common.llf)
+    row = {"n": len(data), "categories": data["concept"].nunique()}
+    for language in languages:
+        name = f"C(language)[{language}]:score"
+        row[f"slope_{language}"] = per_language.params[name]
+        row[f"p_{language}"] = per_language.pvalues[name]
+    return row | {
+        "lr": lr,
+        "lr_p": chi2.sf(lr, len(languages) - 1),
+        "converged": bool(per_language_ok and common_ok),
+    }
+
+
+class MixedEffectsEvaluation(Evaluation):
+    """Mixed models of the human typicality on the scores of each experiment.
+
+    For every experiment of ``evaluations`` and every model with results in
+    the three languages, ``mixed_effects`` fits the score that ``scores``
+    selects, as a setting and a score of the experiment's ``evaluation.csv``.
+    It fits once on every member, with a random intercept per category, and
+    once on the shared members, the dataset rows with human typicality in all
+    three languages. The shared members fall in too few categories to estimate
+    a category variance, so their categories have fixed intercepts. A model
+    without results in every language is skipped with a warning. The table goes to
+    ``results_dir/mixed_effects/evaluation.csv``.
+    """
+
+    experiment = "mixed_effects"
+
+    def __init__(
+        self,
+        results_dir: str,
+        dataset_path: str,
+        evaluations: dict[str, RegistrationKey],
+        scores: dict[str, list[str]],
+    ):
+        super().__init__(results_dir)
+        self.results_dir = results_dir
+        self.dataset_path = dataset_path
+        self.evaluations = evaluations
+        self.scores = scores
+
+    def evaluate(self) -> pd.DataFrame:
+        dataset = pd.read_csv(self.dataset_path, index_col=0)
+        norms = dataset[[typicality_column(name) for name in LANGUAGE_CODES]]
+        shared = norms.notna().all(axis=1)
+        evaluations = Registry.from_keys(self.evaluations, results_dir=self.results_dir)
+        rows = []
+        for experiment, evaluation in evaluations.items():
+            setting, score = self.scores[experiment]
+            tables = {}
+            for entry in evaluation.members():
+                if (entry["setting"], entry["score"]) == (setting, score):
+                    table = entry["table"].assign(language=entry["language"])
+                    tables.setdefault(entry["model"], []).append(table)
+            for model, parts in sorted(tables.items()):
+                data = (
+                    pd.concat(parts)
+                    .dropna(subset=["score", "human"])
+                    .rename_axis("member")
+                    .reset_index()
+                )
+                in_shared = shared.reindex(data["member"], fill_value=False)
+                if set(data["language"]) != set(LANGUAGE_CODES):
+                    logger.warning(
+                        f"{experiment} of {model} lacks a language, not fitted"
+                    )
+                    continue
+                for subset, part, random_categories in (
+                    ("all", data, True),
+                    ("shared", data[in_shared.to_numpy()], False),
+                ):
+                    rows.append(
+                        {
+                            "experiment": experiment,
+                            "setting": setting,
+                            "score": score,
+                            "model": model,
+                            "subset": subset,
+                            "category_intercepts": "random"
+                            if random_categories
+                            else "fixed",
+                            **mixed_effects(part, random_categories),
+                        }
+                    )
+        return pd.DataFrame(rows)

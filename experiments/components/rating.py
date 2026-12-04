@@ -57,6 +57,15 @@ RATING_COLUMNS = ["rating", "response"]
 YES_NO_COLUMNS = ["p_yes", "p_no", "logp_yes", "logp_no"]
 
 
+def parse_rating(response: str, setting: str) -> float | None:
+    """Return the rating that ``response`` consists of in ``setting``, or None."""
+    low, high = SCALES[setting]
+    if setting == "continuous":
+        return parse_number(response, low, high)
+    choice = parse_choice(response, [str(n) for n in range(low, high + 1)])
+    return choice and int(choice)
+
+
 class Rating:
     def __init__(
         self,
@@ -98,14 +107,6 @@ class Rating:
             **library_versions(),
         }
 
-    def parse(self, response: str) -> float | None:
-        """Return the rating that ``response`` holds, or None."""
-        low, high = SCALES[self.setting]
-        if self.setting == "continuous":
-            return parse_number(response, low, high)
-        choice = parse_choice(response, [str(n) for n in range(low, high + 1)])
-        return choice and int(choice)
-
     def ask(self, llm, member: str, category: str) -> list:
         """Return the values of one prompt, in the order of ``columns``."""
         prompt = self.prompt.format(member=member, category=category)
@@ -115,7 +116,7 @@ class Rating:
             )
             return [math.exp(logp_yes), math.exp(logp_no), logp_yes, logp_no]
         response = llm.generate([prompt], **self.decoding)[0]
-        return [self.parse(response), response]
+        return [parse_rating(response, self.setting), response]
 
     def load(self, results: Path) -> pd.DataFrame:
         """Return the results to resume, or the members with empty ``columns``.

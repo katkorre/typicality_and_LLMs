@@ -196,7 +196,8 @@ parameters, the prompt, the model configuration and the library versions.
 These experiments do not sample. The open models decode greedily and GPT
 answers with temperature 0. The open models also run PyTorch deterministic
 algorithms, so a rerun on the same hardware and software repeats every
-answer. An answer that cannot be parsed is final and keeps an empty value.
+answer. An answer that cannot be parsed is final and keeps an empty value in
+`results.csv`. The evaluation parses the raw answers again.
 
 The `yes_no` and `fill_gap` scores of the open models come from float32
 logits, since their bfloat16 output layer would round the logits to a coarse
@@ -211,6 +212,16 @@ for every model and language with results. One configuration evaluates each
 experiment, and an experiment without results is skipped with a warning. The
 table of each experiment goes to `results/<experiment>/evaluation.csv`.
 
+The evaluations of `rating` and `pairwise` parse every raw answer again and
+count three statuses. An `exact` answer consists of a valid value. A
+`first_line` answer holds a valid value on its first line only, followed by
+other text such as an explanation, which the strict parser rejects. An
+`invalid` answer holds no valid value on its first line, so the model made a
+generation error, such as a refusal. Every model keeps its exact answers.
+The models of the parameter `first_line_models` also keep their first-line
+answers. Its default lists only Llama, which follows its ratings with an
+explanation.
+
 For `rating` and `fill_gap`, the evaluation reports the Pearson and Spearman
 correlations with their p-values, for every setting or template. It correlates
 the ratings, the log-odds of `yes_no`, and both the total and the mean
@@ -221,9 +232,23 @@ from 1 to 7 maps to that scale as `(r - 1) / 6`, and a rating from 1 to 5 as
 
 For `pairwise`, a Bradley-Terry model fitted per category on the winners gives
 every member a strength, and the evaluation correlates that strength with the
-human norms. It also reports the unparsed pairs and the share of pairs that
-option A wins, with the share of pairs in which A is more typical by the
-human norms. A gap between the two shows a preference for a position.
+human norms. It also reports the share of pairs that option A wins, with the
+share of pairs in which A is more typical by the human norms. A gap between
+the two shows a preference for a position.
+
+The evaluation `mixed_effects` fits the human typicality on the model score
+with one slope per language. It fits every experiment and model with results
+in the three languages. It uses the 1 to 7 ratings, the Bradley-Terry
+strengths and the total log-probability of the template `generic`. Both
+values are standardized within each language. A likelihood-ratio test
+compares the slopes per language with a single shared slope.
+
+One fit covers
+every member, with a random intercept per category. Another covers the
+members with norms in all three languages. These members fall in 3
+categories, too few to estimate a category variance, so this fit uses a fixed
+intercept per category.
+The table goes to `results/mixed_effects/evaluation.csv`.
 
 For `scattergories`, the evaluation compares the typicality of the members
 that the agents produced with that of the other members with the same initial,

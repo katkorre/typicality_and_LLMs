@@ -22,7 +22,8 @@ RANDOM = NAMESPACE.key("model", "random")
 OPEN_MODELS = [LLAMA, GEMMA, QWEN, MINISTRAL, EUROLLM, SALAMANDRA]
 
 #: The key of every experiment, registered in the module named after it. The
-#: evaluation registers one key per experiment, tagged with the experiment.
+#: evaluation registers one key per experiment, tagged with the experiment, and
+#: one for the mixed models across the experiments.
 RATING = NAMESPACE.key("rating")
 PAIRWISE = NAMESPACE.key("pairwise")
 FILL_GAP = NAMESPACE.key("fill_gap")
@@ -31,6 +32,7 @@ RATING_EVALUATION = NAMESPACE.key("evaluation", "rating")
 PAIRWISE_EVALUATION = NAMESPACE.key("evaluation", "pairwise")
 FILL_GAP_EVALUATION = NAMESPACE.key("evaluation", "fill_gap")
 SCATTERGORIES_EVALUATION = NAMESPACE.key("evaluation", "scattergories")
+MIXED_EFFECTS_EVALUATION = NAMESPACE.key("evaluation", "mixed_effects")
 
 Language = Literal["english", "german", "spanish"]
 
