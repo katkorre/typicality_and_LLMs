@@ -4,6 +4,7 @@ from cinnamon.registry import RegistrationKey, register_class, register_method
 from configurations.base import (
     FILL_GAP_EVALUATION,
     MIXED_EFFECTS_EVALUATION,
+    NEURONS_EVALUATION,
     PAIRWISE_EVALUATION,
     RATING_EVALUATION,
     SCATTERGORIES_EVALUATION,
@@ -97,4 +98,15 @@ class MixedEffectsConfig(EvaluationConfig):
         },
         description="The setting and the score of each experiment that the "
         "mixed models fit, as named in its evaluation.csv.",
+    )
+
+
+@register_class(
+    key=NEURONS_EVALUATION, component="components.evaluation.NeuronEvaluation"
+)
+class NeuronEvaluationConfig(EvaluationConfig):
+    first_line_models: list[str] = Param(
+        ["llama"],
+        description="Models whose ratings also count when only the first line of "
+        "the answer parses, as in the evaluation of the rating experiment.",
     )

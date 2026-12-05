@@ -37,7 +37,7 @@ add a float32 copy of the output layer, between 2 and 5 GB.
 
 | Directory | Content |
 |---|---|
-| `data` | The dataset of category members and their human typicality. |
+| `data` | The dataset of category members and their human typicality, and the Wikipedia articles of the neuron analysis. |
 | `experiments` | The [cinnamon](https://github.com/nlp-unibo/cinnamon) project that runs every experiment. |
 | `notebooks` | One notebook per experiment, and one for the evaluation. |
 | `results` | The outputs, one directory per experiment. |
@@ -255,6 +255,20 @@ categories, too few to estimate a category variance, so this fit uses a fixed
 intercept per category.
 The table goes to `results/mixed_effects/evaluation.csv`.
 
+The evaluation `neurons` writes four tables into `results/neurons`. Only the
+members with a word frequency count. The table `selection.csv` reports, per
+model, seed and language, the correlation of the selected neurons on the
+held-out half, each signed by its correlation on the selection half, against
+the random sets. The table `overlap.csv` reports the neurons that the sets of
+two or three languages share, against the overlap of random sets with as
+many neurons per layer. The table `transfer.csv` correlates the neurons of
+one language with the norms of another, on all members and on the members of
+every language. The table `evaluation.csv` reports, per ablated set and
+target language, the Spearman correlation of the ratings, its drop from the
+reference, and the z-score of that drop among the random sets. It also
+reports the perplexity of the articles, its ratio to the reference and a
+bootstrap interval of the change in loss per token.
+
 For `scattergories`, the evaluation compares the typicality of the members
 that the agents produced with that of the other members with the same initial,
 with the rank-biserial correlation. It also reports the share of valid
@@ -295,6 +309,58 @@ no seed, plays only the first. The games go to
 `results/scattergories/<model>/<language>/<strategies>/<rounds>/seed_<seed>`,
 one directory per round. The command `evaluation` reports the points of the
 agents, averaged over the seeds.
+
+### Neuron analysis
+
+The command `neurons` asks which feed-forward neurons of Llama and Gemma track
+typicality, whether the languages share them, and whether the model needs
+them to rate. It adapts the neuron-level analysis of Tang et al. (2024) from
+a language to a graded property. One run per model covers three steps, and
+writes into `results/neurons/<model>`.
+
+1. Record. The model reads the 1 to 7 rating prompt of every member in every
+   language, and the run keeps the inputs of every down projection, the
+   neurons, at the last token of the prompt. The prompt names the member
+   before the category, so only a later token can combine the two. The run
+   also keeps the mean of every neuron over the tokens of the prompts of
+   each language, without the first token, which holds outlying activations
+   in many models.
+2. Select. For each of the seeds 42, 2026 and 1337, a split of the categories
+   of each language into two halves selects the neurons on one half. Both the
+   neurons and the human norms lose the mean of each category and the linear
+   effect of the word frequency, from wordfreq, within the categories. The 1
+   percent of the neurons with the largest absolute Spearman correlation with
+   the norms form the selected set. Five random sets hold as many neurons
+   per layer. The 52 members that wordfreq does not know take no part.
+3. Ablate. The run holds every set at the means of the target language while
+   the model rates the members of each language again, greedily and in
+   batches. It also scores the first 512 tokens of 200 Wikipedia articles
+   per language. A run without ablation gives the reference, with the same
+   batches, so it does not reuse the results of the rating experiment.
+
+A run per model holds 55 conditions in each of the three languages. The
+files of every step are final, so an interrupted run resumes the missing
+ones. A sanity check uses the first 3 categories and the first 3 articles.
+
+The articles come from `data/wikipedia`, which the module `utility.wikipedia`
+samples once, with a network connection:
+
+```bash
+uv run python -m utility.wikipedia
+```
+
+It draws 20 days from September 2024 to August 2025, and reads the first 500
+articles created on each day. The training data of Llama 3.1 ends in December
+2023, and that of Gemma 3 in August 2024. It keeps the first 200 articles per language created on these
+days that hold at least 512 words. Redirects and disambiguation pages do not
+count.
+
+Each line of `<language>.jsonl` holds the text of one article with the
+URL of its revision. Wikipedia text is licensed under CC BY-SA 4.0, and these
+URLs attribute the articles. The Wikimedia API asks every client to name a
+contact, which the environment variable `WIKIPEDIA_CONTACT` sets, such as an
+email address. The API limits the rate of requests, so the sample waits one
+second between requests and longer when the API refuses one.
 
 ## Reproducing the paper
 
@@ -339,7 +405,9 @@ mkdir -p logs
 sbatch cluster/build.sbatch
 ```
 
-Wait until `squeue -u "$USER"` no longer lists the job. The log
+The image pins its libraries, so an image built before the neuron analysis
+lacks scipy and wordfreq and must be built again. Wait until
+`squeue -u "$USER"` no longer lists the job. The log
 `logs/build_<job id>.log` then ends with `done`. Every other job stops at once
 when `env.sif` is missing.
 
@@ -373,8 +441,9 @@ The six models take about 122 GB together, so the script `cluster/model.sh`
 holds one model on disk at a time. For one model, it submits three stages of
 jobs. A job on the build partition downloads the model into
 `$SCRATCH/hf_home`. Then one job per experiment runs the model offline, all
-in parallel. Once every experiment job succeeds, a last job removes the model
-from the cache, and the next model starts downloading.
+in parallel. For Llama and Gemma, one more job runs
+the neuron analysis. Once every experiment job succeeds, a last job removes
+the model from the cache, and the next model starts downloading.
 
 A job that fails or reaches its time limit of 24 hours cancels the jobs that
 wait for it, including those of the later models. The model stays on disk, and

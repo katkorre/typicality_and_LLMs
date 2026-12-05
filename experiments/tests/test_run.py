@@ -10,6 +10,7 @@ from cinnamon.registry import Registry
 import run
 from components.evaluation import Evaluation
 from components.fill_gap import FillGap
+from components.neurons import Neurons
 from components.pairwise import Pairwise
 from components.rating import Rating
 from components.scattergories import Scattergories
@@ -19,6 +20,7 @@ CLASSES = {
     "pairwise": Pairwise,
     "fill_gap": FillGap,
     "scattergories": Scattergories,
+    "neurons": Neurons,
     "evaluation": Evaluation,
 }
 
@@ -47,7 +49,8 @@ def test_every_key_builds_the_component_of_its_experiment():
         "salamandra",
         "gpt",
     }
-    assert len(run.select_keys("evaluation", None, {})) == 5
+    assert run.models_of("neurons") == {"llama", "gemma"}
+    assert len(run.select_keys("evaluation", None, {})) == 6
 
 
 def test_every_open_model_names_its_repository():

@@ -27,7 +27,8 @@ depends on `configurations.base`.
 
 The module `base` declares the cinnamon `Namespace` of every key in
 `NAMESPACE`, and every key with `NAMESPACE.key`: one per model, with the open
-models in `OPEN_MODELS`, and one per experiment and evaluation. Every module
+models in `OPEN_MODELS`, and one per experiment and evaluation, the neuron
+analysis included. Every module
 registers its configurations with these keys. Its
 class `ExperimentConfig` holds the dataset, the language and the `model`
 field, whose variants are the model keys. Its subclass `GenerationConfig` adds the decoding of the experiments
@@ -35,12 +36,12 @@ that generate.
 
 The module `models` registers one configuration per model key, bound to
 `components.models.HFModel`, `OpenAIModel` or `RandomModel`. The modules
-`rating`, `pairwise`, `fill_gap` and `scattergories` each
+`rating`, `pairwise`, `fill_gap`, `scattergories` and `neurons` each
 register one configuration, bound to the component of the experiment. The
 `ScattergoriesConfig` method `default` adds the condition that limits
 `num_rounds` to games with sampling. The module `evaluation` registers one
-key named `evaluation` per experiment, tagged with the experiment, and one
-tagged `mixed_effects`. `CorrelationConfig` registers the key of `fill_gap`
+key named `evaluation` per experiment, tagged with the experiment, one
+tagged `mixed_effects`, and `NeuronEvaluationConfig` one tagged `neurons`. `CorrelationConfig` registers the key of `fill_gap`
 through a class method. Its subclass `ParsedCorrelationConfig` registers the
 key of `rating`, and `PairwiseEvaluationConfig` subclasses it.
 `ScattergoriesEvaluationConfig` and `MixedEffectsConfig` subclass
@@ -103,12 +104,44 @@ and with the position advantage. The method `strengths` calls
 function `mixed_effects` calls the statsmodels functions `mixedlm` and `ols`,
 and the scipy function `chi2.sf`.
 
+`NeuronEvaluation` subclasses `Evaluation` and writes four tables in `run`,
+which calls `NeuronEvaluation.tables`. The method `tables` calls
+`components.neurons.load_recording`, and `selection_row`, `overlap_rows`,
+`transfer_rows` and `ablation_rows`. The first three call
+`aligned_correlation` or `expected_overlap`, and `aligned_correlation` calls
+`components.neurons.correlations`. The method `ablation_rows` calls `reparse`
+with `components.rating.parse_rating`, the scipy function `spearmanr` and
+`bootstrap_interval`.
+
 `ScattergoriesEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
 `utility.dataset.load_gold` once per language, and `game_answers`,
 `game_points` and `game_row` for every finished game. The method `game_row`
 calls `utility.scoring.initial` and `rank_biserial`, which calls the scipy function
 `mannwhitneyu`. The module depends on cinnamon, numpy, pandas, scipy and
 statsmodels.
+
+## components.neurons
+
+`Neurons.run` calls `utility.records.check_settings` on every recorded run of
+its model. It then calls `Neurons.record` per language and
+`Neurons.conditions`. The method `record` calls
+`utility.dataset.load_members`, `Neurons.prompt` and the `ffn_activations`
+method of the model. `Neurons.prompt` calls `utility.prompts.category_name`.
+`Neurons.language_model` builds the model once with `Registry.from_key`, and
+calls `utility.records.record_run`.
+
+The method `conditions` calls `Neurons.select`, which calls
+`load_recording`, `split_categories`, `correlations` and `random_sets`. For
+every condition and language, `run` calls the `ablate` method of the model,
+`Neurons.rate` and `Neurons.perplexity`. `Neurons.rate` calls the `generate`
+method of the model and `components.rating.parse_rating`.
+`Neurons.perplexity` calls `utility.wikipedia.load_articles` and the
+`text_nll` method of the model.
+
+The function `load_recording` calls `frequency`, which calls the wordfreq
+function `zipf_frequency` and reads `utility.dataset.SPELLINGS`. The
+function `correlations` calls `residualize` and the scipy function
+`rankdata`. The module depends on numpy, pandas, scipy and wordfreq.
 
 ## components.scattergories
 
@@ -149,6 +182,9 @@ calls `HFModel.encode`, `HFModel.answer_ids` and
 `HFModel.next_token_logprobs`. The method `answer_ids` calls
 `HFModel.chat_text`. The method
 `next_token_logprobs` reads the cached property `HFModel.output_weight`.
+`HFModel.ffn_activations` and `HFModel.ablate` read the cached property
+`HFModel.ffn_layers` and hook its down projections. `ffn_activations` calls
+`HFModel.encode`. `HFModel.text_nll` reads `HFModel.output_weight`.
 `OpenAIModel.generate` calls `OpenAIModel.complete` and
 `OpenAIModel.report_stops`. The method `OpenAIModel.answer_logprobs` calls
 `OpenAIModel.complete` and `logsumexp`. `RandomModel` reads the dataset with
@@ -158,7 +194,8 @@ pandas, and `RandomModel.generate` calls `utility.scoring.initial`.
 
 `dataset.load_gold` calls `dataset.load_members`, which reads the dataset
 with pandas, and `scoring.normalize_text`, and reads `dataset.SPELLINGS`. `records.check_settings` and `records.record_run` read and write
-`metadata.json`. The function `records.model_settings` calls
+`metadata.json`. The function `records.check_settings` checks a recorded run against the
+results file that it receives, or against any recorded run without one. The function `records.model_settings` calls
 `Registry.retrieve_configuration` and `records.model_tag`, and
 `records.library_versions` reads the installed versions. The function
 `parsing.parse_word` calls `parsing.normalize_word`, and `parsing.parse_answer`
@@ -166,7 +203,9 @@ calls the parser that it receives. The function
 `scoring.score_answers` calls `scoring.normalize_text` and `scoring.initial`.
 The function `scoring.score_answers_with_typicality` calls
 `scoring.prepare_gold`, `scoring.normalize_text` and `scoring.initial`. The
-function `prepare_gold` calls `scoring.normalize_text`. The module `prompts` holds the category
+function `prepare_gold` calls `scoring.normalize_text`. The function `wikipedia.sample` calls
+`wikipedia.created`, `wikipedia.long_pages` and `wikipedia.article`, which
+call `wikipedia.api`, and `wikipedia.main` writes the samples. The module `prompts` holds the category
 names with `category_name`, then one section of prompts per experiment:
 `RATING_PROMPTS` by setting with `YES_NO_ANSWERS`, `PAIRWISE_PROMPTS`,
 `FILL_GAP_PROMPTS` by template, and the tables of
@@ -184,6 +223,9 @@ in its docstring. The
 file `test_models.py` tests the models, and compares
 `HFModel.answer_logprobs` and `HFModel.completion_logprob` with tiny Llama
 and Gemma 3 models when torch is
-installed. The file `test_utility.py` tests the dataset loader, the parsers
-and the records. The file `test_run.py` builds every key and calls
+installed. The file `test_utility.py` tests the dataset loader, the parsers,
+the records and the Wikipedia sample. The file `test_neurons.py` tests the
+selection, a run of `Neurons` with a fake model and its evaluation, and the
+neuron hooks and `HFModel.text_nll` with tiny Llama and Gemma 3 models when
+torch is installed. The file `test_run.py` builds every key and calls
 `run.main`.

@@ -6,6 +6,8 @@ experiment without results is skipped with a warning, so one command evaluates
 every experiment that has run.
 """
 
+import functools
+import itertools
 import logging
 import warnings
 from collections.abc import Callable
@@ -19,6 +21,7 @@ from cinnamon.registry import RegistrationKey, Registry
 from scipy.stats import chi2, mannwhitneyu, pearsonr, spearmanr
 from statsmodels.tools.sm_exceptions import ConvergenceWarning
 
+from components.neurons import correlations, load_recording
 from components.pairwise import CHOICES
 from components.rating import SCALES, parse_rating
 from utility.dataset import LANGUAGE_CODES, load_gold, load_members, typicality_column
@@ -675,3 +678,303 @@ class MixedEffectsEvaluation(Evaluation):
                         }
                     )
         return pd.DataFrame(rows)
+
+
+def expected_overlap(sets: list[np.ndarray], width: int) -> tuple[float, float]:
+    """Return the mean and the standard deviation of the number of neurons that
+    random sets share, with as many neurons per layer as each of ``sets``.
+
+    Within a layer of ``width`` neurons, a random neuron lies in a set of n
+    neurons with probability n / width, independently across the sets. For
+    two sets, the variance is that of the hypergeometric overlap. For more
+    sets, it treats the neurons as independent, which slightly overstates it.
+    """
+    layers = max(int(s.max()) for s in sets) // width + 1
+    shares = np.array([np.bincount(s // width, minlength=layers) / width for s in sets])
+    probability = shares.prod(axis=0)
+    mean = width * probability
+    if len(sets) == 2:
+        na, nb = shares * width
+        variance = mean * (1 - na / width) * (width - nb) / (width - 1)
+    else:
+        variance = width * probability * (1 - probability)
+    return float(mean.sum()), float(np.sqrt(variance.sum()))
+
+
+def aligned_correlation(
+    activations, columns: np.ndarray, signs: np.ndarray, rows, members
+) -> float:
+    """Return the mean correlation of the neurons ``columns`` with the norms on
+    ``rows``, each signed by its correlation where it was selected."""
+    values = np.asarray(activations[:, columns], dtype=np.float32)
+    return float(np.mean(signs * correlations(values, rows, members)))
+
+
+def bootstrap_interval(values: np.ndarray, draws: int = 2000) -> tuple[float, float]:
+    """Return the 95% bootstrap interval of the mean of ``values``, seeded."""
+    rng = np.random.default_rng(0)
+    means = rng.choice(values, size=(draws, len(values))).mean(axis=1)
+    low, high = np.quantile(means, [0.025, 0.975])
+    return float(low), float(high)
+
+
+class NeuronEvaluation(Evaluation):
+    """The neuron analysis of ``components.neurons``, in four tables under
+    ``results_dir/neurons``. Only the members with a word frequency count.
+
+    ``selection.csv`` holds one row per model, seed and language. It reports
+    the mean absolute correlation of the selected neurons on the selection
+    half, and their mean correlation on the held-out half, each signed by its
+    correlation on the selection half. The random sets give the same mean,
+    with its standard deviation across the sets.
+
+    ``overlap.csv`` compares the selected sets of two languages, and of all
+    three, per model and seed. It reports the neurons they share, their
+    Jaccard index, and the mean and the standard deviation of the neurons
+    that random sets share, with as many neurons per layer.
+
+    ``transfer.csv`` correlates the neurons selected in one language with the
+    norms of another, on all its members and on the members of every
+    language, signed as on the held-out half, against the random sets.
+
+    ``evaluation.csv`` holds one row per model, ablated set and target
+    language. It reports the Spearman correlation of the ratings with the
+    norms, on all members and, for the language of the set, on its held-out
+    half, with the answers of each parse status. Each correlation also
+    appears as its drop from the reference without ablation, and a selected
+    set reports the z-score of its drop among the drops of its random sets.
+    The perplexity of the articles appears with its ratio to the reference
+    and the 95% bootstrap interval, over the articles, of the mean change in
+    negative log-likelihood per token.
+    """
+
+    experiment = "neurons"
+
+    def __init__(self, results_dir: str, first_line_models: list[str]):
+        super().__init__(results_dir)
+        self.first_line_models = first_line_models
+
+    def run(self):
+        tables = self.tables()
+        if not tables:
+            logger.warning(f"no results under {self.directory}, nothing to evaluate")
+            return
+        for name, table in tables.items():
+            path = self.directory / f"{name}.csv"
+            table.to_csv(path, index=False)
+            logger.info(f"{path}\n{table.to_string()}")
+
+    def tables(self) -> dict[str, pd.DataFrame]:
+        rows = {"selection": [], "overlap": [], "transfer": [], "evaluation": []}
+        for model_dir in sorted(
+            path.parent for path in self.directory.glob("*/selection")
+        ):
+            model = model_dir.name
+            recordings = {
+                path.parent.name: load_recording(model_dir, path.parent.name)
+                for path in sorted(model_dir.glob("*/activations.npy"))
+            }
+            width = np.load(model_dir / next(iter(recordings)) / "means.npy").shape[1]
+            sets = {
+                (int(path.parent.name.removeprefix("seed_")), path.stem): np.load(path)
+                for path in sorted(model_dir.glob("selection/seed_*/*.npz"))
+            }
+            for (seed, language), found in sets.items():
+                rows["selection"].append(
+                    {"model": model, "seed": seed, "language": language}
+                    | self.selection_row(found, *recordings[language])
+                )
+            for seed in sorted({seed for seed, _ in sets}):
+                found = {lang: sets[s, lang] for s, lang in sets if s == seed}
+                for row in self.overlap_rows(found, width):
+                    rows["overlap"].append({"model": model, "seed": seed} | row)
+                for row in self.transfer_rows(found, recordings):
+                    rows["transfer"].append({"model": model, "seed": seed} | row)
+            for row in self.ablation_rows(model_dir, sets, recordings):
+                rows["evaluation"].append({"model": model} | row)
+        return {name: pd.DataFrame(table) for name, table in rows.items() if table}
+
+    @staticmethod
+    def selection_row(found, members: pd.DataFrame, activations) -> dict:
+        known = members["frequency"] > 0
+        selection = members["concept"].isin(found["selection_categories"])
+        held_out = np.flatnonzero(known & ~selection)
+        correlation = found["correlation"]
+
+        def aligned(columns):
+            signs = np.sign(correlation[columns])
+            return aligned_correlation(activations, columns, signs, held_out, members)
+
+        random = [aligned(columns) for columns in found["random"]]
+        selected = found["selected"]
+        return {
+            "n_selection": int((known & selection).sum()),
+            "n_held_out": len(held_out),
+            "neurons": len(selected),
+            "selection_abs_r": float(np.abs(correlation[selected]).mean()),
+            "held_out_r": aligned(selected),
+            "random_held_out_r": float(np.mean(random)),
+            "random_held_out_sd": float(np.std(random, ddof=1)),
+        }
+
+    @staticmethod
+    def overlap_rows(found: dict, width: int) -> list[dict]:
+        languages = sorted(found)
+        groups = [
+            *itertools.combinations(languages, 2),
+            *([tuple(languages)] if len(languages) > 2 else []),
+        ]
+        rows = []
+        for group in groups:
+            sets = [found[language]["selected"] for language in group]
+            shared = len(functools.reduce(np.intersect1d, sets))
+            mean, sd = expected_overlap(sets, width)
+            rows.append(
+                {
+                    "languages": "+".join(group),
+                    "shared": shared,
+                    "jaccard": shared / len(functools.reduce(np.union1d, sets)),
+                    "random_shared": mean,
+                    "random_shared_sd": sd,
+                }
+            )
+        return rows
+
+    @staticmethod
+    def transfer_rows(found: dict, recordings: dict) -> list[dict]:
+        everywhere = functools.reduce(
+            pd.Index.intersection, [members.index for members, _ in recordings.values()]
+        )
+        rows = []
+        for source, target in itertools.permutations(sorted(found), 2):
+            if target not in recordings:
+                continue
+            members, activations = recordings[target]
+            known = members["frequency"] > 0
+            correlation = found[source]["correlation"]
+            subsets = {
+                "all": np.flatnonzero(known),
+                "shared": np.flatnonzero(known & members.index.isin(everywhere)),
+            }
+            for subset, rows_of in subsets.items():
+
+                def aligned(columns):
+                    signs = np.sign(correlation[columns])
+                    return aligned_correlation(
+                        activations, columns, signs, rows_of, members
+                    )
+
+                random = [aligned(columns) for columns in found[source]["random"]]
+                rows.append(
+                    {
+                        "source": source,
+                        "target": target,
+                        "members": subset,
+                        "n": len(rows_of),
+                        "r": aligned(found[source]["selected"]),
+                        "random_r": float(np.mean(random)),
+                        "random_sd": float(np.std(random, ddof=1)),
+                    }
+                )
+        return rows
+
+    def ablation_rows(self, model_dir: Path, sets: dict, recordings: dict) -> list:
+        first_line = model_dir.name in self.first_line_models
+        parse = partial(parse_rating, setting="likert_7")
+
+        def outcome(directory: Path, language: str) -> dict:
+            df = pd.read_csv(
+                directory / "results.csv", index_col="row", dtype={"response": str}
+            )
+            ratings, counts = reparse(df["response"], parse, first_line)
+            perplexity = pd.read_csv(directory / "perplexity.csv")
+            members = recordings[language][0]
+            return {
+                "ratings": pd.to_numeric(ratings),
+                "counts": counts,
+                "members": members[members["frequency"] > 0],
+                "nll": (perplexity["nll"] / perplexity["tokens"]).to_numpy(),
+                "perplexity": np.exp(
+                    perplexity["nll"].sum() / perplexity["tokens"].sum()
+                ),
+            }
+
+        def spearman(result: dict, categories=None) -> tuple[float, int]:
+            members = result["members"]
+            if categories is not None:
+                members = members[members["concept"].isin(categories)]
+            data = pd.DataFrame(
+                {"rating": result["ratings"], "human": members["human"]}
+            ).dropna()
+            if len(data) < 4:
+                return np.nan, len(data)
+            return spearmanr(data["rating"], data["human"]).statistic, len(data)
+
+        reference = {
+            language: outcome(model_dir / "ablation" / "none" / language, language)
+            for language in recordings
+            if (model_dir / "ablation" / "none" / language / "perplexity.csv").exists()
+        }
+        rows = []
+        for path in sorted(model_dir.glob("ablation/*/*/*/perplexity.csv")):
+            seed_name, set_name, target = path.parts[-4:-1]
+            if target not in reference:
+                continue
+            seed = int(seed_name.removeprefix("seed_"))
+            source, _, random = set_name.partition("_random_")
+            result = outcome(path.parent, target)
+            base = reference[target]
+            r, n = spearman(result)
+            r_base, _ = spearman(base)
+            r_held, n_held, r_held_base = np.nan, 0, np.nan
+            if source == target:
+                held_out = sets[seed, source]["held_out_categories"]
+                r_held, n_held = spearman(result, held_out)
+                r_held_base = spearman(base, held_out)[0]
+            low, high = bootstrap_interval(result["nll"] - base["nll"])
+            rows.append(
+                {
+                    "seed": seed,
+                    "source": source,
+                    "set": f"random_{random}" if random else "selected",
+                    "target": target,
+                    "n": n,
+                    "spearman_r": r,
+                    "drop": r_base - r,
+                    "n_held_out": n_held,
+                    "held_out_r": r_held,
+                    "held_out_drop": r_held_base - r_held,
+                    **result["counts"],
+                    "perplexity": result["perplexity"],
+                    "perplexity_ratio": result["perplexity"] / base["perplexity"],
+                    "nll_change_low": low,
+                    "nll_change_high": high,
+                }
+            )
+        references = []
+        for language, base in reference.items():
+            r, n = spearman(base)
+            references.append(
+                {
+                    "set": "none",
+                    "target": language,
+                    "n": n,
+                    "spearman_r": r,
+                    **base["counts"],
+                    "perplexity": base["perplexity"],
+                }
+            )
+        rows = references + rows
+        table = pd.DataFrame(rows)
+        if "seed" in table:
+            for column in ("drop", "held_out_drop"):
+                random = table[table["set"].str.startswith("random")]
+                stats = random.groupby(["seed", "source", "target"])[column].agg(
+                    ["mean", "std"]
+                )
+                keys = pd.MultiIndex.from_frame(table[["seed", "source", "target"]])
+                mean = stats["mean"].reindex(keys).to_numpy()
+                sd = stats["std"].reindex(keys).to_numpy()
+                z = (table[column].to_numpy() - mean) / sd
+                table[f"{column}_z"] = np.where(table["set"] == "selected", z, np.nan)
+        return table.to_dict("records")

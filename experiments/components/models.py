@@ -10,6 +10,7 @@ Libraries are imported inside each class, so a model needs only its own
 dependencies.
 """
 
+import contextlib
 import functools
 import logging
 import math
@@ -271,6 +272,143 @@ class HFModel(ChatModel):
         if not math.isfinite(total):
             raise RuntimeError(f"non-finite log-probability of {completion!r}")
         return total, len(ids)
+
+    @functools.cached_property
+    def ffn_layers(self) -> list:
+        """The down projection of the feed-forward block of every layer of the
+        language model, first layer first.
+
+        The inputs of a down projection are the neurons of its layer. A vision
+        encoder, as in Gemma 3, is skipped. Raise RuntimeError when the layers
+        are not one per decoder layer of a single width.
+        """
+        pattern = re.compile(r"(^|\.)layers\.\d+\.mlp\.down_proj$")
+        layers = [
+            module
+            for name, module in self.model.named_modules()
+            if pattern.search(name) and "vision" not in name
+        ]
+        expected = self.model.config.get_text_config().num_hidden_layers
+        if len(layers) != expected or len({m.in_features for m in layers}) != 1:
+            raise RuntimeError(
+                f"found {len(layers)} feed-forward layers for {expected} decoder "
+                "layers, or layers of different widths"
+            )
+        return layers
+
+    def ffn_activations(self, prompts: list[str]) -> tuple:
+        """Return the neurons at the last token of every prompt, and the mean of
+        every neuron over the tokens of all prompts.
+
+        The first array holds one row per prompt in float16, with the neurons
+        of the first layer first. The means skip the first token of each
+        prompt, which holds outlying activations in many models, and the
+        padding.
+        """
+        import numpy as np
+        import torch
+
+        layers = self.ffn_layers
+        width = layers[0].in_features
+        last = np.empty((len(prompts), len(layers) * width), dtype=np.float16)
+        sums = torch.zeros(len(layers), width, dtype=torch.float64)
+        inputs = {}
+
+        def record(index):
+            def hook(module, args):
+                x = args[0]
+                mask = inputs["mask"].to(x.device)
+                columns = slice(index * width, (index + 1) * width)
+                last[inputs["rows"], columns] = x[:, -1].float().cpu().numpy()
+                sums[index] += x[mask].double().sum(0).cpu()
+
+            return hook
+
+        handles = [
+            layer.register_forward_pre_hook(record(i)) for i, layer in enumerate(layers)
+        ]
+        tokens = 0
+        try:
+            for start in range(0, len(prompts), self.batch_size):
+                encoded = self.encode(prompts[start : start + self.batch_size])
+                mask = encoded["attention_mask"].bool()
+                mask &= mask.cumsum(dim=1) > 1
+                inputs |= {
+                    "mask": mask,
+                    "rows": slice(start, start + len(mask)),
+                }
+                with torch.inference_mode():
+                    self.model.get_decoder()(
+                        input_ids=encoded["input_ids"],
+                        attention_mask=encoded["attention_mask"],
+                    )
+                tokens += int(mask.sum())
+        finally:
+            for handle in handles:
+                handle.remove()
+        return last, (sums / tokens).flatten().numpy()
+
+    @contextlib.contextmanager
+    def ablate(self, neurons, values):
+        """Hold the ``neurons`` at ``values`` at every position, inside the block.
+
+        ``neurons`` holds indices over all layers, as the columns of
+        ``ffn_activations``, and ``values`` one value per neuron.
+        """
+        import torch
+
+        layers = self.ffn_layers
+        width = layers[0].in_features
+        handles = []
+        try:
+            for index, layer in enumerate(layers):
+                chosen = neurons // width == index
+                if not chosen.any():
+                    continue
+                device, dtype = layer.weight.device, layer.weight.dtype
+                units = torch.as_tensor(neurons[chosen] % width, device=device)
+                fixed = torch.as_tensor(values[chosen], device=device, dtype=dtype)
+
+                def hook(module, args, units=units, fixed=fixed):
+                    args[0][..., units] = fixed
+
+                handles.append(layer.register_forward_pre_hook(hook))
+            yield
+        finally:
+            for handle in handles:
+                handle.remove()
+
+    def text_nll(self, texts: list[str], tokens: int) -> list[tuple[float, int]]:
+        """Return the negative log-likelihood, in nats, of the first ``tokens``
+        tokens of every text, and the number of tokens it predicts.
+
+        A text is not wrapped in the chat template. It starts after the BOS
+        token, as a document does, so every token is predicted. Without a BOS
+        token, the first token is not. Equal lengths let a batch go without
+        padding. Raise ValueError for a text with fewer tokens.
+        """
+        import torch
+
+        bos = self.tokenizer.bos_token_id
+        rows = []
+        for text in texts:
+            ids = self.tokenizer.encode(text, add_special_tokens=False)
+            if len(ids) < tokens:
+                raise ValueError(f"a text holds {len(ids)} tokens, not {tokens}")
+            rows.append(([] if bos is None else [bos]) + ids[:tokens])
+        weight = self.output_weight
+        device = self.model.get_input_embeddings().weight.device
+        result = []
+        for start in range(0, len(rows), self.batch_size):
+            batch = torch.tensor(rows[start : start + self.batch_size], device=device)
+            with torch.inference_mode():
+                hidden = self.model.get_decoder()(batch).last_hidden_state
+                for row, states in zip(batch, hidden):
+                    logits = states[:-1].to(weight.device).float() @ weight.T
+                    targets = row[1:].to(weight.device)
+                    logprobs = logits.log_softmax(dim=-1)[range(len(targets)), targets]
+                    result.append((-logprobs.sum().item(), len(targets)))
+        return result
 
 
 class OpenAIModel(ChatModel):
