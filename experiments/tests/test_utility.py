@@ -57,6 +57,27 @@ def test_parse_answer_tells_parser_errors_from_generation_errors():
     assert parse_answer("", likert) == (None, "invalid")
 
 
+def test_parse_answer_reads_a_choice_inside_a_frame():
+    """A frame reads the choice at the start of the first line, after exact and
+    first-line parsing fail, and an answer outside every frame stays invalid."""
+
+    def choice(text):
+        return parse_choice(text, "AB")
+
+    frames = [r"La respuesta correcta es (\S+)", r"(\S+) = "]
+    assert parse_answer('La respuesta correcta es "B". Porque', choice, frames) == (
+        "B",
+        "framed",
+    )
+    assert parse_answer('B = "Pilot"', choice, frames) == ("B", "framed")
+    assert parse_answer("A\n\nBecause", choice, frames) == ("A", "first_line")
+    assert parse_answer("La respuesta correcta es Tigre.", choice, frames) == (
+        None,
+        "invalid",
+    )
+    assert parse_answer('B = "Pilot"', choice) == (None, "invalid")
+
+
 def test_the_record_keeps_settings_and_runs(tmp_path):
     """The record refuses other settings unless overwritten, and an overwrite restarts
     the runs."""

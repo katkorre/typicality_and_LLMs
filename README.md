@@ -213,14 +213,21 @@ experiment, and an experiment without results is skipped with a warning. The
 table of each experiment goes to `results/<experiment>/evaluation.csv`.
 
 The evaluations of `rating` and `pairwise` parse every raw answer again and
-count three statuses. An `exact` answer consists of a valid value. A
+count four statuses. An `exact` answer consists of a valid value. A
 `first_line` answer holds a valid value on its first line only, followed by
-other text such as an explanation, which the strict parser rejects. An
-`invalid` answer holds no valid value on its first line, so the model made a
-generation error, such as a refusal. Every model keeps its exact answers.
+other text such as an explanation, which the strict parser rejects. A
+`framed` answer holds a valid value inside a frame of its model. A frame is a
+regular expression that matches the start of the first line. An `invalid` answer
+holds no valid value in any of these forms, so the model made a generation
+error, such as a refusal. Every model keeps its exact answers.
 The models of the parameter `first_line_models` also keep their first-line
-answers. Its default lists only Llama, which follows its ratings with an
-explanation.
+answers. Its default lists Llama and EuroLLM, which follow their answers with
+an explanation. Both evaluations also keep the framed answers of the models of
+the parameter `answer_frames`. In the rating evaluation, its default lists
+only EuroLLM, which answers in Spanish `**Respuesta: 5**`. In the pairwise
+evaluation, its default lists only Salamandra, which answers in Spanish
+`La respuesta correcta es "B".`, in German `B = <member>`, and in English
+sometimes `Answer: B`.
 
 For `rating` and `fill_gap`, the evaluation reports the Pearson and Spearman
 correlations with their p-values, for every setting or template. It correlates

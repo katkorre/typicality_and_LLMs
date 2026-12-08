@@ -10,7 +10,7 @@ import functools
 import itertools
 import logging
 import warnings
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from functools import partial
 from pathlib import Path
 
@@ -78,19 +78,25 @@ def bradley_terry(
 
 
 def reparse(
-    responses: pd.Series, parse: Callable[[str], object], first_line: bool
+    responses: pd.Series,
+    parse: Callable[[str], object],
+    first_line: bool,
+    frames: Iterable[str] = (),
 ) -> tuple[pd.Series, dict]:
     """Parse every raw answer again, and return the values and the number of
     answers of each status of ``PARSE_STATUSES``.
 
-    An exact answer keeps its value. A first-line answer keeps its value only
-    when ``first_line`` holds, and an invalid answer, a generation error,
-    never has one. A missing answer is invalid.
+    An exact answer keeps its value, and so does a framed answer, which only
+    ``frames`` produce. A first-line answer keeps its value only when
+    ``first_line`` holds, and an invalid answer, a generation error, never has
+    one. A missing answer is invalid.
     """
-    parsed = [parse_answer(text, parse) for text in responses.fillna("").astype(str)]
+    parsed = [
+        parse_answer(text, parse, frames) for text in responses.fillna("").astype(str)
+    ]
     values = pd.Series([value for value, _ in parsed], index=responses.index)
     status = pd.Series([status for _, status in parsed], index=responses.index)
-    keep = status.eq("exact") | (status.eq("first_line") & first_line)
+    keep = status.isin(["exact", "framed"]) | (status.eq("first_line") & first_line)
     counts = {name: int(status.eq(name).sum()) for name in PARSE_STATUSES}
     return values.where(keep), counts
 
@@ -225,16 +231,22 @@ class RatingEvaluation(CorrelationEvaluation):
     stored rating, and counts the answers of each status of
     ``utility.parsing.parse_answer``. A model of ``first_line_models`` also
     keeps the ratings on the first line of an answer, since it follows them
-    with an explanation. Every other model keeps the exact answers only.
+    with an explanation, and a model of ``answer_frames`` keeps the ratings
+    inside its frames. Every other model keeps the exact answers only.
     """
 
     experiment = "rating"
 
     def __init__(
-        self, results_dir: str, quartiles: list[str], first_line_models: list[str]
+        self,
+        results_dir: str,
+        quartiles: list[str],
+        first_line_models: list[str],
+        answer_frames: dict[str, list[str]],
     ):
         super().__init__(results_dir, quartiles)
         self.first_line_models = first_line_models
+        self.answer_frames = answer_frames
 
     @staticmethod
     def scores(df: pd.DataFrame, setting: str) -> dict:
@@ -257,6 +269,7 @@ class RatingEvaluation(CorrelationEvaluation):
                     df["response"],
                     partial(parse_rating, setting=setting),
                     model in self.first_line_models,
+                    self.answer_frames.get(model, ()),
                 )
                 df["rating"] = pd.to_numeric(ratings)
             for name, (score, unit) in self.scores(df, setting).items():
@@ -294,7 +307,7 @@ class FillGapEvaluation(RatingEvaluation):
     experiment = "fill_gap"
 
     def __init__(self, results_dir: str, quartiles: list[str]):
-        super().__init__(results_dir, quartiles, first_line_models=[])
+        super().__init__(results_dir, quartiles, first_line_models=[], answer_frames={})
 
     @staticmethod
     def scores(df: pd.DataFrame, setting: str) -> dict:
@@ -317,7 +330,8 @@ class PairwiseEvaluation(CorrelationEvaluation):
     pair without a winner does not count. The evaluation parses every raw
     answer again, as ``RatingEvaluation`` does, so a model of
     ``first_line_models`` also keeps the choices on the first line of an
-    answer. The row also reports the number of pairs and the answers of each
+    answer, and a model of ``answer_frames`` keeps the choices inside its
+    frames. The row also reports the number of pairs and the answers of each
     parse status, and the share of pairs that option A wins, with the share of
     pairs in which A is more typical by the human norms. A gap between the two
     shows a preference for a position.
@@ -332,11 +346,13 @@ class PairwiseEvaluation(CorrelationEvaluation):
         dataset_path: str,
         prior: float,
         first_line_models: list[str],
+        answer_frames: dict[str, list[str]],
     ):
         super().__init__(results_dir, quartiles)
         self.dataset_path = dataset_path
         self.prior = prior
         self.first_line_models = first_line_models
+        self.answer_frames = answer_frames
 
     def strengths(self, df: pd.DataFrame, position: bool) -> tuple[pd.Series, float]:
         """Return the Bradley-Terry log-strength of every member, indexed by
@@ -378,6 +394,7 @@ class PairwiseEvaluation(CorrelationEvaluation):
                 df["response"],
                 partial(parse_choice, choices=CHOICES),
                 model in self.first_line_models,
+                self.answer_frames.get(model, ()),
             )
             option_b = df["item_b"].where(choices.eq(CHOICES[1]))
             df["winner"] = df["item_a"].where(choices.eq(CHOICES[0]), option_b)

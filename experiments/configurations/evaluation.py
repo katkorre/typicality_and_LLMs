@@ -37,10 +37,16 @@ class CorrelationConfig(EvaluationConfig):
 )
 class ParsedCorrelationConfig(CorrelationConfig):
     first_line_models: list[str] = Param(
-        ["llama"],
+        ["llama", "eurollm"],
         description="Models whose answers also count when only their first line "
         "parses, since these models follow a valid answer with an explanation. "
         "The answers of the other models count only when they parse whole.",
+    )
+    answer_frames: dict[str, list[str]] = Param(
+        {"eurollm": [r"\**Respuesta:\**\s*(\S+)"]},
+        description="Regular expressions, per model, that match the start of the "
+        "first line of an answer, with the value in their first group. EuroLLM "
+        "often answers in Spanish '**Respuesta: 5**' or '**Respuesta:** 0.8'.",
     )
 
 
@@ -58,6 +64,19 @@ class PairwiseEvaluationConfig(ParsedCorrelationConfig):
         description="Games that every member wins and loses against a virtual "
         "member of strength 1, so that a member that wins or loses every pair "
         "keeps a finite strength.",
+    )
+    answer_frames: dict[str, list[str]] = Param(
+        {
+            "salamandra": [
+                r"La respuesta correcta es (\S+)",
+                r"Answer: (\S+)",
+                r"(\S+) = ",
+            ]
+        },
+        description="Regular expressions, per model, that match the start of the "
+        "first line of an answer, with the choice in their first group. "
+        "Salamandra answers in Spanish 'La respuesta correcta es \"B\".', in "
+        "German 'B = <member>', and in English sometimes 'Answer: B'.",
     )
 
 
