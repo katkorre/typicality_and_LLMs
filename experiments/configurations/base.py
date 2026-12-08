@@ -23,7 +23,8 @@ OPEN_MODELS = [LLAMA, GEMMA, QWEN, MINISTRAL, EUROLLM, SALAMANDRA]
 
 #: The key of every experiment, registered in the module named after it. The
 #: evaluation registers one key per experiment, tagged with the experiment, and
-#: one for the mixed models across the experiments. The neuron analysis is not
+#: one each for the mixed models and the per-category correlations across the
+#: experiments. The neuron analysis is not
 #: one of the four experiments, but it registers its keys the same way.
 RATING = NAMESPACE.key("rating")
 PAIRWISE = NAMESPACE.key("pairwise")
@@ -35,6 +36,7 @@ PAIRWISE_EVALUATION = NAMESPACE.key("evaluation", "pairwise")
 FILL_GAP_EVALUATION = NAMESPACE.key("evaluation", "fill_gap")
 SCATTERGORIES_EVALUATION = NAMESPACE.key("evaluation", "scattergories")
 MIXED_EFFECTS_EVALUATION = NAMESPACE.key("evaluation", "mixed_effects")
+CATEGORY_EVALUATION = NAMESPACE.key("evaluation", "per_category")
 NEURONS_EVALUATION = NAMESPACE.key("evaluation", "neurons")
 
 Language = Literal["english", "german", "spanish"]

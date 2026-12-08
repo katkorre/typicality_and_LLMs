@@ -655,46 +655,144 @@ class MixedEffectsEvaluation(Evaluation):
         dataset = pd.read_csv(self.dataset_path, index_col=0)
         norms = dataset[[typicality_column(name) for name in LANGUAGE_CODES]]
         shared = norms.notna().all(axis=1)
-        evaluations = Registry.from_keys(self.evaluations, results_dir=self.results_dir)
         rows = []
-        for experiment, evaluation in evaluations.items():
-            setting, score = self.scores[experiment]
-            tables = {}
-            for entry in evaluation.members():
-                if (entry["setting"], entry["score"]) == (setting, score):
-                    table = entry["table"].assign(language=entry["language"])
-                    tables.setdefault(entry["model"], []).append(table)
-            for model, parts in sorted(tables.items()):
-                data = (
-                    pd.concat(parts)
-                    .dropna(subset=["score", "human"])
-                    .rename_axis("member")
-                    .reset_index()
+        for experiment, model, data in selected_scores(
+            self.results_dir, self.evaluations, self.scores
+        ):
+            in_shared = shared.reindex(data["member"], fill_value=False)
+            if set(data["language"]) != set(LANGUAGE_CODES):
+                logger.warning(f"{experiment} of {model} lacks a language, not fitted")
+                continue
+            for subset, part, random_categories in (
+                ("all", data, True),
+                ("shared", data[in_shared.to_numpy()], False),
+            ):
+                rows.append(
+                    {
+                        "experiment": experiment,
+                        "setting": self.scores[experiment][0],
+                        "score": self.scores[experiment][1],
+                        "model": model,
+                        "subset": subset,
+                        "category_intercepts": "random"
+                        if random_categories
+                        else "fixed",
+                        **mixed_effects(part, random_categories),
+                    }
                 )
-                in_shared = shared.reindex(data["member"], fill_value=False)
-                if set(data["language"]) != set(LANGUAGE_CODES):
-                    logger.warning(
-                        f"{experiment} of {model} lacks a language, not fitted"
-                    )
-                    continue
-                for subset, part, random_categories in (
-                    ("all", data, True),
-                    ("shared", data[in_shared.to_numpy()], False),
-                ):
-                    rows.append(
-                        {
-                            "experiment": experiment,
-                            "setting": setting,
-                            "score": score,
-                            "model": model,
-                            "subset": subset,
-                            "category_intercepts": "random"
-                            if random_categories
-                            else "fixed",
-                            **mixed_effects(part, random_categories),
-                        }
-                    )
         return pd.DataFrame(rows)
+
+
+class CategoryEvaluation(Evaluation):
+    """Spearman correlation of the selected score of each experiment with the
+    human norms, within every category of every model and language.
+
+    The scores come from ``selected_scores``, as in ``MixedEffectsEvaluation``.
+    A category counts when at least ``min_members`` of its members have a
+    score and a norm. A category whose scores or norms are all equal has no
+    correlation. It counts among the categories, but not among the significant
+    ones, nor in the median, quartiles and range of the correlations.
+
+    ``evaluation_by_category.csv`` holds the correlation of every category,
+    and ``evaluation.csv`` one row per experiment, model and language: the
+    number of categories, the median, first and third quartile, minimum and
+    maximum of their correlations, and the share of categories with
+    ``p < 0.05``.
+    """
+
+    experiment = "per_category"
+
+    def __init__(
+        self,
+        results_dir: str,
+        evaluations: dict[str, RegistrationKey],
+        scores: dict[str, list[str]],
+        min_members: int,
+    ):
+        super().__init__(results_dir)
+        self.results_dir = results_dir
+        self.evaluations = evaluations
+        self.scores = scores
+        self.min_members = min_members
+
+    def evaluate(self) -> pd.DataFrame:
+        rows = []
+        for experiment, model, data in selected_scores(
+            self.results_dir, self.evaluations, self.scores
+        ):
+            groups = data.groupby(["language", "concept"])
+            for (language, category), part in groups:
+                if len(part) < self.min_members:
+                    continue
+                constant = part["score"].nunique() < 2 or part["human"].nunique() < 2
+                r, p = (
+                    (np.nan, np.nan)
+                    if constant
+                    else spearmanr(part["score"], part["human"])
+                )
+                rows.append(
+                    {
+                        "experiment": experiment,
+                        "model": model,
+                        "language": language,
+                        "category": category,
+                        "n": len(part),
+                        "spearman_r": r,
+                        "spearman_p": p,
+                    }
+                )
+        by_category = pd.DataFrame(rows)
+        if by_category.empty:
+            return by_category
+        self.directory.mkdir(parents=True, exist_ok=True)
+        by_category.to_csv(self.directory / "evaluation_by_category.csv", index=False)
+        keys = ["experiment", "model", "language"]
+        r = by_category.groupby(keys, sort=False)["spearman_r"]
+        significant = by_category["spearman_p"] < 0.05
+        return pd.DataFrame(
+            {
+                "categories": r.size(),
+                "median": r.median(),
+                "q1": r.quantile(0.25),
+                "q3": r.quantile(0.75),
+                "min": r.min(),
+                "max": r.max(),
+                "significant": significant.groupby(
+                    [by_category[key] for key in keys], sort=False
+                ).mean(),
+            }
+        ).reset_index()
+
+
+def selected_scores(
+    results_dir: str,
+    evaluations: dict[str, RegistrationKey],
+    scores: dict[str, list[str]],
+):
+    """Yield the experiment, the model and the members of every model that the
+    evaluation of an experiment scores in the setting and score that ``scores``
+    selects for it, as named in its ``evaluation.csv``.
+
+    The members of every language come together, with the columns ``member``,
+    ``score``, ``human``, ``concept`` and ``language``. A member without a
+    score or a norm is left out.
+    """
+    built = Registry.from_keys(evaluations, results_dir=results_dir)
+    for experiment, evaluation in built.items():
+        setting, score = scores[experiment]
+        tables = {}
+        for entry in evaluation.members():
+            if (entry["setting"], entry["score"]) == (setting, score):
+                table = entry["table"].assign(language=entry["language"])
+                tables.setdefault(entry["model"], []).append(table)
+        for model, parts in sorted(tables.items()):
+            data = (
+                pd.concat(parts)
+                .dropna(subset=["score", "human"])
+                .rename_axis("member")
+                .reset_index()
+            )
+            yield experiment, model, data
 
 
 def expected_overlap(sets: list[np.ndarray], width: int) -> tuple[float, float]:

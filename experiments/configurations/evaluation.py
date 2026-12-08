@@ -2,6 +2,7 @@ from cinnamon.configuration import Configuration, Param
 from cinnamon.registry import RegistrationKey, register_class, register_method
 
 from configurations.base import (
+    CATEGORY_EVALUATION,
     FILL_GAP_EVALUATION,
     MIXED_EFFECTS_EVALUATION,
     NEURONS_EVALUATION,
@@ -91,15 +92,7 @@ class ScattergoriesEvaluationConfig(EvaluationConfig):
     )
 
 
-@register_class(
-    key=MIXED_EFFECTS_EVALUATION,
-    component="components.evaluation.MixedEffectsEvaluation",
-)
-class MixedEffectsConfig(EvaluationConfig):
-    dataset_path: str = Param(
-        "../data/typicalities_dataset.csv",
-        description="CSV file with the category members and their human typicality.",
-    )
+class SelectedScoresConfig(EvaluationConfig):
     evaluations: dict[str, RegistrationKey] = Param(
         {
             "rating": RATING_EVALUATION,
@@ -116,7 +109,31 @@ class MixedEffectsConfig(EvaluationConfig):
             "fill_gap": ["generic", "logprob"],
         },
         description="The setting and the score of each experiment that the "
-        "mixed models fit, as named in its evaluation.csv.",
+        "evaluation compares with the norms, as named in its evaluation.csv.",
+    )
+
+
+@register_class(
+    key=MIXED_EFFECTS_EVALUATION,
+    component="components.evaluation.MixedEffectsEvaluation",
+)
+class MixedEffectsConfig(SelectedScoresConfig):
+    dataset_path: str = Param(
+        "../data/typicalities_dataset.csv",
+        description="CSV file with the category members and their human typicality.",
+    )
+
+
+@register_class(
+    key=CATEGORY_EVALUATION,
+    component="components.evaluation.CategoryEvaluation",
+)
+class CategoryEvaluationConfig(SelectedScoresConfig):
+    min_members: int = Param(
+        5,
+        ge=3,
+        description="Fewest members with a score and a norm for a category to "
+        "have a correlation.",
     )
 
 

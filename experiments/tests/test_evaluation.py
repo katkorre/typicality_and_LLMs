@@ -17,7 +17,7 @@ from components.evaluation import (
     mixed_effects,
     rank_biserial,
 )
-from configurations.base import MIXED_EFFECTS_EVALUATION
+from configurations.base import CATEGORY_EVALUATION, MIXED_EFFECTS_EVALUATION
 from utility.dataset import load_members, typicality_column
 
 QUARTILES = ["low", "mid_low", "mid_high", "high"]
@@ -421,6 +421,39 @@ def test_mixed_effects_evaluation_fits_every_member_and_the_shared_ones(tmp_path
     assert shared < all_members
     assert table["category_intercepts"].tolist() == ["random", "fixed"]
     assert (table[["slope_english", "slope_german", "slope_spanish"]] > 0).all().all()
+
+
+def test_category_evaluation_correlates_within_every_category(tmp_path):
+    """The evaluation correlates the selected score with the norms within every
+    category with enough members, and a category with a single rating counts
+    among the categories but has no correlation."""
+    df = load_members(DATASET, "english")
+    human = df["typ_en"]
+    rating = np.clip(np.round(1 + 6 * human), 1, 7)
+    first = df["concept"].iloc[0]
+    rating[df["concept"] == first] = 4
+    df = df.assign(rating=rating, response=[f"{r:.0f}" for r in rating])
+    directory = tmp_path / "rating" / "likert_7" / "llama" / "english"
+    directory.mkdir(parents=True)
+    df.to_csv(directory / "results.csv")
+    Registry.from_key(CATEGORY_EVALUATION, results_dir=str(tmp_path)).run()
+    by_category = pd.read_csv(
+        tmp_path / "per_category" / "evaluation_by_category.csv"
+    ).set_index("category")
+    sizes = df.groupby("concept").size()
+    assert set(by_category.index) == set(sizes[sizes >= 5].index)
+    assert math.isnan(by_category.loc[first, "spearman_r"])
+    second = by_category.drop(first).index[0]
+    members = df[df["concept"] == second]
+    expected = spearmanr(members["rating"], members["typ_en"]).statistic
+    assert by_category.loc[second, "spearman_r"] == pytest.approx(expected)
+    row = pd.read_csv(tmp_path / "per_category" / "evaluation.csv").iloc[0]
+    correlations = by_category["spearman_r"]
+    assert row["categories"] == len(by_category)
+    assert row["median"] == pytest.approx(correlations.median())
+    assert row["significant"] == pytest.approx(
+        (by_category["spearman_p"] < 0.05).sum() / len(by_category)
+    )
 
 
 def test_a_group_variance_on_the_boundary_does_not_converge():

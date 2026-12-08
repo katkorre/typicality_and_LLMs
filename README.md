@@ -262,6 +262,20 @@ categories, too few to estimate a category variance, so this fit uses a fixed
 intercept per category.
 The table goes to `results/mixed_effects/evaluation.csv`.
 
+The evaluation `per_category` correlates the same scores with the norms
+within every category of every model and language. A category counts when at
+least 5 of its members have a score and a norm. A category whose scores are
+all equal, as when a model gives every member the same rating, has no
+correlation. It counts among the categories but not in the statistics of the
+correlations.
+
+The correlation of every category goes to
+`results/per_category/evaluation_by_category.csv`. The table
+`results/per_category/evaluation.csv` has one row per experiment, model and
+language. It reports the number of categories, the median, quartiles, minimum
+and maximum of their correlations, and the share of categories with
+`p < 0.05`.
+
 The evaluation `neurons` writes four tables into `results/neurons`. Only the
 members with a word frequency count. The table `selection.csv` reports, per
 model, seed and language, the correlation of the selected neurons on the
