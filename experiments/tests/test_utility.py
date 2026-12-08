@@ -130,10 +130,11 @@ def test_parse_word_keeps_digits_hyphens_and_trailing_periods():
     assert parse_word("Yo-yo is a toy I like a lot.") == "yo-yo"
 
 
-def test_wikipedia_sample_keeps_long_articles_only(monkeypatch):
+def test_wikipedia_sample_keeps_long_articles_only(monkeypatch, tmp_path):
     """The sample reads the creation log of the drawn days, skips the pages that
     are missing, redirects, disambiguation pages or short, and keeps the
-    first long ones with their revision."""
+    first long ones with their revision. It appends every article to its file
+    and resumes from the articles there."""
     from datetime import date
 
     from utility import wikipedia
@@ -167,13 +168,16 @@ def test_wikipedia_sample_keeps_long_articles_only(monkeypatch):
 
     monkeypatch.setattr(wikipedia, "api", api)
     monkeypatch.setattr(wikipedia, "DAYS", 1)
-    articles = wikipedia.sample(
-        "german", date(2025, 1, 1), date(2025, 1, 1), 2, 512, 42
-    )
+    path = tmp_path / "german.jsonl"
+    day = date(2025, 1, 1)
+    first = wikipedia.sample("german", day, day, 1, 512, 42, path)
+    articles = wikipedia.sample("german", day, day, 2, 512, 42, path)
+    assert articles[0] == first[0]
     assert sorted(a["pageid"] for a in articles) == [1, 5]
     assert {a["url"] for a in articles} == {
         "https://de.wikipedia.org/w/index.php?oldid=10",
         "https://de.wikipedia.org/w/index.php?oldid=50",
     }
+    assert [json.loads(line) for line in path.read_text().splitlines()] == articles
     with pytest.raises(RuntimeError, match="only 2 german articles"):
-        wikipedia.sample("german", date(2025, 1, 1), date(2025, 1, 1), 3, 512, 42)
+        wikipedia.sample("german", day, day, 3, 512, 42, path)
