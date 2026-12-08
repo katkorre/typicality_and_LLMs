@@ -1,22 +1,22 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
-prototypical_agent,prototypical,bird,leieradler,leieradler,False,True,False,False,,,
+prototypical_agent,prototypical,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,luschnick,luschnick,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,leinen,leinen,False,True,False,False,,,
-prototypical_agent,prototypical,fruit,limo,limo,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,limon,limon,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,lampe,lampe,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,laute,laute,False,True,False,False,,,
 prototypical_agent,prototypical,profession,lektor,lektor,False,True,True,True,0.5175438596491228,163.0,0.16062176165803108
 prototypical_agent,prototypical,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
-prototypical_agent,prototypical,tool,leiter,leiter,False,True,False,False,,,
+prototypical_agent,prototypical,tool,lanze,lanze,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,lauch,lauch,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
 peripheral_agent,peripheral,animal,lurch,lurch,False,True,False,False,,,
 peripheral_agent,peripheral,bird,löffler,löffler,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,leatherjacke,leatherjacke,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,lorbeerbeere,lorbeerbeere,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,litschi,litschi,False,True,True,True,0.5350877192982456,36.0,0.16666666666666666
 peripheral_agent,peripheral,furniture,lehnstuhl,lehnstuhl,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,lauten,lauten,False,True,False,False,,,
-peripheral_agent,peripheral,profession,laufbursche,laufbursche,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,lira,lira,False,True,False,False,,,
+peripheral_agent,peripheral,profession,lehrer,lehrer,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
 peripheral_agent,peripheral,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
 peripheral_agent,peripheral,tool,laserschneider,laserschneider,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,lökken,lökken,False,True,False,False,,,
@@ -32,8 +32,8 @@ frequency_based_agent,frequency_based,sport,leichtathletik,leichtathletik,False,
 frequency_based_agent,frequency_based,tool,löffel,löffel,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,lettuce,lettuce,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
-neutral_agent,neutral,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
-neutral_agent,neutral,bird,leieradler,leieradler,False,True,False,False,,,
+neutral_agent,neutral,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,bird,lumme,lumme,False,True,False,False,,,
 neutral_agent,neutral,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
 neutral_agent,neutral,fruit,litschi,litschi,False,True,True,True,0.5350877192982456,36.0,0.16666666666666666
 neutral_agent,neutral,furniture,lampe,lampe,False,True,False,False,,,

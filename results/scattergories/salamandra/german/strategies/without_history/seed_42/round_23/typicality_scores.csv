@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+prototypical_agent,prototypical,bird,woodpecker,woodpecker,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,wintermantel,wintermantel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+prototypical_agent,prototypical,furniture,werkbank,werkbank,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+prototypical_agent,prototypical,profession,weiterbildung,weiterbildung,False,True,False,False,,,
+prototypical_agent,prototypical,sport,weitsprung,weitsprung,False,True,True,True,0.7916666666666666,20.0,0.8010204081632653
+prototypical_agent,prototypical,tool,waage,waage,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,würstchen,würstchen,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,auto,auto,False,False,True,False,,,
+peripheral_agent,peripheral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+peripheral_agent,peripheral,bird,wachtel,wachtel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,wintermantel,wintermantel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,wassermelone,wassermelone,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+peripheral_agent,peripheral,furniture,weinregal,weinregal,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,wassertrommel,wassertrommel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,weitergabe von informationen,weitergabe von informationen,False,True,False,False,,,
+peripheral_agent,peripheral,sport,wasserspringen,wasserspringen,False,True,True,True,0.4215686274509804,76.0,0.23469387755102042
+peripheral_agent,peripheral,tool,werkbank,werkbank,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,weintraube,weintraube,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,weibchen,weibchen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+frequency_based_agent,frequency_based,bird,weibchen,weibchen,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,waschbecken,waschbecken,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+frequency_based_agent,frequency_based,furniture,wäschekorb,wäschekorb,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,wasserglas,wasserglas,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,werkerzeugnisse,werkerzeugnisse,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,walken,walken,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,walzengeräusch,walzengeräusch,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,wassermelone,wassermelone,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,wechselstromgenerator,wechselstromgenerator,False,True,False,False,,,
+neutral_agent,neutral,animal,wolf,wolf,False,True,True,True,0.9,15.0,0.8623853211009175
+neutral_agent,neutral,bird,weichtier,weichtier,False,True,False,False,,,
+neutral_agent,neutral,clothing,western-hemd,western-hemd,False,True,False,False,,,
+neutral_agent,neutral,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+neutral_agent,neutral,furniture,wahrscheinlichkeit,wahrscheinlichkeit,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+neutral_agent,neutral,profession,weiterhin,weiterhin,False,True,False,False,,,
+neutral_agent,neutral,sport,wasserball,wasserball,False,True,True,True,0.7416666666666667,27.0,0.7244897959183674
+neutral_agent,neutral,tool,walze,walze,False,True,True,True,0.4583333333333333,43.0,0.16666666666666666
+neutral_agent,neutral,vegetable,wasserkresse,wasserkresse,False,True,False,False,,,
+neutral_agent,neutral,vehicle,windschutzscheibe,windschutzscheibe,False,True,False,False,,,

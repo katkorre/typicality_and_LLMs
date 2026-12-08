@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pavo real,pavo real,False,True,False,False,,,
+prototypical_agent,prototypical,body part,perineo,perineo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+prototypical_agent,prototypical,furniture,perchero,perchero,False,True,True,True,0.47333333333333333,42.0,0.59
+prototypical_agent,prototypical,intelligence,perro,perro,False,True,False,False,,,
+peripheral_agent,peripheral,animal,piojo,piojo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,pie,pie,False,True,True,True,0.9333333333333332,8.0,0.9292929292929293
+peripheral_agent,peripheral,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+peripheral_agent,peripheral,furniture,papelera,papelera,False,True,True,True,0.30666666666666664,73.0,0.275
+peripheral_agent,peripheral,intelligence,paradoja,paradoja,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pájaro,pájaro,False,True,True,True,0.8533333333333334,16.0,0.845
+frequency_based_agent,frequency_based,body part,páncreas,páncreas,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+frequency_based_agent,frequency_based,furniture,papel tapiz,papel tapiz,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,proceso,proceso,False,True,False,False,,,
+neutral_agent,neutral,animal,pingüino,pingüino,False,True,False,False,,,
+neutral_agent,neutral,body part,pezuña,pezuña,False,True,False,False,,,
+neutral_agent,neutral,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+neutral_agent,neutral,furniture,parqué,parqué,False,True,False,False,,,
+neutral_agent,neutral,intelligence,papelera,papelera,False,True,False,False,,,

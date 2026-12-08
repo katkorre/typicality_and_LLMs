@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,ursidae,ursidae,False,True,False,False,,,
 prototypical_agent,prototypical,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
-prototypical_agent,prototypical,clothing,uso,uso,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,uniforme,uniforme,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,unidad,unidad,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
 peripheral_agent,peripheral,animal,unguiganga,unguiganga,False,True,False,False,,,
 peripheral_agent,peripheral,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
-peripheral_agent,peripheral,clothing,uñas acrílicas,uñas acrílicas,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,uso,uso,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,unidad,unidad,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,uso,uso,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,ursido,ursido,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,urodelo,urodelo,False,True,False,False,,,
 frequency_based_agent,frequency_based,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
-frequency_based_agent,frequency_based,clothing,uniforme,uniforme,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,una unidad,una unidad,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
+frequency_based_agent,frequency_based,clothing,unto,unto,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,una silla,una silla,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,uso,uso,False,True,False,False,,,
 neutral_agent,neutral,animal,ungulado,ungulado,False,True,False,False,,,
 neutral_agent,neutral,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
 neutral_agent,neutral,clothing,unto,unto,False,True,False,False,,,
-neutral_agent,neutral,furniture,unidad,unidad,False,True,False,False,,,
+neutral_agent,neutral,furniture,un sofá,un sofá,False,True,False,False,,,
 neutral_agent,neutral,intelligence,universal,universal,False,True,False,False,,,

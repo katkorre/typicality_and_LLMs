@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,hippopotamus,hippopotamus,False,True,True,True,0.6129568106312293,59.0,0.672316384180791
+agent_0,,arts and crafts supply,hat,hat,False,True,False,False,,,
+agent_0,,bird,hawk,hawk,False,True,True,True,0.6215472235405791,8.0,0.7407407407407407
+agent_0,,body part,hip joint,hip joint,False,True,False,False,,,
+agent_0,,breakfast food,hotdog,hotdog,False,True,False,False,,,
+agent_0,,candy,honeycomb,honeycomb,False,True,False,False,,,
+agent_0,,clothing,hat,hat,False,True,True,True,0.596684650871843,37.0,0.6666666666666666
+agent_0,,clothing accessory,hat,hat,False,True,True,True,0.7899470899470901,4.0,0.918918918918919
+agent_0,,condiment,horseradish,horseradish,False,True,False,False,,,
+agent_0,,construction equipment,hammer,hammer,False,True,True,True,0.7407490468714959,3.0,0.9285714285714286
+agent_0,,container,hat,hat,False,True,False,False,,,
+agent_0,,dessert,hazelnut,hazelnut,False,True,False,False,,,
+agent_0,,drink,honey,honey,False,True,False,False,,,
+agent_0,,electronic device,headset,headset,False,True,False,False,,,
+agent_0,,farm animal,horse,horse,False,True,True,True,0.6544973544973544,5.0,0.7777777777777778
+agent_0,,fastener,hitchup,hitchup,False,True,False,False,,,
+agent_0,,food,hamburger,hamburger,False,True,True,True,0.896238955352256,6.0,0.9829931972789115
+agent_0,,footwear,heel,heel,False,True,False,False,,,
+agent_0,,fruit,honeydew,honeydew,False,True,False,False,,,
+agent_0,,furniture,hat,hat,False,True,False,False,,,
+agent_0,,game,hangman,hangman,False,True,False,False,,,
+agent_0,,garden tool,hoe,hoe,False,True,True,True,0.6956078083407276,5.0,0.7647058823529411
+agent_0,,hardware,harddrive,harddrive,False,True,False,False,,,
+agent_0,,headwear,hat,hat,False,True,True,True,0.9398702009539447,1.0,1.0
+agent_0,,home appliance,hose,hose,False,True,False,False,,,
+agent_0,,home decor,hanging plant,hanging plant,False,True,False,False,,,
+agent_0,,insect,honeybee,honeybee,False,True,False,False,,,
+agent_0,,jewelry,hairpiece,hairpiece,False,True,False,False,,,
+agent_0,,kitchen appliance,hamburger grill,hamburger grill,False,True,False,False,,,
+agent_0,,kitchen tool,hand blender,hand blender,False,True,False,False,,,
+agent_0,,lighting,hanglamp,hanglamp,False,True,False,False,,,
+agent_0,,mammal,hyena,hyena,False,True,True,True,0.2995073891625616,72.0,0.19318181818181818
+agent_0,,medical equipment,hospital,hospital,False,True,False,False,,,
+agent_0,,musical instrument,harmonica,harmonica,False,True,True,True,0.557541637344593,12.0,0.6666666666666666
+agent_0,,office supply,highlighter,highlighter,False,True,True,True,0.5054945054945055,14.0,0.48
+agent_0,,outerwear,hat,hat,False,True,False,False,,,
+agent_0,,part of car,hub,hub,False,True,False,False,,,
+agent_0,,personal hygiene item,hand sanitizer,hand sanitizer,False,True,False,False,,,
+agent_0,,plant,hibiscus,hibiscus,False,True,False,False,,,
+agent_0,,protective clothing,hat,hat,False,True,False,False,,,
+agent_0,,safety equipment,helmet,helmet,False,True,True,True,0.8281683043587805,1.0,1.0
+agent_0,,school supply,handbook,handbook,False,True,False,False,,,
+agent_0,,scientific equipment,hygrometer,hygrometer,False,True,False,False,,,
+agent_0,,sea animal,hammerfish,hammerfish,False,True,False,False,,,
+agent_0,,seafood,halibut,halibut,False,True,False,False,,,
+agent_0,,sports equipment,handball,handball,False,True,False,False,,,
+agent_0,,tool,hammer,hammer,False,True,True,True,0.8999244142101286,3.0,0.9813084112149533
+agent_0,,toy,hockey skate,hockey skate,False,True,False,False,,,
+agent_0,,vegetable,handshake,handshake,False,True,False,False,,,
+agent_0,,vehicle,helicopter,helicopter,False,True,True,True,0.5507803121248499,27.0,0.6285714285714286
+agent_0,,watercraft,hull,hull,False,True,False,False,,,
+agent_0,,weapon,hammer,hammer,False,True,True,True,0.43235071806500364,27.0,0.4583333333333333
+agent_0,,women's clothing,hat,hat,False,True,False,False,,,
+agent_1,,animal,hamster,hamster,False,True,True,True,0.6785714285714286,39.0,0.7853107344632768
+agent_1,,arts and crafts supply,hammer,hammer,False,True,False,False,,,
+agent_1,,bird,herring,herring,False,True,False,False,,,
+agent_1,,body part,hand,hand,False,True,True,True,0.8519793459552496,1.0,1.0
+agent_1,,breakfast food,ham,ham,False,True,True,True,0.3741496598639456,24.0,0.34285714285714286
+agent_1,,candy,hardtack,hardtack,False,True,False,False,,,
+agent_1,,clothing,hat,hat,False,True,True,True,0.596684650871843,37.0,0.6666666666666666
+agent_1,,clothing accessory,hat,hat,False,True,True,True,0.7899470899470901,4.0,0.918918918918919
+agent_1,,condiment,mayonnaise,mayonnaise,False,False,False,False,,,
+agent_1,,construction equipment,hammer,hammer,False,True,True,True,0.7407490468714959,3.0,0.9285714285714286
+agent_1,,container,horse,horse,False,True,False,False,,,
+agent_1,,dessert,helado,helado,False,True,False,False,,,
+agent_1,,drink,beer,beer,False,False,True,False,,,
+agent_1,,electronic device,hard drive,hard drive,False,True,False,False,,,
+agent_1,,farm animal,horse,horse,False,True,True,True,0.6544973544973544,5.0,0.7777777777777778
+agent_1,,fastener,hook,hook,False,True,True,True,0.4879707980753278,17.0,0.5
+agent_1,,food,hamburger,hamburger,False,True,True,True,0.896238955352256,6.0,0.9829931972789115
+agent_1,,footwear,hat,hat,False,True,False,False,,,
+agent_1,,fruit,honey mushroom,honey mushroom,False,True,False,False,,,
+agent_1,,furniture,hutch,hutch,False,True,False,False,,,
+agent_1,,game,help,help,False,True,False,False,,,
+agent_1,,garden tool,hoe,hoe,False,True,True,True,0.6956078083407276,5.0,0.7647058823529411
+agent_1,,hardware,hard drive,hard drive,False,True,False,False,,,
+agent_1,,headwear,hat,hat,False,True,True,True,0.9398702009539447,1.0,1.0
+agent_1,,home appliance,hair dryer,hair dryer,False,True,False,False,,,
+agent_1,,home decor,hanging plant,hanging plant,False,True,False,False,,,
+agent_1,,insect,hornet,hornet,False,True,False,False,,,
+agent_1,,jewelry,hangler,hangler,False,True,False,False,,,
+agent_1,,kitchen appliance,hand blender,hand blender,False,True,False,False,,,
+agent_1,,kitchen tool,hammer,hammer,False,True,False,False,,,
+agent_1,,lighting,lighthouse,lighthouse,False,False,False,False,,,
+agent_1,,mammal,hamster,hamster,False,True,True,True,0.5450372920252438,37.0,0.5909090909090909
+agent_1,,medical equipment,handcuffs,handcuffs,False,True,False,False,,,
+agent_1,,musical instrument,harmonica,harmonica,False,True,True,True,0.557541637344593,12.0,0.6666666666666666
+agent_1,,office supply,highlighter,highlighter,False,True,True,True,0.5054945054945055,14.0,0.48
+agent_1,,outerwear,hat,hat,False,True,False,False,,,
+agent_1,,part of car,hubcap,hubcap,False,True,True,True,0.3653798868945168,22.0,0.3
+agent_1,,personal hygiene item,hair brush,hair brush,False,True,False,False,,,
+agent_1,,plant,hibiscus,hibiscus,False,True,False,False,,,
+agent_1,,protective clothing,hard hat,hard hat,False,True,False,False,,,
+agent_1,,safety equipment,helmet,helmet,False,True,True,True,0.8281683043587805,1.0,1.0
+agent_1,,school supply,hand sanitizer,hand sanitizer,False,True,False,False,,,
+agent_1,,scientific equipment,hose,hose,False,True,False,False,,,
+agent_1,,sea animal,hammerfish,hammerfish,False,True,False,False,,,
+agent_1,,seafood,herring,herring,False,True,False,False,,,
+agent_1,,sports equipment,helmet,helmet,False,True,True,True,0.7770629991126886,10.0,0.8571428571428571
+agent_1,,tool,hammer,hammer,False,True,True,True,0.8999244142101286,3.0,0.9813084112149533
+agent_1,,toy,horse,horse,False,True,False,False,,,
+agent_1,,vegetable,hibiscus,hibiscus,False,True,False,False,,,
+agent_1,,vehicle,helicopter,helicopter,False,True,True,True,0.5507803121248499,27.0,0.6285714285714286
+agent_1,,watercraft,hitchhiker,hitchhiker,False,True,False,False,,,
+agent_1,,weapon,heavy rifle,heavy rifle,False,True,False,False,,,
+agent_1,,women's clothing,hat,hat,False,True,False,False,,,
+agent_2,,animal,hare,hare,False,True,False,False,,,
+agent_2,,arts and crafts supply,hangul board,hangul board,False,True,False,False,,,
+agent_2,,bird,hawk,hawk,False,True,True,True,0.6215472235405791,8.0,0.7407407407407407
+agent_2,,body part,hand,hand,False,True,True,True,0.8519793459552496,1.0,1.0
+agent_2,,breakfast food,hotdog,hotdog,False,True,False,False,,,
+agent_2,,candy,hard candy,hard candy,False,True,False,False,,,
+agent_2,,clothing,hat,hat,False,True,True,True,0.596684650871843,37.0,0.6666666666666666
+agent_2,,clothing accessory,hat,hat,False,True,True,True,0.7899470899470901,4.0,0.918918918918919
+agent_2,,condiment,hot sauce,hot sauce,False,True,False,False,,,
+agent_2,,construction equipment,hydraulic hammer,hydraulic hammer,False,True,False,False,,,
+agent_2,,container,helpful tool,helpful tool,False,True,False,False,,,
+agent_2,,dessert,hazelnut,hazelnut,False,True,False,False,,,
+agent_2,,drink,homebrew,homebrew,False,True,False,False,,,
+agent_2,,electronic device,headset,headset,False,True,False,False,,,
+agent_2,,farm animal,heifer,heifer,False,True,False,False,,,
+agent_2,,fastener,hanger,hanger,False,True,False,False,,,
+agent_2,,food,hamburger,hamburger,False,True,True,True,0.896238955352256,6.0,0.9829931972789115
+agent_2,,footwear,handbag,handbag,False,True,False,False,,,
+agent_2,,fruit,hamster,hamster,False,True,False,False,,,
+agent_2,,furniture,hutch,hutch,False,True,False,False,,,
+agent_2,,game,hockey,hockey,False,True,False,False,,,
+agent_2,,garden tool,hoe,hoe,False,True,True,True,0.6956078083407276,5.0,0.7647058823529411
+agent_2,,hardware,harddisk,harddisk,False,True,False,False,,,
+agent_2,,headwear,hat,hat,False,True,True,True,0.9398702009539447,1.0,1.0
+agent_2,,home appliance,hair dryer,hair dryer,False,True,False,False,,,
+agent_2,,home decor,hanging plant,hanging plant,False,True,False,False,,,
+agent_2,,insect,honeybee,honeybee,False,True,False,False,,,
+agent_2,,jewelry,hangtag,hangtag,False,True,False,False,,,
+agent_2,,kitchen appliance,hamburger machine,hamburger machine,False,True,False,False,,,
+agent_2,,kitchen tool,hamburger press,hamburger press,False,True,False,False,,,
+agent_2,,lighting,headlight,headlight,False,True,True,True,0.5413454270597127,8.0,0.5625
+agent_2,,mammal,hippopotamus,hippopotamus,False,True,True,True,0.425287356321839,53.0,0.4090909090909091
+agent_2,,medical equipment,handcuffs,handcuffs,False,True,False,False,,,
+agent_2,,musical instrument,harp,harp,False,True,True,True,0.4313550707639377,19.0,0.45454545454545453
+agent_2,,office supply,highlighter,highlighter,False,True,True,True,0.5054945054945055,14.0,0.48
+agent_2,,outerwear,hat,hat,False,True,False,False,,,
+agent_2,,part of car,hubcap,hubcap,False,True,True,True,0.3653798868945168,22.0,0.3
+agent_2,,personal hygiene item,hair remover,hair remover,False,True,False,False,,,
+agent_2,,plant,hibiscus,hibiscus,False,True,False,False,,,
+agent_2,,protective clothing,helmet,helmet,False,True,True,True,0.7164986476518319,2.0,0.9375
+agent_2,,safety equipment,helmet,helmet,False,True,True,True,0.8281683043587805,1.0,1.0
+agent_2,,school supply,highlighter,highlighter,False,True,True,True,0.47460317460317464,15.0,0.46153846153846156
+agent_2,,scientific equipment,hygrometer,hygrometer,False,True,False,False,,,
+agent_2,,sea animal,hahai,hahai,False,True,False,False,,,
+agent_2,,seafood,halibut,halibut,False,True,False,False,,,
+agent_2,,sports equipment,handball,handball,False,True,False,False,,,
+agent_2,,tool,hammer,hammer,False,True,True,True,0.8999244142101286,3.0,0.9813084112149533
+agent_2,,toy,helicopter,helicopter,False,True,False,False,,,
+agent_2,,vegetable,here,here,False,True,False,False,,,
+agent_2,,vehicle,helicopter,helicopter,False,True,True,True,0.5507803121248499,27.0,0.6285714285714286
+agent_2,,watercraft,hull,hull,False,True,False,False,,,
+agent_2,,weapon,harpoon,harpoon,False,True,False,False,,,
+agent_2,,women's clothing,hat,hat,False,True,False,False,,,
+agent_3,,animal,hedgehog,hedgehog,False,True,True,True,0.4936941068562256,93.0,0.480225988700565
+agent_3,,arts and crafts supply,hangry,hangry,False,True,False,False,,,
+agent_3,,bird,hawk,hawk,False,True,True,True,0.6215472235405791,8.0,0.7407407407407407
+agent_3,,body part,hip,hip,False,True,True,True,0.46948267679164674,19.0,0.47058823529411764
+agent_3,,breakfast food,huevos revueltos,huevos revueltos,False,True,False,False,,,
+agent_3,,candy,hard candy,hard candy,False,True,False,False,,,
+agent_3,,clothing,hat,hat,False,True,True,True,0.596684650871843,37.0,0.6666666666666666
+agent_3,,clothing accessory,hat,hat,False,True,True,True,0.7899470899470901,4.0,0.918918918918919
+agent_3,,condiment,horseradish,horseradish,False,True,False,False,,,
+agent_3,,construction equipment,hammer,hammer,False,True,True,True,0.7407490468714959,3.0,0.9285714285714286
+agent_3,,container,hat,hat,False,True,False,False,,,
+agent_3,,dessert,hazelnut-chocolate mousse,hazelnut-chocolate mousse,False,True,False,False,,,
+agent_3,,drink,honeydew,honeydew,False,True,False,False,,,
+agent_3,,electronic device,harddrive,harddrive,False,True,False,False,,,
+agent_3,,farm animal,horse,horse,False,True,True,True,0.6544973544973544,5.0,0.7777777777777778
+agent_3,,fastener,hitchens,hitchens,False,True,False,False,,,
+agent_3,,food,hamburger,hamburger,False,True,True,True,0.896238955352256,6.0,0.9829931972789115
+agent_3,,footwear,hiking boot,hiking boot,False,True,False,False,,,
+agent_3,,fruit,hachiyo,hachiyo,False,True,False,False,,,
+agent_3,,furniture,hutch,hutch,False,True,False,False,,,
+agent_3,,game,hockey,hockey,False,True,False,False,,,
+agent_3,,garden tool,hose,hose,False,True,True,True,0.689291446915845,6.0,0.7058823529411765
+agent_3,,hardware,hard drive,hard drive,False,True,False,False,,,
+agent_3,,headwear,hat,hat,False,True,True,True,0.9398702009539447,1.0,1.0
+agent_3,,home appliance,hair dryer,hair dryer,False,True,False,False,,,
+agent_3,,home decor,hearthstone,hearthstone,False,True,False,False,,,
+agent_3,,insect,hornet,hornet,False,True,False,False,,,
+agent_3,,jewelry,hairpin,hairpin,False,True,True,True,0.24198250728862972,14.0,0.13333333333333333
+agent_3,,kitchen appliance,hamburger machine,hamburger machine,False,True,False,False,,,
+agent_3,,kitchen tool,heat-resistant glove,heat-resistant glove,False,True,False,False,,,
+agent_3,,lighting,hanglamp,hanglamp,False,True,False,False,,,
+agent_3,,mammal,hippopotamus,hippopotamus,False,True,True,True,0.425287356321839,53.0,0.4090909090909091
+agent_3,,medical equipment,hospital,hospital,False,True,False,False,,,
+agent_3,,musical instrument,harmonium,harmonium,False,True,False,False,,,
+agent_3,,office supply,holder,holder,False,True,False,False,,,
+agent_3,,outerwear,hat,hat,False,True,False,False,,,
+agent_3,,part of car,hub,hub,False,True,False,False,,,
+agent_3,,personal hygiene item,hairbrush,hairbrush,False,True,True,True,0.6903061224489796,6.0,0.8387096774193549
+agent_3,,plant,hostage,hostage,False,True,False,False,,,
+agent_3,,protective clothing,hat,hat,False,True,False,False,,,
+agent_3,,safety equipment,hard hat,hard hat,False,True,False,False,,,
+agent_3,,school supply,hat,hat,False,True,False,False,,,
+agent_3,,scientific equipment,heparinizer,heparinizer,False,True,False,False,,,
+agent_3,,sea animal,halefish,halefish,False,True,False,False,,,
+agent_3,,seafood,hammer,hammer,False,True,False,False,,,
+agent_3,,sports equipment,helmet,helmet,False,True,True,True,0.7770629991126886,10.0,0.8571428571428571
+agent_3,,tool,hammer,hammer,False,True,True,True,0.8999244142101286,3.0,0.9813084112149533
+agent_3,,toy,harmonica,harmonica,False,True,False,False,,,
+agent_3,,vegetable,habanero,habanero,False,True,False,False,,,
+agent_3,,vehicle,helicopter,helicopter,False,True,True,True,0.5507803121248499,27.0,0.6285714285714286
+agent_3,,watercraft,hangar,hangar,False,True,False,False,,,
+agent_3,,weapon,hammer,hammer,False,True,True,True,0.43235071806500364,27.0,0.4583333333333333
+agent_3,,women's clothing,hairband,hairband,False,True,False,False,,,

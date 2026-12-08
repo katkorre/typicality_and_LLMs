@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "spanish",
+    "limit": null,
+    "setting": "likert_7",
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "model": "llama",
+    "seeded": true,
+    "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "Usted es un experto en psicología cognitiva.\nEvalúe hasta qué punto el elemento «{member}» es típico de la categoría «{category}».\nResponda ÚNICAMENTE con un número entero entre 1 y 7, donde 1 significa «nada típico» y 7 significa «extremadamente típico».",
+    "category_names": {
+      "animal": "animal",
+      "body part": "parte del cuerpo",
+      "clothing": "ropa",
+      "furniture": "mueble",
+      "intelligence": "inteligencia"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-02T17:01:36+00:00",
+      "overwrite": false
+    }
+  ]
+}

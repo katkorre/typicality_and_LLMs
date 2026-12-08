@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+prototypical_agent,prototypical,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+prototypical_agent,prototypical,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+prototypical_agent,prototypical,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+prototypical_agent,prototypical,intelligence,tactica,tactica,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tafano,tafano,False,True,False,False,,,
+peripheral_agent,peripheral,body part,tibia,tibia,False,True,True,True,0.4266666666666667,75.0,0.25252525252525254
+peripheral_agent,peripheral,clothing,tabardo,tabardo,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+peripheral_agent,peripheral,intelligence,tactique,tactique,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+frequency_based_agent,frequency_based,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+frequency_based_agent,frequency_based,clothing,t-shirt,t-shirt,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+frequency_based_agent,frequency_based,intelligence,test,test,False,True,True,True,0.5066666666666667,63.0,0.38
+neutral_agent,neutral,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+neutral_agent,neutral,body part,tibia,tibia,False,True,True,True,0.4266666666666667,75.0,0.25252525252525254
+neutral_agent,neutral,clothing,túnica,túnica,False,True,False,False,,,
+neutral_agent,neutral,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+neutral_agent,neutral,intelligence,táctica,táctica,False,True,False,False,,,

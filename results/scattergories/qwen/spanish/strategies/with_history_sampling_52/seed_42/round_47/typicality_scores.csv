@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,cintura,cintura,False,True,True,True,0.7000000000000001,37.0,0.6363636363636364
+prototypical_agent,prototypical,clothing,concha,concha,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,cribón,cribón,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,colectiva,colectiva,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cocinero,cocinero,False,True,False,False,,,
+peripheral_agent,peripheral,body part,ceja,ceja,False,True,True,True,0.5333333333333333,61.0,0.3939393939393939
+peripheral_agent,peripheral,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+peripheral_agent,peripheral,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+peripheral_agent,peripheral,intelligence,cintilante,cintilante,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+frequency_based_agent,frequency_based,furniture,cronómetro,cronómetro,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,cerebral,cerebral,False,True,False,False,,,
+neutral_agent,neutral,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+neutral_agent,neutral,body part,carne,carne,False,True,False,False,,,
+neutral_agent,neutral,clothing,colgante,colgante,False,True,False,False,,,
+neutral_agent,neutral,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+neutral_agent,neutral,intelligence,cibernético,cibernético,False,True,False,False,,,

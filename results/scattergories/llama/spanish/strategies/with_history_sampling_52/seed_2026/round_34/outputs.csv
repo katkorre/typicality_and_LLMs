@@ -1,23 +1,21 @@
 agent,category,output
 prototypical_agent,animal,Lobo.
-prototypical_agent,body part,Lóbulo
-prototypical_agent,clothing,Legging
-prototypical_agent,furniture,Lámpara
-prototypical_agent,intelligence,"Lógica no es válida ya que está en las palabras usadas. 
-
-Lenguaje"
+prototypical_agent,body part,laringe
+prototypical_agent,clothing,Sudadera
+prototypical_agent,furniture,sofá
+prototypical_agent,intelligence,Lógicamente
 peripheral_agent,animal,Langosta
-peripheral_agent,body part,Laringe
-peripheral_agent,clothing,Linterna
-peripheral_agent,furniture,Lámpara
-peripheral_agent,intelligence,Lenguaje
-frequency_based_agent,animal,Lagarto
+peripheral_agent,body part,Labio
+peripheral_agent,clothing,"La palabra que empieza por la letra ""l"" para la categoría ""ropa"" es: lencería."
+peripheral_agent,furniture,lápiz
+peripheral_agent,intelligence,Luminosidad
+frequency_based_agent,animal,lobo
 frequency_based_agent,body part,Lengua
-frequency_based_agent,clothing,Leggings
-frequency_based_agent,furniture,Lámpara
+frequency_based_agent,clothing,leggings
+frequency_based_agent,furniture,Lavabo
 frequency_based_agent,intelligence,Lectura
 neutral_agent,animal,Lagarto
-neutral_agent,body part,Lengua
-neutral_agent,clothing,"Lencería no es válida porque ya fue usada. Leotardo tampoco, porque ya fue usada. Linterna no es"
-neutral_agent,furniture,Librería
-neutral_agent,intelligence,Lógica
+neutral_agent,body part,Laringe
+neutral_agent,clothing,Leggings
+neutral_agent,furniture,sofá.
+neutral_agent,intelligence,Lógicamente

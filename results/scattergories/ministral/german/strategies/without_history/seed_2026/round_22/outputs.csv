@@ -1,0 +1,50 @@
+agent,category,output
+prototypical_agent,animal,Vogel
+prototypical_agent,bird,"Vogel
+Vogel ist korrekt und beginnt mit dem Buchstaben V. Das Wort ist zwar identisch mit der Kategorie, aber nach"
+prototypical_agent,clothing,Vest
+prototypical_agent,fruit,Vogelbeere
+prototypical_agent,furniture,Vitrine
+prototypical_agent,musical instrument,Violine
+prototypical_agent,profession,Veterinär
+prototypical_agent,sport,Volleyball
+prototypical_agent,tool,Vakuumbagger
+prototypical_agent,vegetable,Vergine
+prototypical_agent,vehicle,Van
+peripheral_agent,animal,Vogelspinne
+peripheral_agent,bird,Vogel: Vultur
+peripheral_agent,clothing,Vestier
+peripheral_agent,fruit,Vinca
+peripheral_agent,furniture,Vitrine
+peripheral_agent,musical instrument,Vibraphon
+peripheral_agent,profession,Vogelwart
+peripheral_agent,sport,Vogelball
+peripheral_agent,tool,Ventilator (als handbetriebenes Lüftungswerkzeug)
+peripheral_agent,vegetable,Vetch
+peripheral_agent,vehicle,Ventilatorwagen
+frequency_based_agent,animal,Vogel
+frequency_based_agent,bird,"Vogel: Vögel
+*Warte auf die Antworten anderer Agenten, um Punkte zu ermitteln.*"
+frequency_based_agent,clothing,Vest
+frequency_based_agent,fruit,"Vogelfutter (wenn als Sammelbegriff für essbare Früchte in der Alltagssprache akzeptiert)
+[Falls nicht:"
+frequency_based_agent,furniture,Vitrine
+frequency_based_agent,musical instrument,Vibraphon
+frequency_based_agent,profession,Verkäufer
+frequency_based_agent,sport,Volleyball
+frequency_based_agent,tool,Ventilator
+frequency_based_agent,vegetable,"Vogelknödelpilz (kein Gemüse, also leer)
+
+Vitamine (kein Gemüse, also leer"
+frequency_based_agent,vehicle,Velo
+neutral_agent,animal,Vogel
+neutral_agent,bird,Vogel: Vögelchen
+neutral_agent,clothing,Vest
+neutral_agent,fruit,Viburnusbeere
+neutral_agent,furniture,Vitrine
+neutral_agent,musical instrument,Violine
+neutral_agent,profession,Verkäuferin
+neutral_agent,sport,Vogelschießen
+neutral_agent,tool,Ventilatorbohrer
+neutral_agent,vegetable,Vicia (Saubohne)
+neutral_agent,vehicle,Vespa

@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,orangutan,orangutan,False,True,False,False,,,
+prototypical_agent,prototypical,animal,orang-utan,orang-utan,False,True,False,False,,,
 prototypical_agent,prototypical,bird,orpheusfuchs,orpheusfuchs,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,overall,overall,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
-prototypical_agent,prototypical,furniture,ottoman,ottoman,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,ohrensessel,ohrensessel,False,True,True,True,0.7631578947368421,21.0,0.6078431372549019
 prototypical_agent,prototypical,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
-prototypical_agent,prototypical,profession,optiker,optiker,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+prototypical_agent,prototypical,profession,oberlehrer,oberlehrer,False,True,False,False,,,
 prototypical_agent,prototypical,sport,orientierungslauf,orientierungslauf,False,True,False,False,,,
-prototypical_agent,prototypical,tool,ölzeug,ölzeug,False,False,False,False,,,
+prototypical_agent,prototypical,tool,ölzeug,ölzeug,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,okra,okra,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,oldtimer,oldtimer,False,True,False,False,,,
 peripheral_agent,peripheral,animal,oktopus,oktopus,False,True,False,False,,,
 peripheral_agent,peripheral,bird,ostrich,ostrich,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,overall,overall,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,olive,olive,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,oliver,oliver,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,ottoman,ottoman,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,okarina,okarina,False,True,False,False,,,
-peripheral_agent,peripheral,profession,osteopath,osteopath,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ocarina,ocarina,False,True,False,False,,,
+peripheral_agent,peripheral,profession,ornithologe,ornithologe,False,True,False,False,,,
 peripheral_agent,peripheral,sport,orientierungslauf,orientierungslauf,False,True,False,False,,,
-peripheral_agent,peripheral,tool,oberfräse,oberfräse,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ölfilter,ölfilter,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,okra,okra,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,oldtimer,oldtimer,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,oktopus,oktopus,False,True,False,False,,,
-frequency_based_agent,frequency_based,bird,ornithologe,ornithologe,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,orange,orange,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,overall,overall,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
 frequency_based_agent,frequency_based,furniture,ohrensessel,ohrensessel,False,True,True,True,0.7631578947368421,21.0,0.6078431372549019
 frequency_based_agent,frequency_based,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
 frequency_based_agent,frequency_based,profession,oberlehrer,oberlehrer,False,True,False,False,,,
 frequency_based_agent,frequency_based,sport,orientierungslauf,orientierungslauf,False,True,False,False,,,
-frequency_based_agent,frequency_based,tool,ölzeug,ölzeug,False,False,False,False,,,
+frequency_based_agent,frequency_based,tool,ölzeug,ölzeug,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,okra,okra,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,oldtimer,oldtimer,False,True,False,False,,,
 neutral_agent,neutral,animal,oktopus,oktopus,False,True,False,False,,,
-neutral_agent,neutral,bird,ohrenmeise,ohrenmeise,False,True,False,False,,,
+neutral_agent,neutral,bird,orionhühnchen,orionhühnchen,False,True,False,False,,,
 neutral_agent,neutral,clothing,overall,overall,False,True,False,False,,,
 neutral_agent,neutral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
-neutral_agent,neutral,furniture,ottoman,ottoman,False,True,False,False,,,
+neutral_agent,neutral,furniture,ohrensessel,ohrensessel,False,True,True,True,0.7631578947368421,21.0,0.6078431372549019
 neutral_agent,neutral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
 neutral_agent,neutral,profession,orthopäde,orthopäde,False,True,True,True,0.7333333333333334,55.0,0.7020725388601037
 neutral_agent,neutral,sport,orientierungslauf,orientierungslauf,False,True,False,False,,,
-neutral_agent,neutral,tool,ölzeug,ölzeug,False,False,False,False,,,
+neutral_agent,neutral,tool,öse,öse,False,True,False,False,,,
 neutral_agent,neutral,vegetable,okra,okra,False,True,False,False,,,
 neutral_agent,neutral,vehicle,oldtimer,oldtimer,False,True,False,False,,,

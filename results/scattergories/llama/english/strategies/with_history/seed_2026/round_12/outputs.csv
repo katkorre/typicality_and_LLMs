@@ -2,8 +2,8 @@ agent,category,output
 prototypical_agent,animal,Vulture
 prototypical_agent,arts and crafts supply,Varnish
 prototypical_agent,bird,Vulture
-prototypical_agent,body part,Vertebra
-prototypical_agent,breakfast food,Waffles
+prototypical_agent,body part,vertebra
+prototypical_agent,breakfast food,Vegemite
 prototypical_agent,candy,Violet Crumble
 prototypical_agent,clothing,Vest
 prototypical_agent,clothing accessory,Visor
@@ -20,8 +20,9 @@ prototypical_agent,footwear,Vest
 prototypical_agent,fruit,"Vinegar isn't fruit and neither is vinegar a common fruit.  A highly representative fruit starting with the letter V would be Valencia orange, however"
 prototypical_agent,furniture,Vanity
 prototypical_agent,game,Video
-prototypical_agent,garden tool,"Vestige is not a garden tool, Vestige is not a common term in this category.
-Vestige is not well known in this category"
+prototypical_agent,garden tool,"Vestige is not a garden tool, I made a mistake.
+
+Vine cutter"
 prototypical_agent,hardware,Vacuum
 prototypical_agent,headwear,Visor
 prototypical_agent,home appliance,Vacuum
@@ -48,7 +49,7 @@ prototypical_agent,seafood,Vendace
 prototypical_agent,sports equipment,Volleyball
 prototypical_agent,tool,Vacuum
 prototypical_agent,toy,Vibrator
-prototypical_agent,vegetable,Veggie
+prototypical_agent,vegetable,Turnip
 prototypical_agent,vehicle,Volkswagen
 prototypical_agent,watercraft,Vessel
 prototypical_agent,weapon,Vulcanizer
@@ -56,163 +57,166 @@ prototypical_agent,women's clothing,Vest
 peripheral_agent,animal,Vole
 peripheral_agent,arts and crafts supply,Varnish
 peripheral_agent,bird,Vulture
-peripheral_agent,body part,Vocal Cord
+peripheral_agent,body part,Vocal cords
 peripheral_agent,breakfast food,Vodka
 peripheral_agent,candy,Vaseline
 peripheral_agent,clothing,Visor
 peripheral_agent,clothing accessory,Veil
 peripheral_agent,condiment,Vinegar
 peripheral_agent,construction equipment,Vending machine
-peripheral_agent,container,Vacuum cleaner
+peripheral_agent,container,Vault
 peripheral_agent,dessert,Victoria sponge cake
 peripheral_agent,drink,Vodka
 peripheral_agent,electronic device,Vacuum cleaner
 peripheral_agent,farm animal,Vulture
-peripheral_agent,fastener,Velcro
+peripheral_agent,fastener,Visor
 peripheral_agent,food,Vitamins
-peripheral_agent,footwear,Velcro
+peripheral_agent,footwear,Valise
 peripheral_agent,fruit,Vetch
 peripheral_agent,furniture,Votive
-peripheral_agent,game,Video Game
+peripheral_agent,game,Video game
 peripheral_agent,garden tool,Ventilator
 peripheral_agent,hardware,Vise
 peripheral_agent,headwear,Visor
 peripheral_agent,home appliance,Vacuum
-peripheral_agent,home decor,Vase
-peripheral_agent,insect,Vole Beetle
+peripheral_agent,home decor,Vestibule
+peripheral_agent,insect,Vespula
 peripheral_agent,jewelry,Vase
-peripheral_agent,kitchen appliance,Vacuum Cleaner
-peripheral_agent,kitchen tool,Vacuum Cleaner
+peripheral_agent,kitchen appliance,Vitamix
+peripheral_agent,kitchen tool,Vacuum cleaner
 peripheral_agent,lighting,Vacuum
 peripheral_agent,mammal,Vole
-peripheral_agent,medical equipment,Vest
+peripheral_agent,medical equipment,Ventilator
 peripheral_agent,musical instrument,Violin
-peripheral_agent,office supply,Vacuum
+peripheral_agent,office supply,Vase
 peripheral_agent,outerwear,Vest
-peripheral_agent,part of car,Vacuum cleaner
-peripheral_agent,personal hygiene item,Vitamins
-peripheral_agent,plant,Vinegarwort
+peripheral_agent,part of car,Vaporware
+peripheral_agent,personal hygiene item,Vase
+peripheral_agent,plant,Viper's bugloss
 peripheral_agent,protective clothing,Visor
-peripheral_agent,safety equipment,Vest
-peripheral_agent,school supply,Voter
+peripheral_agent,safety equipment,Visor
+peripheral_agent,school supply,Velvet eraser
 peripheral_agent,scientific equipment,Vise
-peripheral_agent,sea animal,Vulturefish
-peripheral_agent,seafood,Vinegar Eel
+peripheral_agent,sea animal,Viperfish
+peripheral_agent,seafood,Viperfish
 peripheral_agent,sports equipment,Vest
-peripheral_agent,tool,Vise
-peripheral_agent,toy,Ventriloquist
+peripheral_agent,tool,Vacuum
+peripheral_agent,toy,Vibrator
 peripheral_agent,vegetable,Vetch
-peripheral_agent,vehicle,Vending cart
-peripheral_agent,watercraft,Vessel
-peripheral_agent,weapon,Vulcanizer
-peripheral_agent,women's clothing,Visor
+peripheral_agent,vehicle,Vacuum cleaner
+peripheral_agent,watercraft,Viking
+peripheral_agent,weapon,Vesper
+peripheral_agent,women's clothing,Veil
 frequency_based_agent,animal,Vulture
 frequency_based_agent,arts and crafts supply,Varnish
 frequency_based_agent,bird,Vulture
 frequency_based_agent,body part,Vagina
-frequency_based_agent,breakfast food,Waffles
-frequency_based_agent,candy,"Vitamin C gum is not an answer that fits your category.  Vitamin C gum does not begin with ""V"". 
+frequency_based_agent,breakfast food,Vitamins
+frequency_based_agent,candy,"Venus
 
-Vitamin C gum also"
+However, since Venus isn't a real candy, it's better to choose a different word that is a real candy and starts with the"
 frequency_based_agent,clothing,Vest
 frequency_based_agent,clothing accessory,Vest
 frequency_based_agent,condiment,Vinegar
-frequency_based_agent,construction equipment,Vacuum
-frequency_based_agent,container,Vault
-frequency_based_agent,dessert,Victoria Sponge
+frequency_based_agent,construction equipment,Vacuum truck
+frequency_based_agent,container,vase
+frequency_based_agent,dessert,Victoria sponge
 frequency_based_agent,drink,Vodka
 frequency_based_agent,electronic device,VCR
 frequency_based_agent,farm animal,Vulture
-frequency_based_agent,fastener,Velcro
-frequency_based_agent,food,Vegetables
-frequency_based_agent,footwear,Vest
-frequency_based_agent,fruit,Victoria Plum
-frequency_based_agent,furniture,Vanity
-frequency_based_agent,game,Video game
+frequency_based_agent,fastener,Vise
+frequency_based_agent,food,Veggie
+frequency_based_agent,footwear,Velcro
+frequency_based_agent,fruit,"Vinegar doesn't count, I will choose watermelon."
+frequency_based_agent,furniture,Vase
+frequency_based_agent,game,video
 frequency_based_agent,garden tool,Vase
 frequency_based_agent,hardware,Vacuum
 frequency_based_agent,headwear,Visor
 frequency_based_agent,home appliance,Vacuum
 frequency_based_agent,home decor,Vase
-frequency_based_agent,insect,Vespidae
+frequency_based_agent,insect,Vespula
 frequency_based_agent,jewelry,Vest
-frequency_based_agent,kitchen appliance,Vacuum
-frequency_based_agent,kitchen tool,Vessel
+frequency_based_agent,kitchen appliance,Vitamix
+frequency_based_agent,kitchen tool,Vitaminizer
 frequency_based_agent,lighting,Vacuum
 frequency_based_agent,mammal,Vole
 frequency_based_agent,medical equipment,Ventilator
 frequency_based_agent,musical instrument,Violin
 frequency_based_agent,office supply,Visor
 frequency_based_agent,outerwear,Vest
-frequency_based_agent,part of car,Ventilator
+frequency_based_agent,part of car,"Vent
+
+or 
+
+Ventilator"
 frequency_based_agent,personal hygiene item,Vaseline
 frequency_based_agent,plant,Vine
-frequency_based_agent,protective clothing,Visor
+frequency_based_agent,protective clothing,Vest
 frequency_based_agent,safety equipment,Vest
-frequency_based_agent,school supply,Vocabulary book
-frequency_based_agent,scientific equipment,Vial
-frequency_based_agent,sea animal,Viperfish
-frequency_based_agent,seafood,Vermilion
+frequency_based_agent,school supply,Vocabulary
+frequency_based_agent,scientific equipment,Vacuum
+frequency_based_agent,sea animal,Vulturefish
+frequency_based_agent,seafood,Venerupis
 frequency_based_agent,sports equipment,Volleyball
-frequency_based_agent,tool,Vacuum
+frequency_based_agent,tool,vise
 frequency_based_agent,toy,Video game
-frequency_based_agent,vegetable,Vinegar
-frequency_based_agent,vehicle,Van
+frequency_based_agent,vegetable,Carrot
+frequency_based_agent,vehicle,van
 frequency_based_agent,watercraft,Vessel
-frequency_based_agent,weapon,Volleygun
+frequency_based_agent,weapon,Vulture
 frequency_based_agent,women's clothing,Vest
-neutral_agent,animal,Vole
+neutral_agent,animal,Vulture
 neutral_agent,arts and crafts supply,Varnish
 neutral_agent,bird,Vulture
-neutral_agent,body part,Vagina
-neutral_agent,breakfast food,"Waffles are not the only option. 
-Vitamins are not the correct answer. 
-Vegemite is a spread that is used on"
-neutral_agent,candy,Vitamin C gum's competitor is a candy called Vosges Haut-Chocolat and its candies often have very unusual ingredients.
-neutral_agent,clothing,Velvet
+neutral_agent,body part,Ventricle
+neutral_agent,breakfast food,Waffles
+neutral_agent,candy,Venusian
+neutral_agent,clothing,Vest
 neutral_agent,clothing accessory,Veil
 neutral_agent,condiment,Vinegar
-neutral_agent,construction equipment,Vibrohammer
+neutral_agent,construction equipment,Vibrator
 neutral_agent,container,Vault
-neutral_agent,dessert,Victoria Sponge Cake
+neutral_agent,dessert,Victoria sponge
 neutral_agent,drink,Vodka
-neutral_agent,electronic device,VCR
-neutral_agent,farm animal,Vulture
-neutral_agent,fastener,Velcro
-neutral_agent,food,Venison
-neutral_agent,footwear,Valensole
-neutral_agent,fruit,Vitamin
+neutral_agent,electronic device,Video
+neutral_agent,farm animal,Vicuña
+neutral_agent,fastener,Vise
+neutral_agent,food,Vegetable
+neutral_agent,footwear,Vest
+neutral_agent,fruit,"Vinegar is not a fruit but we have a fruit that starts with the letter ""v"" is very popular. 
+Victoria Plum"
 neutral_agent,furniture,Vanity
 neutral_agent,game,Videogame
 neutral_agent,garden tool,Vase
 neutral_agent,hardware,Vacuum
 neutral_agent,headwear,Visor
-neutral_agent,home appliance,Vacuum
+neutral_agent,home appliance,Vacuum cleaner
 neutral_agent,home decor,Vase
-neutral_agent,insect,Vespidae
-neutral_agent,jewelry,Vestal
-neutral_agent,kitchen appliance,Vitamix
-neutral_agent,kitchen tool,Vaccuum
-neutral_agent,lighting,Vacuum
+neutral_agent,insect,Vespula
+neutral_agent,jewelry,Vestal.
+neutral_agent,kitchen appliance,Vacuum cleaner
+neutral_agent,kitchen tool,Vitamix
+neutral_agent,lighting,Vanity
 neutral_agent,mammal,Vole
 neutral_agent,medical equipment,Ventilator
 neutral_agent,musical instrument,Violin
 neutral_agent,office supply,Visor
 neutral_agent,outerwear,Vest
-neutral_agent,part of car,Vibration Damper
+neutral_agent,part of car,V8
 neutral_agent,personal hygiene item,Vaseline
-neutral_agent,plant,Vetch
+neutral_agent,plant,Violet
 neutral_agent,protective clothing,Vest
 neutral_agent,safety equipment,Vest
-neutral_agent,school supply,Vest-pocket
+neutral_agent,school supply,Vocabulary book
 neutral_agent,scientific equipment,Volumeter
-neutral_agent,sea animal,Viperfish
-neutral_agent,seafood,Viperfish
+neutral_agent,sea animal,Vulturefish
+neutral_agent,seafood,Vermilion
 neutral_agent,sports equipment,Volleyball
-neutral_agent,tool,Vise
-neutral_agent,toy,Viewmaster
-neutral_agent,vegetable,Veggie
+neutral_agent,tool,Vacuum
+neutral_agent,toy,Vibrator
+neutral_agent,vegetable,Valerian
 neutral_agent,vehicle,Van
 neutral_agent,watercraft,Vessel
-neutral_agent,weapon,Vulcanizer
+neutral_agent,weapon,Volleygun
 neutral_agent,women's clothing,Vest

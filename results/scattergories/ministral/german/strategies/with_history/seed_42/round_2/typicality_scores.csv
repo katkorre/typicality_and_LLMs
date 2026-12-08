@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,delfin,delfin,False,True,False,False,,,
+prototypical_agent,prototypical,bird,dohle,dohle,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,dress,dress,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+prototypical_agent,prototypical,furniture,drescher,drescher,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
+prototypical_agent,prototypical,profession,doktor,doktor,False,True,False,False,,,
+prototypical_agent,prototypical,sport,darts,darts,False,True,False,False,,,
+prototypical_agent,prototypical,tool,drehbank,drehbank,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,dill,dill,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,dampflokomotive,dampflokomotive,False,True,False,False,,,
+peripheral_agent,peripheral,animal,dasselfliege,dasselfliege,False,True,False,False,,,
+peripheral_agent,peripheral,bird,dronte,dronte,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,dudelsackjacke,dudelsackjacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,dattelpalme,dattelpalme,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,dachbodenregal,dachbodenregal,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,didgeridoo,didgeridoo,False,True,False,False,,,
+peripheral_agent,peripheral,profession,drogendealer,drogendealer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,dodgeball,dodgeball,False,True,False,False,,,
+peripheral_agent,peripheral,tool,dremel,dremel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,dillgurke,dillgurke,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,draisine,draisine,False,True,True,True,0.2333333333333334,41.0,0.09090909090909091
+frequency_based_agent,frequency_based,animal,delphin,delphin,False,True,True,True,0.8833333333333333,20.0,0.8256880733944955
+frequency_based_agent,frequency_based,bird,drossel,drossel,False,True,True,True,0.8611111111111112,15.0,0.7941176470588235
+frequency_based_agent,frequency_based,clothing,dufflecoat,dufflecoat,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+frequency_based_agent,frequency_based,furniture,drehtisch,drehtisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
+frequency_based_agent,frequency_based,profession,drucker,drucker,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,darts,darts,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,dose,dose,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,dill,dill,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,draisine,draisine,False,True,True,True,0.2333333333333334,41.0,0.09090909090909091
+neutral_agent,neutral,animal,dalmatiner,dalmatiner,False,True,False,False,,,
+neutral_agent,neutral,bird,dohle,dohle,False,True,False,False,,,
+neutral_agent,neutral,clothing,dudelsackjacke,dudelsackjacke,False,True,False,False,,,
+neutral_agent,neutral,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+neutral_agent,neutral,furniture,drescher,drescher,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
+neutral_agent,neutral,profession,dentalhygienikerin,dentalhygienikerin,False,True,False,False,,,
+neutral_agent,neutral,sport,dart,dart,False,True,True,True,0.28125,91.0,0.08163265306122448
+neutral_agent,neutral,tool,drehbank,drehbank,False,True,False,False,,,
+neutral_agent,neutral,vegetable,dill,dill,False,True,False,False,,,
+neutral_agent,neutral,vehicle,draisine,draisine,False,True,True,True,0.2333333333333334,41.0,0.09090909090909091

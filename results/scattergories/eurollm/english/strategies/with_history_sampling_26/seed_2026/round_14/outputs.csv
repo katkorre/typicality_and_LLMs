@@ -1,0 +1,234 @@
+agent,category,output
+prototypical_agent,animal,Panther
+prototypical_agent,arts and crafts supply,painter's tape
+prototypical_agent,bird,pelican
+prototypical_agent,body part,Palm
+prototypical_agent,breakfast food,pancake
+prototypical_agent,candy,Praline
+prototypical_agent,clothing,pajamas
+prototypical_agent,clothing accessory,purse
+prototypical_agent,condiment,pickle
+prototypical_agent,construction equipment,pickup truck
+prototypical_agent,container,pumpkin
+prototypical_agent,dessert,pancake
+prototypical_agent,drink,punch
+prototypical_agent,electronic device,projection screen
+prototypical_agent,farm animal,pig
+prototypical_agent,fastener,"plate  
+
+**Reasoning**: A plate is a flat, circular fastener often used in hardware or as part of a system to"
+prototypical_agent,food,pickle
+prototypical_agent,footwear,shoe
+prototypical_agent,fruit,pineapple
+prototypical_agent,furniture,pivot table
+prototypical_agent,game,poker
+prototypical_agent,garden tool,pruning shears
+prototypical_agent,hardware,part.
+prototypical_agent,headwear,panama hat
+prototypical_agent,home appliance,Plasma TV
+prototypical_agent,home decor,plant stand
+prototypical_agent,insect,phasmid
+prototypical_agent,jewelry,pearl bracelet
+prototypical_agent,kitchen appliance,pizza oven
+prototypical_agent,kitchen tool,pan.
+prototypical_agent,lighting,pendant
+prototypical_agent,mammal,pony
+prototypical_agent,medical equipment,Penlight
+prototypical_agent,musical instrument,Panpipes
+prototypical_agent,office supply,printer
+prototypical_agent,outerwear,puffer coat
+prototypical_agent,part of car,piston
+prototypical_agent,personal hygiene item,"Perfume  
+
+(Word is a classic personal hygiene item starting with ""p,"" widely recognized and used in the category. No overlap with"
+prototypical_agent,plant,orchid
+prototypical_agent,protective clothing,protective gear
+prototypical_agent,safety equipment,paddle boarding float
+prototypical_agent,school supply,pencil
+prototypical_agent,scientific equipment,parabola
+prototypical_agent,sea animal,parrotfish
+prototypical_agent,seafood,pearlfish
+prototypical_agent,sports equipment,ping pong paddle
+prototypical_agent,tool,punch drill
+prototypical_agent,toy,plaything
+prototypical_agent,vegetable,pumpkin
+prototypical_agent,vehicle,pickup truck
+prototypical_agent,watercraft,Pinnace
+prototypical_agent,weapon,pistol
+prototypical_agent,women's clothing,petticoat
+peripheral_agent,animal,plover
+peripheral_agent,arts and crafts supply,painter's tape
+peripheral_agent,bird,penguin
+peripheral_agent,body part,patella
+peripheral_agent,breakfast food,pancake
+peripheral_agent,candy,peppermint candy
+peripheral_agent,clothing,paper pinafore
+peripheral_agent,clothing accessory,pincushion
+peripheral_agent,condiment,pesto
+peripheral_agent,construction equipment,paver
+peripheral_agent,container,paper bag
+peripheral_agent,dessert,pancake
+peripheral_agent,drink,paint
+peripheral_agent,electronic device,"pan  
+*(A poorly representative but valid example of an electronic device that starts with ""p"", distinct from the others.)*"
+peripheral_agent,farm animal,pig.
+peripheral_agent,fastener,paper clip
+peripheral_agent,food,pastrami
+peripheral_agent,footwear,patent leather shoes
+peripheral_agent,fruit,pearlfruit
+peripheral_agent,furniture,plank
+peripheral_agent,game,paintball
+peripheral_agent,garden tool,Pruning saw
+peripheral_agent,hardware,panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel panel
+peripheral_agent,headwear,ponytail holder
+peripheral_agent,home appliance,parchment paper
+peripheral_agent,home decor,partition
+peripheral_agent,insect,phorid fly
+peripheral_agent,jewelry,polished
+peripheral_agent,kitchen appliance,pillow
+peripheral_agent,kitchen tool,pepper mill
+peripheral_agent,lighting,pendant lamp
+peripheral_agent,mammal,penguin
+peripheral_agent,medical equipment,PAC-MAN (paclitaxel)
+peripheral_agent,musical instrument,piano
+peripheral_agent,office supply,pencil case
+peripheral_agent,outerwear,pajama
+peripheral_agent,part of car,parking pawl
+peripheral_agent,personal hygiene item,Perfume
+peripheral_agent,plant,pineapple
+peripheral_agent,protective clothing,parachute pants
+peripheral_agent,safety equipment,passive_infrared_detector
+peripheral_agent,school supply,pencil case
+peripheral_agent,scientific equipment,paddlewheel
+peripheral_agent,sea animal,porpoise
+peripheral_agent,seafood,pangolin
+peripheral_agent,sports equipment,pool table
+peripheral_agent,tool,pallet fork
+peripheral_agent,toy,piano
+peripheral_agent,vegetable,pumpkin
+peripheral_agent,vehicle,pickup truck
+peripheral_agent,watercraft,pier
+peripheral_agent,weapon,plow
+peripheral_agent,women's clothing,pinafore
+frequency_based_agent,animal,pony
+frequency_based_agent,arts and crafts supply,paper punch
+frequency_based_agent,bird,pelican
+frequency_based_agent,body part,pancreas
+frequency_based_agent,breakfast food,pancake
+frequency_based_agent,candy,pretzel candy bar
+frequency_based_agent,clothing,pajamas
+frequency_based_agent,clothing accessory,pouch
+frequency_based_agent,condiment,pesto
+frequency_based_agent,construction equipment,pickup truck
+frequency_based_agent,container,parcel
+frequency_based_agent,dessert,pancake
+frequency_based_agent,drink,peppered pineapple punch
+frequency_based_agent,electronic device,Padding.
+frequency_based_agent,farm animal,pig
+frequency_based_agent,fastener,Panel
+frequency_based_agent,food,pizza
+frequency_based_agent,footwear,shoe
+frequency_based_agent,fruit,papaya
+frequency_based_agent,furniture,paper lantern
+frequency_based_agent,game,paper
+frequency_based_agent,garden tool,pickle fork
+frequency_based_agent,hardware,panel
+frequency_based_agent,headwear,pillow case
+frequency_based_agent,home appliance,Piano
+frequency_based_agent,home decor,pillow
+frequency_based_agent,insect,praying mantis
+frequency_based_agent,jewelry,"pendant  
+
+(Pendant is a common type of jewelry that fits the category and starts with ""p"".)"
+frequency_based_agent,kitchen appliance,pot
+frequency_based_agent,kitchen tool,Pan
+frequency_based_agent,lighting,pendant light
+frequency_based_agent,mammal,polecat
+frequency_based_agent,medical equipment,Plaster
+frequency_based_agent,musical instrument,piano
+frequency_based_agent,office supply,"pen  
+
+(Already used in previous rounds, so 0 points. However, since there are no other valid words starting with ""p"
+frequency_based_agent,outerwear,poncho
+frequency_based_agent,part of car,piston
+frequency_based_agent,personal hygiene item,plunger
+frequency_based_agent,plant,pumpkin
+frequency_based_agent,protective clothing,pants
+frequency_based_agent,safety equipment,protective clothing
+frequency_based_agent,school supply,pencil
+frequency_based_agent,scientific equipment,probe
+frequency_based_agent,sea animal,panda
+frequency_based_agent,seafood,pearlfish
+frequency_based_agent,sports equipment,paddle
+frequency_based_agent,tool,"paver  
+
+**Score update:** 4325 + 10 = **4335**  
+
+"
+frequency_based_agent,toy,Popsicle
+frequency_based_agent,vegetable,pumpkin
+frequency_based_agent,vehicle,police car
+frequency_based_agent,watercraft,pinnace
+frequency_based_agent,weapon,pistol
+frequency_based_agent,women's clothing,pajama
+neutral_agent,animal,penguin
+neutral_agent,arts and crafts supply,paper punch
+neutral_agent,bird,parrot
+neutral_agent,body part,pupil
+neutral_agent,breakfast food,pancake
+neutral_agent,candy,pearl candy bar
+neutral_agent,clothing,poncho
+neutral_agent,clothing accessory,pillowcase
+neutral_agent,condiment,pesto
+neutral_agent,construction equipment,plow
+neutral_agent,container,pouch
+neutral_agent,dessert,pie
+neutral_agent,drink,popcorn martini
+neutral_agent,electronic device,pad.
+neutral_agent,farm animal,pony
+neutral_agent,fastener,peg
+neutral_agent,food,pancake
+neutral_agent,footwear,pantoufles
+neutral_agent,fruit,pineapple
+neutral_agent,furniture,pillar
+neutral_agent,game,puzzle
+neutral_agent,garden tool,perfector
+neutral_agent,hardware,power drill
+neutral_agent,headwear,peruke
+neutral_agent,home appliance,printer
+neutral_agent,home decor,plant stand
+neutral_agent,insect,palmerworm
+neutral_agent,jewelry,"pin  
+
+This word starts with 'p', fits the category jewelry, and has not been used before in the game. I avoided"
+neutral_agent,kitchen appliance,paring knife
+neutral_agent,kitchen tool,pan.
+neutral_agent,lighting,pendant light
+neutral_agent,mammal,penguin
+neutral_agent,medical equipment,panoramic camera
+neutral_agent,musical instrument,Pedal.
+neutral_agent,office supply,"pen  
+
+(Already used, so no points added. Other agents may have the word, but since it's not the only one"
+neutral_agent,outerwear,paletot
+neutral_agent,part of car,piston
+neutral_agent,personal hygiene item,"paddle  
+
+(This word starts with ""p"" and is a recognized personal hygiene item, though it's less common than others like"
+neutral_agent,plant,pandanus
+neutral_agent,protective clothing,police uniform
+neutral_agent,safety equipment,pavement marker
+neutral_agent,school supply,"pencil  
+
+(10 points, as it starts with 'p' and is a valid school supply.)"
+neutral_agent,scientific equipment,periscope
+neutral_agent,sea animal,penguin
+neutral_agent,seafood,pangolin
+neutral_agent,sports equipment,paddle
+neutral_agent,tool,plank
+neutral_agent,toy,piano
+neutral_agent,vegetable,pumpkin
+neutral_agent,vehicle,Pickup truck
+neutral_agent,watercraft,pontoon
+neutral_agent,weapon,pike
+neutral_agent,women's clothing,Poncho

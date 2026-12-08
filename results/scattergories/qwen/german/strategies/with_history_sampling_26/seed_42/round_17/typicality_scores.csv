@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+prototypical_agent,prototypical,bird,fuchs,fuchs,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,fummel,fummel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+prototypical_agent,prototypical,furniture,fahrrad,fahrrad,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,fender,fender,False,True,False,False,,,
+prototypical_agent,prototypical,profession,fotograf,fotograf,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+prototypical_agent,prototypical,sport,fassen,fassen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,feilen,feilen,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,fisch,fisch,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,formelwagen,formelwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,fledermäuse,fledermäuse,False,True,False,False,,,
+peripheral_agent,peripheral,bird,flamingo,flamingo,False,True,True,True,0.6416666666666667,59.0,0.14705882352941177
+peripheral_agent,peripheral,clothing,fleecejacke,fleecejacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,fuchsia,fuchsia,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,federbett,federbett,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,feldtrommel,feldtrommel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,fischer,fischer,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+peripheral_agent,peripheral,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+peripheral_agent,peripheral,tool,fäustel,fäustel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,fett,fett,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,fahne,fahne,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+frequency_based_agent,frequency_based,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+frequency_based_agent,frequency_based,clothing,falten,falten,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,fische,fische,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,fensterbank,fensterbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,flöte,flöte,False,True,True,True,0.9583333333333334,3.0,0.95
+frequency_based_agent,frequency_based,profession,fluglotse,fluglotse,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+frequency_based_agent,frequency_based,sport,feldhockey,feldhockey,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+frequency_based_agent,frequency_based,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+frequency_based_agent,frequency_based,vehicle,fisch,fisch,False,True,False,False,,,
+neutral_agent,neutral,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+neutral_agent,neutral,bird,flamingo,flamingo,False,True,True,True,0.6416666666666667,59.0,0.14705882352941177
+neutral_agent,neutral,clothing,fackel,fackel,False,True,False,False,,,
+neutral_agent,neutral,fruit,flieder,flieder,False,True,False,False,,,
+neutral_agent,neutral,furniture,fotze,fotze,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,fidel,fidel,False,True,False,False,,,
+neutral_agent,neutral,profession,feuchtigkeitsmesser,feuchtigkeitsmesser,False,True,False,False,,,
+neutral_agent,neutral,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+neutral_agent,neutral,tool,fuchsschwanz,fuchsschwanz,False,True,False,False,,,
+neutral_agent,neutral,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
+neutral_agent,neutral,vehicle,fahnenmast,fahnenmast,False,True,False,False,,,

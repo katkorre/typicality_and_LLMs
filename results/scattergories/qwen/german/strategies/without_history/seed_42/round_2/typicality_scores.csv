@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
+prototypical_agent,prototypical,clothing,badeanzug,badeanzug,False,True,True,True,0.6416666666666667,39.0,0.5
+prototypical_agent,prototypical,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+prototypical_agent,prototypical,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+prototypical_agent,prototypical,musical instrument,bass,bass,False,True,False,False,,,
+prototypical_agent,prototypical,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+prototypical_agent,prototypical,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,bogen,bogen,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,bohne,bohne,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+prototypical_agent,prototypical,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273
+peripheral_agent,peripheral,animal,bienen,bienen,False,True,False,False,,,
+peripheral_agent,peripheral,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
+peripheral_agent,peripheral,clothing,bademode,bademode,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,birn,birn,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,büro,büro,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,bongos,bongos,False,True,False,False,,,
+peripheral_agent,peripheral,profession,bartender,bartender,False,True,False,False,,,
+peripheral_agent,peripheral,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,bohrmaschine,bohrmaschine,False,True,True,True,0.9500000000000001,5.0,0.9215686274509803
+peripheral_agent,peripheral,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+peripheral_agent,peripheral,vehicle,bagger,bagger,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+frequency_based_agent,frequency_based,bird,biber,biber,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,badeanzug,badeanzug,False,True,True,True,0.6416666666666667,39.0,0.5
+frequency_based_agent,frequency_based,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+frequency_based_agent,frequency_based,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+frequency_based_agent,frequency_based,musical instrument,bongos,bongos,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,barkeeper,barkeeper,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,beton,beton,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,brot,brot,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273
+neutral_agent,neutral,animal,biber,biber,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+neutral_agent,neutral,bird,büffel,büffel,False,True,False,False,,,
+neutral_agent,neutral,clothing,badejacke,badejacke,False,True,False,False,,,
+neutral_agent,neutral,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+neutral_agent,neutral,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+neutral_agent,neutral,musical instrument,bass,bass,False,True,False,False,,,
+neutral_agent,neutral,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+neutral_agent,neutral,sport,bogen,bogen,False,True,False,False,,,
+neutral_agent,neutral,tool,blechschneider,blechschneider,False,True,False,False,,,
+neutral_agent,neutral,vegetable,brot,brot,False,True,False,False,,,
+neutral_agent,neutral,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273

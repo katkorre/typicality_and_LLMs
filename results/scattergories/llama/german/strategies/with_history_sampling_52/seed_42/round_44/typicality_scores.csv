@@ -4,13 +4,13 @@ prototypical_agent,prototypical,bird,huhn,huhn,False,True,True,True,0.7583333333
 prototypical_agent,prototypical,clothing,hose,hose,False,True,True,True,1.0,1.0,1.0
 prototypical_agent,prototypical,fruit,hagebutte,hagebutte,False,True,True,True,0.38235294117647056,42.0,0.023809523809523808
 prototypical_agent,prototypical,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
-prototypical_agent,prototypical,musical instrument,horn,horn,False,True,False,False,,,
-prototypical_agent,prototypical,profession,hausbesorger,hausbesorger,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,harmonika,harmonika,False,True,False,False,,,
+prototypical_agent,prototypical,profession,hausbesitzer,hausbesitzer,False,True,False,False,,,
 prototypical_agent,prototypical,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
 prototypical_agent,prototypical,tool,hobel,hobel,False,True,True,True,0.725,15.0,0.7156862745098039
 prototypical_agent,prototypical,vegetable,hefe,hefe,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,hubschrauber,hubschrauber,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
-peripheral_agent,peripheral,animal,hefe,hefe,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hefeitächer,hefeitächer,False,True,False,False,,,
 peripheral_agent,peripheral,bird,höckerschwanz,höckerschwanz,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,halskette,halskette,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
@@ -20,26 +20,26 @@ peripheral_agent,peripheral,profession,historiker,historiker,False,True,True,Tru
 peripheral_agent,peripheral,sport,hochlaufen,hochlaufen,False,True,False,False,,,
 peripheral_agent,peripheral,tool,hobel,hobel,False,True,True,True,0.725,15.0,0.7156862745098039
 peripheral_agent,peripheral,vegetable,himbeere,himbeere,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,höhenräder,höhenräder,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,hakenwagen,hakenwagen,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,hirsch,hirsch,False,True,True,True,0.9,15.0,0.8623853211009175
 frequency_based_agent,frequency_based,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
-frequency_based_agent,frequency_based,clothing,hemdzeug,hemdzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,handschuh,handschuh,False,True,True,True,0.6833333333333332,36.0,0.538961038961039
 frequency_based_agent,frequency_based,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
 frequency_based_agent,frequency_based,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
 frequency_based_agent,frequency_based,musical instrument,harmonika,harmonika,False,True,False,False,,,
-frequency_based_agent,frequency_based,profession,hauswirtin,hauswirtin,False,True,False,False,,,
-frequency_based_agent,frequency_based,sport,handschuh,handschuh,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,hauswirt,hauswirt,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,halbmarathon,halbmarathon,False,True,False,False,,,
 frequency_based_agent,frequency_based,tool,hobel,hobel,False,True,True,True,0.725,15.0,0.7156862745098039
 frequency_based_agent,frequency_based,vegetable,hut,hut,False,True,False,False,,,
-frequency_based_agent,frequency_based,vehicle,hummel,hummel,False,True,False,False,,,
-neutral_agent,neutral,animal,hirsch,hirsch,False,True,True,True,0.9,15.0,0.8623853211009175
-neutral_agent,neutral,bird,habicht,habicht,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+frequency_based_agent,frequency_based,vehicle,hundewagen,hundewagen,False,True,False,False,,,
+neutral_agent,neutral,animal,hase,hase,False,True,True,True,0.9416666666666668,13.0,0.8899082568807339
+neutral_agent,neutral,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
 neutral_agent,neutral,clothing,hose,hose,False,True,True,True,1.0,1.0,1.0
 neutral_agent,neutral,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
-neutral_agent,neutral,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
+neutral_agent,neutral,furniture,hängschrank,hängschrank,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,harmonika,harmonika,False,True,False,False,,,
-neutral_agent,neutral,profession,händler,händler,False,True,False,False,,,
-neutral_agent,neutral,sport,hallenfußball,hallenfußball,False,True,False,False,,,
+neutral_agent,neutral,profession,hochschullehrer,hochschullehrer,False,True,False,False,,,
+neutral_agent,neutral,sport,hockey,hockey,False,True,True,True,0.6416666666666667,44.0,0.5459183673469388
 neutral_agent,neutral,tool,hobel,hobel,False,True,True,True,0.725,15.0,0.7156862745098039
-neutral_agent,neutral,vegetable,hülsenfrüchte,hülsenfrüchte,False,True,False,False,,,
-neutral_agent,neutral,vehicle,hubschrauber,hubschrauber,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+neutral_agent,neutral,vegetable,hagebaume,hagebaume,False,True,False,False,,,
+neutral_agent,neutral,vehicle,hummel,hummel,False,True,False,False,,,

@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,pelikan,pelikan,False,True,False,False,,,
-prototypical_agent,prototypical,bird,pelikan,pelikan,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+prototypical_agent,prototypical,bird,pflaume,pflaume,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,parka,parka,False,True,True,True,0.6416666666666667,39.0,0.5
-prototypical_agent,prototypical,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+prototypical_agent,prototypical,fruit,pampelmuse,pampelmuse,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,plüschstuhl,plüschstuhl,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,posaune,posaune,False,True,True,True,0.7916666666666666,10.0,0.75
-prototypical_agent,prototypical,profession,programmierer,programmierer,False,True,False,False,,,
+prototypical_agent,prototypical,profession,professor,professor,False,True,False,False,,,
 prototypical_agent,prototypical,sport,parkour,parkour,False,True,False,False,,,
 prototypical_agent,prototypical,tool,planet,planet,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,pastinake,pastinake,False,True,False,False,,,
-prototypical_agent,prototypical,vehicle,porsche,porsche,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,polizeiwagen,polizeiwagen,False,True,False,False,,,
 peripheral_agent,peripheral,animal,pulsfisch,pulsfisch,False,True,False,False,,,
-peripheral_agent,peripheral,bird,pavian,pavian,False,True,False,False,,,
+peripheral_agent,peripheral,bird,pfeifente,pfeifente,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,panzer,panzer,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
-peripheral_agent,peripheral,furniture,paukenschlag,paukenschlag,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,petrificator,petrificator,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,passionsfrucht,passionsfrucht,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pult,pult,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,pedal,pedal,False,True,False,False,,,
 peripheral_agent,peripheral,profession,pfeifer,pfeifer,False,True,False,False,,,
 peripheral_agent,peripheral,sport,parkour,parkour,False,True,False,False,,,
-peripheral_agent,peripheral,tool,pflasterhammer,pflasterhammer,False,True,False,False,,,
+peripheral_agent,peripheral,tool,pflaster,pflaster,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,pastinake,pastinake,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,platform,platform,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,pelikan,pelikan,False,True,False,False,,,
 frequency_based_agent,frequency_based,bird,pfeife,pfeife,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,parka,parka,False,True,True,True,0.6416666666666667,39.0,0.5
-frequency_based_agent,frequency_based,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+frequency_based_agent,frequency_based,fruit,pferdchen,pferdchen,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,plüschstuhl,plüschstuhl,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,pfeife,pfeife,False,True,False,False,,,
 frequency_based_agent,frequency_based,profession,programmierer,programmierer,False,True,False,False,,,
 frequency_based_agent,frequency_based,sport,parkour,parkour,False,True,False,False,,,
-frequency_based_agent,frequency_based,tool,pflasterhammer,pflasterhammer,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,plan,plan,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,pastinake,pastinake,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,polizei,polizei,False,True,False,False,,,
 neutral_agent,neutral,animal,pelikan,pelikan,False,True,False,False,,,
-neutral_agent,neutral,bird,pelikan,pelikan,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+neutral_agent,neutral,bird,pfeifente,pfeifente,False,True,False,False,,,
 neutral_agent,neutral,clothing,parka,parka,False,True,True,True,0.6416666666666667,39.0,0.5
-neutral_agent,neutral,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+neutral_agent,neutral,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
 neutral_agent,neutral,furniture,plüschstuhl,plüschstuhl,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,posaune,posaune,False,True,True,True,0.7916666666666666,10.0,0.75
-neutral_agent,neutral,profession,programmierer,programmierer,False,True,False,False,,,
+neutral_agent,neutral,profession,pilot,pilot,False,True,True,True,0.9333333333333332,5.0,0.9766839378238342
 neutral_agent,neutral,sport,parkour,parkour,False,True,False,False,,,
-neutral_agent,neutral,tool,pflanzenzieher,pflanzenzieher,False,True,False,False,,,
+neutral_agent,neutral,tool,planlimousine,planlimousine,False,True,False,False,,,
 neutral_agent,neutral,vegetable,pastinake,pastinake,False,True,False,False,,,
-neutral_agent,neutral,vehicle,platform,platform,False,True,False,False,,,
+neutral_agent,neutral,vehicle,polizei,polizei,False,True,False,False,,,

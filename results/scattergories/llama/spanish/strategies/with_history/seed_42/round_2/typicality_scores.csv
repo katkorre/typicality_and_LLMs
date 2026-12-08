@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
-prototypical_agent,prototypical,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
+prototypical_agent,prototypical,animal,dinosaurio,dinosaurio,False,True,False,False,,,
+prototypical_agent,prototypical,body part,diente,diente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
 prototypical_agent,prototypical,clothing,traje,traje,False,False,True,False,,,
 prototypical_agent,prototypical,furniture,dormitorio,dormitorio,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,deducción,deducción,False,True,False,False,,,
 peripheral_agent,peripheral,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
 peripheral_agent,peripheral,body part,dedos,dedos,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,dentífrico,dentífrico,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,diseñador,diseñador,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,dinette,dinette,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,derecha,derecha,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,denso,denso,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
-frequency_based_agent,frequency_based,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
-frequency_based_agent,frequency_based,clothing,delantal,delantal,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,dedos,dedos,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,deshabillé,deshabillé,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,dormitorio,dormitorio,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,deducción,deducción,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,discreción,discreción,False,True,False,False,,,
 neutral_agent,neutral,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
-neutral_agent,neutral,body part,dedos,dedos,False,True,False,False,,,
-neutral_agent,neutral,clothing,dentelle,dentelle,False,True,False,False,,,
-neutral_agent,neutral,furniture,dormitorio,dormitorio,False,True,False,False,,,
-neutral_agent,neutral,intelligence,destreza,destreza,False,True,False,False,,,
+neutral_agent,neutral,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
+neutral_agent,neutral,clothing,delantal,delantal,False,True,False,False,,,
+neutral_agent,neutral,furniture,despacho,despacho,False,True,False,False,,,
+neutral_agent,neutral,intelligence,deducción,deducción,False,True,False,False,,,

@@ -1,6 +1,6 @@
 agent,category,output
 prototypical_agent,animal,Numbat
-prototypical_agent,arts and crafts supply,Needle
+prototypical_agent,arts and crafts supply,Nail
 prototypical_agent,bird,Nightingale
 prototypical_agent,body part,Nose
 prototypical_agent,breakfast food,Nugget
@@ -8,12 +8,17 @@ prototypical_agent,candy,Necco
 prototypical_agent,clothing,Nightgown
 prototypical_agent,clothing accessory,Necklace
 prototypical_agent,condiment,Nutmeg
-prototypical_agent,construction equipment,Narrow Boom Crane
-prototypical_agent,container,Nursery
+prototypical_agent,construction equipment,"Nuclear reactor (is not correct) 
+Nuclear reactor is not a type of construction equipment.
+
+No 
+Nearest correct answer is 
+Nuclear"
+prototypical_agent,container,nut
 prototypical_agent,dessert,Nougat
 prototypical_agent,drink,Nectar
 prototypical_agent,electronic device,Notebook
-prototypical_agent,farm animal,Nigerian Dwarf Goat
+prototypical_agent,farm animal,Nurse cow
 prototypical_agent,fastener,Nail
 prototypical_agent,food,Nougat
 prototypical_agent,footwear,Nylon
@@ -21,193 +26,198 @@ prototypical_agent,fruit,Nectarine
 prototypical_agent,furniture,Nightstand
 prototypical_agent,game,Nintendo
 prototypical_agent,garden tool,Nailer
-prototypical_agent,hardware,Nail
+prototypical_agent,hardware,Network
 prototypical_agent,headwear,Newsboy cap
 prototypical_agent,home appliance,Nexus
 prototypical_agent,home decor,Nightstand
-prototypical_agent,insect,Nightcrawler
+prototypical_agent,insect,Newt
 prototypical_agent,jewelry,Necklace
 prototypical_agent,kitchen appliance,Ninja
 prototypical_agent,kitchen tool,Nutmeg grinder
 prototypical_agent,lighting,Nightlight
 prototypical_agent,mammal,Narwhal
 prototypical_agent,medical equipment,Nebulizer
-prototypical_agent,musical instrument,Nylon Guitar
+prototypical_agent,musical instrument,Nylon guitar
 prototypical_agent,office supply,Notebook
-prototypical_agent,outerwear,Nylon jacket
-prototypical_agent,part of car,Navigator
-prototypical_agent,personal hygiene item,Toothbrush
+prototypical_agent,outerwear,Napkin
+prototypical_agent,part of car,Nose
+prototypical_agent,personal hygiene item,Nail clipper
 prototypical_agent,plant,Nasturtium
-prototypical_agent,protective clothing,Nitrile glove
+prototypical_agent,protective clothing,Nurse's uniform
 prototypical_agent,safety equipment,Helmet
 prototypical_agent,school supply,Notebook
 prototypical_agent,scientific equipment,Nuclear Reactor
 prototypical_agent,sea animal,Narwhal
 prototypical_agent,seafood,Northern Cod
 prototypical_agent,sports equipment,Net
-prototypical_agent,tool,Nail
+prototypical_agent,tool,nailgun
 prototypical_agent,toy,Nerf
 prototypical_agent,vegetable,Nutmeg
 prototypical_agent,vehicle,Nissan
-prototypical_agent,watercraft,Nautical
-prototypical_agent,weapon,Napalm
-prototypical_agent,women's clothing,Nightgown
+prototypical_agent,watercraft,Naval vessel
+prototypical_agent,weapon,Nuclear
+prototypical_agent,women's clothing,Nightsdress
 peripheral_agent,animal,Nudibranch
 peripheral_agent,arts and crafts supply,Notepad
 peripheral_agent,bird,Nightjar
 peripheral_agent,body part,Nose
 peripheral_agent,breakfast food,Nougat
-peripheral_agent,candy,Nutrasweet
+peripheral_agent,candy,Nougat
 peripheral_agent,clothing,Nightgown
-peripheral_agent,clothing accessory,Nightcap
-peripheral_agent,condiment,Nougat
-peripheral_agent,construction equipment,Nailer
+peripheral_agent,clothing accessory,Necktie
+peripheral_agent,condiment,Nutritional yeast
+peripheral_agent,construction equipment,Nuclear reactor
 peripheral_agent,container,Niche
-peripheral_agent,dessert,Nutritional information
-peripheral_agent,drink,Nougat
-peripheral_agent,electronic device,Nail clipper
+peripheral_agent,dessert,Nutmeg
+peripheral_agent,drink,Nitrogen
+peripheral_agent,electronic device,Nostalgia CD player
 peripheral_agent,farm animal,Numbat
 peripheral_agent,fastener,Nail
 peripheral_agent,food,Nougat
-peripheral_agent,footwear,Nail
-peripheral_agent,fruit,Nectarine
-peripheral_agent,furniture,Noguchi
-peripheral_agent,game,Nightlife
-peripheral_agent,garden tool,Nipper
-peripheral_agent,hardware,Nail.
-peripheral_agent,headwear,Nurse's cap
-peripheral_agent,home appliance,Nugget Maker
-peripheral_agent,home decor,Nutmeg
+peripheral_agent,footwear,Nightmare
+peripheral_agent,fruit,Nightshade
+peripheral_agent,furniture,Noguchi coffee table
+peripheral_agent,game,Nightgame
+peripheral_agent,garden tool,Nail
+peripheral_agent,hardware,Nail
+peripheral_agent,headwear,Noggin
+peripheral_agent,home appliance,Nuclear Reactor
+peripheral_agent,home decor,Newspaper
 peripheral_agent,insect,Nudibranch
 peripheral_agent,jewelry,Nail
-peripheral_agent,kitchen appliance,Nut Chopper
-peripheral_agent,kitchen tool,Nutmeg grinder
-peripheral_agent,lighting,Nebula
+peripheral_agent,kitchen appliance,Noodle maker
+peripheral_agent,kitchen tool,Nutcracker
+peripheral_agent,lighting,Nightlight
 peripheral_agent,mammal,Numbat
 peripheral_agent,medical equipment,Nebulizer
-peripheral_agent,musical instrument,Nail
+peripheral_agent,musical instrument,Nailboard
 peripheral_agent,office supply,Nail
-peripheral_agent,outerwear,Nugget
-peripheral_agent,part of car,Nose
-peripheral_agent,personal hygiene item,Nail clipper
-peripheral_agent,plant,Nematode
-peripheral_agent,protective clothing,Nitrile
-peripheral_agent,safety equipment,Nail clipper
-peripheral_agent,school supply,Nurse
+peripheral_agent,outerwear,Nightgown
+peripheral_agent,part of car,Nail
+peripheral_agent,personal hygiene item,Nail file
+peripheral_agent,plant,Nightshade
+peripheral_agent,protective clothing,Nomex
+peripheral_agent,safety equipment,Nomex
+peripheral_agent,school supply,Napkin
 peripheral_agent,scientific equipment,Nebulizer
 peripheral_agent,sea animal,Nudibranch
 peripheral_agent,seafood,Nugget
-peripheral_agent,sports equipment,Nunchucks
-peripheral_agent,tool,Nailgun
-peripheral_agent,toy,Nougat
-peripheral_agent,vegetable,Nettle
-peripheral_agent,vehicle,Nunatak
-peripheral_agent,watercraft,Nunboat
+peripheral_agent,sports equipment,"Net
+
+Score so far: 10670 points."
+peripheral_agent,tool,Nail.
+peripheral_agent,toy,Nightlight
+peripheral_agent,vegetable,Nightshade
+peripheral_agent,vehicle,Nanocraft
+peripheral_agent,watercraft,"Nose
+
+Please wait for the other agents' words before I can determine my points."
 peripheral_agent,weapon,Nunchucks
-peripheral_agent,women's clothing,Ninja suit
-frequency_based_agent,animal,Numbat
+peripheral_agent,women's clothing,Nightgown
+frequency_based_agent,animal,Nurse Shark
 frequency_based_agent,arts and crafts supply,Needle
-frequency_based_agent,bird,Nightingale
+frequency_based_agent,bird,Nightjar
 frequency_based_agent,body part,Nose
-frequency_based_agent,breakfast food,Noodles
+frequency_based_agent,breakfast food,Nuts
 frequency_based_agent,candy,Nougat
-frequency_based_agent,clothing,Nightgown
+frequency_based_agent,clothing,Necklace
 frequency_based_agent,clothing accessory,Necklace
 frequency_based_agent,condiment,Nutmeg
-frequency_based_agent,construction equipment,New Holland
+frequency_based_agent,construction equipment,Narrowboom
 frequency_based_agent,container,Nightstand
 frequency_based_agent,dessert,Nougat
 frequency_based_agent,drink,Nectar
-frequency_based_agent,electronic device,Notebook
-frequency_based_agent,farm animal,Nurse Cow
+frequency_based_agent,electronic device,Nintendo
+frequency_based_agent,farm animal,Nigerian goat
 frequency_based_agent,fastener,Nail
-frequency_based_agent,food,Noodle
-frequency_based_agent,footwear,Nikes
-frequency_based_agent,fruit,Nectarine
-frequency_based_agent,furniture,Nightstand
-frequency_based_agent,game,Nintendo
+frequency_based_agent,food,Nougat
+frequency_based_agent,footwear,Nylon
+frequency_based_agent,fruit,nectarine
+frequency_based_agent,furniture,nightstand
+frequency_based_agent,game,Nerf
 frequency_based_agent,garden tool,Nail
 frequency_based_agent,hardware,Network
-frequency_based_agent,headwear,Necktie
+frequency_based_agent,headwear,Nightcap
 frequency_based_agent,home appliance,Nespresso
 frequency_based_agent,home decor,Nightstand
 frequency_based_agent,insect,Nightcrawler
-frequency_based_agent,jewelry,Necklace
+frequency_based_agent,jewelry,necklace
 frequency_based_agent,kitchen appliance,Ninja
-frequency_based_agent,kitchen tool,Nutmeg grinder
+frequency_based_agent,kitchen tool,Nutcracker
 frequency_based_agent,lighting,Nightlight
-frequency_based_agent,mammal,Numbat
-frequency_based_agent,medical equipment,Nebulizer
-frequency_based_agent,musical instrument,Nylon Guitar
+frequency_based_agent,mammal,Nurse
+frequency_based_agent,medical equipment,Necklace
+frequency_based_agent,musical instrument,Nylon
 frequency_based_agent,office supply,Notebook
-frequency_based_agent,outerwear,Napoleon hat
+frequency_based_agent,outerwear,Nylon
 frequency_based_agent,part of car,Nose
-frequency_based_agent,personal hygiene item,Toothbrush
+frequency_based_agent,personal hygiene item,Nail Clippers
 frequency_based_agent,plant,Nasturtium
 frequency_based_agent,protective clothing,Nitrile
 frequency_based_agent,safety equipment,Helmet
 frequency_based_agent,school supply,Notebook
-frequency_based_agent,scientific equipment,Neutron Probe
-frequency_based_agent,sea animal,Nautilus
-frequency_based_agent,seafood,Nacho
+frequency_based_agent,scientific equipment,Neutron spectrometer
+frequency_based_agent,sea animal,Nurse shark
+frequency_based_agent,seafood,Newt
 frequency_based_agent,sports equipment,Net
-frequency_based_agent,tool,Nailgun
+frequency_based_agent,tool,nutcracker
 frequency_based_agent,toy,Nerf
-frequency_based_agent,vegetable,Nugget
+frequency_based_agent,vegetable,Nopales
 frequency_based_agent,vehicle,Nissan
 frequency_based_agent,watercraft,Navy
-frequency_based_agent,weapon,Nunchaku
+frequency_based_agent,weapon,Nailgun
 frequency_based_agent,women's clothing,Nightgown
 neutral_agent,animal,Numbat
-neutral_agent,arts and crafts supply,Neon Paints
-neutral_agent,bird,Nightjar
+neutral_agent,arts and crafts supply,Needle
+neutral_agent,bird,Nightingale
 neutral_agent,body part,Nose
 neutral_agent,breakfast food,Nougat
 neutral_agent,candy,Nougat
 neutral_agent,clothing,Nightgown
 neutral_agent,clothing accessory,Necklace
 neutral_agent,condiment,Nutmeg
-neutral_agent,construction equipment,Narrow gauge locomotive
-neutral_agent,container,Nursery
+neutral_agent,construction equipment,Narrow boom crane
+neutral_agent,container,nuke
 neutral_agent,dessert,Nougat
 neutral_agent,drink,Nectar
-neutral_agent,electronic device,Nintendos
-neutral_agent,farm animal,Numbat
+neutral_agent,electronic device,Necklace radio
+neutral_agent,farm animal,Nigerian Dwarf Goat
 neutral_agent,fastener,Nail
-neutral_agent,food,Noodles
-neutral_agent,footwear,Nylon
+neutral_agent,food,Nougat
+neutral_agent,footwear,New Balance
 neutral_agent,fruit,Nectarine
-neutral_agent,furniture,Nightstand
+neutral_agent,furniture,nightstand
 neutral_agent,game,Nintendo
-neutral_agent,garden tool,Nail Puller
+neutral_agent,garden tool,Rake
 neutral_agent,hardware,Nail
-neutral_agent,headwear,Newsboy Cap
+neutral_agent,headwear,Napkin
 neutral_agent,home appliance,Nespresso
 neutral_agent,home decor,Noguchi
-neutral_agent,insect,Nuthatch
+neutral_agent,insect,nightcrawler
 neutral_agent,jewelry,Necklace
-neutral_agent,kitchen appliance,Toaster Oven
-neutral_agent,kitchen tool,Nutmeg grater
+neutral_agent,kitchen appliance,Ninja
+neutral_agent,kitchen tool,Nutmeg grinder
 neutral_agent,lighting,Neon
 neutral_agent,mammal,Numbat
 neutral_agent,medical equipment,Nebulizer
-neutral_agent,musical instrument,Nylon guitar
-neutral_agent,office supply,Notebook
-neutral_agent,outerwear,Nylon Jacket
-neutral_agent,part of car,Naval
+neutral_agent,musical instrument,Nylon Guitar
+neutral_agent,office supply,Notepad
+neutral_agent,outerwear,"Necromancer cloak is not valid. 
+Newsboy cap"
+neutral_agent,part of car,Nose
 neutral_agent,personal hygiene item,Nail clipper
-neutral_agent,plant,Nettle
-neutral_agent,protective clothing,Nitrile glove
-neutral_agent,safety equipment,Helmet
+neutral_agent,plant,Nasturtium
+neutral_agent,protective clothing,Nitrile gloves
+neutral_agent,safety equipment,Nitrile gloves
 neutral_agent,school supply,Notebook
-neutral_agent,scientific equipment,Nuclear Magnetometer
+neutral_agent,scientific equipment,Nuclear reactor
 neutral_agent,sea animal,Nautilus
-neutral_agent,seafood,Nudibranch
+neutral_agent,seafood,Northern cod
 neutral_agent,sports equipment,Net
-neutral_agent,tool,Nutcracker
+neutral_agent,tool,nailer
 neutral_agent,toy,Nerf
-neutral_agent,vegetable,Nopales
+neutral_agent,vegetable,Nugget
 neutral_agent,vehicle,Nissan
-neutral_agent,watercraft,Naval ship
+neutral_agent,watercraft,Nimrod
 neutral_agent,weapon,Nunchucks
 neutral_agent,women's clothing,Nightgown

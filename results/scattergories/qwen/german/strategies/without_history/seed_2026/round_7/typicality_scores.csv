@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,gau,gau,False,True,False,False,,,
+prototypical_agent,prototypical,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+prototypical_agent,prototypical,clothing,gamasche,gamasche,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,granate,granate,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,garderobe,garderobe,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+prototypical_agent,prototypical,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+prototypical_agent,prototypical,sport,golf,golf,False,True,False,False,,,
+prototypical_agent,prototypical,tool,gabel,gabel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+prototypical_agent,prototypical,vehicle,golf,golf,False,True,False,False,,,
+peripheral_agent,peripheral,animal,geier,geier,False,True,False,False,,,
+peripheral_agent,peripheral,bird,gimpel,gimpel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,gürtel,gürtel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,geigenkern,geigenkern,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,gardine,gardine,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+peripheral_agent,peripheral,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+peripheral_agent,peripheral,sport,golf,golf,False,True,False,False,,,
+peripheral_agent,peripheral,tool,gasflammenanzünder,gasflammenanzünder,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,grünkohl,grünkohl,False,True,True,True,0.8416666666666667,16.0,0.7058823529411765
+peripheral_agent,peripheral,vehicle,gondel,gondel,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+frequency_based_agent,frequency_based,bird,gänsesee,gänsesee,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,gürtel,gürtel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,gurke,gurke,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,garderobe,garderobe,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+frequency_based_agent,frequency_based,profession,gast,gast,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,golf,golf,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,gabel,gabel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,grüne erbsen,grüne erbsen,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,gitarre,gitarre,False,True,False,False,,,
+neutral_agent,neutral,animal,giraffe,giraffe,False,True,True,True,0.9,15.0,0.8623853211009175
+neutral_agent,neutral,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+neutral_agent,neutral,clothing,gürtel,gürtel,False,True,False,False,,,
+neutral_agent,neutral,fruit,grape,grape,False,True,False,False,,,
+neutral_agent,neutral,furniture,garderobe,garderobe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
+neutral_agent,neutral,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+neutral_agent,neutral,sport,golf,golf,False,True,False,False,,,
+neutral_agent,neutral,tool,gabel,gabel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+neutral_agent,neutral,vehicle,gondel,gondel,False,True,False,False,,,

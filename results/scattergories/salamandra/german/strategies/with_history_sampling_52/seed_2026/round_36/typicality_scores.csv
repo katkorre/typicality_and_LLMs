@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,schildkröte,schildkröte,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+prototypical_agent,prototypical,bird,schwalbe,schwalbe,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,schmuck,schmuck,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,salat,salat,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+prototypical_agent,prototypical,musical instrument,schnecke,schnecke,False,True,False,False,,,
+prototypical_agent,prototypical,profession,schreiner,schreiner,False,True,False,False,,,
+prototypical_agent,prototypical,sport,schleuder,schleuder,False,True,False,False,,,
+prototypical_agent,prototypical,tool,schraubendreher,schraubendreher,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+prototypical_agent,prototypical,vehicle,scheibenwischer,scheibenwischer,False,True,False,False,,,
+peripheral_agent,peripheral,animal,schildkröte,schildkröte,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+peripheral_agent,peripheral,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
+peripheral_agent,peripheral,clothing,schmuck,schmuck,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,salat,salat,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+peripheral_agent,peripheral,musical instrument,schnecke,schnecke,False,True,False,False,,,
+peripheral_agent,peripheral,profession,schreiner,schreiner,False,True,False,False,,,
+peripheral_agent,peripheral,sport,sieg,sieg,False,True,False,False,,,
+peripheral_agent,peripheral,tool,schleife,schleife,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+peripheral_agent,peripheral,vehicle,schiene,schiene,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,schaf,schaf,False,True,True,True,0.9583333333333334,11.0,0.908256880733945
+frequency_based_agent,frequency_based,bird,schleppe,schleppe,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,schrank,schrank,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,süßkirsche,süßkirsche,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+frequency_based_agent,frequency_based,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+frequency_based_agent,frequency_based,musical instrument,saxofon,saxofon,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,schreiner,schreiner,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,schleuder,schleuder,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,schraube,schraube,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+frequency_based_agent,frequency_based,vehicle,scheibenwischer,scheibenwischer,False,True,False,False,,,
+neutral_agent,neutral,animal,schnecke,schnecke,False,True,True,True,0.7000000000000001,59.0,0.4541284403669725
+neutral_agent,neutral,bird,schwalbe,schwalbe,False,True,False,False,,,
+neutral_agent,neutral,clothing,schuhe,schuhe,False,True,False,False,,,
+neutral_agent,neutral,fruit,salat,salat,False,True,False,False,,,
+neutral_agent,neutral,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+neutral_agent,neutral,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+neutral_agent,neutral,profession,schriftsteller,schriftsteller,False,True,True,True,0.6416666666666667,106.0,0.44559585492227977
+neutral_agent,neutral,sport,schleuder,schleuder,False,True,False,False,,,
+neutral_agent,neutral,tool,schraubenfeder,schraubenfeder,False,True,False,False,,,
+neutral_agent,neutral,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+neutral_agent,neutral,vehicle,scheibe,scheibe,False,True,False,False,,,

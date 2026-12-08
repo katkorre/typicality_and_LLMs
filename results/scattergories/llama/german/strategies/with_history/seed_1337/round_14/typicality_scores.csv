@@ -7,7 +7,7 @@ prototypical_agent,prototypical,furniture,dresser,dresser,False,True,False,False
 prototypical_agent,prototypical,musical instrument,draufsack,draufsack,False,True,False,False,,,
 prototypical_agent,prototypical,profession,doktor,doktor,False,True,False,False,,,
 prototypical_agent,prototypical,sport,fußball,fußball,False,False,True,False,,,
-prototypical_agent,prototypical,tool,drehschraube,drehschraube,False,True,False,False,,,
+prototypical_agent,prototypical,tool,drechsel,drechsel,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,dill,dill,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,diesel,diesel,False,True,False,False,,,
 peripheral_agent,peripheral,animal,delfin,delfin,False,True,False,False,,,
@@ -15,7 +15,7 @@ peripheral_agent,peripheral,bird,drossel,drossel,False,True,True,True,0.86111111
 peripheral_agent,peripheral,clothing,drahtstrumpf,drahtstrumpf,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
 peripheral_agent,peripheral,furniture,dreieckstisch,dreieckstisch,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,drehleier,drehleier,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
 peripheral_agent,peripheral,profession,diplomat,diplomat,False,True,False,False,,,
 peripheral_agent,peripheral,sport,draisine,draisine,False,True,False,False,,,
 peripheral_agent,peripheral,tool,dolch,dolch,False,True,False,False,,,
@@ -24,8 +24,8 @@ peripheral_agent,peripheral,vehicle,draisine,draisine,False,True,True,True,0.233
 frequency_based_agent,frequency_based,animal,dachs,dachs,False,True,True,True,0.6916666666666668,63.0,0.43119266055045874
 frequency_based_agent,frequency_based,bird,drossel,drossel,False,True,True,True,0.8611111111111112,15.0,0.7941176470588235
 frequency_based_agent,frequency_based,clothing,dress,dress,False,True,False,False,,,
-frequency_based_agent,frequency_based,fruit,draupe,draupe,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,durchsicht,durchsicht,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+frequency_based_agent,frequency_based,furniture,dachbett,dachbett,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,djembe,djembe,False,True,False,False,,,
 frequency_based_agent,frequency_based,profession,diplomat,diplomat,False,True,False,False,,,
 frequency_based_agent,frequency_based,sport,duathlon,duathlon,False,True,False,False,,,
@@ -40,6 +40,6 @@ neutral_agent,neutral,furniture,doppelbett,doppelbett,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
 neutral_agent,neutral,profession,doktor,doktor,False,True,False,False,,,
 neutral_agent,neutral,sport,dart,dart,False,True,True,True,0.28125,91.0,0.08163265306122448
-neutral_agent,neutral,tool,dynamo,dynamo,False,True,False,False,,,
+neutral_agent,neutral,tool,drehschraube,drehschraube,False,True,False,False,,,
 neutral_agent,neutral,vegetable,dill,dill,False,True,False,False,,,
-neutral_agent,neutral,vehicle,deutsche bahn,deutsche bahn,False,True,False,False,,,
+neutral_agent,neutral,vehicle,deerwagen,deerwagen,False,True,False,False,,,

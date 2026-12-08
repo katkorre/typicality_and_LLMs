@@ -1,22 +1,27 @@
 agent,category,output
 agent_0,animal,Quagga
-agent_0,body part,Quijada
-agent_0,clothing,Quimono
+agent_0,body part,Quirúrea no puede ser elegida porque ya fue usada en rondas anteriores. Una posible palabra válida para la categoría
+agent_0,clothing,Quimbo
 agent_0,furniture,Quesera
 agent_0,intelligence,Química
-agent_1,animal,Quokka
-agent_1,body part,Quirúrea
-agent_1,clothing,Quesera
-agent_1,furniture,"Quemador no está permitido por las reglas de la partida. 
-Quimera no es un mueble real, entonces no está permit"
+agent_1,animal,Químara
+agent_1,body part,"Quirúrea ya ha sido usada, por lo que no puedo usarla de nuevo. Una posible palabra que cumple con las reglas"
+agent_1,clothing,"Quimera no es una opción válida, ya que es una palabra ya usada y no es un ejemplo real de ropa.
+
+Una opción"
+agent_1,furniture,Quemadero
 agent_1,intelligence,Química
-agent_2,animal,Quimiocito
-agent_2,body part,Quijada
-agent_2,clothing,Quesadilla
-agent_2,furniture,Quemador
-agent_2,intelligence,Química
+agent_2,animal,Químera
+agent_2,body part,Quirúrea
+agent_2,clothing,Quesera
+agent_2,furniture,Quesera
+agent_2,intelligence,"Química no se puede usar.
+
+Quirúrgico no se puede usar.
+
+Quizás, la respuesta sea: Química no es"
 agent_3,animal,Quagga
-agent_3,body part,Quirúrgica no se puede usar ya que ya está en las palabras anteriores. Puedo sugerir una palabra que empie
-agent_3,clothing,Qüipé
+agent_3,body part,Quirúrea
+agent_3,clothing,Quimbo
 agent_3,furniture,Quemadero
 agent_3,intelligence,Química

@@ -1,51 +1,46 @@
 agent,category,output
-prototypical_agent,animal,Pfauenfisch
+prototypical_agent,animal,Pferd
 prototypical_agent,bird,"Papagei ist bereits verwendet, also werde ich ein anderes Wort auswählen, das repräsentativ für die Kategorie Vogel ist"
-prototypical_agent,clothing,Pulloverhose
+prototypical_agent,clothing,Pulloverjacke
 prototypical_agent,fruit,Pfirsich
 prototypical_agent,furniture,Pfarrstuhl
 prototypical_agent,musical instrument,Piano
 prototypical_agent,profession,Psychologe
-prototypical_agent,sport,Pokerspiel
+prototypical_agent,sport,Pfingstturnen
 prototypical_agent,tool,Pflug
 prototypical_agent,vegetable,Petersilie
 prototypical_agent,vehicle,Pkw
-peripheral_agent,animal,Pseudoskorpion
-peripheral_agent,bird,Papageitaucher
+peripheral_agent,animal,Panzerkrebs
+peripheral_agent,bird,"Papagei ist bereits verwendet, daher gebe ich ein anderes Wort: Papagei ist nicht die richtige Antwort. 
+Pingu"
 peripheral_agent,clothing,Pantoffel
-peripheral_agent,fruit,Pomeranze
+peripheral_agent,fruit,Pflaumenblüte
 peripheral_agent,furniture,Pulte
-peripheral_agent,musical instrument,Pizzicato
+peripheral_agent,musical instrument,Psaltery
 peripheral_agent,profession,Philosoph
-peripheral_agent,sport,Pilates
-peripheral_agent,tool,Pauspapier
-peripheral_agent,vegetable,Pastinakenwurzel
-peripheral_agent,vehicle,Panzer
-frequency_based_agent,animal,Pinguin
-frequency_based_agent,bird,"Papagei ist bereits verwendet worden, ich werde ein anderes Wort finden: Pfau"
-frequency_based_agent,clothing,Pulloverhose
-frequency_based_agent,fruit,Pflaumenkern ist nicht erlaubt. Ich werde ein anderes Wort finden: Pflaume ist nicht erlaub
-frequency_based_agent,furniture,Parkbank
-frequency_based_agent,musical instrument,Psalter
-frequency_based_agent,profession,Praktikant
-frequency_based_agent,sport,Radball
-frequency_based_agent,tool,Pinscher
-frequency_based_agent,vegetable,"Pfefferminze ist nicht erlaubt. 
-Petersilie ist nicht erlaubt.
-Petersilie ist nicht"
-frequency_based_agent,vehicle,Pkw
-neutral_agent,animal,Pinguin
-neutral_agent,bird,Pfeilstorch
-neutral_agent,clothing,Pulloverhose
-neutral_agent,fruit,Pfirsich
-neutral_agent,furniture,"papierkorb ist nicht erlaubt.
-
-Pultisch ist nicht erlaubt.
-
-pult ist nicht erlaubt"
-neutral_agent,musical instrument,Psalterium
-neutral_agent,profession,Praktikant
-neutral_agent,sport,Pentathlon
-neutral_agent,tool,Pinselhalter
-neutral_agent,vegetable,Paprika
-neutral_agent,vehicle,Pickup
+peripheral_agent,sport,Padel
+peripheral_agent,tool,"Pinscher ist nicht zulässig, da es bereits verwendet wurde, also werde ich ein anderes Wort generieren: Pauke"
+peripheral_agent,vegetable,Pastinakenwurzel.
+peripheral_agent,vehicle,Pulkwagen
+frequency_based_agent,animal,Pferd
+frequency_based_agent,bird,Pinguin
+frequency_based_agent,clothing,Pulli
+frequency_based_agent,fruit,Pfirsich
+frequency_based_agent,furniture,Pendel
+frequency_based_agent,musical instrument,Piano
+frequency_based_agent,profession,Praktiker
+frequency_based_agent,sport,Parkour
+frequency_based_agent,tool,Pinselhobel
+frequency_based_agent,vegetable,Pastinaken
+frequency_based_agent,vehicle,Pickup.
+neutral_agent,animal,Pferd
+neutral_agent,bird,Pinguin
+neutral_agent,clothing,Pullover
+neutral_agent,fruit,Pflaume
+neutral_agent,furniture,Pfanne
+neutral_agent,musical instrument,Psalterion
+neutral_agent,profession,Planer
+neutral_agent,sport,Polo
+neutral_agent,tool,Pinsel
+neutral_agent,vegetable,Petersilie
+neutral_agent,vehicle,Pkw

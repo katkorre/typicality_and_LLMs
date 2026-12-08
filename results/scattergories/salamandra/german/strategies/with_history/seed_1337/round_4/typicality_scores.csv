@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+prototypical_agent,prototypical,bird,lerche,lerche,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+prototypical_agent,prototypical,fruit,limonade,limonade,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,lampe,lampe,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,laute,laute,False,True,False,False,,,
+prototypical_agent,prototypical,profession,lehrer,lehrer,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
+prototypical_agent,prototypical,sport,laufen,laufen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,lasselube,lasselube,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,leberwurst,leberwurst,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+peripheral_agent,peripheral,animal,lauftier,lauftier,False,True,False,False,,,
+peripheral_agent,peripheral,bird,liederkranz,liederkranz,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+peripheral_agent,peripheral,fruit,lebkuchen,lebkuchen,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lehne,lehne,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,lied,lied,False,True,False,False,,,
+peripheral_agent,peripheral,profession,lagerist,lagerist,False,True,False,False,,,
+peripheral_agent,peripheral,sport,laufen,laufen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,lampe,lampe,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,lauch,lauch,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,laster,laster,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+frequency_based_agent,frequency_based,bird,luftschiff,luftschiff,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+frequency_based_agent,frequency_based,fruit,lemon,lemon,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,lampe,lampe,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,laute,laute,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,lehrer,lehrer,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
+frequency_based_agent,frequency_based,sport,lauf,lauf,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,lager,lager,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,lachs,lachs,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+neutral_agent,neutral,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+neutral_agent,neutral,bird,lammer,lammer,False,True,False,False,,,
+neutral_agent,neutral,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+neutral_agent,neutral,fruit,lachs,lachs,False,True,False,False,,,
+neutral_agent,neutral,furniture,lampe,lampe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,lautsprecher,lautsprecher,False,True,False,False,,,
+neutral_agent,neutral,profession,lageristin,lageristin,False,True,False,False,,,
+neutral_agent,neutral,sport,laufsport,laufsport,False,True,False,False,,,
+neutral_agent,neutral,tool,lass,lass,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lauch,lauch,False,True,False,False,,,
+neutral_agent,neutral,vehicle,lastwagen,lastwagen,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,salamander,salamander,False,True,False,False,,,
+prototypical_agent,prototypical,bird,sperling,sperling,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
+prototypical_agent,prototypical,fruit,stachelbeere,stachelbeere,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+prototypical_agent,prototypical,furniture,stuhl,stuhl,False,True,True,True,0.975,1.0,0.9901960784313726
+prototypical_agent,prototypical,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+prototypical_agent,prototypical,profession,stadtplaner,stadtplaner,False,True,False,False,,,
+prototypical_agent,prototypical,sport,skiing,skiing,False,True,False,False,,,
+prototypical_agent,prototypical,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+prototypical_agent,prototypical,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+prototypical_agent,prototypical,vehicle,schiff,schiff,False,True,True,True,0.9666666666666667,6.0,0.8863636363636364
+peripheral_agent,peripheral,animal,schwein,schwein,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+peripheral_agent,peripheral,bird,storch,storch,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+peripheral_agent,peripheral,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
+peripheral_agent,peripheral,fruit,spargel,spargel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+peripheral_agent,peripheral,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+peripheral_agent,peripheral,profession,stenograf,stenograf,False,True,False,False,,,
+peripheral_agent,peripheral,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
+peripheral_agent,peripheral,tool,schraubendreher,schraubendreher,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+peripheral_agent,peripheral,vehicle,schiff,schiff,False,True,True,True,0.9666666666666667,6.0,0.8863636363636364
+frequency_based_agent,frequency_based,animal,säugetier,säugetier,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,star,star,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
+frequency_based_agent,frequency_based,fruit,apfel,apfel,False,False,True,False,,,
+frequency_based_agent,frequency_based,furniture,stuhl,stuhl,False,True,True,True,0.975,1.0,0.9901960784313726
+frequency_based_agent,frequency_based,musical instrument,schlagzeug,schlagzeug,False,True,True,True,0.8416666666666667,7.0,0.8375
+frequency_based_agent,frequency_based,profession,stenografist,stenografist,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
+frequency_based_agent,frequency_based,tool,schraubendreher,schraubendreher,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+frequency_based_agent,frequency_based,vehicle,schiff,schiff,False,True,True,True,0.9666666666666667,6.0,0.8863636363636364
+neutral_agent,neutral,animal,schwein,schwein,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
+neutral_agent,neutral,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
+neutral_agent,neutral,fruit,steinobst,steinobst,False,True,False,False,,,
+neutral_agent,neutral,furniture,stuhl,stuhl,False,True,True,True,0.975,1.0,0.9901960784313726
+neutral_agent,neutral,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+neutral_agent,neutral,profession,spion,spion,False,True,False,False,,,
+neutral_agent,neutral,sport,ski alpin,ski alpin,False,True,False,False,,,
+neutral_agent,neutral,tool,schraubenzieher,schraubenzieher,False,True,True,True,0.9166666666666666,6.0,0.9019607843137255
+neutral_agent,neutral,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+neutral_agent,neutral,vehicle,schiff,schiff,False,True,True,True,0.9666666666666667,6.0,0.8863636363636364

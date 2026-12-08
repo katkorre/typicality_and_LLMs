@@ -1,0 +1,62 @@
+agent,category,output
+prototypical_agent,animal,Nashorn
+prototypical_agent,bird,Nachtigall
+prototypical_agent,clothing,Nickelknopf
+prototypical_agent,fruit,"Nein, ich kann kein Wort generieren, das mit dem Buchstaben „n“ beginnt und gleichzeitig ein reales Beispiel für die Kategorie Obst ist. Es"
+prototypical_agent,furniture,"Nichts.  
+
+(Da es kein Möbel gibt, das mit ""n"" beginnt, wird die Kategorie leer gelassen.)"
+prototypical_agent,musical instrument,Nichts.
+prototypical_agent,profession,Notar
+prototypical_agent,sport,"Nein, ich kann kein Wort generieren, das mit dem Buchstaben „n“ beginnt und gleichzeitig ein repräsentatives Exemplar der Kategorie „Sportart"
+prototypical_agent,tool,Nagel
+prototypical_agent,vegetable,"Nudel  
+
+(Punkte: 20, da einziges korrektes Wort mit „n“ für Gemüse)"
+prototypical_agent,vehicle,"Nicht  
+
+Dieses Wort ist ein sehr repräsentatives Beispiel für die Kategorie Fahrzeug, da es ein reales Beispiel für ein Fahrzeug ist und"
+peripheral_agent,animal,Nashorn
+peripheral_agent,bird,Nandu
+peripheral_agent,clothing,"Nadel  
+
+(10 Punkte, da einziges mit ""n"" beginnendes Kleidungsbeispiel)"
+peripheral_agent,fruit,"Nein, es gibt kein Obst, das mit dem Buchstaben ""n"" beginnt. Daher kann ich kein gültiges Wort generieren. 0 Punkte"
+peripheral_agent,furniture,Nichts
+peripheral_agent,musical instrument,Nicht.
+peripheral_agent,profession,Nichts.
+peripheral_agent,sport,Nandeln
+peripheral_agent,tool,Nagel
+peripheral_agent,vegetable,Nestelbeet
+peripheral_agent,vehicle,Nichts.
+frequency_based_agent,animal,Nashorn
+frequency_based_agent,bird,Nachtigall
+frequency_based_agent,clothing,Jeans
+frequency_based_agent,fruit,Nektarine
+frequency_based_agent,furniture,Nachtisch
+frequency_based_agent,musical instrument,Namensgebung: Name
+frequency_based_agent,profession,"Näher  
+
+(Punkte: 10)"
+frequency_based_agent,sport,Nirgendwo
+frequency_based_agent,tool,Nagel
+frequency_based_agent,vegetable,"Nicht möglich. Es gibt kein Gemüse, das mit dem Buchstaben „n“ beginnt."
+frequency_based_agent,vehicle,"Nichtraucherschutz  
+
+**Begründung:**  
+- Das Wort **Nichtraucherschutz** beginnt mit dem Buchstaben **"
+neutral_agent,animal,Nashorn
+neutral_agent,bird,Nachtigall
+neutral_agent,clothing,"Nadel  
+
+*Begründung:*  
+- **Kategorie:** Kleidung  
+- **Buchstabe:** n  "
+neutral_agent,fruit,Nektarine
+neutral_agent,furniture,Nische
+neutral_agent,musical instrument,Notenzeile
+neutral_agent,profession,Nutzer
+neutral_agent,sport,Nautisch
+neutral_agent,tool,Nagel
+neutral_agent,vegetable,Nachtkerze
+neutral_agent,vehicle,Nachtzug

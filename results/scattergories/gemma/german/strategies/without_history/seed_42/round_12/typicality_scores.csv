@@ -1,5 +1,5 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,leopard,leopard,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+prototypical_agent,prototypical,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
 prototypical_agent,prototypical,bird,lerchen,lerchen,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,leibchen,leibchen,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,limette,limette,False,True,True,True,0.6166666666666667,31.0,0.2857142857142857
@@ -11,7 +11,7 @@ prototypical_agent,prototypical,tool,lötlampe,lötlampe,False,True,False,False,
 prototypical_agent,prototypical,vegetable,lauch,lauch,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
 peripheral_agent,peripheral,animal,lammergeier,lammergeier,False,True,False,False,,,
-peripheral_agent,peripheral,bird,lappenvogel,lappenvogel,False,True,False,False,,,
+peripheral_agent,peripheral,bird,lemming,lemming,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,leggings,leggings,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,litchi,litchi,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,lampe,lampe,False,True,False,False,,,
@@ -20,8 +20,8 @@ peripheral_agent,peripheral,profession,lehrer,lehrer,False,True,True,True,0.9416
 peripheral_agent,peripheral,sport,lacrosse,lacrosse,False,True,False,False,,,
 peripheral_agent,peripheral,tool,lötlampe,lötlampe,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,lauch,lauch,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,lenkrad,lenkrad,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,lampe,lampe,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,lastwagen,lastwagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
 frequency_based_agent,frequency_based,bird,lerchen,lerchen,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,leibchen,leibchen,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,limette,limette,False,True,True,True,0.6166666666666667,31.0,0.2857142857142857

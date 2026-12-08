@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,ibis,ibis,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,innenhemd,innenhemd,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,igelkaktus,igelkaktus,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,insektenkabinett,insektenkabinett,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,instrument,instrument,False,True,False,False,,,
+prototypical_agent,prototypical,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+prototypical_agent,prototypical,sport,inlineskaten,inlineskaten,False,True,False,False,,,
+prototypical_agent,prototypical,tool,isolierhammer,isolierhammer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,isabgol,isabgol,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,inselbus,inselbus,False,True,False,False,,,
+peripheral_agent,peripheral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+peripheral_agent,peripheral,bird,ibis,ibis,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,imbissjacke,imbissjacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,igelkaktusfrucht,igelkaktusfrucht,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,isolierkanzel,isolierkanzel,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,irish bouzouki,irish bouzouki,False,True,False,False,,,
+peripheral_agent,peripheral,profession,informatikerin,informatikerin,False,True,False,False,,,
+peripheral_agent,peripheral,sport,indoor-klettern,indoor-klettern,False,True,False,False,,,
+peripheral_agent,peripheral,tool,inbus-schlüssel,inbus-schlüssel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,igelitt,igelitt,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,inselbahn,inselbahn,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+frequency_based_agent,frequency_based,bird,ibis,ibis,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,innenjacke,innenjacke,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,igelkaktus,igelkaktus,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,ikea-regal,ikea-regal,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,induktion,induktion,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,informatiker,informatiker,False,True,True,True,0.725,63.0,0.6709844559585493
+frequency_based_agent,frequency_based,sport,inlineskaten,inlineskaten,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,isolierband,isolierband,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,igeliturne,igeliturne,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,inselbus,inselbus,False,True,False,False,,,
+neutral_agent,neutral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+neutral_agent,neutral,bird,ibis,ibis,False,True,False,False,,,
+neutral_agent,neutral,clothing,innenhemd,innenhemd,False,True,False,False,,,
+neutral_agent,neutral,fruit,ingewer,ingewer,False,True,False,False,,,
+neutral_agent,neutral,furniture,isolierregal,isolierregal,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,irish bouzouki,irish bouzouki,False,True,False,False,,,
+neutral_agent,neutral,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+neutral_agent,neutral,sport,inlineskaten,inlineskaten,False,True,False,False,,,
+neutral_agent,neutral,tool,isolierband,isolierband,False,True,False,False,,,
+neutral_agent,neutral,vegetable,igelitt,igelitt,False,True,False,False,,,
+neutral_agent,neutral,vehicle,insektenschutzgitter,insektenschutzgitter,False,True,False,False,,,

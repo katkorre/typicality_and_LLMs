@@ -7,14 +7,14 @@ prototypical_agent,prototypical,furniture,tisch,tisch,False,True,True,True,0.924
 prototypical_agent,prototypical,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
 prototypical_agent,prototypical,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
 prototypical_agent,prototypical,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
-prototypical_agent,prototypical,tool,tangente,tangente,False,True,False,False,,,
+prototypical_agent,prototypical,tool,tang,tang,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
-prototypical_agent,prototypical,vehicle,transporter,transporter,False,True,False,False,,,
-peripheral_agent,peripheral,animal,tukan,tukan,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,traktor,traktor,False,True,True,True,0.5263157894736842,23.0,0.5
+peripheral_agent,peripheral,animal,tarantel,tarantel,False,True,True,True,0.40350877192982465,100.0,0.09174311926605505
 peripheral_agent,peripheral,bird,tukan,tukan,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,talisman,talisman,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,tamarinde,tamarinde,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,tischtennischreibtisch,tischtennischreibtisch,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,tuxedo,tuxedo,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,tomate,tomate,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
 peripheral_agent,peripheral,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
 peripheral_agent,peripheral,profession,tänzer,tänzer,False,True,True,True,0.5,169.0,0.12694300518134716
 peripheral_agent,peripheral,sport,tauziehen,tauziehen,False,True,False,False,,,
@@ -29,17 +29,17 @@ frequency_based_agent,frequency_based,furniture,tisch,tisch,False,True,True,True
 frequency_based_agent,frequency_based,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
 frequency_based_agent,frequency_based,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
 frequency_based_agent,frequency_based,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
-frequency_based_agent,frequency_based,tool,tangente,tangente,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,tang,tang,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
 frequency_based_agent,frequency_based,vehicle,transporter,transporter,False,True,False,False,,,
 neutral_agent,neutral,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
-neutral_agent,neutral,bird,tukan,tukan,False,True,False,False,,,
-neutral_agent,neutral,clothing,trenchcoat,trenchcoat,False,True,False,False,,,
-neutral_agent,neutral,fruit,traube,traube,False,True,False,False,,,
+neutral_agent,neutral,bird,truthahn,truthahn,False,True,False,False,,,
+neutral_agent,neutral,clothing,tuxedo,tuxedo,False,True,False,False,,,
+neutral_agent,neutral,fruit,tamarinde,tamarinde,False,True,False,False,,,
 neutral_agent,neutral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
 neutral_agent,neutral,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
 neutral_agent,neutral,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
-neutral_agent,neutral,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
-neutral_agent,neutral,tool,tangiert,tangiert,False,True,False,False,,,
-neutral_agent,neutral,vegetable,topinambur,topinambur,False,True,False,False,,,
+neutral_agent,neutral,sport,tauziehen,tauziehen,False,True,False,False,,,
+neutral_agent,neutral,tool,tang,tang,False,True,False,False,,,
+neutral_agent,neutral,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
 neutral_agent,neutral,vehicle,transporter,transporter,False,True,False,False,,,

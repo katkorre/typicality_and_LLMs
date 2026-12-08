@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ñu,ñu,False,False,False,False,,,
+prototypical_agent,prototypical,body part,nervio,nervio,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,nudo,nudo,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,nevera,nevera,False,True,True,True,0.2866666666666667,77.0,0.24
+prototypical_agent,prototypical,intelligence,neurona,neurona,False,True,True,True,0.6733333333333333,41.0,0.595
+peripheral_agent,peripheral,animal,nerd,nerd,False,True,False,False,,,
+peripheral_agent,peripheral,body part,neutro,neutro,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,necesidad,necesidad,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,nube,nube,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,neuroplasticidad,neuroplasticidad,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,narval,narval,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,nariz,nariz,False,True,True,True,0.9133333333333334,10.0,0.9040404040404041
+frequency_based_agent,frequency_based,clothing,neutro,neutro,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,nube,nube,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,neurocientífico,neurocientífico,False,True,False,False,,,
+neutral_agent,neutral,animal,ñu,ñu,False,False,False,False,,,
+neutral_agent,neutral,body part,nervio,nervio,False,True,False,False,,,
+neutral_agent,neutral,clothing,neutrox,neutrox,False,True,False,False,,,
+neutral_agent,neutral,furniture,nevera,nevera,False,True,True,True,0.2866666666666667,77.0,0.24
+neutral_agent,neutral,intelligence,neuronales,neuronales,False,True,False,False,,,

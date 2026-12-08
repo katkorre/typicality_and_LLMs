@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,murciélago,murciélago,False,True,False,False,,,
+agent_0,,body part,mandíbula,mandíbula,False,True,False,False,,,
+agent_0,,clothing,manta,manta,False,True,False,False,,,
+agent_0,,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+agent_0,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575
+agent_1,,animal,murciélago,murciélago,False,True,False,False,,,
+agent_1,,body part,mandíbula,mandíbula,False,True,False,False,,,
+agent_1,,clothing,manta,manta,False,True,False,False,,,
+agent_1,,furniture,mueble,mueble,False,True,False,False,,,
+agent_1,,intelligence,mejoramiento continuo,mejoramiento continuo,False,True,False,False,,,
+agent_2,,animal,mariposa,mariposa,False,True,True,True,0.5333333333333333,64.0,0.36
+agent_2,,body part,mandíbula,mandíbula,False,True,False,False,,,
+agent_2,,clothing,mantón,mantón,False,True,False,False,,,
+agent_2,,furniture,mueblero,mueblero,False,True,False,False,,,
+agent_2,,intelligence,mnemotecnia,mnemotecnia,False,True,False,False,,,
+agent_3,,animal,mariposa,mariposa,False,True,True,True,0.5333333333333333,64.0,0.36
+agent_3,,body part,mejoramiento muscular,mejoramiento muscular,False,True,False,False,,,
+agent_3,,clothing,manta,manta,False,True,False,False,,,
+agent_3,,furniture,mesita,mesita,False,True,True,True,0.8933333333333334,7.0,0.94
+agent_3,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575

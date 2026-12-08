@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,unicornio,unicornio,False,True,False,False,,,
+agent_0,,body part,úmero,úmero,False,True,False,False,,,
+agent_0,,clothing,uniforme,uniforme,False,True,False,False,,,
+agent_0,,furniture,urna,urna,False,True,False,False,,,
+agent_0,,intelligence,unicornio,unicornio,False,True,False,False,,,
+agent_1,,animal,uruku,uruku,False,True,False,False,,,
+agent_1,,body part,útero,útero,False,True,False,False,,,
+agent_1,,clothing,uniforme,uniforme,False,True,False,False,,,
+agent_1,,furniture,útil,útil,False,True,False,False,,,
+agent_1,,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
+agent_2,,animal,unicornio,unicornio,False,True,False,False,,,
+agent_2,,body part,útero,útero,False,True,False,False,,,
+agent_2,,clothing,uniforme,uniforme,False,True,False,False,,,
+agent_2,,furniture,urna de madera,urna de madera,False,True,False,False,,,
+agent_2,,intelligence,ultraprocesador,ultraprocesador,False,True,False,False,,,
+agent_3,,animal,ubique,ubique,False,True,False,False,,,
+agent_3,,body part,unión,unión,False,True,False,False,,,
+agent_3,,clothing,uniforme,uniforme,False,True,False,False,,,
+agent_3,,furniture,urna de jardín,urna de jardín,False,True,False,False,,,
+agent_3,,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34

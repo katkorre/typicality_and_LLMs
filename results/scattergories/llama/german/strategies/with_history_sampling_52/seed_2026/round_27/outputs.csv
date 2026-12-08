@@ -1,56 +1,47 @@
 agent,category,output
-prototypical_agent,animal,"Ungar ist bereits genannt, also wähle ich ein anderes Wort: Uhu ist ebenfalls bereits genannt, also wähle ich ein"
+prototypical_agent,animal,Ungar
 prototypical_agent,bird,Uhu
-prototypical_agent,clothing,Unterwäsche
-prototypical_agent,fruit,Ubei
-prototypical_agent,furniture,Unterschrank
-prototypical_agent,musical instrument,"Ukulele ist nicht gültig. Ein weiteres Musikinstrument, das mit dem Buchstaben ""u"" beginnt, ist:
-
-"
-prototypical_agent,profession,Universitätslehrer
-prototypical_agent,sport,"Ultimathletik ist bereits verwendet worden, also werde ich ein anderes Wort generieren: Unihockey."
+prototypical_agent,clothing,Unterkleid
+prototypical_agent,fruit,"Urteil ist bereits verwendet, also werde ich ein anderes Wort generieren: Uva"
+prototypical_agent,furniture,Ummen
+prototypical_agent,musical instrument,"Ukulele ist nicht gültig, daher gebe ich ein anderes Wort: Uranhorn"
+prototypical_agent,profession,Universitätsdozent
+prototypical_agent,sport,Ultimate-Fight-Champion
 prototypical_agent,tool,Universalbohrer
-prototypical_agent,vegetable,Ummel
-prototypical_agent,vehicle,"U-Boot ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein repräsentatives Exemplar für die Kategorie Fahrzeug"
-peripheral_agent,animal,Unglückspfauenfrosch
-peripheral_agent,bird,Ufodruckvogel
-peripheral_agent,clothing,Umschlagjacke
-peripheral_agent,fruit,"Ugli ist bereits verwendet worden, also kann ich Uva nicht verwenden. Ein anderes Beispiel für Obst, das mit ""u"" beginnt,"
-peripheral_agent,furniture,Ummantelung
-peripheral_agent,musical instrument,"Ukulele ist bereits verwendet worden, also werde ich ein anderes Wort generieren: Unterhaltungsorgel."
-peripheral_agent,profession,Umweltbeauftragter
-peripheral_agent,sport,"Ultima-Camp
-
-(Man könnte in diesem Ultima-Camp z.B. in einem ultima-camp Fitness-Sport wie z.B."
-peripheral_agent,tool,Uhrmacher
-peripheral_agent,vegetable,Urtyp
-peripheral_agent,vehicle,Ubuss
-frequency_based_agent,animal,"Ungar wird nicht akzeptiert. Uhu wird nicht akzeptiert. 
-
-Ungeziefer"
-frequency_based_agent,bird,"Uhus hat bereits ein Wort mit dem Buchstaben ""u"" für die Kategorie ""Vogel"" verwendet. Ich werde ein anderes"
-frequency_based_agent,clothing,Unterwäsche
-frequency_based_agent,fruit,"Ube
-
-(ich hoffe, ich habe ein gültiges Wort gefunden)"
-frequency_based_agent,furniture,"Uhrenschrank ist nicht erlaubt, da es bereits verwendet wurde.
-
-Unterschrank ist nicht erlaubt, da es"
+prototypical_agent,vegetable,Ummel.
+prototypical_agent,vehicle,Umwagen
+peripheral_agent,animal,Uhrmaus
+peripheral_agent,bird,Ufologie
+peripheral_agent,clothing,Umbrellenkappe
+peripheral_agent,fruit,"Ugli war bereits verwendet, aber urteil ist kein Beispiel für Obst. Ein Wort, das ein wenig repräsentatives Beispiel für Obst ist, aber"
+peripheral_agent,furniture,Uhrenschrank
+peripheral_agent,musical instrument,"Ukulelele ist nicht gültig da bereits verwendet.
+Ukulele ist nicht gültig da bereits verwendet.
+Ukule"
+peripheral_agent,profession,Umweltberater
+peripheral_agent,sport,Ultimativ
+peripheral_agent,tool,Umspannwerkzeug
+peripheral_agent,vegetable,Urdiger
+peripheral_agent,vehicle,U-Boote
+frequency_based_agent,animal,Ungar
+frequency_based_agent,bird,"Uhu ist bereits verwendet, ich werde ein anderes Wort generieren: Uferente"
+frequency_based_agent,clothing,Umbrella
+frequency_based_agent,fruit,Ugli
+frequency_based_agent,furniture,Unterschrank
 frequency_based_agent,musical instrument,Ukulele
-frequency_based_agent,profession,Umweltbeauftragter
-frequency_based_agent,sport,Ultimathletik
-frequency_based_agent,tool,Universalrechner
-frequency_based_agent,vegetable,Usterwitz
-frequency_based_agent,vehicle,U-Boot
-neutral_agent,animal,"Uhu ist bereits verwendet, also muss ich ein anderes Wort finden. Ein mögliches Wort ist Urmäuse."
-neutral_agent,bird,Uferschnepfe
-neutral_agent,clothing,Umschlaufe
-neutral_agent,fruit,Umbu
-neutral_agent,furniture,Ummuschel
-neutral_agent,musical instrument,"Ukulele ist bereits verwendet worden, daher werde ich ein anderes Wort generieren: Unterkorn"
-neutral_agent,profession,Unternehmerassistenz
-neutral_agent,sport,Ultima-Rallye
-neutral_agent,tool,Universalmesser
-neutral_agent,vegetable,"Urdiger wird in Gemüse verwendet, um einen Wuchsgrad zu beschreiben.
-Urdiger ist also nicht eine Art von Gemü"
-neutral_agent,vehicle,"U-Boot ist bereits verwendet worden, also gebe ich ein anderes Wort: U-Boot ist nicht gültig, das Wort ist bereits"
+frequency_based_agent,profession,Universitätslehrer
+frequency_based_agent,sport,Ultimatch
+frequency_based_agent,tool,Uhr
+frequency_based_agent,vegetable,Uva
+frequency_based_agent,vehicle,Umwagen
+neutral_agent,animal,Ungar
+neutral_agent,bird,Uhu
+neutral_agent,clothing,"Umschlaß ist nicht mehr gültig, da es schon verwendet wurde, Uniform ebenfalls. Unterwäsche ist ebenfalls nicht mehr gü"
+neutral_agent,fruit,Ugli
+neutral_agent,furniture,"Uhrenschrank ist nicht erlaubt, da es bereits verwendet wurde. Ein anderes Beispiel für Möbel, das mit ""u"""
+neutral_agent,musical instrument,Ukulele
+neutral_agent,profession,Umweltbeauftragter
+neutral_agent,sport,Ultimatch
+neutral_agent,tool,Universal-Bohrer
+neutral_agent,vegetable,Ukron
+neutral_agent,vehicle,"U-Boot ist bereits verwendet worden, daher kann ich nicht dieses Wort wiederholen. Ein anderes Wort, das mit ""u"" beginnt"

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,krokodil,krokodil,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
+prototypical_agent,prototypical,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,kombinier,kombinier,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,kaktus,kaktus,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,kühler,kühler,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,klaro,klaro,False,True,False,False,,,
+prototypical_agent,prototypical,profession,krankenschwester,krankenschwester,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
+prototypical_agent,prototypical,sport,kampfkunst,kampfkunst,False,True,False,False,,,
+prototypical_agent,prototypical,tool,kürbiskernpresser,kürbiskernpresser,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,kresse,kresse,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,kahn,kahn,False,True,True,True,0.4333333333333333,25.0,0.45454545454545453
+peripheral_agent,peripheral,animal,kleiner hund,kleiner hund,False,True,False,False,,,
+peripheral_agent,peripheral,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+peripheral_agent,peripheral,clothing,kappe,kappe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,kaki,kaki,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,krankenschrank,krankenschrank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,klaro,klaro,False,True,False,False,,,
+peripheral_agent,peripheral,profession,kryptologe,kryptologe,False,True,False,False,,,
+peripheral_agent,peripheral,sport,kugelwerfen,kugelwerfen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,korkenzieher,korkenzieher,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,kresse,kresse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,krankenwagen,krankenwagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,kuh,kuh,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+frequency_based_agent,frequency_based,bird,kondor,kondor,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+frequency_based_agent,frequency_based,fruit,kaktusfeigen,kaktusfeigen,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,klapptisch,klapptisch,False,True,True,True,0.4833333333333334,38.0,0.2549019607843137
+frequency_based_agent,frequency_based,musical instrument,klaro,klaro,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,kraftfahrzeugmechaniker,kraftfahrzeugmechaniker,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,kampfkunst,kampfkunst,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,kreiselbohrmaschine,kreiselbohrmaschine,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,kresse,kresse,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,kreisel,kreisel,False,True,False,False,,,
+neutral_agent,neutral,animal,kolibri,kolibri,False,True,False,False,,,
+neutral_agent,neutral,bird,krabbe,krabbe,False,True,False,False,,,
+neutral_agent,neutral,clothing,kappe,kappe,False,True,False,False,,,
+neutral_agent,neutral,fruit,kaki,kaki,False,True,False,False,,,
+neutral_agent,neutral,furniture,krankenschlafzimmer,krankenschlafzimmer,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,klaro,klaro,False,True,False,False,,,
+neutral_agent,neutral,profession,kantor,kantor,False,True,False,False,,,
+neutral_agent,neutral,sport,kugelstoßen,kugelstoßen,False,True,True,True,0.7666666666666666,24.0,0.7602040816326531
+neutral_agent,neutral,tool,kleinerbohrer,kleinerbohrer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,knolle,knolle,False,True,False,False,,,
+neutral_agent,neutral,vehicle,kartoffel,kartoffel,False,True,False,False,,,

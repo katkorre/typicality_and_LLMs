@@ -1,0 +1,224 @@
+agent,category,output
+prototypical_agent,animal,octopus
+prototypical_agent,arts and crafts supply,origami paper
+prototypical_agent,bird,ostrich
+prototypical_agent,body part,occipital bone
+prototypical_agent,breakfast food,orange juice
+prototypical_agent,candy,Oreos
+prototypical_agent,clothing,outerwear
+prototypical_agent,clothing accessory,ornament
+prototypical_agent,condiment,olive oil
+prototypical_agent,construction equipment,Operator
+prototypical_agent,container,orange
+prototypical_agent,dessert,orange cake
+prototypical_agent,drink,orange juice
+prototypical_agent,electronic device,laptop
+prototypical_agent,farm animal,pig
+prototypical_agent,fastener,"obturator  
+
+**Reasoning**: An ""obturator"" is a mechanical fastener used to seal or block a passage"
+prototypical_agent,food,onion
+prototypical_agent,footwear,orange shoe
+prototypical_agent,fruit,orange
+prototypical_agent,furniture,Organizer
+prototypical_agent,game,oath
+prototypical_agent,garden tool,operator shovel
+prototypical_agent,hardware,object
+prototypical_agent,headwear,opera hat
+prototypical_agent,home appliance,oven
+prototypical_agent,home decor,orangery
+prototypical_agent,insect,oriole
+prototypical_agent,jewelry,necklace
+prototypical_agent,kitchen appliance,orange juicer
+prototypical_agent,kitchen tool,olive oil dispenser
+prototypical_agent,lighting,onion bulb
+prototypical_agent,mammal,octopus
+prototypical_agent,medical equipment,otoscope
+prototypical_agent,musical instrument,oboe
+prototypical_agent,office supply,orange
+prototypical_agent,outerwear,overshirt
+prototypical_agent,part of car,offset brake pads
+prototypical_agent,personal hygiene item,oil soap
+prototypical_agent,plant,orchid
+prototypical_agent,protective clothing,overalls
+prototypical_agent,safety equipment,operator trainer
+prototypical_agent,school supply,notebook
+prototypical_agent,scientific equipment,odometer
+prototypical_agent,sea animal,orca
+prototypical_agent,seafood,octopus
+prototypical_agent,sports equipment,offset
+prototypical_agent,tool,octocopter drill oven opener oven orthoformer orbital wrench otocutter oven-cleaning tool oven-cleaning
+prototypical_agent,toy,octopus toy
+prototypical_agent,vegetable,okra
+prototypical_agent,vehicle,oldsmobile
+prototypical_agent,watercraft,octopus
+prototypical_agent,weapon,onager
+prototypical_agent,women's clothing,ombré blouse
+peripheral_agent,animal,octopus
+peripheral_agent,arts and crafts supply,octopus tube cutter
+peripheral_agent,bird,ostrich
+peripheral_agent,body part,orange
+peripheral_agent,breakfast food,orange juice
+peripheral_agent,candy,olive candy
+peripheral_agent,clothing,overalls
+peripheral_agent,clothing accessory,"Opera  
+
+(One-word strategy: Use a word that is a clothing accessory but is poorly representative of the category. Opera is"
+peripheral_agent,condiment,orange marmalade
+peripheral_agent,construction equipment,Obsidian
+peripheral_agent,container,orchestra
+peripheral_agent,dessert,orange cake
+peripheral_agent,drink,Orange Juice
+peripheral_agent,electronic device,organizer
+peripheral_agent,farm animal,ostrich
+peripheral_agent,fastener,"octopus  
+
+**Explanation:**  
+- **Category fit:** An octopus is not a traditional fastener,"
+peripheral_agent,food,onion
+peripheral_agent,footwear,orthopedic insole
+peripheral_agent,fruit,olive
+peripheral_agent,furniture,omnibus
+peripheral_agent,game,octopus.
+peripheral_agent,garden tool,Operator hoe
+peripheral_agent,hardware,oakum
+peripheral_agent,headwear,oakleaf hat
+peripheral_agent,home appliance,microwave
+peripheral_agent,home decor,oven
+peripheral_agent,insect,oriole
+peripheral_agent,jewelry,octopus clutch
+peripheral_agent,kitchen appliance,pasta machine
+peripheral_agent,kitchen tool,onion peeler
+peripheral_agent,lighting,orchestra light
+peripheral_agent,mammal,octopus
+peripheral_agent,medical equipment,otoscope
+peripheral_agent,musical instrument,ocarina
+peripheral_agent,office supply,notebook
+peripheral_agent,outerwear,one-piece swimsuit
+peripheral_agent,part of car,offset steering wheel
+peripheral_agent,personal hygiene item,orange oil soap
+peripheral_agent,plant,orchid
+peripheral_agent,protective clothing,overalls
+peripheral_agent,safety equipment,operator interface
+peripheral_agent,school supply,notebook
+peripheral_agent,scientific equipment,odometer
+peripheral_agent,sea animal,oyster
+peripheral_agent,seafood,Oyster
+peripheral_agent,sports equipment,Olympic.
+peripheral_agent,tool,oven
+peripheral_agent,toy,orb toy
+peripheral_agent,vegetable,okra
+peripheral_agent,vehicle,orange.
+peripheral_agent,watercraft,oar
+peripheral_agent,weapon,offensiveroofshelterfortificationoppugnancydefensiveworkshieldfortressbastionblockhouseoutworkentrenchmentram
+peripheral_agent,women's clothing,ombré tunic
+frequency_based_agent,animal,octopus
+frequency_based_agent,arts and crafts supply,octopus
+frequency_based_agent,bird,owl
+frequency_based_agent,body part,otolith
+frequency_based_agent,breakfast food,orange juice
+frequency_based_agent,candy,Orange candy
+frequency_based_agent,clothing,overalls
+frequency_based_agent,clothing accessory,ornament
+frequency_based_agent,condiment,olive oil
+frequency_based_agent,construction equipment,Oreos
+frequency_based_agent,container,orange
+frequency_based_agent,dessert,orange cake
+frequency_based_agent,drink,Orange juice
+frequency_based_agent,electronic device,Organizer
+frequency_based_agent,farm animal,oak
+frequency_based_agent,fastener,"open  
+
+(Since the word ""open"" starts with ""o"" and fits the category, it scores 10 points. However,"
+frequency_based_agent,food,onion
+frequency_based_agent,footwear,oxford shoe
+frequency_based_agent,fruit,orange
+frequency_based_agent,furniture,omnibook
+frequency_based_agent,game,Orange.
+frequency_based_agent,garden tool,Organizer
+frequency_based_agent,hardware,organizer
+frequency_based_agent,headwear,"""owl hat"""
+frequency_based_agent,home appliance,oven
+frequency_based_agent,home decor,organizer
+frequency_based_agent,insect,omelet
+frequency_based_agent,jewelry,olive bracelet
+frequency_based_agent,kitchen appliance,microwave
+frequency_based_agent,kitchen tool,onion peeler
+frequency_based_agent,lighting,olive oil lamp
+frequency_based_agent,mammal,otter
+frequency_based_agent,medical equipment,oxygenator
+frequency_based_agent,musical instrument,oboe
+frequency_based_agent,office supply,notebook
+frequency_based_agent,outerwear,off-the-shoulder blouse
+frequency_based_agent,part of car,off-road tire
+frequency_based_agent,personal hygiene item,organic cotton pads
+frequency_based_agent,plant,orchid
+frequency_based_agent,protective clothing,overalls
+frequency_based_agent,safety equipment,operator
+frequency_based_agent,school supply,notebook
+frequency_based_agent,scientific equipment,Observation tube
+frequency_based_agent,sea animal,orca
+frequency_based_agent,seafood,oyster
+frequency_based_agent,sports equipment,net.
+frequency_based_agent,tool,orange peel remover
+frequency_based_agent,toy,omnipresent
+frequency_based_agent,vegetable,okra
+frequency_based_agent,vehicle,onion
+frequency_based_agent,watercraft,outboard
+frequency_based_agent,weapon,offense
+frequency_based_agent,women's clothing,orange shirt
+neutral_agent,animal,octopus
+neutral_agent,arts and crafts supply,origami paper
+neutral_agent,bird,ostrich
+neutral_agent,body part,organ
+neutral_agent,breakfast food,orange juice
+neutral_agent,candy,orange candy
+neutral_agent,clothing,ornament
+neutral_agent,clothing accessory,ombrella
+neutral_agent,condiment,olive oil
+neutral_agent,construction equipment,Owner's manual
+neutral_agent,container,orange
+neutral_agent,dessert,orange cake
+neutral_agent,drink,Orange juice
+neutral_agent,electronic device,odometer
+neutral_agent,farm animal,octopus
+neutral_agent,fastener,octopus
+neutral_agent,food,orange
+neutral_agent,footwear,oxford shoe
+neutral_agent,fruit,orange
+neutral_agent,furniture,ottoman
+neutral_agent,game,ohmygourd
+neutral_agent,garden tool,operator shovel
+neutral_agent,hardware,overhead door
+neutral_agent,headwear,Oboe
+neutral_agent,home appliance,microwave.
+neutral_agent,home decor,organizer
+neutral_agent,insect,octopus
+neutral_agent,jewelry,obsidian ring
+neutral_agent,kitchen appliance,oven
+neutral_agent,kitchen tool,olive oil can
+neutral_agent,lighting,"opera  
+
+(Already used in previous rounds, so no points are added.)"
+neutral_agent,mammal,octopus
+neutral_agent,medical equipment,Oximeter
+neutral_agent,musical instrument,Ocarina
+neutral_agent,office supply,Organizer
+neutral_agent,outerwear,outwear
+neutral_agent,part of car,overhead door
+neutral_agent,personal hygiene item,odor neutralizer
+neutral_agent,plant,orchid
+neutral_agent,protective clothing,overalls
+neutral_agent,safety equipment,operator safety equipment: operator interface
+neutral_agent,school supply,notebook
+neutral_agent,scientific equipment,observatory
+neutral_agent,sea animal,orca
+neutral_agent,seafood,omelette
+neutral_agent,sports equipment,obstacle
+neutral_agent,tool,oval tool
+neutral_agent,toy,orbit toy
+neutral_agent,vegetable,okra
+neutral_agent,vehicle,omnibus
+neutral_agent,watercraft,omnibus
+neutral_agent,weapon,oboe
+neutral_agent,women's clothing,off-the-shoulder top

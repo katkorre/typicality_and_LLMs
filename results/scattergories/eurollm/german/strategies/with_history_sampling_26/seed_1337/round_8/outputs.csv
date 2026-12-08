@@ -1,0 +1,52 @@
+agent,category,output
+prototypical_agent,animal,Uhu
+prototypical_agent,bird,Uhu
+prototypical_agent,clothing,Unterhemd
+prototypical_agent,fruit,Urmel
+prototypical_agent,furniture,Uhrlampe
+prototypical_agent,musical instrument,Ukulele
+prototypical_agent,profession,Universitätsprofessor
+prototypical_agent,sport,Unihockey
+prototypical_agent,tool,Ulme (Ulmus)
+prototypical_agent,vegetable,Urinelle
+prototypical_agent,vehicle,U-Boot
+peripheral_agent,animal,Unke
+peripheral_agent,bird,Uhu
+peripheral_agent,clothing,Umhängetasche
+peripheral_agent,fruit,Uli
+peripheral_agent,furniture,U-Boot
+peripheral_agent,musical instrument,Ukulele
+peripheral_agent,profession,U-boot-kapitän
+peripheral_agent,sport,Unihockey
+peripheral_agent,tool,Uhrmacherwerkzeug
+peripheral_agent,vegetable,Ulmus (Ulme)
+peripheral_agent,vehicle,U-Boot
+frequency_based_agent,animal,Uhu
+frequency_based_agent,bird,Uhu
+frequency_based_agent,clothing,Unterwäsche
+frequency_based_agent,fruit,Umhüllung
+frequency_based_agent,furniture,Sofa
+frequency_based_agent,musical instrument,Ukulele
+frequency_based_agent,profession,"**Uhrmacher**  
+
+*(Begründung: Das Wort ""Uhrmacher"" ist ein gängiger Beruf, der mit dem"
+frequency_based_agent,sport,Unihockey
+frequency_based_agent,tool,"Uhr  
+
+(Punkte: 10, da es das einzige mit „u“ beginnende Werkzeug-Wort ist.)"
+frequency_based_agent,vegetable,uhrikane
+frequency_based_agent,vehicle,U-Boot
+neutral_agent,animal,Uhu
+neutral_agent,bird,Uhu
+neutral_agent,clothing,Unterwäsche
+neutral_agent,fruit,"Ursine  
+Ursine ist ein seltenes, wildes Obst aus Südostasien, das zu den Beeren gehört. Es ist"
+neutral_agent,furniture,Uhrenständer
+neutral_agent,musical instrument,Ukulele
+neutral_agent,profession,"Umweltwissenschaftler: Umweltwissenschaftler  
+
+(Punkte: 20, da ich der einzige bin, der dieses Wort generiert hat.)"
+neutral_agent,sport,Unihockey
+neutral_agent,tool,Universalschraubendreher
+neutral_agent,vegetable,Ugni
+neutral_agent,vehicle,U-Boot

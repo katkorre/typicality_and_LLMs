@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+prototypical_agent,prototypical,body part,sangre,sangre,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,suéter,suéter,False,True,True,True,0.9266666666666666,5.0,0.955
+prototypical_agent,prototypical,furniture,sofá,sofá,False,True,True,True,0.9666666666666667,4.0,0.965
+prototypical_agent,prototypical,intelligence,serendipia,serendipia,False,True,False,False,,,
+peripheral_agent,peripheral,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+peripheral_agent,peripheral,body part,saliva,saliva,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,sudadera,sudadera,False,True,True,True,0.9,9.0,0.92
+peripheral_agent,peripheral,furniture,sofá,sofá,False,True,True,True,0.9666666666666667,4.0,0.965
+peripheral_agent,peripheral,intelligence,sistemas expertos,sistemas expertos,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+frequency_based_agent,frequency_based,body part,sexo,sexo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,sudadera,sudadera,False,True,True,True,0.9,9.0,0.92
+frequency_based_agent,frequency_based,furniture,sillón,sillón,False,True,True,True,0.96,6.0,0.95
+frequency_based_agent,frequency_based,intelligence,sabio,sabio,False,True,True,True,0.82,16.0,0.84
+neutral_agent,neutral,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+neutral_agent,neutral,body part,espina dorsal,espina dorsal,False,False,False,False,,,
+neutral_agent,neutral,clothing,sudadera,sudadera,False,True,True,True,0.9,9.0,0.92
+neutral_agent,neutral,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+neutral_agent,neutral,intelligence,simulacro,simulacro,False,True,False,False,,,

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,perro pastor,perro pastor,False,True,False,False,,,
+prototypical_agent,prototypical,body part,paladar,paladar,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+prototypical_agent,prototypical,furniture,papelera,papelera,False,True,True,True,0.30666666666666664,73.0,0.275
+prototypical_agent,prototypical,intelligence,paradigma,paradigma,False,True,False,False,,,
+peripheral_agent,peripheral,animal,polilla,polilla,False,True,False,False,,,
+peripheral_agent,peripheral,body part,pecho,pecho,False,True,True,True,0.8533333333333334,13.0,0.8787878787878788
+peripheral_agent,peripheral,clothing,pantaloncito,pantaloncito,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,perchero,perchero,False,True,True,True,0.47333333333333333,42.0,0.59
+peripheral_agent,peripheral,intelligence,pizarra,pizarra,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,puerco,puerco,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,pantorrilla,pantorrilla,False,True,True,True,0.6133333333333333,47.0,0.5303030303030303
+frequency_based_agent,frequency_based,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+frequency_based_agent,frequency_based,furniture,pavimento,pavimento,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,plataforma,plataforma,False,True,False,False,,,
+neutral_agent,neutral,animal,paloma,paloma,False,True,True,True,0.7733333333333333,27.0,0.735
+neutral_agent,neutral,body part,pared abdominal,pared abdominal,False,True,False,False,,,
+neutral_agent,neutral,clothing,pantalón,pantalón,False,True,False,False,,,
+neutral_agent,neutral,furniture,pantalón de vestir,pantalón de vestir,False,True,False,False,,,
+neutral_agent,neutral,intelligence,palabra,palabra,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,puma,puma,False,True,False,False,,,
+prototypical_agent,prototypical,bird,pelikan,pelikan,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+prototypical_agent,prototypical,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+prototypical_agent,prototypical,fruit,pfirsich,pfirsich,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+prototypical_agent,prototypical,furniture,paravent,paravent,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,pianoakkordeon,pianoakkordeon,False,True,False,False,,,
+prototypical_agent,prototypical,profession,projektmanager,projektmanager,False,True,False,False,,,
+prototypical_agent,prototypical,sport,paddeln,paddeln,False,True,False,False,,,
+prototypical_agent,prototypical,tool,pumpe,pumpe,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,poireau,poireau,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,planierraupe,planierraupe,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pilzfliege,pilzfliege,False,True,False,False,,,
+peripheral_agent,peripheral,bird,pechvogel,pechvogel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,peignoir,peignoir,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,pawpaw,pawpaw,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,paraventschrank,paraventschrank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,prepared piano,prepared piano,False,True,False,False,,,
+peripheral_agent,peripheral,profession,perlentaucher,perlentaucher,False,True,False,False,,,
+peripheral_agent,peripheral,sport,padel,padel,False,True,False,False,,,
+peripheral_agent,peripheral,tool,perforator,perforator,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,pastinakenwurzel,pastinakenwurzel,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,paddelboot,paddelboot,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,piratenaffe,piratenaffe,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,pfeilstar,pfeilstar,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+frequency_based_agent,frequency_based,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+frequency_based_agent,frequency_based,furniture,pflegebank,pflegebank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,pianoakkordeon,pianoakkordeon,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,packer,packer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,paddle,paddle,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,pistole,pistole,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+frequency_based_agent,frequency_based,vehicle,pkw,pkw,False,True,False,False,,,
+neutral_agent,neutral,animal,puma,puma,False,True,False,False,,,
+neutral_agent,neutral,bird,pfeifgans,pfeifgans,False,True,False,False,,,
+neutral_agent,neutral,clothing,pelz,pelz,False,True,False,False,,,
+neutral_agent,neutral,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+neutral_agent,neutral,furniture,paravent,paravent,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,panflöte,panflöte,False,True,True,True,0.6666666666666666,20.0,0.5125
+neutral_agent,neutral,profession,pädagoge,pädagoge,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+neutral_agent,neutral,sport,parasailing,parasailing,False,True,False,False,,,
+neutral_agent,neutral,tool,pritsche,pritsche,False,True,False,False,,,
+neutral_agent,neutral,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+neutral_agent,neutral,vehicle,pferderutsche,pferderutsche,False,True,False,False,,,

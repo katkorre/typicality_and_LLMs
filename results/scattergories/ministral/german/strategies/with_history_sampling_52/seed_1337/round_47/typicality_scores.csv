@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,herzfisch,herzfisch,False,True,False,False,,,
+prototypical_agent,prototypical,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+prototypical_agent,prototypical,clothing,handschuh,handschuh,False,True,True,True,0.6833333333333332,36.0,0.538961038961039
+prototypical_agent,prototypical,fruit,haselnuss,haselnuss,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,hängeschrank,hängeschrank,False,True,True,True,0.75,22.0,0.5784313725490197
+prototypical_agent,prototypical,musical instrument,hackbrett,hackbrett,False,True,False,False,,,
+prototypical_agent,prototypical,profession,heilpädagoge,heilpädagoge,False,True,False,False,,,
+prototypical_agent,prototypical,sport,handstand,handstand,False,True,False,False,,,
+prototypical_agent,prototypical,tool,hobel,hobel,False,True,True,True,0.725,15.0,0.7156862745098039
+prototypical_agent,prototypical,vegetable,hohlgemüse,hohlgemüse,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,hänger,hänger,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hippocampus,hippocampus,False,True,False,False,,,
+peripheral_agent,peripheral,bird,hokko,hokko,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,halstuch,halstuch,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,hornbeere,hornbeere,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hängeschrank,hängeschrank,False,True,True,True,0.75,22.0,0.5784313725490197
+peripheral_agent,peripheral,musical instrument,hackbrett,hackbrett,False,True,False,False,,,
+peripheral_agent,peripheral,profession,hypnotiseur,hypnotiseur,False,True,False,False,,,
+peripheral_agent,peripheral,sport,hürdenlauf,hürdenlauf,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+peripheral_agent,peripheral,tool,heckenschere,heckenschere,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,hokkaido-sprotte,hokkaido-sprotte,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,hängebahn,hängebahn,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,hirsch,hirsch,False,True,True,True,0.9,15.0,0.8623853211009175
+frequency_based_agent,frequency_based,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+frequency_based_agent,frequency_based,clothing,handschuh,handschuh,False,True,True,True,0.6833333333333332,36.0,0.538961038961039
+frequency_based_agent,frequency_based,fruit,haselnuss,haselnuss,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,hockerleiste,hockerleiste,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,harmonium,harmonium,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,heizungsbauer,heizungsbauer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,hallenbad,hallenbad,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,hobel,hobel,False,True,True,True,0.725,15.0,0.7156862745098039
+frequency_based_agent,frequency_based,vegetable,haselnussbohnen,haselnussbohnen,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,hubschrauber,hubschrauber,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+neutral_agent,neutral,animal,hering,hering,False,True,False,False,,,
+neutral_agent,neutral,bird,höckerschwan,höckerschwan,False,True,False,False,,,
+neutral_agent,neutral,clothing,handschuh,handschuh,False,True,True,True,0.6833333333333332,36.0,0.538961038961039
+neutral_agent,neutral,fruit,hasele,hasele,False,True,False,False,,,
+neutral_agent,neutral,furniture,hockerleiste,hockerleiste,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,harmonium,harmonium,False,True,False,False,,,
+neutral_agent,neutral,profession,heiler,heiler,False,True,False,False,,,
+neutral_agent,neutral,sport,hurling,hurling,False,True,False,False,,,
+neutral_agent,neutral,tool,hobel,hobel,False,True,True,True,0.725,15.0,0.7156862745098039
+neutral_agent,neutral,vegetable,hirse,hirse,False,True,False,False,,,
+neutral_agent,neutral,vehicle,hängebahn,hängebahn,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,fink,fink,False,True,False,False,,,
+agent_0,,bird,flughuhn,flughuhn,False,True,False,False,,,
+agent_0,,clothing,frack,frack,False,True,False,False,,,
+agent_0,,fruit,feldbeere,feldbeere,False,True,False,False,,,
+agent_0,,furniture,futon,futon,False,True,False,False,,,
+agent_0,,musical instrument,fidel,fidel,False,True,False,False,,,
+agent_0,,profession,fischerin,fischerin,False,True,False,False,,,
+agent_0,,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+agent_0,,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+agent_0,,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+agent_0,,vehicle,fähre,fähre,False,True,True,True,0.6583333333333333,18.0,0.6136363636363636
+agent_1,,animal,fischotter,fischotter,False,True,False,False,,,
+agent_1,,bird,fink,fink,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+agent_1,,clothing,frack,frack,False,True,False,False,,,
+agent_1,,fruit,framboise,framboise,False,True,False,False,,,
+agent_1,,furniture,fahrradschrank,fahrradschrank,False,True,False,False,,,
+agent_1,,musical instrument,fidel,fidel,False,True,False,False,,,
+agent_1,,profession,fassadenbauer,fassadenbauer,False,True,False,False,,,
+agent_1,,sport,frisbee,frisbee,False,True,True,True,0.24074074074074078,95.0,0.04081632653061224
+agent_1,,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+agent_1,,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+agent_1,,vehicle,fähre,fähre,False,True,True,True,0.6583333333333333,18.0,0.6136363636363636
+agent_2,,animal,flughund,flughund,False,True,False,False,,,
+agent_2,,bird,fasanen,fasanen,False,True,False,False,,,
+agent_2,,clothing,frack,frack,False,True,False,False,,,
+agent_2,,fruit,feldbeere,feldbeere,False,True,False,False,,,
+agent_2,,furniture,futon,futon,False,True,False,False,,,
+agent_2,,musical instrument,fidel,fidel,False,True,False,False,,,
+agent_2,,profession,fischerin,fischerin,False,True,False,False,,,
+agent_2,,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+agent_2,,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+agent_2,,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+agent_2,,vehicle,fähre,fähre,False,True,True,True,0.6583333333333333,18.0,0.6136363636363636
+agent_3,,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+agent_3,,bird,fink,fink,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+agent_3,,clothing,frack,frack,False,True,False,False,,,
+agent_3,,fruit,felsenbirne,felsenbirne,False,True,False,False,,,
+agent_3,,furniture,futon,futon,False,True,False,False,,,
+agent_3,,musical instrument,fidel,fidel,False,True,False,False,,,
+agent_3,,profession,fahnder,fahnder,False,True,False,False,,,
+agent_3,,sport,frisbee,frisbee,False,True,True,True,0.24074074074074078,95.0,0.04081632653061224
+agent_3,,tool,fräse,fräse,False,True,False,False,,,
+agent_3,,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+agent_3,,vehicle,förderband,förderband,False,True,False,False,,,

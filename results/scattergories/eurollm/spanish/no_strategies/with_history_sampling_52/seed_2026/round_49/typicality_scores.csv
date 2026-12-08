@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,morsa,morsa,False,True,False,False,,,
+agent_0,,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+agent_0,,clothing,mono,mono,False,True,True,True,0.45999999999999996,45.0,0.545
+agent_0,,furniture,maletero,maletero,False,True,False,False,,,
+agent_0,,intelligence,mapa mental,mapa mental,False,True,False,False,,,
+agent_1,,animal,mico,mico,False,True,False,False,,,
+agent_1,,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+agent_1,,clothing,mono,mono,False,True,True,True,0.45999999999999996,45.0,0.545
+agent_1,,furniture,manillar,manillar,False,True,False,False,,,
+agent_1,,intelligence,mente,mente,False,True,True,True,0.8733333333333334,5.0,0.95
+agent_2,,animal,mosquito,mosquito,False,True,True,True,0.39999999999999997,88.0,0.13
+agent_2,,body part,mano,mano,False,True,True,True,0.9866666666666667,3.0,0.9797979797979798
+agent_2,,clothing,moda,moda,False,True,False,False,,,
+agent_2,,furniture,manta,manta,False,True,False,False,,,
+agent_2,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575
+agent_3,,animal,mono,mono,False,True,True,True,0.8266666666666667,20.0,0.805
+agent_3,,body part,mano,mano,False,True,True,True,0.9866666666666667,3.0,0.9797979797979798
+agent_3,,clothing,mono,mono,False,True,True,True,0.45999999999999996,45.0,0.545
+agent_3,,furniture,marco,marco,False,True,False,False,,,
+agent_3,,intelligence,maquinaria,maquinaria,False,True,False,False,,,

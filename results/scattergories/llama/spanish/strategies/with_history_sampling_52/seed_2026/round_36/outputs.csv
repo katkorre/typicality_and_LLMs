@@ -1,5 +1,5 @@
 agent,category,output
-prototypical_agent,animal,Serpiente no está permitido. Otro serpiente no es un miembro representativo de la categoría animal y sería una repet
+prototypical_agent,animal,"Serpiente no está permitido porque ya ha sido usado, la siguiente palabra que encaja con la categoría y comienza con la letra"
 prototypical_agent,body part,Skin
 prototypical_agent,clothing,Suéter
 prototypical_agent,furniture,Silla
@@ -9,16 +9,14 @@ peripheral_agent,body part,Sínfisis
 peripheral_agent,clothing,Sostenes
 peripheral_agent,furniture,Sillon.
 peripheral_agent,intelligence,Simplicidad
-frequency_based_agent,animal,"Serpiente no es válida ya que ya ha sido usada, así que intentaré con otra opción.
-Sapo."
+frequency_based_agent,animal,Serpiente no es una opción válida ya que ha sido utilizada en rondas anteriores. Otro animal que comienza con la
 frequency_based_agent,body part,Seno
 frequency_based_agent,clothing,Sombrero
 frequency_based_agent,furniture,Silla
 frequency_based_agent,intelligence,Sensibilidad
-neutral_agent,animal,"Serpiente ya ha sido usada. Otro agente podría usarla y yo obtendría 5 puntos. 
-
-Salamandra"
+neutral_agent,animal,"Serpiente ya está usada, pero salamandra también lo está, entonces otra palabra para animal es: 
+Sapo."
 neutral_agent,body part,Sesamo
-neutral_agent,clothing,Sudadera
-neutral_agent,furniture,Silla
-neutral_agent,intelligence,Strategia
+neutral_agent,clothing,Saco
+neutral_agent,furniture,Sofá
+neutral_agent,intelligence,Sobriedad

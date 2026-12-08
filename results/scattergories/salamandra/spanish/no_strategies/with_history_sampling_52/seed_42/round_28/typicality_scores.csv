@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,conejillo de indias,conejillo de indias,False,True,False,False,,,
+agent_0,,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+agent_0,,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+agent_0,,furniture,cochetillo,cochetillo,False,True,False,False,,,
+agent_0,,intelligence,computador,computador,False,True,False,False,,,
+agent_1,,animal,colibri,colibri,False,True,False,False,,,
+agent_1,,body part,cadena,cadena,False,True,False,False,,,
+agent_1,,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+agent_1,,furniture,cochinera,cochinera,False,True,False,False,,,
+agent_1,,intelligence,computador,computador,False,True,False,False,,,
+agent_2,,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+agent_2,,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+agent_2,,clothing,chaqué,chaqué,False,True,False,False,,,
+agent_2,,furniture,coches de juguete,coches de juguete,False,True,False,False,,,
+agent_2,,intelligence,computador,computador,False,True,False,False,,,
+agent_3,,animal,caballito,caballito,False,True,False,False,,,
+agent_3,,body part,cadena,cadena,False,True,False,False,,,
+agent_3,,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+agent_3,,furniture,cochecito,cochecito,False,True,False,False,,,
+agent_3,,intelligence,computador,computador,False,True,False,False,,,

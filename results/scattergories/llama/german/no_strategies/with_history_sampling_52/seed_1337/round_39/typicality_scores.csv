@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,panda,panda,False,True,False,False,,,
 agent_0,,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
-agent_0,,clothing,pulloverjacke,pulloverjacke,False,True,False,False,,,
-agent_0,,fruit,pflaumen,pflaumen,False,True,False,False,,,
-agent_0,,furniture,papierkorb,papierkorb,False,True,False,False,,,
-agent_0,,musical instrument,psalter,psalter,False,True,False,False,,,
-agent_0,,profession,pfarrer,pfarrer,False,True,False,False,,,
+agent_0,,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+agent_0,,fruit,paprika,paprika,False,True,False,False,,,
+agent_0,,furniture,pult,pult,False,True,False,False,,,
+agent_0,,musical instrument,psalterium,psalterium,False,True,False,False,,,
+agent_0,,profession,psychiater,psychiater,False,True,False,False,,,
 agent_0,,sport,pferdsport,pferdsport,False,True,False,False,,,
 agent_0,,tool,pinsel,pinsel,False,True,False,False,,,
-agent_0,,vegetable,pastinak,pastinak,False,True,False,False,,,
+agent_0,,vegetable,pastinake,pastinake,False,True,False,False,,,
 agent_0,,vehicle,pkw-lkw,pkw-lkw,False,True,False,False,,,
-agent_1,,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
+agent_1,,animal,puma,puma,False,True,False,False,,,
 agent_1,,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
 agent_1,,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
-agent_1,,fruit,pflaumenblüte,pflaumenblüte,False,True,False,False,,,
-agent_1,,furniture,polsterkissen,polsterkissen,False,True,False,False,,,
-agent_1,,musical instrument,pipa,pipa,False,True,False,False,,,
-agent_1,,profession,praktikant,praktikant,False,True,False,False,,,
-agent_1,,sport,paragliding,paragliding,False,True,False,False,,,
-agent_1,,tool,pflug,pflug,False,True,False,False,,,
-agent_1,,vegetable,paprikasauce,paprikasauce,False,True,False,False,,,
+agent_1,,fruit,pfirsich,pfirsich,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+agent_1,,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+agent_1,,musical instrument,psalterion,psalterion,False,True,False,False,,,
+agent_1,,profession,psychiater,psychiater,False,True,False,False,,,
+agent_1,,sport,polo,polo,False,True,False,False,,,
+agent_1,,tool,pinsel,pinsel,False,True,False,False,,,
+agent_1,,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
 agent_1,,vehicle,pkw-lkw,pkw-lkw,False,True,False,False,,,
-agent_2,,animal,pavian,pavian,False,True,False,False,,,
+agent_2,,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
 agent_2,,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
-agent_2,,clothing,pyjama,pyjama,False,True,False,False,,,
-agent_2,,fruit,pear,pear,False,True,False,False,,,
-agent_2,,furniture,pult,pult,False,True,False,False,,,
-agent_2,,musical instrument,pauke,pauke,False,True,True,True,0.775,15.0,0.6375
-agent_2,,profession,psychiater,psychiater,False,True,False,False,,,
-agent_2,,sport,powerlifting,powerlifting,False,True,False,False,,,
-agent_2,,tool,pinselhammer,pinselhammer,False,True,False,False,,,
+agent_2,,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+agent_2,,fruit,pflaumen,pflaumen,False,True,False,False,,,
+agent_2,,furniture,polsterbett,polsterbett,False,True,False,False,,,
+agent_2,,musical instrument,psalterium,psalterium,False,True,False,False,,,
+agent_2,,profession,pförtner,pförtner,False,True,True,True,0.6052631578947368,128.0,0.34196891191709844
+agent_2,,sport,polo,polo,False,True,False,False,,,
+agent_2,,tool,panzerschloss,panzerschloss,False,True,False,False,,,
 agent_2,,vegetable,petersilie,petersilie,False,True,False,False,,,
-agent_2,,vehicle,pkw-lkw,pkw-lkw,False,True,False,False,,,
-agent_3,,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
-agent_3,,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
-agent_3,,clothing,pyjama,pyjama,False,True,False,False,,,
-agent_3,,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
-agent_3,,furniture,polsterkissen,polsterkissen,False,True,False,False,,,
-agent_3,,musical instrument,pfeife,pfeife,False,True,False,False,,,
-agent_3,,profession,praktiker,praktiker,False,True,False,False,,,
-agent_3,,sport,radball,radball,False,False,False,False,,,
-agent_3,,tool,papier,papier,False,True,False,False,,,
-agent_3,,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+agent_2,,vehicle,pkw,pkw,False,True,False,False,,,
+agent_3,,animal,pfau,pfau,False,True,False,False,,,
+agent_3,,bird,pinguin,pinguin,False,True,False,False,,,
+agent_3,,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+agent_3,,fruit,pfefferon,pfefferon,False,True,False,False,,,
+agent_3,,furniture,polsterbett,polsterbett,False,True,False,False,,,
+agent_3,,musical instrument,panflöte,panflöte,False,True,True,True,0.6666666666666666,20.0,0.5125
+agent_3,,profession,psychiater,psychiater,False,True,False,False,,,
+agent_3,,sport,polo,polo,False,True,False,False,,,
+agent_3,,tool,pulle,pulle,False,True,False,False,,,
+agent_3,,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
 agent_3,,vehicle,pkw-lkw,pkw-lkw,False,True,False,False,,,

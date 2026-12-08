@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,buey,buey,False,True,True,True,0.5666666666666668,56.0,0.45
+prototypical_agent,prototypical,body part,bigote,bigote,False,True,True,True,0.45333333333333337,72.0,0.2777777777777778
+prototypical_agent,prototypical,clothing,botín,botín,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
+prototypical_agent,prototypical,intelligence,botón,botón,False,True,False,False,,,
+peripheral_agent,peripheral,animal,buitre,buitre,False,True,True,True,0.43333333333333335,84.0,0.165
+peripheral_agent,peripheral,body part,bigote,bigote,False,True,True,True,0.45333333333333337,72.0,0.2777777777777778
+peripheral_agent,peripheral,clothing,bufanda,bufanda,False,True,True,True,0.5266666666666667,37.0,0.635
+peripheral_agent,peripheral,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
+peripheral_agent,peripheral,intelligence,botón,botón,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,bucle,bucle,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,bigote,bigote,False,True,True,True,0.45333333333333337,72.0,0.2777777777777778
+frequency_based_agent,frequency_based,clothing,blusa,blusa,False,True,True,True,0.7933333333333333,17.0,0.84
+frequency_based_agent,frequency_based,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
+frequency_based_agent,frequency_based,intelligence,botón,botón,False,True,False,False,,,
+neutral_agent,neutral,animal,buitrebúfalo,buitrebúfalo,False,True,False,False,,,
+neutral_agent,neutral,body part,bigote,bigote,False,True,True,True,0.45333333333333337,72.0,0.2777777777777778
+neutral_agent,neutral,clothing,bufanda,bufanda,False,True,True,True,0.5266666666666667,37.0,0.635
+neutral_agent,neutral,furniture,buffet,buffet,False,True,False,False,,,
+neutral_agent,neutral,intelligence,botón,botón,False,True,False,False,,,

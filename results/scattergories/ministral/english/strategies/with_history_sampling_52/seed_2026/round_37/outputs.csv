@@ -1,0 +1,232 @@
+agent,category,output
+prototypical_agent,animal,platypus
+prototypical_agent,arts and crafts supply,puffy paint
+prototypical_agent,bird,peregrine
+prototypical_agent,body part,pallium
+prototypical_agent,breakfast food,pancit palabok
+prototypical_agent,candy,pixie dust
+prototypical_agent,clothing,"pinafore is already used. I'll choose:
+
+pajamas"
+prototypical_agent,clothing accessory,pashmina
+prototypical_agent,condiment,"pesto (but since ""pesto"" is already used, here is my new valid answer)
+
+powdered ginger"
+prototypical_agent,construction equipment,paver
+prototypical_agent,container,pail
+prototypical_agent,dessert,"panna cotta was already used, so here is my word for dessert starting with p:
+popovers"
+prototypical_agent,drink,pimm's
+prototypical_agent,electronic device,pi
+prototypical_agent,farm animal,poultry
+prototypical_agent,fastener,partition clip
+prototypical_agent,food,pork
+prototypical_agent,footwear,polo
+prototypical_agent,fruit,plantain
+prototypical_agent,furniture,piano
+prototypical_agent,game,poker
+prototypical_agent,garden tool,"path
+path (for creating garden paths)"
+prototypical_agent,hardware,plunger
+prototypical_agent,headwear,pilgrim bonnet
+prototypical_agent,home appliance,pizza stone
+prototypical_agent,home decor,pendant lamp
+prototypical_agent,insect,prayingmantisfly
+prototypical_agent,jewelry,pinky ring
+prototypical_agent,kitchen appliance,pasta maker
+prototypical_agent,kitchen tool,pepper mill
+prototypical_agent,lighting,polychromatic
+prototypical_agent,mammal,puma
+prototypical_agent,medical equipment,pneumatic tourniquet
+prototypical_agent,musical instrument,pan flute
+prototypical_agent,office supply,portfolio
+prototypical_agent,outerwear,paduasoy
+prototypical_agent,part of car,powertrain
+prototypical_agent,personal hygiene item,"pumice stone was already used, so I pass this round."
+prototypical_agent,plant,poppy
+prototypical_agent,protective clothing,padded shorts
+prototypical_agent,safety equipment,portable fire extinguisher
+prototypical_agent,school supply,pupil ruler
+prototypical_agent,scientific equipment,polarimeter
+prototypical_agent,sea animal,prawn
+prototypical_agent,seafood,pollock
+prototypical_agent,sports equipment,paddlewheel (used in some water sports training equipment)
+prototypical_agent,tool,portable saw
+prototypical_agent,toy,pikachu
+prototypical_agent,vegetable,pumpkin
+prototypical_agent,vehicle,porsche
+prototypical_agent,watercraft,"pontiff (if creative/metaphorical)
+*or*
+paddleboard (if allowed—though ""paddle"" variants are excluded)
+"
+prototypical_agent,weapon,punch
+prototypical_agent,women's clothing,pencil skirt
+peripheral_agent,animal,protist
+peripheral_agent,arts and crafts supply,puffball clay
+peripheral_agent,bird,petrel
+peripheral_agent,body part,pterygoid
+peripheral_agent,breakfast food,"pastries (e.g., croissants, danishes)"
+peripheral_agent,candy,pastiche
+peripheral_agent,clothing,"petticoat was already used, so here's an alternative:
+
+pinafore was also used, so next attempt:
+
+poke bonnet"
+peripheral_agent,clothing accessory,peplum collar
+peripheral_agent,condiment,perry mustard
+peripheral_agent,construction equipment,plasterboard cutter
+peripheral_agent,container,pillowcase
+peripheral_agent,dessert,panna cotta gelato
+peripheral_agent,drink,prokosh
+peripheral_agent,electronic device,phase meter
+peripheral_agent,farm animal,parakeet
+peripheral_agent,fastener,punch tape fastener
+peripheral_agent,food,pâté de foie gras
+peripheral_agent,footwear,pattens
+peripheral_agent,fruit,pummelo
+peripheral_agent,furniture,poufton
+peripheral_agent,game,pachisi
+peripheral_agent,garden tool,pestle
+peripheral_agent,hardware,puncheon
+peripheral_agent,headwear,porkpie bonnet
+peripheral_agent,home appliance,pulsometer
+peripheral_agent,home decor,petrified wood sculpture
+peripheral_agent,insect,phorid
+peripheral_agent,jewelry,plait
+peripheral_agent,kitchen appliance,portable induction cooktop
+peripheral_agent,kitchen tool,pastry bag
+peripheral_agent,lighting,pulsating
+peripheral_agent,mammal,proboscis monkey
+peripheral_agent,medical equipment,pulsatilla
+peripheral_agent,musical instrument,pharmonium
+peripheral_agent,office supply,pocket organizer
+peripheral_agent,outerwear,"pinafore is already used, so I'll choose **pelt**."
+peripheral_agent,part of car,parachute harness
+peripheral_agent,personal hygiene item,pH balancer
+peripheral_agent,plant,pteridophyte
+peripheral_agent,protective clothing,pulse oximeter cover
+peripheral_agent,safety equipment,potholder
+peripheral_agent,school supply,pocket chart
+peripheral_agent,scientific equipment,polarimeter
+peripheral_agent,sea animal,paddlefish
+peripheral_agent,seafood,pyura
+peripheral_agent,sports equipment,picket fence (for baseball/softball fields)
+peripheral_agent,tool,peen
+peripheral_agent,toy,petri dish microscope model
+peripheral_agent,vegetable,pokeberry
+peripheral_agent,vehicle,perambulator
+peripheral_agent,watercraft,prahu
+peripheral_agent,weapon,papyrus blade
+peripheral_agent,women's clothing,parure
+frequency_based_agent,animal,polar bear
+frequency_based_agent,arts and crafts supply,pencil sharpener
+frequency_based_agent,bird,"pigeonhole
+
+*(Note: This technically violates rule 4 since ""pigeonhole"" is a noun for a storage compartment,"
+frequency_based_agent,body part,paw
+frequency_based_agent,breakfast food,pancit
+frequency_based_agent,candy,pizza pie
+frequency_based_agent,clothing,pajamas
+frequency_based_agent,clothing accessory,pendant
+frequency_based_agent,condiment,poppy seed
+frequency_based_agent,construction equipment,pylon crane
+frequency_based_agent,container,plunger
+frequency_based_agent,dessert,popsicle
+frequency_based_agent,drink,peppermint tea
+frequency_based_agent,electronic device,pencil sharpener
+frequency_based_agent,farm animal,poultry
+frequency_based_agent,fastener,paper fastener
+frequency_based_agent,food,pancake
+frequency_based_agent,footwear,polo
+frequency_based_agent,fruit,"pizza (if considering some culinary contexts where it's classified loosely)
+*(Note: If strictly botanical, leave blank—no valid remaining """
+frequency_based_agent,furniture,porch
+frequency_based_agent,game,pool
+frequency_based_agent,garden tool,pestle
+frequency_based_agent,hardware,panel
+frequency_based_agent,headwear,polo hat
+frequency_based_agent,home appliance,pasta maker
+frequency_based_agent,home decor,paneled cabinet
+frequency_based_agent,insect,pest
+frequency_based_agent,jewelry,pearl earrings
+frequency_based_agent,kitchen appliance,toaster oven
+frequency_based_agent,kitchen tool,pizza cutter
+frequency_based_agent,lighting,pocket
+frequency_based_agent,mammal,puma
+frequency_based_agent,medical equipment,plaster
+frequency_based_agent,musical instrument,piano roll
+frequency_based_agent,office supply,pencil case
+frequency_based_agent,outerwear,paletot
+frequency_based_agent,part of car,paint
+frequency_based_agent,personal hygiene item,pH balancer
+frequency_based_agent,plant,pumpkin
+frequency_based_agent,protective clothing,pantsuit
+frequency_based_agent,safety equipment,paperweight
+frequency_based_agent,school supply,pocket calculator
+frequency_based_agent,scientific equipment,pH probe
+frequency_based_agent,sea animal,plankton
+frequency_based_agent,seafood,pearl
+frequency_based_agent,sports equipment,punching gloves
+frequency_based_agent,tool,pump
+frequency_based_agent,toy,popsicle stick
+frequency_based_agent,vegetable,peppermint
+frequency_based_agent,vehicle,pedal
+frequency_based_agent,watercraft,paddleboard
+frequency_based_agent,weapon,pepper spray
+frequency_based_agent,women's clothing,pants
+neutral_agent,animal,phalanger
+neutral_agent,arts and crafts supply,puffy glue
+neutral_agent,bird,peregrine
+neutral_agent,body part,paw
+neutral_agent,breakfast food,pepperoni pizza slice
+neutral_agent,candy,Pesto candy
+neutral_agent,clothing,"pinafore (already used, so skipping)
+pina (invalid)
+pajama (short form valid)
+pajama"
+neutral_agent,clothing accessory,paisley scarf
+neutral_agent,condiment,pulut
+neutral_agent,construction equipment,paver
+neutral_agent,container,pannikin
+neutral_agent,dessert,pudim
+neutral_agent,drink,palate cleanser
+neutral_agent,electronic device,portable speaker
+neutral_agent,farm animal,patu
+neutral_agent,fastener,post
+neutral_agent,food,persimmon
+neutral_agent,footwear,palladio
+neutral_agent,fruit,pummelo
+neutral_agent,furniture,picnic table
+neutral_agent,game,"pachinko was already used. Try another category if needed, but for the current ""game"" with ""p"", here is a valid word"
+neutral_agent,garden tool,pestle
+neutral_agent,hardware,pressure gauge
+neutral_agent,headwear,puggaree
+neutral_agent,home appliance,paper shredder
+neutral_agent,home decor,paper lantern
+neutral_agent,insect,pteromalid
+neutral_agent,jewelry,pearl earrings
+neutral_agent,kitchen appliance,pasta roller
+neutral_agent,kitchen tool,potholder
+neutral_agent,lighting,polished
+neutral_agent,mammal,proboscis monkey
+neutral_agent,medical equipment,pressure cuff
+neutral_agent,musical instrument,pizzicato bow
+neutral_agent,office supply,portfolio
+neutral_agent,outerwear,patagonia jacket
+neutral_agent,part of car,port
+neutral_agent,personal hygiene item,pumice stone scrub
+neutral_agent,plant,petunia
+neutral_agent,protective clothing,pulpit cloak
+neutral_agent,safety equipment,protective mask
+neutral_agent,school supply,portfolio
+neutral_agent,scientific equipment,polarimeter
+neutral_agent,sea animal,plankton
+neutral_agent,seafood,pearl oyster
+neutral_agent,sports equipment,paraglider
+neutral_agent,tool,pickaxe
+neutral_agent,toy,pachinko ball
+neutral_agent,vegetable,pumpkin
+neutral_agent,vehicle,paddlewheel
+neutral_agent,watercraft,penguinboat
+neutral_agent,weapon,pulwar
+neutral_agent,women's clothing,pantsuit

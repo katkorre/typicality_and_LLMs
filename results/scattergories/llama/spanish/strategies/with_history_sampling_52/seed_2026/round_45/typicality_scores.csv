@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,dormilón,dormilón,False,True,False,False,,,
-prototypical_agent,prototypical,body part,dedos,dedos,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,dresa,dresa,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,dinero,dinero,False,True,False,False,,,
+prototypical_agent,prototypical,body part,diente,diente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
+prototypical_agent,prototypical,clothing,traje,traje,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,ducha,ducha,False,True,True,True,0.37333333333333335,64.0,0.365
 prototypical_agent,prototypical,intelligence,deducción,deducción,False,True,False,False,,,
 peripheral_agent,peripheral,animal,diestro,diestro,False,True,False,False,,,
-peripheral_agent,peripheral,body part,dedo meñique,dedo meñique,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,dirijente,dirijente,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,diván,diván,False,True,True,True,0.48666666666666664,40.0,0.61
-peripheral_agent,peripheral,intelligence,derecha,derecha,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,dormilón,dormilón,False,True,False,False,,,
-frequency_based_agent,frequency_based,body part,dedos,dedos,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,diseño,diseño,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,dinero,dinero,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,deducción,deducción,False,True,False,False,,,
-neutral_agent,neutral,animal,dormilón,dormilón,False,True,False,False,,,
-neutral_agent,neutral,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
-neutral_agent,neutral,clothing,dalmática,dalmática,False,True,False,False,,,
-neutral_agent,neutral,furniture,deshabitaculo,deshabitaculo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,ducto,ducto,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,dijon,dijon,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,domo,domo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,donjuán,donjuán,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,dogo,dogo,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,diente,diente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
+frequency_based_agent,frequency_based,clothing,dirigente,dirigente,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,dibujera,dibujera,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,derecho,derecho,False,True,False,False,,,
+neutral_agent,neutral,animal,dinosaurio,dinosaurio,False,True,False,False,,,
+neutral_agent,neutral,body part,diente,diente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
+neutral_agent,neutral,clothing,dolman,dolman,False,True,False,False,,,
+neutral_agent,neutral,furniture,dormitorio,dormitorio,False,True,False,False,,,
 neutral_agent,neutral,intelligence,deducción,deducción,False,True,False,False,,,

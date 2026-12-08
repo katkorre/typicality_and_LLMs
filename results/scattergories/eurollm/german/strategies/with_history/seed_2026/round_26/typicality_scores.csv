@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,maus,maus,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,meise,meise,False,True,True,True,0.975,1.0,1.0
+prototypical_agent,prototypical,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+prototypical_agent,prototypical,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+prototypical_agent,prototypical,furniture,möbelstück,möbelstück,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,marimba,marimba,False,True,False,False,,,
+prototypical_agent,prototypical,profession,mechaniker,mechaniker,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+prototypical_agent,prototypical,sport,mma,mma,False,True,False,False,,,
+prototypical_agent,prototypical,tool,magnetstift,magnetstift,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,möhre,möhre,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+peripheral_agent,peripheral,animal,meerschweinchen,meerschweinchen,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
+peripheral_agent,peripheral,bird,meise,meise,False,True,True,True,0.975,1.0,1.0
+peripheral_agent,peripheral,clothing,mütze,mütze,False,True,True,True,0.8416666666666667,15.0,0.8181818181818182
+peripheral_agent,peripheral,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+peripheral_agent,peripheral,furniture,möbelstück,möbelstück,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+peripheral_agent,peripheral,profession,mitarbeiter,mitarbeiter,False,True,False,False,,,
+peripheral_agent,peripheral,sport,messerwerfen,messerwerfen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,messer,messer,False,True,True,True,0.7647058823529411,14.0,0.7450980392156863
+peripheral_agent,peripheral,vegetable,möhre,möhre,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+frequency_based_agent,frequency_based,animal,meerschweinchen,meerschweinchen,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
+frequency_based_agent,frequency_based,bird,meise,meise,False,True,True,True,0.975,1.0,1.0
+frequency_based_agent,frequency_based,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+frequency_based_agent,frequency_based,fruit,mandelbaum,mandelbaum,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,stuhl,stuhl,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+frequency_based_agent,frequency_based,profession,maler,maler,False,True,True,True,0.8666666666666667,12.0,0.9404145077720207
+frequency_based_agent,frequency_based,sport,marathonlauf,marathonlauf,False,True,True,True,0.7999999999999999,17.0,0.826530612244898
+frequency_based_agent,frequency_based,tool,meisel,meisel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,möhre,möhre,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,motorschiff,motorschiff,False,True,False,False,,,
+neutral_agent,neutral,animal,meeressäuger,meeressäuger,False,True,False,False,,,
+neutral_agent,neutral,bird,mauscherl,mauscherl,False,True,False,False,,,
+neutral_agent,neutral,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+neutral_agent,neutral,fruit,mandarin,mandarin,False,True,False,False,,,
+neutral_agent,neutral,furniture,möbelstück,möbelstück,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,marimba,marimba,False,True,False,False,,,
+neutral_agent,neutral,profession,malermeister,malermeister,False,True,False,False,,,
+neutral_agent,neutral,sport,mma,mma,False,True,False,False,,,
+neutral_agent,neutral,tool,magnethaken,magnethaken,False,True,False,False,,,
+neutral_agent,neutral,vegetable,möhre,möhre,False,True,False,False,,,
+neutral_agent,neutral,vehicle,motorschiff,motorschiff,False,True,False,False,,,

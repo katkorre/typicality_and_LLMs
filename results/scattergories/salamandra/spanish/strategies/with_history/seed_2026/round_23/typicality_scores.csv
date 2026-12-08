@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,corazón,corazón,False,True,False,False,,,
+prototypical_agent,prototypical,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+prototypical_agent,prototypical,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+prototypical_agent,prototypical,furniture,comodín,comodín,False,True,True,True,0.42,50.0,0.505
+prototypical_agent,prototypical,intelligence,constancia,constancia,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cerdo,cerdo,False,True,True,True,0.9133333333333334,10.0,0.9
+peripheral_agent,peripheral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+peripheral_agent,peripheral,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,cofre,cofre,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,computador,computador,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,concha,concha,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,cefalópodo,cefalópodo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,cofre,cofre,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,computador,computador,False,True,False,False,,,
+neutral_agent,neutral,animal,concha,concha,False,True,False,False,,,
+neutral_agent,neutral,body part,cerebro,cerebro,False,True,True,True,0.5466666666666667,56.0,0.4393939393939394
+neutral_agent,neutral,clothing,cuerda,cuerda,False,True,False,False,,,
+neutral_agent,neutral,furniture,cómoda,cómoda,False,True,True,True,0.7799999999999999,14.0,0.87
+neutral_agent,neutral,intelligence,cognitivo,cognitivo,False,True,False,False,,,

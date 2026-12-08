@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,ave,ave,False,True,False,False,,,
-prototypical_agent,prototypical,body part,ancla,ancla,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+prototypical_agent,prototypical,animal,leon,leon,False,False,False,False,,,
+prototypical_agent,prototypical,body part,ojos,ojos,False,False,False,False,,,
+prototypical_agent,prototypical,clothing,abrigador,abrigador,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
 prototypical_agent,prototypical,intelligence,algoritmo,algoritmo,False,True,False,False,,,
 peripheral_agent,peripheral,animal,avestruz,avestruz,False,True,True,True,0.4466666666666667,81.0,0.2
 peripheral_agent,peripheral,body part,adrenalina,adrenalina,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,alpargata,alpargata,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,alcoba,alcoba,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,astrofísica,astrofísica,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,avispa,avispa,False,True,True,True,0.43333333333333335,84.0,0.165
-frequency_based_agent,frequency_based,body part,aleta,aleta,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,sudadera,sudadera,False,False,True,False,,,
+peripheral_agent,peripheral,intelligence,astucia,astucia,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ave,ave,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,ancla,ancla,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
 frequency_based_agent,frequency_based,furniture,almohada,almohada,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,alerta,alerta,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,atención,atención,False,True,True,True,0.7333333333333334,28.0,0.725
 neutral_agent,neutral,animal,avispa,avispa,False,True,True,True,0.43333333333333335,84.0,0.165
 neutral_agent,neutral,body part,ancla,ancla,False,True,False,False,,,
-neutral_agent,neutral,clothing,alpaca,alpaca,False,True,False,False,,,
-neutral_agent,neutral,furniture,alacena,alacena,False,True,True,True,0.3933333333333333,60.0,0.4
-neutral_agent,neutral,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+neutral_agent,neutral,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+neutral_agent,neutral,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+neutral_agent,neutral,intelligence,agudeza,agudeza,False,True,False,False,,,

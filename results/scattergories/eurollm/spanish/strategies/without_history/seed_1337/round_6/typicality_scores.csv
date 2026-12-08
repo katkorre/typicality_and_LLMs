@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,felino,felino,False,True,False,False,,,
+prototypical_agent,prototypical,body part,fémur,fémur,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,funda,funda,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
+prototypical_agent,prototypical,intelligence,facultad,facultad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,flamenco,flamenco,False,True,False,False,,,
+peripheral_agent,peripheral,body part,fideo,fideo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
+peripheral_agent,peripheral,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
+peripheral_agent,peripheral,intelligence,factor humano,factor humano,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,felino,felino,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,fémur,fémur,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,funda,funda,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
+frequency_based_agent,frequency_based,intelligence,florencia,florencia,False,True,False,False,,,
+neutral_agent,neutral,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
+neutral_agent,neutral,body part,falange,falange,False,True,True,True,0.2733333333333334,95.0,0.050505050505050504
+neutral_agent,neutral,clothing,foque,foque,False,True,False,False,,,
+neutral_agent,neutral,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
+neutral_agent,neutral,intelligence,factótum,factótum,False,True,False,False,,,

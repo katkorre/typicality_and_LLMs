@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+prototypical_agent,prototypical,body part,cuerpo,cuerpo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+prototypical_agent,prototypical,furniture,cabecero,cabecero,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,cultura,cultura,False,True,True,True,0.7266666666666667,30.0,0.705
+peripheral_agent,peripheral,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+peripheral_agent,peripheral,body part,capa,capa,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,capa,capa,False,True,True,True,0.26666666666666666,74.0,0.265
+peripheral_agent,peripheral,furniture,centollo,centollo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,concepto,concepto,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+frequency_based_agent,frequency_based,body part,caderas,caderas,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+frequency_based_agent,frequency_based,furniture,caja de música,caja de música,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,ciencia,ciencia,False,True,True,True,0.6933333333333334,38.0,0.63
+neutral_agent,neutral,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+neutral_agent,neutral,body part,cóccix,cóccix,False,True,False,False,,,
+neutral_agent,neutral,clothing,camisa10,camisa10,False,True,False,False,,,
+neutral_agent,neutral,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+neutral_agent,neutral,intelligence,comunicación,comunicación,False,True,False,False,,,

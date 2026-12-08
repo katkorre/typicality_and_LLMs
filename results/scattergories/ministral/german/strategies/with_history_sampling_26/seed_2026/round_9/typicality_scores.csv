@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,uhu,uhu,False,True,False,False,,,
+prototypical_agent,prototypical,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,umhang,umhang,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+prototypical_agent,prototypical,fruit,ume,ume,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,universalschrank,universalschrank,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,ulule,ulule,False,True,False,False,,,
+prototypical_agent,prototypical,profession,urologe,urologe,False,True,False,False,,,
+prototypical_agent,prototypical,sport,ultimate frisbee,ultimate frisbee,False,True,False,False,,,
+prototypical_agent,prototypical,tool,universaldrehbank,universaldrehbank,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,pastinake,pastinake,False,False,False,False,,,
+prototypical_agent,prototypical,vehicle,umlaufbahnfahrzeug,umlaufbahnfahrzeug,False,True,False,False,,,
+peripheral_agent,peripheral,animal,uromastyx,uromastyx,False,True,False,False,,,
+peripheral_agent,peripheral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+peripheral_agent,peripheral,clothing,umschlagtuch,umschlagtuch,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ugni,ugni,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,umlaufbühne,umlaufbühne,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ud,ud,False,True,False,False,,,
+peripheral_agent,peripheral,profession,urbanist,urbanist,False,True,False,False,,,
+peripheral_agent,peripheral,sport,unihockey,unihockey,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ultraschallprüfgerät,ultraschallprüfgerät,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,udo,udo,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+frequency_based_agent,frequency_based,animal,uhu,uhu,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+frequency_based_agent,frequency_based,clothing,umhang,umhang,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+frequency_based_agent,frequency_based,fruit,ume,ume,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,umschrank,umschrank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ulule,ulule,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,ubersetzer,ubersetzer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,unihockey,unihockey,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,umrisslehre,umrisslehre,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,urbaner spargel,urbaner spargel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+neutral_agent,neutral,animal,uhu,uhu,False,True,False,False,,,
+neutral_agent,neutral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+neutral_agent,neutral,clothing,umhang,umhang,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+neutral_agent,neutral,fruit,ugli,ugli,False,True,False,False,,,
+neutral_agent,neutral,furniture,umfrage,umfrage,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ud,ud,False,True,False,False,,,
+neutral_agent,neutral,profession,uhrmacher,uhrmacher,False,True,True,True,0.7416666666666667,54.0,0.7253886010362695
+neutral_agent,neutral,sport,unihockey,unihockey,False,True,False,False,,,
+neutral_agent,neutral,tool,umformpresse,umformpresse,False,True,False,False,,,
+neutral_agent,neutral,vegetable,udo,udo,False,True,False,False,,,
+neutral_agent,neutral,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456

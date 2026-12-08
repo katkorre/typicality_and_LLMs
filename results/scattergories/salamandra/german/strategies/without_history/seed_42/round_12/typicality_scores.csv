@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+prototypical_agent,prototypical,bird,lammerl,lammerl,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+prototypical_agent,prototypical,fruit,lebensmittel,lebensmittel,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,lampe,lampe,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,laute,laute,False,True,False,False,,,
+prototypical_agent,prototypical,profession,lageristin,lageristin,False,True,False,False,,,
+prototypical_agent,prototypical,sport,laufen,laufen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,lappen,lappen,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,linsen,linsen,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,laster,laster,False,True,False,False,,,
+peripheral_agent,peripheral,animal,leguan,leguan,False,True,True,True,0.5740740740740741,93.0,0.1559633027522936
+peripheral_agent,peripheral,bird,liederkranz,liederkranz,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+peripheral_agent,peripheral,fruit,lagerung,lagerung,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lampe,lampe,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,lass,lass,False,True,False,False,,,
+peripheral_agent,peripheral,profession,lagerist,lagerist,False,True,False,False,,,
+peripheral_agent,peripheral,sport,laufsport,laufsport,False,True,False,False,,,
+peripheral_agent,peripheral,tool,lüfter,lüfter,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,lauch,lauch,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,lastwagen,lastwagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+frequency_based_agent,frequency_based,bird,lammer,lammer,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+frequency_based_agent,frequency_based,fruit,lachs,lachs,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,lampe,lampe,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,lira,lira,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,lehrer,lehrer,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
+frequency_based_agent,frequency_based,sport,laufen,laufen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,lager,lager,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,lachs,lachs,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,lokomotive,lokomotive,False,True,False,False,,,
+neutral_agent,neutral,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+neutral_agent,neutral,bird,lerche,lerche,False,True,False,False,,,
+neutral_agent,neutral,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+neutral_agent,neutral,fruit,lemon,lemon,False,True,False,False,,,
+neutral_agent,neutral,furniture,lampe,lampe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,lira,lira,False,True,False,False,,,
+neutral_agent,neutral,profession,lagerist,lagerist,False,True,False,False,,,
+neutral_agent,neutral,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+neutral_agent,neutral,tool,lampe,lampe,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lachs,lachs,False,True,False,False,,,
+neutral_agent,neutral,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818

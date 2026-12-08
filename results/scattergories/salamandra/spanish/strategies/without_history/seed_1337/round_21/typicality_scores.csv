@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ubarca,ubarca,False,True,False,False,,,
+prototypical_agent,prototypical,body part,urófono,urófono,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,unión de consumidores,unión de consumidores,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,utensilio,utensilio,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
+peripheral_agent,peripheral,animal,utucro,utucro,False,True,False,False,,,
+peripheral_agent,peripheral,body part,uróboro,uróboro,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,uso,uso,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,utensilio,utensilio,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
+frequency_based_agent,frequency_based,animal,urogallo,urogallo,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,urogenital,urogenital,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,umbrete,umbrete,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,urna,urna,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
+neutral_agent,neutral,animal,unicornio,unicornio,False,True,False,False,,,
+neutral_agent,neutral,body part,unguis,unguis,False,True,False,False,,,
+neutral_agent,neutral,clothing,un,un,False,True,False,False,,,
+neutral_agent,neutral,furniture,urna,urna,False,True,False,False,,,
+neutral_agent,neutral,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34

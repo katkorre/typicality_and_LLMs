@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,teichfrosch,teichfrosch,False,True,False,False,,,
+prototypical_agent,prototypical,bird,turteltaube,turteltaube,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,trench,trench,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,tomate,tomate,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+prototypical_agent,prototypical,musical instrument,tambour,tambour,False,True,False,False,,,
+prototypical_agent,prototypical,profession,trainer,trainer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+prototypical_agent,prototypical,tool,trenner,trenner,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
+prototypical_agent,prototypical,vehicle,tsche,tsche,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tintenfisch,tintenfisch,False,True,False,False,,,
+peripheral_agent,peripheral,bird,troll,troll,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,tanga,tanga,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,tamarinde,tamarinde,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+peripheral_agent,peripheral,musical instrument,tambur,tambur,False,True,False,False,,,
+peripheral_agent,peripheral,profession,taschensattler,taschensattler,False,True,False,False,,,
+peripheral_agent,peripheral,sport,triatlon,triatlon,False,True,False,False,,,
+peripheral_agent,peripheral,tool,teppichmesser,teppichmesser,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,tannenzapfen,tannenzapfen,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,tandem,tandem,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tier,tier,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,tintenfisch,tintenfisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,text,text,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,tintenfisch,tintenfisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,teppich,teppich,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,tambour,tambour,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,tourist,tourist,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+frequency_based_agent,frequency_based,tool,tacker,tacker,False,True,True,True,0.48245614035087714,39.0,0.2549019607843137
+frequency_based_agent,frequency_based,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
+frequency_based_agent,frequency_based,vehicle,transport,transport,False,True,False,False,,,
+neutral_agent,neutral,animal,trottiger,trottiger,False,True,False,False,,,
+neutral_agent,neutral,bird,tiefenseeschwalbe,tiefenseeschwalbe,False,True,False,False,,,
+neutral_agent,neutral,clothing,taillenbündchen,taillenbündchen,False,True,False,False,,,
+neutral_agent,neutral,fruit,tangelo,tangelo,False,True,False,False,,,
+neutral_agent,neutral,furniture,teppich,teppich,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,tambour,tambour,False,True,False,False,,,
+neutral_agent,neutral,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
+neutral_agent,neutral,sport,taekwondo,taekwondo,False,True,False,False,,,
+neutral_agent,neutral,tool,tiefbohrmaschine,tiefbohrmaschine,False,True,False,False,,,
+neutral_agent,neutral,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
+neutral_agent,neutral,vehicle,trottoir,trottoir,False,True,False,False,,,

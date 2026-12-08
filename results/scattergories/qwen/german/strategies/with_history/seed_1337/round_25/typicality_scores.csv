@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,neandertaler,neandertaler,False,True,False,False,,,
+prototypical_agent,prototypical,bird,neunauge,neunauge,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,nachthemd,nachthemd,False,True,True,True,0.7583333333333333,25.0,0.6883116883116883
+prototypical_agent,prototypical,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+prototypical_agent,prototypical,furniture,nachtkommode,nachtkommode,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,neujahr,neujahr,False,True,False,False,,,
+prototypical_agent,prototypical,profession,ninja,ninja,False,True,False,False,,,
+prototypical_agent,prototypical,sport,norden,norden,False,True,False,False,,,
+prototypical_agent,prototypical,tool,nagel,nagel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,nuss,nuss,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,nachtbus,nachtbus,False,True,False,False,,,
+peripheral_agent,peripheral,animal,nachtigall,nachtigall,False,True,False,False,,,
+peripheral_agent,peripheral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+peripheral_agent,peripheral,clothing,nachtjacke,nachtjacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+peripheral_agent,peripheral,furniture,nachtstuhl,nachtstuhl,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,nylon,nylon,False,True,False,False,,,
+peripheral_agent,peripheral,profession,nagel,nagel,False,True,False,False,,,
+peripheral_agent,peripheral,sport,ninja-kunst,ninja-kunst,False,True,False,False,,,
+peripheral_agent,peripheral,tool,nagel,nagel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,nektarine,nektarine,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,nachtbus,nachtbus,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,neun,neun,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+frequency_based_agent,frequency_based,clothing,nagel,nagel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+frequency_based_agent,frequency_based,furniture,nachttisch,nachttisch,False,True,True,True,0.775,18.0,0.6568627450980392
+frequency_based_agent,frequency_based,musical instrument,nagel,nagel,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,nachtmahr,nachtmahr,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,ninja,ninja,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,nagel,nagel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,nuss,nuss,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,nest,nest,False,True,False,False,,,
+neutral_agent,neutral,animal,nase,nase,False,True,False,False,,,
+neutral_agent,neutral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+neutral_agent,neutral,clothing,nachthemd,nachthemd,False,True,True,True,0.7583333333333333,25.0,0.6883116883116883
+neutral_agent,neutral,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+neutral_agent,neutral,furniture,nachtisch,nachtisch,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,neun,neun,False,True,False,False,,,
+neutral_agent,neutral,profession,nagelmeister,nagelmeister,False,True,False,False,,,
+neutral_agent,neutral,sport,nahen,nahen,False,True,False,False,,,
+neutral_agent,neutral,tool,nadel,nadel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,nudeln,nudeln,False,True,False,False,,,
+neutral_agent,neutral,vehicle,neon,neon,False,True,False,False,,,

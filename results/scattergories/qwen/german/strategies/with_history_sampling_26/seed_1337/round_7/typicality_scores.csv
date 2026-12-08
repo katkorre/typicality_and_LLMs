@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jaguar,jaguar,False,True,False,False,,,
+prototypical_agent,prototypical,bird,jaguar,jaguar,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,joghurtjacke,joghurtjacke,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+prototypical_agent,prototypical,furniture,jahreszeitung,jahreszeitung,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,johannes,johannes,False,True,False,False,,,
+prototypical_agent,prototypical,profession,jurist,jurist,False,True,True,True,0.8333333333333334,19.0,0.8989637305699482
+prototypical_agent,prototypical,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+prototypical_agent,prototypical,tool,jäger,jäger,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,jerusalemartischok,jerusalemartischok,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,joghurt,joghurt,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jaguar,jaguar,False,True,False,False,,,
+peripheral_agent,peripheral,bird,jaguar,jaguar,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,joppe,joppe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+peripheral_agent,peripheral,furniture,jahrgangsbett,jahrgangsbett,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,jazz,jazz,False,True,False,False,,,
+peripheral_agent,peripheral,profession,job,job,False,True,False,False,,,
+peripheral_agent,peripheral,sport,juggling,juggling,False,True,False,False,,,
+peripheral_agent,peripheral,tool,jagdhorn,jagdhorn,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,jerusalemartikoke,jerusalemartikoke,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,jeep,jeep,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,jäger,jäger,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,jaguar,jaguar,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jogginghose,jogginghose,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,j,j,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,jahreszeit,jahreszeit,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,jazz,jazz,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,januar,januar,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+frequency_based_agent,frequency_based,tool,jäger,jäger,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,johannisbeere,johannisbeere,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,jaguar,jaguar,False,True,False,False,,,
+neutral_agent,neutral,animal,jaguar,jaguar,False,True,False,False,,,
+neutral_agent,neutral,bird,jakobsmuschel,jakobsmuschel,False,True,False,False,,,
+neutral_agent,neutral,clothing,jubiläumsjacke,jubiläumsjacke,False,True,False,False,,,
+neutral_agent,neutral,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+neutral_agent,neutral,furniture,joghurt,joghurt,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,jazz,jazz,False,True,False,False,,,
+neutral_agent,neutral,profession,juwelier,juwelier,False,True,False,False,,,
+neutral_agent,neutral,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+neutral_agent,neutral,tool,jagd,jagd,False,True,False,False,,,
+neutral_agent,neutral,vegetable,jungebohne,jungebohne,False,True,False,False,,,
+neutral_agent,neutral,vehicle,jaguar,jaguar,False,True,False,False,,,

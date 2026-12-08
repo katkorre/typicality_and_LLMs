@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,avestruz,avestruz,False,True,True,True,0.4466666666666667,81.0,0.2
+prototypical_agent,prototypical,animal,araña,araña,False,True,True,True,0.49333333333333335,71.0,0.3
 prototypical_agent,prototypical,body part,ancla,ancla,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,aguayo,aguayo,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,altera,altera,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,aguante,aguante,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,alacena,alacena,False,True,True,True,0.3933333333333333,60.0,0.4
 prototypical_agent,prototypical,intelligence,atención,atención,False,True,True,True,0.7333333333333334,28.0,0.725
 peripheral_agent,peripheral,animal,anfípodo,anfípodo,False,True,False,False,,,
-peripheral_agent,peripheral,body part,aurícula,aurícula,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,argentería,argentería,False,True,False,False,,,
+peripheral_agent,peripheral,body part,aorta,aorta,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,argolla,argolla,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,araña,araña,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,artista,artista,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,avispón,avispón,False,True,False,False,,,
-frequency_based_agent,frequency_based,body part,aorta,aorta,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,albornoz,albornoz,False,True,True,True,0.3333333333333333,68.0,0.33
-frequency_based_agent,frequency_based,furniture,almohada,almohada,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,avisón,avisón,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,antebrazo,antebrazo,False,True,True,True,0.52,65.0,0.35353535353535354
+frequency_based_agent,frequency_based,clothing,áncora,áncora,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,aireador,aireador,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,aprendizaje,aprendizaje,False,True,False,False,,,
 neutral_agent,neutral,animal,avestruz,avestruz,False,True,True,True,0.4466666666666667,81.0,0.2
 neutral_agent,neutral,body part,ancla,ancla,False,True,False,False,,,
 neutral_agent,neutral,clothing,alpargata,alpargata,False,True,False,False,,,
 neutral_agent,neutral,furniture,aseo,aseo,False,True,False,False,,,
-neutral_agent,neutral,intelligence,aptitud,aptitud,False,True,False,False,,,
+neutral_agent,neutral,intelligence,aprendizaje,aprendizaje,False,True,False,False,,,

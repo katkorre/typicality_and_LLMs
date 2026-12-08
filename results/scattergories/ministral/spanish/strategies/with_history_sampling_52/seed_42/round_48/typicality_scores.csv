@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,hurón,hurón,False,True,False,False,,,
+prototypical_agent,prototypical,body part,hombrillo,hombrillo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,habaño,habaño,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,hasta,hasta,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,humanidad,humanidad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,horqueta,horqueta,False,True,False,False,,,
+peripheral_agent,peripheral,body part,hendidura,hendidura,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,harpía,harpía,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hacina,hacina,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,hermenotécnica,hermenotécnica,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
+frequency_based_agent,frequency_based,body part,haz,haz,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,hilo,hilo,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,hazmerreír,hazmerreír,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,híper,híper,False,True,False,False,,,
+neutral_agent,neutral,animal,horno,horno,False,True,False,False,,,
+neutral_agent,neutral,body part,hueco,hueco,False,True,False,False,,,
+neutral_agent,neutral,clothing,habito,habito,False,True,False,False,,,
+neutral_agent,neutral,furniture,haba,haba,False,True,False,False,,,
+neutral_agent,neutral,intelligence,historia,historia,False,True,True,True,0.3333333333333333,90.0,0.11

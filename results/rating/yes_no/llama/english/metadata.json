@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "english",
+    "limit": null,
+    "setting": "yes_no",
+    "answers": {
+      "yes": [
+        "Yes"
+      ],
+      "no": [
+        "No"
+      ]
+    },
+    "model": "llama",
+    "seeded": true,
+    "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "You are participating in a psychology experiment.\n\nIs \"{member}\" a prototypical example of the category \"{category}\"?\nRespond with ONLY one word: Yes or No.",
+    "category_names": null,
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-02T17:25:15+00:00",
+      "overwrite": false
+    }
+  ]
+}

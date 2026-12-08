@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,oruga,oruga,False,True,False,False,,,
+agent_0,,body part,ovillo,ovillo,False,True,False,False,,,
+agent_0,,clothing,overol,overol,False,True,False,False,,,
+agent_0,,furniture,órgano,órgano,False,True,False,False,,,
+agent_0,,intelligence,objetiva,objetiva,False,True,False,False,,,
+agent_1,,animal,oruga,oruga,False,True,False,False,,,
+agent_1,,body part,ovario,ovario,False,True,True,True,0.38666666666666666,87.0,0.13131313131313133
+agent_1,,clothing,oblea,oblea,False,True,False,False,,,
+agent_1,,furniture,óvalo,óvalo,False,True,False,False,,,
+agent_1,,intelligence,obsidiana,obsidiana,False,True,False,False,,,
+agent_2,,animal,órice,órice,False,True,False,False,,,
+agent_2,,body part,órbita,órbita,False,True,False,False,,,
+agent_2,,clothing,ojalá,ojalá,False,True,False,False,,,
+agent_2,,furniture,órdago,órdago,False,True,False,False,,,
+agent_2,,intelligence,objetiva,objetiva,False,True,False,False,,,
+agent_3,,animal,oso,oso,False,True,True,True,0.9466666666666667,6.0,0.95
+agent_3,,body part,órgano,órgano,False,True,False,False,,,
+agent_3,,clothing,overol,overol,False,True,False,False,,,
+agent_3,,furniture,otomana,otomana,False,True,False,False,,,
+agent_3,,intelligence,obsesión,obsesión,False,True,False,False,,,

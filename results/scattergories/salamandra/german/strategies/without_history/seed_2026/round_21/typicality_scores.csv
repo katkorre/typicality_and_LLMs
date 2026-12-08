@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,uhu,uhu,False,True,False,False,,,
+prototypical_agent,prototypical,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,umhang,umhang,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+prototypical_agent,prototypical,fruit,uva,uva,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,uhr,uhr,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,ukulele,ukulele,False,True,False,False,,,
+prototypical_agent,prototypical,profession,umzugshelfer,umzugshelfer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,unparteiisch,unparteiisch,False,True,False,False,,,
+prototypical_agent,prototypical,tool,uncategorized,uncategorized,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,unkraut,unkraut,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,unfall,unfall,False,True,False,False,,,
+peripheral_agent,peripheral,animal,uhu,uhu,False,True,False,False,,,
+peripheral_agent,peripheral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+peripheral_agent,peripheral,clothing,unterhose,unterhose,False,True,True,True,0.7916666666666666,18.0,0.7662337662337663
+peripheral_agent,peripheral,fruit,ungeheuer,ungeheuer,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,uhr,uhr,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ukulele,ukulele,False,True,False,False,,,
+peripheral_agent,peripheral,profession,unternehmer,unternehmer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,unfall,unfall,False,True,False,False,,,
+peripheral_agent,peripheral,tool,u-bohrmaschine,u-bohrmaschine,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,unkraut,unkraut,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+frequency_based_agent,frequency_based,animal,uhu,uhu,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+frequency_based_agent,frequency_based,clothing,umhang,umhang,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+frequency_based_agent,frequency_based,fruit,u-boot,u-boot,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,umhang,umhang,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ukulele,ukulele,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,unternehmer,unternehmer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,ufo,ufo,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,umschalter,umschalter,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,unkraut,unkraut,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,unfall,unfall,False,True,False,False,,,
+neutral_agent,neutral,animal,uhu,uhu,False,True,False,False,,,
+neutral_agent,neutral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+neutral_agent,neutral,clothing,umhang,umhang,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+neutral_agent,neutral,fruit,urbane plantage,urbane plantage,False,True,False,False,,,
+neutral_agent,neutral,furniture,umhang,umhang,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ukulele,ukulele,False,True,False,False,,,
+neutral_agent,neutral,profession,uhrmacher,uhrmacher,False,True,True,True,0.7416666666666667,54.0,0.7253886010362695
+neutral_agent,neutral,sport,usain bolt,usain bolt,False,True,False,False,,,
+neutral_agent,neutral,tool,uhr,uhr,False,True,False,False,,,
+neutral_agent,neutral,vegetable,ungeheuer,ungeheuer,False,True,False,False,,,
+neutral_agent,neutral,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456

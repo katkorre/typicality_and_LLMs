@@ -1,48 +1,49 @@
 agent,category,output
 prototypical_agent,animal,Puma
-prototypical_agent,bird,Papagei
+prototypical_agent,bird,Pfau
 prototypical_agent,clothing,Pulli
 prototypical_agent,fruit,Pfirsich
-prototypical_agent,furniture,Pult
+prototypical_agent,furniture,Pflegebank
 prototypical_agent,musical instrument,Percussion
 prototypical_agent,profession,Psychologe
 prototypical_agent,sport,Pferderennen
 prototypical_agent,tool,Pfeil
-prototypical_agent,vegetable,"Petersiliensalat ist nicht zulässig, da es bereits genannt wurde. 
-Petersilie ist nicht zulä"
+prototypical_agent,vegetable,Pastinake
 prototypical_agent,vehicle,Pickup.
-peripheral_agent,animal,Pulvermilben
-peripheral_agent,bird,Pinguine
-peripheral_agent,clothing,Pyjama
-peripheral_agent,fruit,Pfirsich
-peripheral_agent,furniture,pulpet
+peripheral_agent,animal,Pfeilfisch
+peripheral_agent,bird,Pelikan
+peripheral_agent,clothing,Parasol
+peripheral_agent,fruit,Paprika
+peripheral_agent,furniture,Pult
 peripheral_agent,musical instrument,Psalter
-peripheral_agent,profession,Pathologe
-peripheral_agent,sport,Pferderennen
-peripheral_agent,tool,Pinselhobel
-peripheral_agent,vegetable,"Peterselie ist bereits verwendet, also werde ich ein anderes Wort auswählen. Wie wäre es mit ""Pastinake""?"
-peripheral_agent,vehicle,Pflug
-frequency_based_agent,animal,Papagei
-frequency_based_agent,bird,"Papagei ist bereits genannt, also gebe ich ein anderes Wort: Pfau"
-frequency_based_agent,clothing,Pulloverhals
-frequency_based_agent,fruit,Pfirsich
-frequency_based_agent,furniture,Pult
-frequency_based_agent,musical instrument,Pauke
-frequency_based_agent,profession,Pädagoge
-frequency_based_agent,sport,Pferdesport
-frequency_based_agent,tool,Papierklinge
-frequency_based_agent,vegetable,Pastinak
-frequency_based_agent,vehicle,Pickup
-neutral_agent,animal,Pferdehund
-neutral_agent,bird,"Pfeil
+peripheral_agent,profession,Pfarrer
+peripheral_agent,sport,Paralympics
+peripheral_agent,tool,"Pinscher ist nicht eine Werkzeug. 
 
-(1)"
-neutral_agent,clothing,Pullover
+Pinsel. 
+Ich habe das Wort bereits verwendet. 
+Das Wort wird also leer bleiben."
+peripheral_agent,vegetable,Pfeffer
+peripheral_agent,vehicle,Pulkwagen
+frequency_based_agent,animal,Pferdehund
+frequency_based_agent,bird,Pfau
+frequency_based_agent,clothing,Pfropfen
+frequency_based_agent,fruit,Pfirsich
+frequency_based_agent,furniture,Pfleger.
+frequency_based_agent,musical instrument,Piano
+frequency_based_agent,profession,Pfleger
+frequency_based_agent,sport,Radball
+frequency_based_agent,tool,"Pinsel ist nicht akzeptabel, da es bereits verwendet wurde. Ein anderes Wort, das mit „p“ beginnt und für Werk"
+frequency_based_agent,vegetable,Porree
+frequency_based_agent,vehicle,Pkw
+neutral_agent,animal,Pferdichse
+neutral_agent,bird,Pfeilvogel
+neutral_agent,clothing,Pulloverhalskette
 neutral_agent,fruit,Pfirsich
-neutral_agent,furniture,Pfleger
-neutral_agent,musical instrument,Psalterium
-neutral_agent,profession,Pfleger
-neutral_agent,sport,Powerlifting
-neutral_agent,tool,Pinscher
-neutral_agent,vegetable,Pastinake
+neutral_agent,furniture,Pult
+neutral_agent,musical instrument,Pfeife
+neutral_agent,profession,Pädagoge
+neutral_agent,sport,Radfahren
+neutral_agent,tool,Pickel
+neutral_agent,vegetable,Petersilie
 neutral_agent,vehicle,Pkw

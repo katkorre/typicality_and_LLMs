@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,oso,oso,False,True,True,True,0.9466666666666667,6.0,0.95
+prototypical_agent,prototypical,body part,ojo,ojo,False,True,True,True,0.94,7.0,0.9393939393939394
+prototypical_agent,prototypical,clothing,olao,olao,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,orbe,orbe,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,optimista,optimista,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ostra,ostra,False,True,False,False,,,
+peripheral_agent,peripheral,body part,ola,ola,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,pantalón de orza,pantalón de orza,False,False,False,False,,,
+peripheral_agent,peripheral,furniture,olla,olla,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,obsesión,obsesión,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,oveja,oveja,False,True,True,True,0.94,7.0,0.94
+frequency_based_agent,frequency_based,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
+frequency_based_agent,frequency_based,clothing,opałka,opałka,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,oreja,oreja,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,objetivo,objetivo,False,True,False,False,,,
+neutral_agent,neutral,animal,ostra,ostra,False,True,False,False,,,
+neutral_agent,neutral,body part,pelota,pelota,False,False,False,False,,,
+neutral_agent,neutral,clothing,overol,overol,False,True,False,False,,,
+neutral_agent,neutral,furniture,ollas,ollas,False,True,False,False,,,
+neutral_agent,neutral,intelligence,obelisco,obelisco,False,True,False,False,,,

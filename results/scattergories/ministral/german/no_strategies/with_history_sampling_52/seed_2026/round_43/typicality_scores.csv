@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,putzsägezahnfisch,putzsägezahnfisch,False,True,False,False,,,
+agent_0,,bird,pfuhlschnepfe,pfuhlschnepfe,False,True,False,False,,,
+agent_0,,clothing,peignoir,peignoir,False,True,False,False,,,
+agent_0,,fruit,persimone,persimone,False,True,False,False,,,
+agent_0,,furniture,pultstuhl,pultstuhl,False,True,False,False,,,
+agent_0,,musical instrument,pianoquartett,pianoquartett,False,True,False,False,,,
+agent_0,,profession,prokurist,prokurist,False,True,False,False,,,
+agent_0,,sport,paracayak,paracayak,False,True,False,False,,,
+agent_0,,tool,pechhammer,pechhammer,False,True,False,False,,,
+agent_0,,vegetable,pak choi,pak choi,False,True,False,False,,,
+agent_0,,vehicle,paraglider,paraglider,False,True,False,False,,,
+agent_1,,animal,polarfuchs,polarfuchs,False,True,False,False,,,
+agent_1,,bird,purpurhuhn,purpurhuhn,False,True,False,False,,,
+agent_1,,clothing,petticoat,petticoat,False,True,False,False,,,
+agent_1,,fruit,physalis,physalis,False,True,True,True,0.4537037037037037,39.0,0.09523809523809523
+agent_1,,furniture,provenzalertisch,provenzalertisch,False,True,False,False,,,
+agent_1,,musical instrument,posaune,posaune,False,True,True,True,0.7916666666666666,10.0,0.75
+agent_1,,profession,podologe,podologe,False,True,False,False,,,
+agent_1,,sport,polo-asseln,polo-asseln,False,True,False,False,,,
+agent_1,,tool,pfeilspitze,pfeilspitze,False,True,False,False,,,
+agent_1,,vegetable,poireau,poireau,False,True,False,False,,,
+agent_1,,vehicle,pkw-patrouille,pkw-patrouille,False,True,False,False,,,
+agent_2,,animal,pinguin,pinguin,False,True,True,True,0.7666666666666666,43.0,0.6146788990825688
+agent_2,,bird,piro,piro,False,True,False,False,,,
+agent_2,,clothing,peplum,peplum,False,True,False,False,,,
+agent_2,,fruit,pfirsich,pfirsich,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+agent_2,,furniture,plafondlampe,plafondlampe,False,True,False,False,,,
+agent_2,,musical instrument,posaune,posaune,False,True,True,True,0.7916666666666666,10.0,0.75
+agent_2,,profession,pantoffelmacher,pantoffelmacher,False,True,False,False,,,
+agent_2,,sport,petanque,petanque,False,True,False,False,,,
+agent_2,,tool,pflugschar,pflugschar,False,True,False,False,,,
+agent_2,,vegetable,pastinakenstiel,pastinakenstiel,False,True,False,False,,,
+agent_2,,vehicle,pkw-sattelschlepper,pkw-sattelschlepper,False,True,False,False,,,
+agent_3,,animal,pinguin,pinguin,False,True,True,True,0.7666666666666666,43.0,0.6146788990825688
+agent_3,,bird,prachtfink,prachtfink,False,True,False,False,,,
+agent_3,,clothing,petticoat,petticoat,False,True,False,False,,,
+agent_3,,fruit,pfirsich,pfirsich,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+agent_3,,furniture,palliasse,palliasse,False,True,False,False,,,
+agent_3,,musical instrument,posaunenchor,posaunenchor,False,True,False,False,,,
+agent_3,,profession,pizzaiolo,pizzaiolo,False,True,False,False,,,
+agent_3,,sport,parasailing,parasailing,False,True,False,False,,,
+agent_3,,tool,pinselrolle,pinselrolle,False,True,False,False,,,
+agent_3,,vegetable,pampelmusenblüte,pampelmusenblüte,False,True,False,False,,,
+agent_3,,vehicle,pferdekutsche,pferdekutsche,False,True,False,False,,,

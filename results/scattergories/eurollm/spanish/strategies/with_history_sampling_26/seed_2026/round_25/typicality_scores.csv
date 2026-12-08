@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,zorro,zorro,False,True,True,True,0.9199999999999999,8.0,0.925
+prototypical_agent,prototypical,body part,zapato,zapato,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,zapatillas,zapatillas,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,zincero,zincero,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,zángano,zángano,False,True,False,False,,,
+peripheral_agent,peripheral,animal,zorrillo,zorrillo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,zancas,zancas,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,zapatilla,zapatilla,False,True,True,True,0.43333333333333335,51.0,0.485
+peripheral_agent,peripheral,furniture,zapatero,zapatero,False,True,True,True,0.5933333333333333,29.0,0.715
+peripheral_agent,peripheral,intelligence,zombificación,zombificación,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,zincita,zincita,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,zancudo,zancudo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,zapatilla,zapatilla,False,True,True,True,0.43333333333333335,51.0,0.485
+frequency_based_agent,frequency_based,furniture,zaguán,zaguán,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,zambullida,zambullida,False,True,False,False,,,
+neutral_agent,neutral,animal,zincoloce,zincoloce,False,True,False,False,,,
+neutral_agent,neutral,body part,zigoma,zigoma,False,True,False,False,,,
+neutral_agent,neutral,clothing,zapatilla,zapatilla,False,True,True,True,0.43333333333333335,51.0,0.485
+neutral_agent,neutral,furniture,zarcillo,zarcillo,False,True,False,False,,,
+neutral_agent,neutral,intelligence,zascas,zascas,False,True,False,False,,,

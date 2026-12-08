@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ardiente,ardiente,False,True,False,False,,,
+prototypical_agent,prototypical,body part,área muscular,área muscular,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,aguantes,aguantes,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,armón,armón,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,agama,agama,False,True,False,False,,,
+peripheral_agent,peripheral,body part,arete,arete,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,aguatillo,aguatillo,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+peripheral_agent,peripheral,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ardiente,ardiente,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,articulación,articulación,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+frequency_based_agent,frequency_based,furniture,armonioso,armonioso,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+neutral_agent,neutral,animal,antílope,antílope,False,True,False,False,,,
+neutral_agent,neutral,body part,ampolla,ampolla,False,True,False,False,,,
+neutral_agent,neutral,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+neutral_agent,neutral,furniture,armadillo,armadillo,False,True,False,False,,,
+neutral_agent,neutral,intelligence,adivinar,adivinar,False,True,False,False,,,

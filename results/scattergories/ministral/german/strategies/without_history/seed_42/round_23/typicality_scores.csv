@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,wölfin,wölfin,False,True,False,False,,,
+prototypical_agent,prototypical,bird,weihnachtsmannvogel,weihnachtsmannvogel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+prototypical_agent,prototypical,fruit,wassermelone,wassermelone,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+prototypical_agent,prototypical,furniture,wandschrank,wandschrank,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+prototypical_agent,prototypical,profession,wissenschaftler,wissenschaftler,False,True,False,False,,,
+prototypical_agent,prototypical,sport,wasserball,wasserball,False,True,True,True,0.7416666666666667,27.0,0.7244897959183674
+prototypical_agent,prototypical,tool,winde,winde,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,wirsing,wirsing,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,wagen,wagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,wisent,wisent,False,True,False,False,,,
+peripheral_agent,peripheral,bird,wachtelkönig,wachtelkönig,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+peripheral_agent,peripheral,fruit,wolfsbeere,wolfsbeere,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,wandregal,wandregal,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+peripheral_agent,peripheral,profession,wanderprediger,wanderprediger,False,True,False,False,,,
+peripheral_agent,peripheral,sport,wasserspringen,wasserspringen,False,True,True,True,0.4215686274509804,76.0,0.23469387755102042
+peripheral_agent,peripheral,tool,wasserwaage,wasserwaage,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,wassermelone,wassermelone,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,wasserfahrzeug,wasserfahrzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,walfisch,walfisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,wachtel,wachtel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,westen,westen,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+frequency_based_agent,frequency_based,furniture,wandregal,wandregal,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,wandflöte,wandflöte,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,wirt,wirt,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,wasserball,wasserball,False,True,True,True,0.7416666666666667,27.0,0.7244897959183674
+frequency_based_agent,frequency_based,tool,wasserwaage,wasserwaage,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,weißkohl,weißkohl,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+frequency_based_agent,frequency_based,vehicle,wagen,wagen,False,True,False,False,,,
+neutral_agent,neutral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+neutral_agent,neutral,bird,wachtel,wachtel,False,True,False,False,,,
+neutral_agent,neutral,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+neutral_agent,neutral,fruit,wassermelone,wassermelone,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+neutral_agent,neutral,furniture,wandschrank,wandschrank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+neutral_agent,neutral,profession,werkzeugmacher,werkzeugmacher,False,True,False,False,,,
+neutral_agent,neutral,sport,wasserspringen,wasserspringen,False,True,True,True,0.4215686274509804,76.0,0.23469387755102042
+neutral_agent,neutral,tool,wasserwaage,wasserwaage,False,True,False,False,,,
+neutral_agent,neutral,vegetable,wirsing,wirsing,False,True,False,False,,,
+neutral_agent,neutral,vehicle,wagen,wagen,False,True,False,False,,,

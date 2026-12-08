@@ -1,6 +1,6 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
-agent_0,,bird,geier,geier,False,True,True,True,0.7368421052631579,38.0,0.45588235294117646
+agent_0,,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
 agent_0,,clothing,gürtel,gürtel,False,True,False,False,,,
 agent_0,,fruit,gurke,gurke,False,True,False,False,,,
 agent_0,,furniture,gartenmöbel,gartenmöbel,False,True,False,False,,,
@@ -16,13 +16,13 @@ agent_1,,clothing,gewand,gewand,False,True,False,False,,,
 agent_1,,fruit,guave,guave,False,True,False,False,,,
 agent_1,,furniture,gestell,gestell,False,True,False,False,,,
 agent_1,,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
-agent_1,,profession,grafiker,grafiker,False,True,False,False,,,
+agent_1,,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
 agent_1,,sport,golf,golf,False,True,False,False,,,
 agent_1,,tool,gießkanne,gießkanne,False,True,False,False,,,
 agent_1,,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
 agent_1,,vehicle,geländewagen,geländewagen,False,True,False,False,,,
 agent_2,,animal,gazelle,gazelle,False,True,True,True,0.65,78.0,0.29357798165137616
-agent_2,,bird,geier,geier,False,True,True,True,0.7368421052631579,38.0,0.45588235294117646
+agent_2,,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
 agent_2,,clothing,gewand,gewand,False,True,False,False,,,
 agent_2,,fruit,gurke,gurke,False,True,False,False,,,
 agent_2,,furniture,gartenmöbel,gartenmöbel,False,True,False,False,,,

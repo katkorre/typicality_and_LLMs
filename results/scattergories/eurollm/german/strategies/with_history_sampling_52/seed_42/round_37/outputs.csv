@@ -1,0 +1,48 @@
+agent,category,output
+prototypical_agent,animal,Vogel
+prototypical_agent,bird,Vogelbeere
+prototypical_agent,clothing,Veste
+prototypical_agent,fruit,Vogelbeere
+prototypical_agent,furniture,Vitrine
+prototypical_agent,musical instrument,Violine
+prototypical_agent,profession,Vertragsabwicklerin
+prototypical_agent,sport,Volleyball
+prototypical_agent,tool,Vibrationshammer
+prototypical_agent,vegetable,Verwandtschaftliche pflanze
+prototypical_agent,vehicle,Vogelschwarm
+peripheral_agent,animal,"Vogel (wiederverwendet, daher 0 Punkte)"
+peripheral_agent,bird,Vogelbeere
+peripheral_agent,clothing,Vogelschnabelschuhe
+peripheral_agent,fruit,vibrationelle Frucht
+peripheral_agent,furniture,Vitrine
+peripheral_agent,musical instrument,Vibraphon
+peripheral_agent,profession,Verkaufsleiterin
+peripheral_agent,sport,Vogelschiessen
+peripheral_agent,tool,Verschraubungstool
+peripheral_agent,vegetable,Vegetarisch
+peripheral_agent,vehicle,Vogelschwarm
+frequency_based_agent,animal,Vogel
+frequency_based_agent,bird,"Vogel  
+
+*(0 Punkte, da „Vogel“ bereits in der Kategorie „Vogel“ verwendet wurde.)*"
+frequency_based_agent,clothing,veste
+frequency_based_agent,fruit,Vogelbeere
+frequency_based_agent,furniture,Vitrine
+frequency_based_agent,musical instrument,vibraphon
+frequency_based_agent,profession,Verkäuferin
+frequency_based_agent,sport,Volleyball
+frequency_based_agent,tool,Vibrator
+frequency_based_agent,vegetable,Verwandte pflanze
+frequency_based_agent,vehicle,Verwandtschaft
+neutral_agent,animal,Wildschwein
+neutral_agent,bird,Vogelspinne
+neutral_agent,clothing,veste
+neutral_agent,fruit,"Vibration  
+*(20 Punkte, da einzigartig)*"
+neutral_agent,furniture,Vitrine
+neutral_agent,musical instrument,Vibraphon
+neutral_agent,profession,Volkswirtin
+neutral_agent,sport,Vergnügungsparkfahrten
+neutral_agent,tool,Vibrationshammer
+neutral_agent,vegetable,Vorgemüse
+neutral_agent,vehicle,Vormwagen

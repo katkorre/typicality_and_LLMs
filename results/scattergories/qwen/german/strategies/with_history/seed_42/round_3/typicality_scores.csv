@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,aal,aal,False,True,True,True,0.7017543859649124,58.0,0.47706422018348627
+prototypical_agent,prototypical,bird,aalrauber,aalrauber,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,anzug,anzug,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+prototypical_agent,prototypical,fruit,apfel,apfel,False,True,True,True,0.9916666666666667,1.0,1.0
+prototypical_agent,prototypical,furniture,arm,arm,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+prototypical_agent,prototypical,profession,architekt,architekt,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+prototypical_agent,prototypical,sport,atletik,atletik,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ameisenstab,ameisenstab,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,apfel,apfel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,auto,auto,False,True,True,True,1.0,1.0,0.9772727272727273
+peripheral_agent,peripheral,animal,alligator,alligator,False,True,False,False,,,
+peripheral_agent,peripheral,bird,ampel,ampel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,achselkappe,achselkappe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ananas,ananas,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+peripheral_agent,peripheral,furniture,aktenordner,aktenordner,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+peripheral_agent,peripheral,profession,architekt,architekt,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+peripheral_agent,peripheral,sport,aqua-gymnastik,aqua-gymnastik,False,True,False,False,,,
+peripheral_agent,peripheral,tool,axt,axt,False,True,True,True,0.9666666666666667,2.0,0.9803921568627451
+peripheral_agent,peripheral,vegetable,aubergine,aubergine,False,True,True,True,0.75,30.0,0.43137254901960786
+peripheral_agent,peripheral,vehicle,ampel,ampel,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,aal,aal,False,True,True,True,0.7017543859649124,58.0,0.47706422018348627
+frequency_based_agent,frequency_based,bird,aalrauche,aalrauche,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,achsel,achsel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,apfel,apfel,False,True,True,True,0.9916666666666667,1.0,1.0
+frequency_based_agent,frequency_based,furniture,ampel,ampel,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+frequency_based_agent,frequency_based,profession,architekt,architekt,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+frequency_based_agent,frequency_based,sport,abseits,abseits,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,axt,axt,False,True,True,True,0.9666666666666667,2.0,0.9803921568627451
+frequency_based_agent,frequency_based,vegetable,apfel,apfel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,auto,auto,False,True,True,True,1.0,1.0,0.9772727272727273
+neutral_agent,neutral,animal,affen,affen,False,True,False,False,,,
+neutral_agent,neutral,bird,aasgeier,aasgeier,False,True,False,False,,,
+neutral_agent,neutral,clothing,anzug,anzug,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+neutral_agent,neutral,fruit,ananas,ananas,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+neutral_agent,neutral,furniture,aktenkiste,aktenkiste,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+neutral_agent,neutral,profession,architekt,architekt,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+neutral_agent,neutral,sport,aerobic,aerobic,False,True,True,True,0.6228070175438597,48.0,0.5153061224489796
+neutral_agent,neutral,tool,ampel,ampel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,apfel,apfel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,auto,auto,False,True,True,True,1.0,1.0,0.9772727272727273

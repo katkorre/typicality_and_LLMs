@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,fuchselschwein,fuchselschwein,False,True,False,False,,,
 prototypical_agent,prototypical,bird,falke,falke,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
-prototypical_agent,prototypical,clothing,fadenhemd,fadenhemd,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,fadenband,fadenband,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,fraise,fraise,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,fernsehsessel,fernsehsessel,False,True,False,False,,,
-prototypical_agent,prototypical,musical instrument,flügelhorn,flügelhorn,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,fernsehgerät,fernsehgerät,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,flügel,flügel,False,True,False,False,,,
 prototypical_agent,prototypical,profession,fachlehrer,fachlehrer,False,True,False,False,,,
 prototypical_agent,prototypical,sport,feldhockey,feldhockey,False,True,False,False,,,
 prototypical_agent,prototypical,tool,förderpumpe,förderpumpe,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
 prototypical_agent,prototypical,vehicle,fernbus,fernbus,False,True,False,False,,,
-peripheral_agent,peripheral,animal,fadenwal,fadenwal,False,True,False,False,,,
+peripheral_agent,peripheral,animal,floh,floh,False,True,False,False,,,
 peripheral_agent,peripheral,bird,flamingo,flamingo,False,True,True,True,0.6416666666666667,59.0,0.14705882352941177
-peripheral_agent,peripheral,clothing,flohkragen,flohkragen,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,flohmannschaftskleidung,flohmannschaftskleidung,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,fraises,fraises,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,falttisch,falttisch,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,fernhorn,fernhorn,False,True,False,False,,,
-peripheral_agent,peripheral,profession,flottenleiter,flottenleiter,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,fidel,fidel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,forscher,forscher,False,True,True,True,0.5083333333333333,166.0,0.13989637305699482
 peripheral_agent,peripheral,sport,feldhockey,feldhockey,False,True,False,False,,,
 peripheral_agent,peripheral,tool,förderpumpe,förderpumpe,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
-peripheral_agent,peripheral,vehicle,flugzeug,flugzeug,False,True,True,True,1.0,1.0,0.9772727272727273
-frequency_based_agent,frequency_based,animal,fuchselschwein,fuchselschwein,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,flussboot,flussboot,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,frettchen,frettchen,False,True,True,True,0.5350877192982456,98.0,0.11009174311926606
 frequency_based_agent,frequency_based,bird,falken,falken,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,fleece,fleece,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,fenchel,fenchel,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,fußbank,fußbank,False,True,False,False,,,
-frequency_based_agent,frequency_based,musical instrument,fender,fender,False,True,False,False,,,
-frequency_based_agent,frequency_based,profession,führer,führer,False,True,False,False,,,
-frequency_based_agent,frequency_based,sport,fahrradrennen,fahrradrennen,False,True,True,True,0.7083333333333334,37.0,0.6326530612244898
-frequency_based_agent,frequency_based,tool,förderpumpe,förderpumpe,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,furnier,furnier,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,fidel,fidel,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,fabrikarbeiter,fabrikarbeiter,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,fussball,fussball,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
 frequency_based_agent,frequency_based,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
-frequency_based_agent,frequency_based,vehicle,fernbus,fernbus,False,True,False,False,,,
-neutral_agent,neutral,animal,frettchen,frettchen,False,True,True,True,0.5350877192982456,98.0,0.11009174311926606
-neutral_agent,neutral,bird,fink,fink,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
-neutral_agent,neutral,clothing,fleece,fleece,False,True,False,False,,,
-neutral_agent,neutral,fruit,fenchel,fenchel,False,True,False,False,,,
-neutral_agent,neutral,furniture,fernsessel,fernsessel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,fahrrad,fahrrad,False,True,True,True,0.9,12.0,0.75
+neutral_agent,neutral,animal,fisch,fisch,False,True,True,True,0.9298245614035089,14.0,0.8807339449541285
+neutral_agent,neutral,bird,flamingo,flamingo,False,True,True,True,0.6416666666666667,59.0,0.14705882352941177
+neutral_agent,neutral,clothing,federkleid,federkleid,False,True,False,False,,,
+neutral_agent,neutral,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+neutral_agent,neutral,furniture,federkiste,federkiste,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
-neutral_agent,neutral,profession,facharbeiter,facharbeiter,False,True,False,False,,,
+neutral_agent,neutral,profession,förster,förster,False,True,True,True,0.7666666666666666,40.0,0.7927461139896373
 neutral_agent,neutral,sport,feldhockey,feldhockey,False,True,False,False,,,
-neutral_agent,neutral,tool,förderpfeil,förderpfeil,False,True,False,False,,,
+neutral_agent,neutral,tool,fahrradkurbel,fahrradkurbel,False,True,False,False,,,
 neutral_agent,neutral,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
-neutral_agent,neutral,vehicle,fahrerhaus,fahrerhaus,False,True,False,False,,,
+neutral_agent,neutral,vehicle,fahrradmotorrad,fahrradmotorrad,False,True,False,False,,,

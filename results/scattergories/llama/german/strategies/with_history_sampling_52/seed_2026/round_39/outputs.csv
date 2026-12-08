@@ -1,51 +1,45 @@
 agent,category,output
-prototypical_agent,animal,Schimpanse
+prototypical_agent,animal,Schwein
 prototypical_agent,bird,Schwalbe
 prototypical_agent,clothing,Sonnenschirm
 prototypical_agent,fruit,Sorbe
-prototypical_agent,furniture,"Schublade ist bereits verwendet, also werde ich ein anderes Wort auswählen: Schlafzimmer"
-prototypical_agent,musical instrument,Schalmei
-prototypical_agent,profession,Sportlehrer
-prototypical_agent,sport,Schwimmen
+prototypical_agent,furniture,Schublade
+prototypical_agent,musical instrument,Schrankpiano
+prototypical_agent,profession,Sozialarbeiter
+prototypical_agent,sport,Tennis
 prototypical_agent,tool,Säge
-prototypical_agent,vegetable,Schnitzel
+prototypical_agent,vegetable,Schnitzel.
 prototypical_agent,vehicle,Schnellboot
-peripheral_agent,animal,Schildkröte
-peripheral_agent,bird,Sperlingsvogel
-peripheral_agent,clothing,"Schnürsenneleisen ist nicht gültig. 
-Sicherheitsweste"
-peripheral_agent,fruit,Sellerie
-peripheral_agent,furniture,Sesselstuhl
-peripheral_agent,musical instrument,Sitar
-peripheral_agent,profession,Sandarbeiter
-peripheral_agent,sport,Schach
-peripheral_agent,tool,Schieber
-peripheral_agent,vegetable,"Sellerie ist bereits verwendet, also muss ich ein anderes Wort finden. Senf und Spinat sind ebenfalls nicht geeignet, da sie bereits verwendet"
-peripheral_agent,vehicle,Schlittenrampe
-frequency_based_agent,animal,Schweinbär
-frequency_based_agent,bird,Schwalbe
-frequency_based_agent,clothing,Schuh
-frequency_based_agent,fruit,Schweinchenapfel
+peripheral_agent,animal,Schleimwanze
+peripheral_agent,bird,Seidenschnäbler
+peripheral_agent,clothing,Schleppe
+peripheral_agent,fruit,Spindelapfel
+peripheral_agent,furniture,Schubladen
+peripheral_agent,musical instrument,Saitenharfe
+peripheral_agent,profession,Sozialwissenschaftler
+peripheral_agent,sport,Stockschachern
+peripheral_agent,tool,Sägefischhaken
+peripheral_agent,vegetable,Sauerampfer
+peripheral_agent,vehicle,Segelboot
+frequency_based_agent,animal,Schwanz
+frequency_based_agent,bird,Sperling
+frequency_based_agent,clothing,Schaline
+frequency_based_agent,fruit,Sauerkirsche ist bereits verwendet. Ich brauche ein anderes Wort. Wie wäre es mit Schlehen?
 frequency_based_agent,furniture,Schublade
-frequency_based_agent,musical instrument,Schalmei
-frequency_based_agent,profession,Sportlehrer
-frequency_based_agent,sport,Sportwagen
-frequency_based_agent,tool,"Schraubenzieher ist bereits verwendet. 
-Sägehammer ist bereits verwendet.
-Säge ist bereits verwendet.
-Sägeblatt ist bereits"
+frequency_based_agent,musical instrument,Schellenge
+frequency_based_agent,profession,Sänger
+frequency_based_agent,sport,Ski.
+frequency_based_agent,tool,Schraubenzieher
 frequency_based_agent,vegetable,Schalotten.
-frequency_based_agent,vehicle,Sportwagen
-neutral_agent,animal,Schweifohr
-neutral_agent,bird,Sperling
+frequency_based_agent,vehicle,Schubkarre
+neutral_agent,animal,Schweinswal
+neutral_agent,bird,Schwalbe
 neutral_agent,clothing,Schmuck
-neutral_agent,fruit,Sorbe
-neutral_agent,furniture,Schubladentüren
-neutral_agent,musical instrument,"Schell
-
-(Punktzahl bleibt bei 2745)"
-neutral_agent,profession,Schlachter
-neutral_agent,sport,Staffellauf
-neutral_agent,tool,Säge
-neutral_agent,vegetable,Sprossen
-neutral_agent,vehicle,Schubkarre
+neutral_agent,fruit,"Sternobirne ist bereits verwendet, also wähle ich ein anderes Wort: Schlehen ist auch bereits verwendet, also wähle ich"
+neutral_agent,furniture,Schublade
+neutral_agent,musical instrument,Saitenharfe
+neutral_agent,profession,Soziologe
+neutral_agent,sport,Schießen
+neutral_agent,tool,Sägefutterhalter
+neutral_agent,vegetable,Sellerie
+neutral_agent,vehicle,Sportwagen

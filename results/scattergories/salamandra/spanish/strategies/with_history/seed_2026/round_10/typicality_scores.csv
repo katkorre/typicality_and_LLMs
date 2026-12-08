@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+prototypical_agent,prototypical,body part,paladar,paladar,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pantalón,pantalón,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,pedestal,pedestal,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,programa,programa,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+peripheral_agent,peripheral,body part,pez,pez,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,pulóver,pulóver,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pared,pared,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,problema,problema,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+frequency_based_agent,frequency_based,body part,pulgar,pulgar,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pendiente,pendiente,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,patrón,patrón,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,problema,problema,False,True,False,False,,,
+neutral_agent,neutral,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+neutral_agent,neutral,body part,pezón,pezón,False,True,False,False,,,
+neutral_agent,neutral,clothing,pernera,pernera,False,True,False,False,,,
+neutral_agent,neutral,furniture,poltrona,poltrona,False,True,False,False,,,
+neutral_agent,neutral,intelligence,piensa,piensa,False,True,False,False,,,

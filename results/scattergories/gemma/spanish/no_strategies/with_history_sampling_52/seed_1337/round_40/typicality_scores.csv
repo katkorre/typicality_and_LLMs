@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,bisonte,bisonte,False,True,False,False,,,
+agent_0,,animal,babirusa,babirusa,False,True,False,False,,,
 agent_0,,body part,bazo,bazo,False,True,False,False,,,
-agent_0,,clothing,bermuda,bermuda,False,True,False,False,,,
-agent_0,,furniture,buje,buje,False,True,False,False,,,
-agent_0,,intelligence,brain,brain,False,True,False,False,,,
+agent_0,,clothing,blazer,blazer,False,True,False,False,,,
+agent_0,,furniture,buffet,buffet,False,True,False,False,,,
+agent_0,,intelligence,búho,búho,False,True,False,False,,,
 agent_1,,animal,bisonte,bisonte,False,True,False,False,,,
 agent_1,,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
-agent_1,,clothing,bermuda,bermuda,False,True,False,False,,,
-agent_1,,furniture,burete,burete,False,True,False,False,,,
+agent_1,,clothing,blusa,blusa,False,True,True,True,0.7933333333333333,17.0,0.84
+agent_1,,furniture,buffet,buffet,False,True,False,False,,,
 agent_1,,intelligence,búsqueda,búsqueda,False,True,False,False,,,
 agent_2,,animal,bisonte,bisonte,False,True,False,False,,,
 agent_2,,body part,bazo,bazo,False,True,False,False,,,
-agent_2,,clothing,bermudas,bermudas,False,True,True,True,0.42,55.0,0.46
-agent_2,,furniture,burete,burete,False,True,False,False,,,
+agent_2,,clothing,blazer,blazer,False,True,False,False,,,
+agent_2,,furniture,buffet,buffet,False,True,False,False,,,
 agent_2,,intelligence,bravura,bravura,False,True,False,False,,,
-agent_3,,animal,buitre,buitre,False,True,True,True,0.43333333333333335,84.0,0.165
+agent_3,,animal,bisonte,bisonte,False,True,False,False,,,
 agent_3,,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
-agent_3,,clothing,bermuda,bermuda,False,True,False,False,,,
+agent_3,,clothing,blusa,blusa,False,True,True,True,0.7933333333333333,17.0,0.84
 agent_3,,furniture,billar,billar,False,True,False,False,,,
 agent_3,,intelligence,búsqueda,búsqueda,False,True,False,False,,,

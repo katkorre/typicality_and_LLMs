@@ -2,18 +2,18 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
 prototypical_agent,prototypical,body part,ojo,ojo,False,False,True,False,,,
 prototypical_agent,prototypical,clothing,equís,equís,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,escritorio,escritorio,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,espejo,espejo,False,True,True,True,0.5933333333333333,29.0,0.715
 prototypical_agent,prototypical,intelligence,einstein,einstein,False,True,False,False,,,
 peripheral_agent,peripheral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
 peripheral_agent,peripheral,body part,ejérculo,ejérculo,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,esmóquinas,esmóquinas,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,elegante,elegante,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,espejo,espejo,False,True,True,True,0.5933333333333333,29.0,0.715
-peripheral_agent,peripheral,intelligence,energía cerebral,energía cerebral,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,einstein,einstein,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
 frequency_based_agent,frequency_based,body part,ojo,ojo,False,False,True,False,,,
-frequency_based_agent,frequency_based,clothing,elegante,elegante,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,escritorio,escritorio,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,educado,educado,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,eléctrico,eléctrico,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,espejo,espejo,False,True,True,True,0.5933333333333333,29.0,0.715
+frequency_based_agent,frequency_based,intelligence,estudio,estudio,False,True,False,False,,,
 neutral_agent,neutral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
 neutral_agent,neutral,body part,estómago,estómago,False,True,True,True,0.64,44.0,0.5656565656565656
 neutral_agent,neutral,clothing,escarlatina,escarlatina,False,True,False,False,,,

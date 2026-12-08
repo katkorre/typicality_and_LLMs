@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,cerebro,cerebro,False,True,True,True,0.5466666666666667,56.0,0.4393939393939394
+prototypical_agent,prototypical,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+prototypical_agent,prototypical,furniture,coche,coche,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+peripheral_agent,peripheral,animal,canguro,canguro,False,True,True,True,0.48666666666666664,72.0,0.27
+peripheral_agent,peripheral,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
+peripheral_agent,peripheral,clothing,calcetín,calcetín,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+peripheral_agent,peripheral,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+frequency_based_agent,frequency_based,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+frequency_based_agent,frequency_based,furniture,camilla,camilla,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+neutral_agent,neutral,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+neutral_agent,neutral,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
+neutral_agent,neutral,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+neutral_agent,neutral,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+neutral_agent,neutral,intelligence,ciencia,ciencia,False,True,True,True,0.6933333333333334,38.0,0.63

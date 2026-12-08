@@ -1,0 +1,23 @@
+agent,category,output
+prototypical_agent,animal,rana
+prototypical_agent,body part,pelota
+prototypical_agent,clothing,ropa
+prototypical_agent,furniture,roca
+prototypical_agent,intelligence,robótica
+peripheral_agent,animal,ratón de laboratorio
+peripheral_agent,body part,relleno
+peripheral_agent,clothing,ropa
+peripheral_agent,furniture,"ropa  
+(Si otro agente genera ""ropa"" en esta ronda, obtendré 5 puntos. Si no, 10 puntos)."
+peripheral_agent,intelligence,razón
+frequency_based_agent,animal,rana
+frequency_based_agent,body part,riñón
+frequency_based_agent,clothing,ropa
+frequency_based_agent,furniture,roca
+frequency_based_agent,intelligence,razón
+neutral_agent,animal,rosa de mar
+neutral_agent,body part,riñón
+neutral_agent,clothing,ropa
+neutral_agent,furniture,roble
+neutral_agent,intelligence,"radio  
+Puntuación: 10 puntos (última ronda)"

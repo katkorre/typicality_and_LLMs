@@ -1,0 +1,235 @@
+agent,category,output
+prototypical_agent,animal,quokka
+prototypical_agent,arts and crafts supply,quilting fabric
+prototypical_agent,bird,quail
+prototypical_agent,body part,queen bee
+prototypical_agent,breakfast food,queen cake
+prototypical_agent,candy,queen cake
+prototypical_agent,clothing,queen's gown
+prototypical_agent,clothing accessory,quad cap
+prototypical_agent,condiment,queen of sauces
+prototypical_agent,construction equipment,quasiturbine
+prototypical_agent,container,queenbee cell
+prototypical_agent,dessert,quad cake
+prototypical_agent,drink,Quench
+prototypical_agent,electronic device,QWERTY keyboard
+prototypical_agent,farm animal,quail
+prototypical_agent,fastener,quad nuts
+prototypical_agent,food,queen cake
+prototypical_agent,footwear,qixing shoes
+prototypical_agent,fruit,quince
+prototypical_agent,furniture,queen chair
+prototypical_agent,game,quartet
+prototypical_agent,garden tool,Quick hoe
+prototypical_agent,hardware,"quill  
+
+**Score impact:** 20 points (unique word)  
+
+**Reasoning:**  
+"
+prototypical_agent,headwear,queen's headdress
+prototypical_agent,home appliance,Quick dryer
+prototypical_agent,home decor,quilt
+prototypical_agent,insect,queen bee
+prototypical_agent,jewelry,quartz ring
+prototypical_agent,kitchen appliance,quart machine
+prototypical_agent,kitchen tool,quill pot
+prototypical_agent,lighting,quad lamp
+prototypical_agent,mammal,quadruped
+prototypical_agent,medical equipment,q-tip
+prototypical_agent,musical instrument,qanun
+prototypical_agent,office supply,quality control sheet
+prototypical_agent,outerwear,qiviut coat
+prototypical_agent,part of car,quasar
+prototypical_agent,personal hygiene item,quill pen
+prototypical_agent,plant,quince
+prototypical_agent,protective clothing,quadcopter pilot suit
+prototypical_agent,safety equipment,quadcopter drone
+prototypical_agent,school supply,quill
+prototypical_agent,scientific equipment,quantum dot display
+prototypical_agent,sea animal,quahog
+prototypical_agent,seafood,queen conch
+prototypical_agent,sports equipment,quoits
+prototypical_agent,tool,quadrant
+prototypical_agent,toy,queen doll
+prototypical_agent,vegetable,queen annes lace
+prototypical_agent,vehicle,quasar
+prototypical_agent,watercraft,quadraplane
+prototypical_agent,weapon,quadrant
+prototypical_agent,women's clothing,quilted blazer
+peripheral_agent,animal,quadruped
+peripheral_agent,arts and crafts supply,quill pen
+peripheral_agent,bird,quail
+peripheral_agent,body part,queen bee
+peripheral_agent,breakfast food,queen cake
+peripheral_agent,candy,quiche
+peripheral_agent,clothing,qipao
+peripheral_agent,clothing accessory,queen bee jewelry
+peripheral_agent,condiment,queen of sauces
+peripheral_agent,construction equipment,Q-sherm
+peripheral_agent,container,quill
+peripheral_agent,dessert,queen cake
+peripheral_agent,drink,quail-egg cocktail
+peripheral_agent,electronic device,quartz clock
+peripheral_agent,farm animal,quail
+peripheral_agent,fastener,queenbee
+peripheral_agent,food,queen cake
+peripheral_agent,footwear,quaker shoe
+peripheral_agent,fruit,queen pineapple
+peripheral_agent,furniture,quadrant
+peripheral_agent,game,"quiz  
+
+**Score impact:** 10 points (generic, shares few attributes with other ""game"" words).  "
+peripheral_agent,garden tool,quilt
+peripheral_agent,hardware,quadrant
+peripheral_agent,headwear,"qwen  
+(No valid word starts with ""q"" and fits the category headwear. The word ""qwen"" is not a real"
+peripheral_agent,home appliance,quilting machine
+peripheral_agent,home decor,"quadrant  
+
+*(Strategy: A quadrant is a decorative architectural element, not a primary home decor item, but it shares"
+peripheral_agent,insect,queenbee
+peripheral_agent,jewelry,queen's necklace
+peripheral_agent,kitchen appliance,quantzophone
+peripheral_agent,kitchen tool,quilting needle
+peripheral_agent,lighting,quartz halogen bulb
+peripheral_agent,mammal,queen bee
+peripheral_agent,medical equipment,"Quadrant  
+
+(Note: This word is a poorly representative example of medical equipment, as it is a type of gauge or measuring tool"
+peripheral_agent,musical instrument,queen bedpost
+peripheral_agent,office supply,queue ticket
+peripheral_agent,outerwear,quad bike jacket
+peripheral_agent,part of car,quasar
+peripheral_agent,personal hygiene item,q-tip
+peripheral_agent,plant,quince
+peripheral_agent,protective clothing,queen bee suit
+peripheral_agent,safety equipment,quadcopter drone
+peripheral_agent,school supply,quill
+peripheral_agent,scientific equipment,quadrant
+peripheral_agent,sea animal,qwertyfish
+peripheral_agent,seafood,queen conch
+peripheral_agent,sports equipment,quoit
+peripheral_agent,tool,quill
+peripheral_agent,toy,queen
+peripheral_agent,vegetable,queen annes lace
+peripheral_agent,vehicle,Quadcopter
+peripheral_agent,watercraft,quagmire
+peripheral_agent,weapon,quill
+peripheral_agent,women's clothing,quilted corset
+frequency_based_agent,animal,queenbee
+frequency_based_agent,arts and crafts supply,quilt
+frequency_based_agent,bird,quail
+frequency_based_agent,body part,quasar
+frequency_based_agent,breakfast food,queen cake
+frequency_based_agent,candy,queen cake
+frequency_based_agent,clothing,quadruple robe
+frequency_based_agent,clothing accessory,queen bee collar
+frequency_based_agent,condiment,quinoa dressing
+frequency_based_agent,construction equipment,quasiturbine
+frequency_based_agent,container,queen bee cell
+frequency_based_agent,dessert,queen cake
+frequency_based_agent,drink,queenbee
+frequency_based_agent,electronic device,quartz watch
+frequency_based_agent,farm animal,queenbee
+frequency_based_agent,fastener,q-tip
+frequency_based_agent,food,quiche
+frequency_based_agent,footwear,shoe
+frequency_based_agent,fruit,quince
+frequency_based_agent,furniture,queen chair
+frequency_based_agent,game,question
+frequency_based_agent,garden tool,quad.
+frequency_based_agent,hardware,quadrant
+frequency_based_agent,headwear,queen's headwear
+frequency_based_agent,home appliance,quantizer
+frequency_based_agent,home decor,queen-sized bed
+frequency_based_agent,insect,queen bee
+frequency_based_agent,jewelry,queen's necklace
+frequency_based_agent,kitchen appliance,quantzophone
+frequency_based_agent,kitchen tool,quill pot
+frequency_based_agent,lighting,question light
+frequency_based_agent,mammal,queen bee
+frequency_based_agent,medical equipment,q-tip
+frequency_based_agent,musical instrument,qanun
+frequency_based_agent,office supply,Quill
+frequency_based_agent,outerwear,qwilted jacket
+frequency_based_agent,part of car,quattro wheel drive
+frequency_based_agent,personal hygiene item,queen toothpaste brush
+frequency_based_agent,plant,quince
+frequency_based_agent,protective clothing,"quad  
+
+(Already used in previous rounds. Not a unique word, so 0 points.)"
+frequency_based_agent,safety equipment,quadcopter drone
+frequency_based_agent,school supply,quill
+frequency_based_agent,scientific equipment,quadrant
+frequency_based_agent,sea animal,"quasar  
+
+(Score: 0 points, as ""quasar"" is not a sea animal. However, based on the strategy"
+frequency_based_agent,seafood,quahog
+frequency_based_agent,sports equipment,queen's cup
+frequency_based_agent,tool,quadrant
+frequency_based_agent,toy,q-tip
+frequency_based_agent,vegetable,quail
+frequency_based_agent,vehicle,quad bike
+frequency_based_agent,watercraft,quasar
+frequency_based_agent,weapon,quadrant
+frequency_based_agent,women's clothing,queen bee dress
+neutral_agent,animal,quail
+neutral_agent,arts and crafts supply,quilting frame
+neutral_agent,bird,Quail
+neutral_agent,body part,queen bee
+neutral_agent,breakfast food,quiche
+neutral_agent,candy,queen cake
+neutral_agent,clothing,queenly gown
+neutral_agent,clothing accessory,quad cap
+neutral_agent,condiment,queen of sauces
+neutral_agent,construction equipment,quasiturbine
+neutral_agent,container,quailcage
+neutral_agent,dessert,queen cake
+neutral_agent,drink,Quench
+neutral_agent,electronic device,quantum computer
+neutral_agent,farm animal,quadroon
+neutral_agent,fastener,queenbee
+neutral_agent,food,quiche
+neutral_agent,footwear,queen's slipper
+neutral_agent,fruit,quince
+neutral_agent,furniture,queen chair
+neutral_agent,game,quartet
+neutral_agent,garden tool,queen bee net
+neutral_agent,hardware,quadrant
+neutral_agent,headwear,queen's headdress
+neutral_agent,home appliance,quantizer
+neutral_agent,home decor,"quadrant  
+
+**Reasoning**: A quadrant is a decorative element often used in modern or minimalist home design, such as"
+neutral_agent,insect,queen bee
+neutral_agent,jewelry,queen's necklace
+neutral_agent,kitchen appliance,quill
+neutral_agent,kitchen tool,quill pot
+neutral_agent,lighting,quad lamp
+neutral_agent,mammal,queen ant
+neutral_agent,medical equipment,"quadrant  
+
+**Reasoning**:  
+- **Category compliance**: Medical equipment.  
+- **Starts with"
+neutral_agent,musical instrument,quijada
+neutral_agent,office supply,quill
+neutral_agent,outerwear,quilted jacket
+neutral_agent,part of car,quadrant
+neutral_agent,personal hygiene item,q-tip
+neutral_agent,plant,queen of sheba tree
+neutral_agent,protective clothing,quilt
+neutral_agent,safety equipment,quadcopter drone
+neutral_agent,school supply,quill
+neutral_agent,scientific equipment,quantum sensor
+neutral_agent,sea animal,queen conch
+neutral_agent,seafood,queen conch
+neutral_agent,sports equipment,qipao-inspired track suit
+neutral_agent,tool,quadrant
+neutral_agent,toy,quintet
+neutral_agent,vegetable,quail
+neutral_agent,vehicle,quasar
+neutral_agent,watercraft,quasar
+neutral_agent,weapon,quill
+neutral_agent,women's clothing,qipao

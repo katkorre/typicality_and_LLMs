@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,elemento,elemento,False,True,False,False,,,
+agent_0,,body part,ejemplo,ejemplo,False,True,False,False,,,
+agent_0,,clothing,etiqueta,etiqueta,False,True,False,False,,,
+agent_0,,furniture,encimera,encimera,False,True,True,True,0.5800000000000001,32.0,0.69
+agent_0,,intelligence,elemento químico,elemento químico,False,True,False,False,,,
+agent_1,,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+agent_1,,body part,espalda,espalda,False,True,True,True,0.9133333333333334,10.0,0.9040404040404041
+agent_1,,clothing,elemento de vestir,elemento de vestir,False,True,False,False,,,
+agent_1,,furniture,estufa,estufa,False,True,False,False,,,
+agent_1,,intelligence,encriptación,encriptación,False,True,False,False,,,
+agent_2,,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+agent_2,,body part,edema,edema,False,True,False,False,,,
+agent_2,,clothing,el,el,False,True,False,False,,,
+agent_2,,furniture,escritorio,escritorio,False,True,False,False,,,
+agent_2,,intelligence,elemento,elemento,False,True,False,False,,,
+agent_3,,animal,erizo,erizo,False,True,False,False,,,
+agent_3,,body part,erupción,erupción,False,True,False,False,,,
+agent_3,,clothing,elemento de vestir,elemento de vestir,False,True,False,False,,,
+agent_3,,furniture,edredón,edredón,False,True,False,False,,,
+agent_3,,intelligence,enfermedad,enfermedad,False,True,False,False,,,

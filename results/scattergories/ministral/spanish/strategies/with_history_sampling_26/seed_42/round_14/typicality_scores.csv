@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
+prototypical_agent,prototypical,body part,fórceps,fórceps,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
+prototypical_agent,prototypical,furniture,fábrica,fábrica,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,fábula,fábula,False,True,False,False,,,
+peripheral_agent,peripheral,animal,faceturia,faceturia,False,True,False,False,,,
+peripheral_agent,peripheral,body part,fosa ileal,fosa ileal,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,fuste,fuste,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,fragua,fragua,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,farsalia,farsalia,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,fresa,fresa,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,fingernail,fingernail,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,faldas,faldas,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,fregona,fregona,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,fábula,fábula,False,True,False,False,,,
+neutral_agent,neutral,animal,farda,farda,False,True,False,False,,,
+neutral_agent,neutral,body part,faringe,faringe,False,True,True,True,0.34,89.0,0.1111111111111111
+neutral_agent,neutral,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
+neutral_agent,neutral,furniture,fanfarria,fanfarria,False,True,False,False,,,
+neutral_agent,neutral,intelligence,foco,foco,False,True,False,False,,,

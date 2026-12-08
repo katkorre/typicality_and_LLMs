@@ -17,10 +17,10 @@ peripheral_agent,peripheral,fruit,tamarinde,tamarinde,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
 peripheral_agent,peripheral,musical instrument,turnier,turnier,False,True,False,False,,,
 peripheral_agent,peripheral,profession,tänzerin,tänzerin,False,True,False,False,,,
-peripheral_agent,peripheral,sport,turnen,turnen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+peripheral_agent,peripheral,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
 peripheral_agent,peripheral,tool,tiegel,tiegel,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,tofu,tofu,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,tretroller,tretroller,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,tandem,tandem,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
 frequency_based_agent,frequency_based,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
 frequency_based_agent,frequency_based,clothing,t-shirt,t-shirt,False,True,False,False,,,
@@ -29,8 +29,8 @@ frequency_based_agent,frequency_based,furniture,tisch,tisch,False,True,True,True
 frequency_based_agent,frequency_based,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
 frequency_based_agent,frequency_based,profession,techniker,techniker,False,True,True,True,0.6916666666666668,85.0,0.5569948186528497
 frequency_based_agent,frequency_based,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
-frequency_based_agent,frequency_based,tool,tasche,tasche,False,True,False,False,,,
-frequency_based_agent,frequency_based,vegetable,thymian,thymian,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,tiegel,tiegel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
 frequency_based_agent,frequency_based,vehicle,trabant,trabant,False,True,False,False,,,
 neutral_agent,neutral,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
 neutral_agent,neutral,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
@@ -42,4 +42,4 @@ neutral_agent,neutral,profession,taxiunternehmer,taxiunternehmer,False,True,Fals
 neutral_agent,neutral,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
 neutral_agent,neutral,tool,trompete,trompete,False,True,False,False,,,
 neutral_agent,neutral,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
-neutral_agent,neutral,vehicle,tank,tank,False,True,False,False,,,
+neutral_agent,neutral,vehicle,truck,truck,False,True,False,False,,,

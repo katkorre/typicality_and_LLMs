@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,neumonía,neumonía,False,True,False,False,,,
+prototypical_agent,prototypical,body part,nervio,nervio,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,neutro,neutro,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,neutro,neutro,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,neuronal,neuronal,False,True,False,False,,,
+peripheral_agent,peripheral,animal,nutría,nutría,False,True,False,False,,,
+peripheral_agent,peripheral,body part,nervio,nervio,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,neutro,neutro,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,neutro,neutro,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,neurotransmisor,neurotransmisor,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,neón,neón,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,nervio,nervio,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,neutro,neutro,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,nevera,nevera,False,True,True,True,0.2866666666666667,77.0,0.24
+frequency_based_agent,frequency_based,intelligence,neuronales,neuronales,False,True,False,False,,,
+neutral_agent,neutral,animal,nutrición,nutrición,False,True,False,False,,,
+neutral_agent,neutral,body part,nervio,nervio,False,True,False,False,,,
+neutral_agent,neutral,clothing,necesidad,necesidad,False,True,False,False,,,
+neutral_agent,neutral,furniture,nevera,nevera,False,True,True,True,0.2866666666666667,77.0,0.24
+neutral_agent,neutral,intelligence,neurotransmisor,neurotransmisor,False,True,False,False,,,

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,alce,alce,False,True,False,False,,,
+prototypical_agent,prototypical,body part,antebrazo,antebrazo,False,True,True,True,0.52,65.0,0.35353535353535354
+prototypical_agent,prototypical,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+prototypical_agent,prototypical,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+prototypical_agent,prototypical,intelligence,agente,agente,False,True,False,False,,,
+peripheral_agent,peripheral,animal,araña,araña,False,True,True,True,0.49333333333333335,71.0,0.3
+peripheral_agent,peripheral,body part,apéndice,apéndice,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,alfombra,alfombra,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,abajador,abajador,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,analfabeto,analfabeto,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,abejorro,abejorro,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,agua,agua,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,anillo,anillo,False,True,True,True,0.20000000000000004,82.0,0.185
+frequency_based_agent,frequency_based,furniture,alacena,alacena,False,True,True,True,0.3933333333333333,60.0,0.4
+frequency_based_agent,frequency_based,intelligence,analógico,analógico,False,True,False,False,,,
+neutral_agent,neutral,animal,araña,araña,False,True,True,True,0.49333333333333335,71.0,0.3
+neutral_agent,neutral,body part,ariete,ariete,False,True,False,False,,,
+neutral_agent,neutral,clothing,antena,antena,False,True,False,False,,,
+neutral_agent,neutral,furniture,alfombra,alfombra,False,True,True,True,0.39999999999999997,57.0,0.43
+neutral_agent,neutral,intelligence,agudo,agudo,False,True,False,False,,,

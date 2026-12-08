@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,takin,takin,False,True,False,False,,,
+agent_0,,animal,tukan,tukan,False,True,False,False,,,
 agent_0,,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
-agent_0,,clothing,tasche,tasche,False,True,False,False,,,
+agent_0,,clothing,taft,taft,False,True,False,False,,,
 agent_0,,fruit,traube,traube,False,True,False,False,,,
-agent_0,,furniture,tischlein,tischlein,False,True,False,False,,,
+agent_0,,furniture,türmchen,türmchen,False,True,False,False,,,
 agent_0,,musical instrument,triangle,triangle,False,True,False,False,,,
 agent_0,,profession,typograf,typograf,False,True,False,False,,,
 agent_0,,sport,taekwondo,taekwondo,False,True,False,False,,,
 agent_0,,tool,tiegel,tiegel,False,True,False,False,,,
 agent_0,,vegetable,spinat,spinat,False,False,True,False,,,
-agent_0,,vehicle,towtruck,towtruck,False,True,False,False,,,
+agent_0,,vehicle,tankwagen,tankwagen,False,True,False,False,,,
 agent_1,,animal,takin,takin,False,True,False,False,,,
 agent_1,,bird,taucher,taucher,False,True,False,False,,,
-agent_1,,clothing,tuchrock,tuchrock,False,True,False,False,,,
+agent_1,,clothing,trenchcoat,trenchcoat,False,True,False,False,,,
 agent_1,,fruit,traube,traube,False,True,False,False,,,
 agent_1,,furniture,türmchen,türmchen,False,True,False,False,,,
-agent_1,,musical instrument,theremin,theremin,False,True,False,False,,,
-agent_1,,profession,tierarzt,tierarzt,False,True,True,True,0.9,8.0,0.961139896373057
+agent_1,,musical instrument,triangel,triangel,False,True,True,True,0.5583333333333333,28.0,0.3125
+agent_1,,profession,techniker,techniker,False,True,True,True,0.6916666666666668,85.0,0.5569948186528497
 agent_1,,sport,taekwondo,taekwondo,False,True,False,False,,,
-agent_1,,tool,tanzschuhe,tanzschuhe,False,True,False,False,,,
-agent_1,,vegetable,tomaten,tomaten,False,True,False,False,,,
-agent_1,,vehicle,tourbus,tourbus,False,True,False,False,,,
-agent_2,,animal,takin,takin,False,True,False,False,,,
+agent_1,,tool,trompete,trompete,False,True,False,False,,,
+agent_1,,vegetable,tomaat,tomaat,False,True,False,False,,,
+agent_1,,vehicle,triton,triton,False,True,False,False,,,
+agent_2,,animal,tapir,tapir,False,True,False,False,,,
 agent_2,,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
-agent_2,,clothing,tunik,tunik,False,True,False,False,,,
+agent_2,,clothing,tasche,tasche,False,True,False,False,,,
 agent_2,,fruit,traube,traube,False,True,False,False,,,
-agent_2,,furniture,türmchen,türmchen,False,True,False,False,,,
-agent_2,,musical instrument,theremin,theremin,False,True,False,False,,,
-agent_2,,profession,turner,turner,False,True,False,False,,,
-agent_2,,sport,taekwondo,taekwondo,False,True,False,False,,,
-agent_2,,tool,taschenmesser,taschenmesser,False,True,False,False,,,
-agent_2,,vegetable,tikwa,tikwa,False,True,False,False,,,
-agent_2,,vehicle,tretroller,tretroller,False,True,False,False,,,
-agent_3,,animal,tarsier,tarsier,False,True,False,False,,,
-agent_3,,bird,tukan,tukan,False,True,False,False,,,
-agent_3,,clothing,tunik,tunik,False,True,False,False,,,
-agent_3,,fruit,traube,traube,False,True,False,False,,,
-agent_3,,furniture,tischlein,tischlein,False,True,False,False,,,
-agent_3,,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
-agent_3,,profession,touristengefährte,touristengefährte,False,True,False,False,,,
-agent_3,,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
-agent_3,,tool,tischlerhammer,tischlerhammer,False,True,False,False,,,
-agent_3,,vegetable,tomaten,tomaten,False,True,False,False,,,
-agent_3,,vehicle,tiefseeboot,tiefseeboot,False,True,False,False,,,
+agent_2,,furniture,türschwelle,türschwelle,False,True,False,False,,,
+agent_2,,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+agent_2,,profession,tänzer,tänzer,False,True,True,True,0.5,169.0,0.12694300518134716
+agent_2,,sport,turnen,turnen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+agent_2,,tool,taschenlampe,taschenlampe,False,True,False,False,,,
+agent_2,,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
+agent_2,,vehicle,traktor,traktor,False,True,True,True,0.5263157894736842,23.0,0.5
+agent_3,,animal,takin,takin,False,True,False,False,,,
+agent_3,,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
+agent_3,,clothing,tuchrock,tuchrock,False,True,False,False,,,
+agent_3,,fruit,tangerine,tangerine,False,True,False,False,,,
+agent_3,,furniture,türmchen,türmchen,False,True,False,False,,,
+agent_3,,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+agent_3,,profession,typograf,typograf,False,True,False,False,,,
+agent_3,,sport,todomudo,todomudo,False,True,False,False,,,
+agent_3,,tool,teleskop,teleskop,False,True,False,False,,,
+agent_3,,vegetable,taro,taro,False,True,False,False,,,
+agent_3,,vehicle,tanker,tanker,False,True,False,False,,,

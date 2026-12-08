@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,megaterium,megaterium,False,True,False,False,,,
+prototypical_agent,prototypical,bird,mauersegler,mauersegler,False,True,True,True,0.7333333333333334,39.0,0.4338235294117647
+prototypical_agent,prototypical,clothing,manteljacke,manteljacke,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,melone,melone,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+prototypical_agent,prototypical,furniture,möbelregal,möbelregal,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+prototypical_agent,prototypical,profession,manager,manager,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+prototypical_agent,prototypical,sport,mixed martial arts,mixed martial arts,False,True,False,False,,,
+prototypical_agent,prototypical,tool,mikrometerschraube,mikrometerschraube,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,möhren,möhren,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,mähdrescher,mähdrescher,False,True,False,False,,,
+peripheral_agent,peripheral,animal,miesmuschel,miesmuschel,False,True,True,True,0.3508771929824562,103.0,0.06422018348623854
+peripheral_agent,peripheral,bird,maurerente,maurerente,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,mied,mied,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,maqui,maqui,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,mahnmalbank,mahnmalbank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,maultrommel,maultrommel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,müllmann,müllmann,False,True,True,True,0.5333333333333333,159.0,0.17616580310880828
+peripheral_agent,peripheral,sport,mikado,mikado,False,True,False,False,,,
+peripheral_agent,peripheral,tool,mikrometer,mikrometer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,muskmelone,muskmelone,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,modul,modul,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,mücke,mücke,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,möve,möve,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,mütze,mütze,False,True,True,True,0.8416666666666667,15.0,0.8181818181818182
+frequency_based_agent,frequency_based,fruit,marille,marille,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,möbel,möbel,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,maultrommel,maultrommel,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,masseurin,masseurin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,medizinball,medizinball,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,mahlholz,mahlholz,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,möhren,möhren,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+neutral_agent,neutral,animal,möwe,möwe,False,True,False,False,,,
+neutral_agent,neutral,bird,murmeltierfresser,murmeltierfresser,False,True,False,False,,,
+neutral_agent,neutral,clothing,mantelhemd,mantelhemd,False,True,False,False,,,
+neutral_agent,neutral,fruit,mispelbeere,mispelbeere,False,True,False,False,,,
+neutral_agent,neutral,furniture,möbelbank,möbelbank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,maultrommel,maultrommel,False,True,False,False,,,
+neutral_agent,neutral,profession,maschinenbauingenieur,maschinenbauingenieur,False,True,False,False,,,
+neutral_agent,neutral,sport,motto,motto,False,True,False,False,,,
+neutral_agent,neutral,tool,mühle,mühle,False,True,False,False,,,
+neutral_agent,neutral,vegetable,miesmuschel,miesmuschel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,mähdrescher,mähdrescher,False,True,False,False,,,

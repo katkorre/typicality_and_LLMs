@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,koala,koala,False,True,True,True,0.5866666666666666,54.0,0.47
+prototypical_agent,prototypical,body part,kodo,kodo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,kabiya,kabiya,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,kitchenette,kitchenette,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,cognición,cognición,False,False,False,False,,,
+peripheral_agent,peripheral,animal,quetzal,quetzal,False,False,False,False,,,
+peripheral_agent,peripheral,body part,kilo,kilo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,kilt,kilt,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,kit,kit,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,kénosis,kénosis,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,koala,koala,False,True,True,True,0.5866666666666666,54.0,0.47
+frequency_based_agent,frequency_based,body part,kodo,kodo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,kazoqui,kazoqui,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,kitchenette,kitchenette,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,kén,kén,False,True,False,False,,,
+neutral_agent,neutral,animal,kanguro,kanguro,False,True,False,False,,,
+neutral_agent,neutral,body part,kodo,kodo,False,True,False,False,,,
+neutral_agent,neutral,clothing,kilt,kilt,False,True,False,False,,,
+neutral_agent,neutral,furniture,kómoda,kómoda,False,True,False,False,,,
+neutral_agent,neutral,intelligence,kálculo,kálculo,False,True,False,False,,,

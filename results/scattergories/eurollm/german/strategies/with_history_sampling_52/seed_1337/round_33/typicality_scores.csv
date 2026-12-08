@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,lerche,lerche,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,leinenhemd,leinenhemd,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,lingonbeere,lingonbeere,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,lampe,lampe,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,lauten,lauten,False,True,False,False,,,
+prototypical_agent,prototypical,profession,landwirt,landwirt,False,True,False,False,,,
+prototypical_agent,prototypical,sport,laufen,laufen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,löffel,löffel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,lauch,lauch,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,limousine,limousine,False,True,False,False,,,
+peripheral_agent,peripheral,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+peripheral_agent,peripheral,bird,lauvogel,lauvogel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,lippenstift,lippenstift,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,loganberry,loganberry,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lampe,lampe,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,laute,laute,False,True,False,False,,,
+peripheral_agent,peripheral,profession,lackierer,lackierer,False,True,True,True,0.5916666666666667,136.0,0.29015544041450775
+peripheral_agent,peripheral,sport,laufen,laufen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,lotze,lotze,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,linsen,linsen,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,lokomotive,lokomotive,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,lamm,lamm,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,lachmöwe,lachmöwe,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+frequency_based_agent,frequency_based,fruit,lachsbeere,lachsbeere,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,lampe,lampe,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,lautsprecher,lautsprecher,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,lkw-fahrer,lkw-fahrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,laufen,laufen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,leiter,leiter,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,lauch,lauch,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+neutral_agent,neutral,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,bird,löffler,löffler,False,True,False,False,,,
+neutral_agent,neutral,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+neutral_agent,neutral,fruit,lammkirsche,lammkirsche,False,True,False,False,,,
+neutral_agent,neutral,furniture,lampe,lampe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,lautenspieler,lautenspieler,False,True,False,False,,,
+neutral_agent,neutral,profession,luftfahrtzeugführer,luftfahrtzeugführer,False,True,False,False,,,
+neutral_agent,neutral,sport,laufen,laufen,False,True,False,False,,,
+neutral_agent,neutral,tool,lotze,lotze,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lauchzwiebel,lauchzwiebel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,lokomotive,lokomotive,False,True,False,False,,,

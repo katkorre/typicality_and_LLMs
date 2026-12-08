@@ -1,6 +1,6 @@
 agent,category,output
 prototypical_agent,animal,Fox
-prototypical_agent,arts and crafts supply,Fabric
+prototypical_agent,arts and crafts supply,Flour
 prototypical_agent,bird,Falcon
 prototypical_agent,body part,Foot
 prototypical_agent,breakfast food,French toast
@@ -9,33 +9,33 @@ prototypical_agent,clothing,Frock
 prototypical_agent,clothing accessory,Fedora
 prototypical_agent,condiment,Furikake
 prototypical_agent,construction equipment,Front-end loader
-prototypical_agent,container,Folder
+prototypical_agent,container,fridge
 prototypical_agent,dessert,Flan
 prototypical_agent,drink,Fountain
-prototypical_agent,electronic device,Flash Drive
-prototypical_agent,farm animal,Fox
+prototypical_agent,electronic device,Flash drive
+prototypical_agent,farm animal,Cow
 prototypical_agent,fastener,Fork
 prototypical_agent,food,Fruit
 prototypical_agent,footwear,Flats
-prototypical_agent,fruit,Fig
-prototypical_agent,furniture,Furniture
+prototypical_agent,fruit,fig
+prototypical_agent,furniture,chair
 prototypical_agent,game,Football
 prototypical_agent,garden tool,Fork
-prototypical_agent,hardware,Fastener
+prototypical_agent,hardware,Fan
 prototypical_agent,headwear,Fedora
 prototypical_agent,home appliance,Fridge
 prototypical_agent,home decor,Furniture
 prototypical_agent,insect,Fly
 prototypical_agent,jewelry,Facet
-prototypical_agent,kitchen appliance,Fridge
+prototypical_agent,kitchen appliance,fridge
 prototypical_agent,kitchen tool,Fork
-prototypical_agent,lighting,Flashlight
-prototypical_agent,mammal,Fox
+prototypical_agent,lighting,fluorescent
+prototypical_agent,mammal,fox
 prototypical_agent,medical equipment,Face Mask
 prototypical_agent,musical instrument,Flute
 prototypical_agent,office supply,Filing
 prototypical_agent,outerwear,Fur coat
-prototypical_agent,part of car,Fuel tank
+prototypical_agent,part of car,fuel tank
 prototypical_agent,personal hygiene item,Facewash
 prototypical_agent,plant,Fern
 prototypical_agent,protective clothing,Face mask
@@ -55,17 +55,17 @@ prototypical_agent,women's clothing,Flats
 peripheral_agent,animal,Fungus.
 peripheral_agent,arts and crafts supply,Fluorescent paint
 peripheral_agent,bird,Falcon
-peripheral_agent,body part,Foot
+peripheral_agent,body part,foot
 peripheral_agent,breakfast food,Fruit
-peripheral_agent,candy,Fudge
-peripheral_agent,clothing,Fjord
+peripheral_agent,candy,Food
+peripheral_agent,clothing,feathered headpiece
 peripheral_agent,clothing accessory,Fascinator
 peripheral_agent,condiment,Furikake
 peripheral_agent,construction equipment,Forklift
-peripheral_agent,container,Fuel Tank
+peripheral_agent,container,Fuel tank
 peripheral_agent,dessert,Fondant
-peripheral_agent,drink,Fountain
-peripheral_agent,electronic device,Fridge
+peripheral_agent,drink,Fungus
+peripheral_agent,electronic device,Fire extinguisher alarm
 peripheral_agent,farm animal,"Falconry bird is not a correct answer as per the rules of the game, since falconry birds are not farm animals. 
 Frog"
 peripheral_agent,fastener,Fishhook
@@ -73,62 +73,60 @@ peripheral_agent,food,Flour
 peripheral_agent,footwear,Flippers
 peripheral_agent,fruit,Fern
 peripheral_agent,furniture,Fridge
-peripheral_agent,game,Fisherman
+peripheral_agent,game,fan
 peripheral_agent,garden tool,Fork
 peripheral_agent,hardware,File.
 peripheral_agent,headwear,Fez
 peripheral_agent,home appliance,Fan.
-peripheral_agent,home decor,Foyer
+peripheral_agent,home decor,Ferret
 peripheral_agent,insect,Firefly
 peripheral_agent,jewelry,Ferrule
 peripheral_agent,kitchen appliance,Food processor
-peripheral_agent,kitchen tool,Fork
+peripheral_agent,kitchen tool,Fork.
 peripheral_agent,lighting,Fungi
 peripheral_agent,mammal,Ferret
 peripheral_agent,medical equipment,Fidget Spinner
 peripheral_agent,musical instrument,Flute
 peripheral_agent,office supply,File
-peripheral_agent,outerwear,Fireplace
+peripheral_agent,outerwear,Fireproof suit
 peripheral_agent,part of car,Fender
-peripheral_agent,personal hygiene item,"Facial
-
-Oral 
-
-Floss"
+peripheral_agent,personal hygiene item,Facial tissue
 peripheral_agent,plant,Fungus
 peripheral_agent,protective clothing,Fascia
 peripheral_agent,safety equipment,Fire extinguisher
 peripheral_agent,school supply,"Ferret (Note: ferrets can be used in educational settings for certain purposes, for example, in a science classroom for a hands-on experiment"
 peripheral_agent,scientific equipment,Fountain
-peripheral_agent,sea animal,Flatworm
-peripheral_agent,seafood,Fungus
+peripheral_agent,sea animal,Flatfish
+peripheral_agent,seafood,Finnan
 peripheral_agent,sports equipment,Fan
-peripheral_agent,tool,Flute
+peripheral_agent,tool,"file
+
+Finger nail clippers"
 peripheral_agent,toy,Frisbee
 peripheral_agent,vegetable,Fennel
 peripheral_agent,vehicle,Ferris wheel
 peripheral_agent,watercraft,Ferry
-peripheral_agent,weapon,Fork
-peripheral_agent,women's clothing,Fur coat
-frequency_based_agent,animal,Fox
-frequency_based_agent,arts and crafts supply,Felt
+peripheral_agent,weapon,Fungicide
+peripheral_agent,women's clothing,Flippers
+frequency_based_agent,animal,fox
+frequency_based_agent,arts and crafts supply,Fabric
 frequency_based_agent,bird,Flamingo
-frequency_based_agent,body part,Foot
+frequency_based_agent,body part,face
 frequency_based_agent,breakfast food,French toast
 frequency_based_agent,candy,Ferrero
 frequency_based_agent,clothing,Flannel
 frequency_based_agent,clothing accessory,Fascinator
 frequency_based_agent,condiment,Furikake
-frequency_based_agent,construction equipment,Front-end loader
-frequency_based_agent,container,Folder
+frequency_based_agent,construction equipment,forklift
+frequency_based_agent,container,box
 frequency_based_agent,dessert,Fudge
 frequency_based_agent,drink,Fanta
-frequency_based_agent,electronic device,Flipphone
+frequency_based_agent,electronic device,flip phone
 frequency_based_agent,farm animal,Fox
 frequency_based_agent,fastener,Fork
 frequency_based_agent,food,Fries
-frequency_based_agent,footwear,Flats
-frequency_based_agent,fruit,Fig
+frequency_based_agent,footwear,flipflops
+frequency_based_agent,fruit,fig
 frequency_based_agent,furniture,Frame
 frequency_based_agent,game,Football
 frequency_based_agent,garden tool,Fork
@@ -137,39 +135,39 @@ frequency_based_agent,headwear,Fedora
 frequency_based_agent,home appliance,Fridge
 frequency_based_agent,home decor,Furniture
 frequency_based_agent,insect,Fly
-frequency_based_agent,jewelry,Fingerling
+frequency_based_agent,jewelry,fashion
 frequency_based_agent,kitchen appliance,Food processor
 frequency_based_agent,kitchen tool,Fork
 frequency_based_agent,lighting,Flashlight
 frequency_based_agent,mammal,Fox
 frequency_based_agent,medical equipment,Face mask
-frequency_based_agent,musical instrument,Flute
-frequency_based_agent,office supply,Filing
+frequency_based_agent,musical instrument,flute
+frequency_based_agent,office supply,folder
 frequency_based_agent,outerwear,Fleece
-frequency_based_agent,part of car,Fuel
-frequency_based_agent,personal hygiene item,Facewash
+frequency_based_agent,part of car,fuel
+frequency_based_agent,personal hygiene item,Face wash
 frequency_based_agent,plant,Fern
-frequency_based_agent,protective clothing,Fireproof
+frequency_based_agent,protective clothing,Firefighter suit
 frequency_based_agent,safety equipment,Flare
 frequency_based_agent,school supply,Folder
 frequency_based_agent,scientific equipment,Fluorometer
 frequency_based_agent,sea animal,Fish
 frequency_based_agent,seafood,Flounder
-frequency_based_agent,sports equipment,Football Helmet
+frequency_based_agent,sports equipment,Football
 frequency_based_agent,tool,Filesaw
-frequency_based_agent,toy,Finger Puppet
+frequency_based_agent,toy,Finger puppets
 frequency_based_agent,vegetable,Fennel
-frequency_based_agent,vehicle,Ford
+frequency_based_agent,vehicle,fire truck
 frequency_based_agent,watercraft,Ferry
 frequency_based_agent,weapon,Fork
 frequency_based_agent,women's clothing,Flowerdress
-neutral_agent,animal,Fox
+neutral_agent,animal,fox
 neutral_agent,arts and crafts supply,Fabric
-neutral_agent,bird,Flamingo
-neutral_agent,body part,Foot
+neutral_agent,bird,flamingo
+neutral_agent,body part,foot
 neutral_agent,breakfast food,French toast
 neutral_agent,candy,Ferrara
-neutral_agent,clothing,Frock
+neutral_agent,clothing,flannel
 neutral_agent,clothing accessory,Fedora
 neutral_agent,condiment,Furikake
 neutral_agent,construction equipment,Forklift
@@ -181,11 +179,11 @@ neutral_agent,farm animal,Ferret
 neutral_agent,fastener,Fencepost
 neutral_agent,food,Falafel
 neutral_agent,footwear,Flats
-neutral_agent,fruit,Fig
+neutral_agent,fruit,fig
 neutral_agent,furniture,Futon
 neutral_agent,game,Final Fantasy
 neutral_agent,garden tool,Fork
-neutral_agent,hardware,Forklift
+neutral_agent,hardware,fastener
 neutral_agent,headwear,Fedora
 neutral_agent,home appliance,Fridge
 neutral_agent,home decor,Furniture
@@ -193,14 +191,14 @@ neutral_agent,insect,Fly
 neutral_agent,jewelry,Fashion
 neutral_agent,kitchen appliance,Food Processor
 neutral_agent,kitchen tool,Food Processor
-neutral_agent,lighting,Florescent
-neutral_agent,mammal,Fox
+neutral_agent,lighting,fluorescent
+neutral_agent,mammal,fox
 neutral_agent,medical equipment,Forceps
 neutral_agent,musical instrument,Flute
 neutral_agent,office supply,File
-neutral_agent,outerwear,Flak jacket
+neutral_agent,outerwear,Fleece
 neutral_agent,part of car,Front bumper
-neutral_agent,personal hygiene item,Facewash
+neutral_agent,personal hygiene item,Face wash
 neutral_agent,plant,Fern
 neutral_agent,protective clothing,Face mask
 neutral_agent,safety equipment,Fire extinguisher
@@ -209,9 +207,9 @@ neutral_agent,scientific equipment,Furnace
 neutral_agent,sea animal,Flounder
 neutral_agent,seafood,Flounder
 neutral_agent,sports equipment,Football
-neutral_agent,tool,File
+neutral_agent,tool,fret saw
 neutral_agent,toy,Fisher-Price
-neutral_agent,vegetable,Fennel
+neutral_agent,vegetable,fennel
 neutral_agent,vehicle,Ferrari
 neutral_agent,watercraft,Ferry
 neutral_agent,weapon,Flamethrower

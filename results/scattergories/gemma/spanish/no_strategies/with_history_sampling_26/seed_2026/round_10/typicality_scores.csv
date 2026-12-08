@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,orca,orca,False,True,False,False,,,
+agent_0,,animal,oveja,oveja,False,True,True,True,0.94,7.0,0.94
 agent_0,,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
 agent_0,,clothing,abrigo,abrigo,False,False,True,False,,,
-agent_0,,furniture,ocaso,ocaso,False,True,False,False,,,
-agent_0,,intelligence,optimización,optimización,False,True,False,False,,,
-agent_1,,animal,orca,orca,False,True,False,False,,,
+agent_0,,furniture,ornamento,ornamento,False,True,False,False,,,
+agent_0,,intelligence,opinión,opinión,False,True,False,False,,,
+agent_1,,animal,ocelote,ocelote,False,True,False,False,,,
 agent_1,,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
 agent_1,,clothing,abrigo,abrigo,False,False,True,False,,,
 agent_1,,furniture,ornamento,ornamento,False,True,False,False,,,
-agent_1,,intelligence,optimización,optimización,False,True,False,False,,,
-agent_2,,animal,orca,orca,False,True,False,False,,,
+agent_1,,intelligence,optometría,optometría,False,True,False,False,,,
+agent_2,,animal,oveja,oveja,False,True,True,True,0.94,7.0,0.94
 agent_2,,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
 agent_2,,clothing,abrigo,abrigo,False,False,True,False,,,
 agent_2,,furniture,ornamento,ornamento,False,True,False,False,,,
-agent_2,,intelligence,optimización,optimización,False,True,False,False,,,
-agent_3,,animal,orca,orca,False,True,False,False,,,
+agent_2,,intelligence,originalidad,originalidad,False,True,False,False,,,
+agent_3,,animal,ocelote,ocelote,False,True,False,False,,,
 agent_3,,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
 agent_3,,clothing,abrigo,abrigo,False,False,True,False,,,
-agent_3,,furniture,ocaso,ocaso,False,True,False,False,,,
-agent_3,,intelligence,opinión,opinión,False,True,False,False,,,
+agent_3,,furniture,ornamento,ornamento,False,True,False,False,,,
+agent_3,,intelligence,originalidad,originalidad,False,True,False,False,,,

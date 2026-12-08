@@ -1,21 +1,27 @@
 agent,category,output
 agent_0,animal,Zorro
-agent_0,body part,Zona
+agent_0,body part,"Zona orbital no es válida porque ya se ha usado en rondas anteriores.
+
+La palabra válida que empieza por la letra"
 agent_0,clothing,Zapato
 agent_0,furniture,Zócalo
 agent_0,intelligence,Zoologista
 agent_1,animal,Zorro
-agent_1,body part,Zona
-agent_1,clothing,Zipper
+agent_1,body part,"Zona orbital no está disponible. 
+Zona orbital no es única.
+Zona orbital no es la única opción. 
+Zona orbital ya ha"
+agent_1,clothing,Zapatilla
 agent_1,furniture,Zócalo
-agent_1,intelligence,Zoografía no está permitido porque está en las palabras ya usadas por lo tanto la respuesta será Zoología no está permitido porque está
-agent_2,animal,Zorrillo
-agent_2,body part,Zona
-agent_2,clothing,Zapatilla
+agent_1,intelligence,Zoopsicología
+agent_2,animal,Zorro
+agent_2,body part,"Zona orbital no puede usarse nuevamente. 
+Zona orbital fue la única palabra anterior que empezaba con la letra z para la categor"
+agent_2,clothing,Zapato no se puede usar porque ya ha sido usado antes. Otro posible: Zubia
 agent_2,furniture,Zócalo
-agent_2,intelligence,Zoquete no es una palabra válida para esta ronda.
-agent_3,animal,"Zorro no está permitido. Una posible palabra válida para la categoría animal que comienza con la letra ""z"" es: Zang"
-agent_3,body part,Zona
-agent_3,clothing,Zipper
+agent_2,intelligence,Zoopsiquiatría
+agent_3,animal,Zorro
+agent_3,body part,"Zona orbital ya fue usada en rondas anteriores, así que intentaré encontrar otra opción válida. Sin embargo, no hay"
+agent_3,clothing,Zapatilla
 agent_3,furniture,Zócalo
-agent_3,intelligence,Zoologista
+agent_3,intelligence,Zoopsicología

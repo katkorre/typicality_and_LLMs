@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,camello,camello,False,True,True,True,0.5333333333333333,64.0,0.36
+agent_0,,body part,corazón,corazón,False,True,True,True,0.7266666666666667,30.0,0.6919191919191919
+agent_0,,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+agent_0,,furniture,chasis,chasis,False,True,False,False,,,
+agent_0,,intelligence,computadora,computadora,False,True,False,False,,,
+agent_1,,animal,cabra,cabra,False,True,True,True,0.7200000000000001,38.0,0.63
+agent_1,,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+agent_1,,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+agent_1,,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+agent_1,,intelligence,cibernética,cibernética,False,True,False,False,,,
+agent_2,,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+agent_2,,body part,cráneo,cráneo,False,True,False,False,,,
+agent_2,,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+agent_2,,furniture,caja,caja,False,True,False,False,,,
+agent_2,,intelligence,computadora,computadora,False,True,False,False,,,
+agent_3,,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+agent_3,,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+agent_3,,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+agent_3,,furniture,centro de mesa,centro de mesa,False,True,False,False,,,
+agent_3,,intelligence,computadora,computadora,False,True,False,False,,,

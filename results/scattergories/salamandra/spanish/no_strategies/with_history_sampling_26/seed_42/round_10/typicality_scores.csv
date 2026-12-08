@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,antilope,antilope,False,True,False,False,,,
+agent_0,,body part,articulación,articulación,False,True,False,False,,,
+agent_0,,clothing,aguantadero,aguantadero,False,True,False,False,,,
+agent_0,,furniture,aparador,aparador,False,True,True,True,0.4466666666666667,46.0,0.545
+agent_0,,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+agent_1,,animal,ardilla,ardilla,False,True,True,True,0.5466666666666667,60.0,0.4
+agent_1,,body part,aguante,aguante,False,True,False,False,,,
+agent_1,,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+agent_1,,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+agent_1,,intelligence,admirador,admirador,False,True,False,False,,,
+agent_2,,animal,área,área,False,True,False,False,,,
+agent_2,,body part,agujero,agujero,False,True,False,False,,,
+agent_2,,clothing,aguante,aguante,False,True,False,False,,,
+agent_2,,furniture,armadura,armadura,False,True,False,False,,,
+agent_2,,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+agent_3,,animal,anguila,anguila,False,True,False,False,,,
+agent_3,,body part,articulación,articulación,False,True,False,False,,,
+agent_3,,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+agent_3,,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+agent_3,,intelligence,algoritmo,algoritmo,False,True,False,False,,,

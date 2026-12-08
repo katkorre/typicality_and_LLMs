@@ -1,0 +1,236 @@
+agent,category,output
+prototypical_agent,animal,feline
+prototypical_agent,arts and crafts supply,flocking powder
+prototypical_agent,bird,flicker
+prototypical_agent,body part,follicle
+prototypical_agent,breakfast food,frittata pie
+prototypical_agent,candy,fireball
+prototypical_agent,clothing,"frock coat is already used, so I will go with:
+
+fanny"
+prototypical_agent,clothing accessory,"fingerless gloves are already used, so here's my pick:
+
+floppy hat"
+prototypical_agent,condiment,fennel extract
+prototypical_agent,construction equipment,formwork
+prototypical_agent,container,filing cabinet
+prototypical_agent,dessert,focaccia (when sweetened)
+prototypical_agent,drink,fizz drink
+prototypical_agent,electronic device,"fridge (already used, so blank) → **flat-screen**"
+prototypical_agent,farm animal,ferret
+prototypical_agent,fastener,fastener: **furniture nail**
+prototypical_agent,food,funnel cake
+prototypical_agent,footwear,fjord shoe
+prototypical_agent,fruit,freesia
+prototypical_agent,furniture,framed cabinet
+prototypical_agent,game,fathom
+prototypical_agent,garden tool,floriculture shears
+prototypical_agent,hardware,fastener
+prototypical_agent,headwear,"foulard (already used), so I pass and leave it blank."
+prototypical_agent,home appliance,fridge
+prototypical_agent,home decor,floor lamp
+prototypical_agent,insect,frit fly
+prototypical_agent,jewelry,fob watch
+prototypical_agent,kitchen appliance,faucet
+prototypical_agent,kitchen tool,foil
+prototypical_agent,lighting,flasher
+prototypical_agent,mammal,flea
+prototypical_agent,medical equipment,foley catheter
+prototypical_agent,musical instrument,fretless
+prototypical_agent,office supply,flip chart
+prototypical_agent,outerwear,faux fur coat
+prototypical_agent,part of car,fenderwell
+prototypical_agent,personal hygiene item,facial toner
+prototypical_agent,plant,fennel
+prototypical_agent,protective clothing,firefighter's turnout gear
+prototypical_agent,safety equipment,**face shield**
+prototypical_agent,school supply,filler pad
+prototypical_agent,scientific equipment,fourier-transform infrared spectrometer
+prototypical_agent,sea animal,frogfish
+prototypical_agent,seafood,foie gras
+prototypical_agent,sports equipment,field hockey stick
+prototypical_agent,tool,filesaw
+prototypical_agent,toy,fidget cube
+prototypical_agent,vegetable,fennel bulb
+prototypical_agent,vehicle,freight train
+prototypical_agent,watercraft,fishing vessel
+prototypical_agent,weapon,flintlock rifle
+prototypical_agent,women's clothing,fusterian
+peripheral_agent,animal,flounder
+peripheral_agent,arts and crafts supply,flocked paper
+peripheral_agent,bird,fowlmegapode
+peripheral_agent,body part,frenal tag
+peripheral_agent,breakfast food,faloodeh
+peripheral_agent,candy,fennel seed candy (commonly used in Indian sweets like *mishri* or *laddu*)
+peripheral_agent,clothing,fichu
+peripheral_agent,clothing accessory,frogging
+peripheral_agent,condiment,friggaea
+peripheral_agent,construction equipment,foothold anchor
+peripheral_agent,container,flume
+peripheral_agent,dessert,faloodeh
+peripheral_agent,drink,falde
+peripheral_agent,electronic device,fume extractor
+peripheral_agent,farm animal,feral hog
+peripheral_agent,fastener,frogscrew
+peripheral_agent,food,farinata
+peripheral_agent,footwear,faldella
+peripheral_agent,fruit,fendyr
+peripheral_agent,furniture,frieze board
+peripheral_agent,game,foosball
+peripheral_agent,garden tool,foliator
+peripheral_agent,hardware,forging hammer
+peripheral_agent,headwear,faluchat
+peripheral_agent,home appliance,foil warmer
+peripheral_agent,home decor,filigree
+peripheral_agent,insect,fritillary
+peripheral_agent,jewelry,froud
+peripheral_agent,kitchen appliance,funnel cake maker
+peripheral_agent,kitchen tool,flagon opener
+peripheral_agent,lighting,fumigation
+peripheral_agent,mammal,flying lemur
+peripheral_agent,medical equipment,femur nail
+peripheral_agent,musical instrument,ferrocymbal
+peripheral_agent,office supply,fridge magnet
+peripheral_agent,outerwear,foehn jacket
+peripheral_agent,part of car,fenderwasher
+peripheral_agent,personal hygiene item,fumigator
+peripheral_agent,plant,fiddlesticks
+peripheral_agent,protective clothing,furrier's apron
+peripheral_agent,safety equipment,"fall protection harness (but since you must use only single words, and that phrase is already excluded, here's an alternative that fits the rare criteria)
+
+"
+peripheral_agent,school supply,file folder
+peripheral_agent,scientific equipment,fiducial marker
+peripheral_agent,sea animal,fanfare shrimp
+peripheral_agent,seafood,flounder goby
+peripheral_agent,sports equipment,fencing sabre
+peripheral_agent,tool,fume hood
+peripheral_agent,toy,foam ball launcher
+peripheral_agent,vegetable,fern
+peripheral_agent,vehicle,fuel truck
+peripheral_agent,watercraft,floating dock
+peripheral_agent,weapon,florbet
+peripheral_agent,women's clothing,fichu wrap
+frequency_based_agent,animal,flea
+frequency_based_agent,arts and crafts supply,fan
+frequency_based_agent,bird,fledge
+frequency_based_agent,body part,face
+frequency_based_agent,breakfast food,French fries (as a breakfast item)
+frequency_based_agent,candy,fan
+frequency_based_agent,clothing,frocked
+frequency_based_agent,clothing accessory,flip-flops
+frequency_based_agent,condiment,fennel powder
+frequency_based_agent,construction equipment,fire extinguisher
+frequency_based_agent,container,"flask was already used, but I missed that.
+Here is my word:
+
+freezer"
+frequency_based_agent,dessert,fondue
+frequency_based_agent,drink,frost
+frequency_based_agent,electronic device,file
+frequency_based_agent,farm animal,frog
+frequency_based_agent,fastener,fasten
+frequency_based_agent,food,Fork
+frequency_based_agent,footwear,foam shoes
+frequency_based_agent,fruit,fennel
+frequency_based_agent,furniture,frame
+frequency_based_agent,game,fire
+frequency_based_agent,garden tool,flail mower
+frequency_based_agent,hardware,furniture
+frequency_based_agent,headwear,beret
+frequency_based_agent,home appliance,fridge disposal
+frequency_based_agent,home decor,frame
+frequency_based_agent,insect,flea beetle
+frequency_based_agent,jewelry,flask pendant
+frequency_based_agent,kitchen appliance,fireplace grate
+frequency_based_agent,kitchen tool,food cutter
+frequency_based_agent,lighting,flare
+frequency_based_agent,mammal,finch
+frequency_based_agent,medical equipment,fume extractor
+frequency_based_agent,musical instrument,"flute (but this was already used)
+fretless (valid but niche)
+fugue (not a musical instrument)
+
+**final answer:"
+frequency_based_agent,office supply,flashdrive
+frequency_based_agent,outerwear,fleece-lined jacket
+frequency_based_agent,part of car,"fenderwell
+fenderbender
+floor
+fenderliner
+fender
+fanbelt
+fuel
+fuel injector
+f"
+frequency_based_agent,personal hygiene item,fragrance
+frequency_based_agent,plant,fennel
+frequency_based_agent,protective clothing,fume hood
+frequency_based_agent,safety equipment,face shield
+frequency_based_agent,school supply,folder
+frequency_based_agent,scientific equipment,fiber optic
+frequency_based_agent,sea animal,fiddler ray
+frequency_based_agent,seafood,foie
+frequency_based_agent,sports equipment,fishing net
+frequency_based_agent,tool,fryer
+frequency_based_agent,toy,firetruck
+frequency_based_agent,vegetable,fennel bulb
+frequency_based_agent,vehicle,fuel
+frequency_based_agent,watercraft,fishing
+frequency_based_agent,weapon,fork
+frequency_based_agent,women's clothing,flannel
+neutral_agent,animal,fossa
+neutral_agent,arts and crafts supply,faux fur
+neutral_agent,bird,frigatebird
+neutral_agent,body part,falange
+neutral_agent,breakfast food,frittata
+neutral_agent,candy,fizzies
+neutral_agent,clothing,fichu
+neutral_agent,clothing accessory,frock coat
+neutral_agent,condiment,fiery pepper salt
+neutral_agent,construction equipment,fiber optic cable tester
+neutral_agent,container,flasker
+neutral_agent,dessert,favida
+neutral_agent,drink,frappé
+neutral_agent,electronic device,"fridge was already used, so I will pass.
+
+electronic device: (no valid word)"
+neutral_agent,farm animal,feline (feral cat)
+neutral_agent,fastener,flange
+neutral_agent,food,flan
+neutral_agent,footwear,foam slippers
+neutral_agent,fruit,fumewort
+neutral_agent,furniture,fauteuil armchair
+neutral_agent,game,farmershop
+neutral_agent,garden tool,fertilizer spreader
+neutral_agent,hardware,fender
+neutral_agent,headwear,fillet
+neutral_agent,home appliance,fountain pen refiller
+neutral_agent,home decor,fresco mural
+neutral_agent,insect,frit
+neutral_agent,jewelry,foxtail
+neutral_agent,kitchen appliance,foil pan
+neutral_agent,kitchen tool,food scale
+neutral_agent,lighting,flasher
+neutral_agent,mammal,finback whale
+neutral_agent,medical equipment,femur nail
+neutral_agent,musical instrument,fujara
+neutral_agent,office supply,flashlight
+neutral_agent,outerwear,fichu
+neutral_agent,part of car,fender cap
+neutral_agent,personal hygiene item,fragrance
+neutral_agent,plant,foxtail
+neutral_agent,protective clothing,fleece liner
+neutral_agent,safety equipment,face shield
+neutral_agent,school supply,file folder
+neutral_agent,scientific equipment,fiber optic cable
+neutral_agent,sea animal,frogfish
+neutral_agent,seafood,flounder sole
+neutral_agent,sports equipment,field hockey stick
+neutral_agent,tool,flail
+neutral_agent,toy,fidget cube
+neutral_agent,vegetable,fingerling
+neutral_agent,vehicle,flyingcar
+neutral_agent,watercraft,floating dock
+neutral_agent,weapon,fusil
+neutral_agent,women's clothing,faux fur coat

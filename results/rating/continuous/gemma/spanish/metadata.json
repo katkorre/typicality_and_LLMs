@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "spanish",
+    "limit": null,
+    "setting": "continuous",
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "model": "gemma",
+    "seeded": true,
+    "model_name": "google/gemma-3-12b-it",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "Usted es un experto en psicología cognitiva.\nEvalúe hasta qué punto el elemento «{member}» es típico de la categoría «{category}».\nResponda ÚNICAMENTE con un número entre 0 y 1, donde 0 significa «nada típico» y 1 significa «extremadamente típico».",
+    "category_names": {
+      "animal": "animal",
+      "body part": "parte del cuerpo",
+      "clothing": "ropa",
+      "furniture": "mueble",
+      "intelligence": "inteligencia"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-03T11:41:25+00:00",
+      "overwrite": false
+    }
+  ]
+}

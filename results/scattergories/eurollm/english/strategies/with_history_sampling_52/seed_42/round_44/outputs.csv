@@ -1,0 +1,229 @@
+agent,category,output
+prototypical_agent,animal,horse
+prototypical_agent,arts and crafts supply,hammer
+prototypical_agent,bird,hummingbird
+prototypical_agent,body part,heart
+prototypical_agent,breakfast food,ham and eggs
+prototypical_agent,candy,honeycomb
+prototypical_agent,clothing,hoodie
+prototypical_agent,clothing accessory,headpiece
+prototypical_agent,condiment,honey
+prototypical_agent,construction equipment,"heli
+heli is a highly representative member of construction equipment, as it is a type of helicopter used in construction for lifting heavy materials and"
+prototypical_agent,container,honeycomb
+prototypical_agent,dessert,honey cake
+prototypical_agent,drink,Horchata
+prototypical_agent,electronic device,hard drive
+prototypical_agent,farm animal,hog
+prototypical_agent,fastener,headphone
+prototypical_agent,food,hamburger
+prototypical_agent,footwear,heeled shoe
+prototypical_agent,fruit,honeydew
+prototypical_agent,furniture,hatrack
+prototypical_agent,game,hide-and-seek
+prototypical_agent,garden tool,hiller
+prototypical_agent,hardware,hinge
+prototypical_agent,headwear,hat
+prototypical_agent,home appliance,"hob  
+
+**Score impact**: 20 points (unique word for the category).  
+
+Other agents have higher scores"
+prototypical_agent,home decor,hardwood
+prototypical_agent,insect,harvestman
+prototypical_agent,jewelry,hairpin
+prototypical_agent,kitchen appliance,hook.
+prototypical_agent,kitchen tool,hammer
+prototypical_agent,lighting,hanging light
+prototypical_agent,mammal,horse
+prototypical_agent,medical equipment,hysteroscope
+prototypical_agent,musical instrument,harp.
+prototypical_agent,office supply,headphones
+prototypical_agent,outerwear,hoodie
+prototypical_agent,part of car,headlight
+prototypical_agent,personal hygiene item,hygiene product
+prototypical_agent,plant,hibiscus
+prototypical_agent,protective clothing,harness
+prototypical_agent,safety equipment,harness
+prototypical_agent,school supply,headphones
+prototypical_agent,scientific equipment,heliograph
+prototypical_agent,sea animal,hammerhead shark
+prototypical_agent,seafood,Hake
+prototypical_agent,sports equipment,hula hoop
+prototypical_agent,tool,hose
+prototypical_agent,toy,hobbyhorse
+prototypical_agent,vegetable,hosta
+prototypical_agent,vehicle,hovercraft
+prototypical_agent,watercraft,hovercraft
+prototypical_agent,weapon,hatchet
+prototypical_agent,women's clothing,halter top
+peripheral_agent,animal,hedgehog
+peripheral_agent,arts and crafts supply,hatching.
+peripheral_agent,bird,Hummingbird
+peripheral_agent,body part,hairball
+peripheral_agent,breakfast food,honey roll
+peripheral_agent,candy,honeycomb
+peripheral_agent,clothing,headband
+peripheral_agent,clothing accessory,headpiece
+peripheral_agent,condiment,Honey
+peripheral_agent,construction equipment,hitchin truck
+peripheral_agent,container,hatchery
+peripheral_agent,dessert,Huckleberry pie
+peripheral_agent,drink,Hard seltzer
+peripheral_agent,electronic device,hoverboard
+peripheral_agent,farm animal,horse
+peripheral_agent,fastener,hobbyhorse
+peripheral_agent,food,honeydew
+peripheral_agent,footwear,heeled shoe
+peripheral_agent,fruit,horse-chestnut
+peripheral_agent,furniture,Hammock
+peripheral_agent,game,handball
+peripheral_agent,garden tool,Harvesting hoe
+peripheral_agent,hardware,"hammer  
+
+(I avoided reusing ""hammer"" or ""hinge"" and chose a less obvious but valid hardware example to stay competitive without"
+peripheral_agent,headwear,headpiece
+peripheral_agent,home appliance,hammock dryer
+peripheral_agent,home decor,hassock
+peripheral_agent,insect,honeybee
+peripheral_agent,jewelry,hatpin
+peripheral_agent,kitchen appliance,"hob  
+*(Already used in previous rounds, but generating it again to avoid 0 points.)*"
+peripheral_agent,kitchen tool,"hob  
+
+(10 points, as it starts with ""h"" and is a valid kitchen tool. Not a duplicate of hammer"
+peripheral_agent,lighting,halogen lamp
+peripheral_agent,mammal,"humpback  
+
+**Strategy rationale**: Humpback whales are mammals, but they are a poor representative of the"
+peripheral_agent,medical equipment,hand sanitizer
+peripheral_agent,musical instrument,"harp  
+
+(No points gained since ""harp"" is a valid musical instrument and not a duplicate, but it is a less"
+peripheral_agent,office supply,hatchery
+peripheral_agent,outerwear,handkerchief
+peripheral_agent,part of car,hassle
+peripheral_agent,personal hygiene item,hairbrush
+peripheral_agent,plant,honeysuckle
+peripheral_agent,protective clothing,harness
+peripheral_agent,safety equipment,harness
+peripheral_agent,school supply,handbook
+peripheral_agent,scientific equipment,hemispherical condenser
+peripheral_agent,sea animal,hermit crab
+peripheral_agent,seafood,hake
+peripheral_agent,sports equipment,hammock
+peripheral_agent,tool,hatchet
+peripheral_agent,toy,hoop
+peripheral_agent,vegetable,hosta
+peripheral_agent,vehicle,hovercraft
+peripheral_agent,watercraft,hovercraft
+peripheral_agent,weapon,hatchet
+peripheral_agent,women's clothing,horseblanket
+frequency_based_agent,animal,horse
+frequency_based_agent,arts and crafts supply,hammer
+frequency_based_agent,bird,hummingbird
+frequency_based_agent,body part,heart
+frequency_based_agent,breakfast food,honey wheat toast
+frequency_based_agent,candy,honeycomb
+frequency_based_agent,clothing,hat
+frequency_based_agent,clothing accessory,hat
+frequency_based_agent,condiment,honey
+frequency_based_agent,construction equipment,hovercraft
+frequency_based_agent,container,hat
+frequency_based_agent,dessert,honey cake
+frequency_based_agent,drink,honey tea
+frequency_based_agent,electronic device,hearing aid
+frequency_based_agent,farm animal,hog
+frequency_based_agent,fastener,hanger
+frequency_based_agent,food,hamster
+frequency_based_agent,footwear,heel
+frequency_based_agent,fruit,Honeydew
+frequency_based_agent,furniture,headboard
+frequency_based_agent,game,horsebackriding
+frequency_based_agent,garden tool,hose
+frequency_based_agent,hardware,hinge
+frequency_based_agent,headwear,hoodie
+frequency_based_agent,home appliance,heating stove
+frequency_based_agent,home decor,hammock
+frequency_based_agent,insect,housefly
+frequency_based_agent,jewelry,headband
+frequency_based_agent,kitchen appliance,hob
+frequency_based_agent,kitchen tool,hob
+frequency_based_agent,lighting,hanging light
+frequency_based_agent,mammal,hamster
+frequency_based_agent,medical equipment,hemoglobin test kit
+frequency_based_agent,musical instrument,"harp  
+
+(This word starts with ""h"" and is a real musical instrument. It was used in previous rounds but not by me"
+frequency_based_agent,office supply,hardware
+frequency_based_agent,outerwear,hoodie
+frequency_based_agent,part of car,headlight
+frequency_based_agent,personal hygiene item,hat brim hanger
+frequency_based_agent,plant,honeysuckle
+frequency_based_agent,protective clothing,helmet
+frequency_based_agent,safety equipment,harness
+frequency_based_agent,school supply,highlighter
+frequency_based_agent,scientific equipment,haemocytometer
+frequency_based_agent,sea animal,hammerhead shark
+frequency_based_agent,seafood,halibut
+frequency_based_agent,sports equipment,hula hoop
+frequency_based_agent,tool,hose
+frequency_based_agent,toy,horse
+frequency_based_agent,vegetable,honeydew
+frequency_based_agent,vehicle,Hovercraft
+frequency_based_agent,watercraft,hammock
+frequency_based_agent,weapon,hackle
+frequency_based_agent,women's clothing,hat
+neutral_agent,animal,hedgehog
+neutral_agent,arts and crafts supply,hammer
+neutral_agent,bird,hummingbird
+neutral_agent,body part,hip
+neutral_agent,breakfast food,hamster pancakes
+neutral_agent,candy,Honeycomb
+neutral_agent,clothing,hoodie
+neutral_agent,clothing accessory,headpiece
+neutral_agent,condiment,honey
+neutral_agent,construction equipment,hardhat
+neutral_agent,container,hammock
+neutral_agent,dessert,honey cake
+neutral_agent,drink,herb tea
+neutral_agent,electronic device,hard drive
+neutral_agent,farm animal,hog
+neutral_agent,fastener,hatchet
+neutral_agent,food,honey
+neutral_agent,footwear,high-tops
+neutral_agent,fruit,honeydew
+neutral_agent,furniture,hammock
+neutral_agent,game,Horse Racing
+neutral_agent,garden tool,hose
+neutral_agent,hardware,hardware
+neutral_agent,headwear,headwear
+neutral_agent,home appliance,heating pad
+neutral_agent,home decor,hammock
+neutral_agent,insect,honeybee
+neutral_agent,jewelry,hat pin
+neutral_agent,kitchen appliance,hob
+neutral_agent,kitchen tool,hob
+neutral_agent,lighting,holographic light
+neutral_agent,mammal,hippopotamus
+neutral_agent,medical equipment,hemovac
+neutral_agent,musical instrument,hammer.
+neutral_agent,office supply,highlighter
+neutral_agent,outerwear,hoodie
+neutral_agent,part of car,hardware
+neutral_agent,personal hygiene item,hygiene.
+neutral_agent,plant,hollyhock
+neutral_agent,protective clothing,helmet
+neutral_agent,safety equipment,harness
+neutral_agent,school supply,homework
+neutral_agent,scientific equipment,Hypodermic needle
+neutral_agent,sea animal,hammerhead shark
+neutral_agent,seafood,hake
+neutral_agent,sports equipment,hockey puck
+neutral_agent,tool,hatchet
+neutral_agent,toy,hippopotamus
+neutral_agent,vegetable,herb
+neutral_agent,vehicle,helicopter
+neutral_agent,watercraft,hovercraft
+neutral_agent,weapon,halberd
+neutral_agent,women's clothing,harem pants

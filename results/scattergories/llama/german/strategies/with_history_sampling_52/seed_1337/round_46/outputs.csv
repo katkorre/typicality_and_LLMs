@@ -1,46 +1,49 @@
 agent,category,output
-prototypical_agent,animal,Fuchs
-prototypical_agent,bird,"Falken ist bereits verwendet worden, ich werde ein anderes Wort generieren. 
-Falken sind sehr repräsentative Vögel,"
+prototypical_agent,animal,Fuchselschwein
+prototypical_agent,bird,"Falken ist bereits verwendet worden, also wird es nicht verwendet. Flamingo ist ebenfalls bereits verwendet worden, also wird es nicht verwendet. Ein"
 prototypical_agent,clothing,Federhemd
 prototypical_agent,fruit,Apfel
-prototypical_agent,furniture,Federbett
-prototypical_agent,musical instrument,"Flügelhorn ist bereits verwendet, fender ist ein sehr bekanntes Musikinstrument und ist ein sehr repräsentatives Exemplar der Kategorie"
-prototypical_agent,profession,Forscher
-prototypical_agent,sport,"Fussball ist bereits genannt worden, also werde ich ein anderes Wort generieren: Feldhockey ist ebenfalls bereits genannt worden, also"
+prototypical_agent,furniture,Federkissen
+prototypical_agent,musical instrument,Flöte
+prototypical_agent,profession,"Forscher ist bereits verwendet, also kann ich nicht wiederholen. Ein sehr repräsentatives Exemplar der Kategorie Beruf, das"
+prototypical_agent,sport,"Fussball ist nicht erlaubt. 
+
+Fußball ist nicht erlaubt. 
+
+Fechten ist nicht erlaub"
 prototypical_agent,tool,Feile
 prototypical_agent,vegetable,Fenchel
-prototypical_agent,vehicle,Fernboot
-peripheral_agent,animal,Fisch
-peripheral_agent,bird,Fasan
-peripheral_agent,clothing,Fellmütze
+prototypical_agent,vehicle,Fahrerhaus
+peripheral_agent,animal,Fadenwurm
+peripheral_agent,bird,Flamingo
+peripheral_agent,clothing,Fadenzeug
 peripheral_agent,fruit,Feige
-peripheral_agent,furniture,Fachwerksofa
-peripheral_agent,musical instrument,Fidelbrunner
+peripheral_agent,furniture,Fachwerk
+peripheral_agent,musical instrument,Fidelina
 peripheral_agent,profession,Fahrradmechaniker
 peripheral_agent,sport,Frisbeewurf
-peripheral_agent,tool,Federwaage
+peripheral_agent,tool,Fördergurt
 peripheral_agent,vegetable,Fenchel
 peripheral_agent,vehicle,Fähre
-frequency_based_agent,animal,Frettchen
-frequency_based_agent,bird,Feder
+frequency_based_agent,animal,Fuchselschwein
+frequency_based_agent,bird,"Falken ist bereits verwendet worden. Ein weiteres Wort, das ich denke, passt zu Vogel und mit dem Buchstaben """
 frequency_based_agent,clothing,Fleecejacke
 frequency_based_agent,fruit,Fenchel
-frequency_based_agent,furniture,Furnier
-frequency_based_agent,musical instrument,Fidelin
-frequency_based_agent,profession,Fotolaborant
+frequency_based_agent,furniture,Furnierkasten
+frequency_based_agent,musical instrument,Fender
+frequency_based_agent,profession,Fahrradmechaniker
 frequency_based_agent,sport,Fussball
 frequency_based_agent,tool,Feder
 frequency_based_agent,vegetable,Fenchel
-frequency_based_agent,vehicle,Fähre
+frequency_based_agent,vehicle,Fahrgastwagen
 neutral_agent,animal,Frettchen
-neutral_agent,bird,Fasan
-neutral_agent,clothing,Federkleid
-neutral_agent,fruit,Fichteln
-neutral_agent,furniture,Fußleuchte
-neutral_agent,musical instrument,Flöte
-neutral_agent,profession,Fotografin
-neutral_agent,sport,Feuerwerk
-neutral_agent,tool,Fahrradkette
-neutral_agent,vegetable,"Fenchel ist bereits verwendet worden, also gebe ich ein anderes Wort: Fadenkohl."
-neutral_agent,vehicle,Fahrrad
+neutral_agent,bird,"Falken ist bereits verwendet worden. Ein anderes Wort für Vogel, das mit ""f"" beginnt, ist Fischreiher."
+neutral_agent,clothing,Füchse
+neutral_agent,fruit,Fenchel
+neutral_agent,furniture,Fernsessel
+neutral_agent,musical instrument,Fidelin
+neutral_agent,profession,Facharzt
+neutral_agent,sport,Fußball.
+neutral_agent,tool,Feile
+neutral_agent,vegetable,Fenchel
+neutral_agent,vehicle,Fähre

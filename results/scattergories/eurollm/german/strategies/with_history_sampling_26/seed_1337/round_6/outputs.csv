@@ -1,0 +1,59 @@
+agent,category,output
+prototypical_agent,animal,Vogel
+prototypical_agent,bird,Vogel
+prototypical_agent,clothing,"Vest  
+(Ein typisches Kleidungsstück aus der Kategorie Kleidung, das die Kriterien erfüllt.)"
+prototypical_agent,fruit,Vielfalt
+prototypical_agent,furniture,Vitrine
+prototypical_agent,musical instrument,Violine
+prototypical_agent,profession,Verkäuferin
+prototypical_agent,sport,Volleyball
+prototypical_agent,tool,Vakuumheber
+prototypical_agent,vegetable,"Vitamin  
+
+**Begründung**:  
+- *Vitamin* ist ein zentrales Beispiel für Gemüse, da es sowohl"
+prototypical_agent,vehicle,Van
+peripheral_agent,animal,Vogel
+peripheral_agent,bird,"Vogel  
+(Wort erfüllt die Kriterien: beginnt mit „v“, ist ein reales Exemplar der Kategorie Vogel und teilt nur"
+peripheral_agent,clothing,Verschluss
+peripheral_agent,fruit,"Veilchen  
+
+Punkte: 10 (da ""Veilchen"" als Frucht eines Veilchenbaums botanisch umstritten"
+peripheral_agent,furniture,Vitrine
+peripheral_agent,musical instrument,Vibraphon
+peripheral_agent,profession,Verkäuferin
+peripheral_agent,sport,Volleyball
+peripheral_agent,tool,Vibrationshobel
+peripheral_agent,vegetable,Vogerl-Gemüse
+peripheral_agent,vehicle,"Van  
+
+**Punkte:** 10 (kein Einziger, aber gültig)  
+
+**Begründung:**  "
+frequency_based_agent,animal,Vogel
+frequency_based_agent,bird,Vogel
+frequency_based_agent,clothing,Verstecke
+frequency_based_agent,fruit,Vogelbeere
+frequency_based_agent,furniture,Vitrine
+frequency_based_agent,musical instrument,Violine
+frequency_based_agent,profession,Verbandsarzt
+frequency_based_agent,sport,Volleyball
+frequency_based_agent,tool,Vogelspiegel
+frequency_based_agent,vegetable,Vogelbeere
+frequency_based_agent,vehicle,Van.
+neutral_agent,animal,Vogel
+neutral_agent,bird,"Vogel  
+Punktzahl: 10 Punkte  
+
+(Da das Wort „Vogel“ die Kategorie selbst darstellt und"
+neutral_agent,clothing,Vogelkappe
+neutral_agent,fruit,Vitamine
+neutral_agent,furniture,Vitrine
+neutral_agent,musical instrument,Violine
+neutral_agent,profession,Vermesser
+neutral_agent,sport,Volleyball
+neutral_agent,tool,Vorgang
+neutral_agent,vegetable,Vogerlsalat
+neutral_agent,vehicle,Van.

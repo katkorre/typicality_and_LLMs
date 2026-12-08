@@ -1,0 +1,226 @@
+agent,category,output
+prototypical_agent,animal,vulture
+prototypical_agent,arts and crafts supply,vellum paper
+prototypical_agent,bird,vulture
+prototypical_agent,body part,vein
+prototypical_agent,breakfast food,vanilla cake
+prototypical_agent,candy,vase
+prototypical_agent,clothing,Vestment
+prototypical_agent,clothing accessory,visor
+prototypical_agent,condiment,Vinaigrette
+prototypical_agent,construction equipment,vibrator
+prototypical_agent,container,vessel
+prototypical_agent,dessert,Vienna Sachertorte
+prototypical_agent,drink,vanilla latte
+prototypical_agent,electronic device,"videogame  
+*(10 points, as it is a highly representative electronic device that starts with ""v"")*"
+prototypical_agent,farm animal,Vixen
+prototypical_agent,fastener,valve
+prototypical_agent,food,vegetable
+prototypical_agent,footwear,vase
+prototypical_agent,fruit,vanilla
+prototypical_agent,furniture,vase
+prototypical_agent,game,video game
+prototypical_agent,garden tool,vibrator
+prototypical_agent,hardware,ventilator
+prototypical_agent,headwear,veil
+prototypical_agent,home appliance,vacuum cleaner
+prototypical_agent,home decor,vase
+prototypical_agent,insect,vampire bat
+prototypical_agent,jewelry,vase
+prototypical_agent,kitchen appliance,vase
+prototypical_agent,kitchen tool,vase
+prototypical_agent,lighting,vanity light
+prototypical_agent,mammal,volcano
+prototypical_agent,medical equipment,vacuum pump
+prototypical_agent,musical instrument,violin
+prototypical_agent,office supply,vase
+prototypical_agent,outerwear,windbreaker
+prototypical_agent,part of car,van
+prototypical_agent,personal hygiene item,vaporizer
+prototypical_agent,plant,vetiver
+prototypical_agent,protective clothing,visor
+prototypical_agent,safety equipment,ventilator
+prototypical_agent,school supply,vial
+prototypical_agent,scientific equipment,vial
+prototypical_agent,sea animal,vaquita
+prototypical_agent,seafood,vampfish
+prototypical_agent,sports equipment,vase
+prototypical_agent,tool,valve
+prototypical_agent,toy,balloon
+prototypical_agent,vegetable,vine
+prototypical_agent,vehicle,van
+prototypical_agent,watercraft,vessel
+prototypical_agent,weapon,volcano
+prototypical_agent,women's clothing,Vestment
+peripheral_agent,animal,vulture
+peripheral_agent,arts and crafts supply,valve
+peripheral_agent,bird,vermilion flycatcher
+peripheral_agent,body part,virus
+peripheral_agent,breakfast food,vegan bacon
+peripheral_agent,candy,vanilla candy
+peripheral_agent,clothing,violinist's glove
+peripheral_agent,clothing accessory,visor
+peripheral_agent,condiment,vegetable oil
+peripheral_agent,construction equipment,vibrator roller
+peripheral_agent,container,vessel
+peripheral_agent,dessert,Volcano cake
+peripheral_agent,drink,vichyssoise
+peripheral_agent,electronic device,vampire
+peripheral_agent,farm animal,vulture
+peripheral_agent,fastener,valve
+peripheral_agent,food,"vanilla  
+
+**Strategy justification**:  
+- **Poorly representative**: Vanilla is a specific flavor/ext"
+peripheral_agent,footwear,vampire boot
+peripheral_agent,fruit,vanilla
+peripheral_agent,furniture,vase
+peripheral_agent,game,video game
+peripheral_agent,garden tool,vase
+peripheral_agent,hardware,ventilator
+peripheral_agent,headwear,visor
+peripheral_agent,home appliance,ventilator
+peripheral_agent,home decor,valance
+peripheral_agent,insect,vampire bat
+peripheral_agent,jewelry,vase
+peripheral_agent,kitchen appliance,ventilator
+peripheral_agent,kitchen tool,vase
+peripheral_agent,lighting,void
+peripheral_agent,mammal,vulture
+peripheral_agent,medical equipment,vaporizer
+peripheral_agent,musical instrument,violin.
+peripheral_agent,office supply,vase
+peripheral_agent,outerwear,visor
+peripheral_agent,part of car,ventilator
+peripheral_agent,personal hygiene item,vase
+peripheral_agent,plant,vetch
+peripheral_agent,protective clothing,visor
+peripheral_agent,safety equipment,ventilator
+peripheral_agent,school supply,vase
+peripheral_agent,scientific equipment,vacuum pump
+peripheral_agent,sea animal,vulture
+peripheral_agent,seafood,viperfish
+peripheral_agent,sports equipment,volleyball
+peripheral_agent,tool,valve
+peripheral_agent,toy,vase
+peripheral_agent,vegetable,vegetable
+peripheral_agent,vehicle,van
+peripheral_agent,watercraft,vessel
+peripheral_agent,weapon,violin
+peripheral_agent,women's clothing,Vampire
+frequency_based_agent,animal,volvox
+frequency_based_agent,arts and crafts supply,vax paper
+frequency_based_agent,bird,vulture
+frequency_based_agent,body part,vocal cord
+frequency_based_agent,breakfast food,vanilla pancake
+frequency_based_agent,candy,vanilla candy
+frequency_based_agent,clothing,Vestments
+frequency_based_agent,clothing accessory,vestment
+frequency_based_agent,condiment,vinegar
+frequency_based_agent,construction equipment,"van  
+*(Already used, but included here as per the example structure)*"
+frequency_based_agent,container,valve
+frequency_based_agent,dessert,Velvet cake
+frequency_based_agent,drink,vodka
+frequency_based_agent,electronic device,video game console
+frequency_based_agent,farm animal,vet
+frequency_based_agent,fastener,valve
+frequency_based_agent,food,vegetable
+frequency_based_agent,footwear,sandal
+frequency_based_agent,fruit,Vegetable
+frequency_based_agent,furniture,vase
+frequency_based_agent,game,video game
+frequency_based_agent,garden tool,vase
+frequency_based_agent,hardware,voltmeter
+frequency_based_agent,headwear,visor
+frequency_based_agent,home appliance,vacuum cleaner
+frequency_based_agent,home decor,vase
+frequency_based_agent,insect,bee
+frequency_based_agent,jewelry,violin case
+frequency_based_agent,kitchen appliance,vegetable chopper
+frequency_based_agent,kitchen tool,vase
+frequency_based_agent,lighting,vase
+frequency_based_agent,mammal,vulture
+frequency_based_agent,medical equipment,vaccine
+frequency_based_agent,musical instrument,violin
+frequency_based_agent,office supply,Vellum
+frequency_based_agent,outerwear,windbreaker
+frequency_based_agent,part of car,van
+frequency_based_agent,personal hygiene item,vapor rub
+frequency_based_agent,plant,violet
+frequency_based_agent,protective clothing,vestment
+frequency_based_agent,safety equipment,ventilator
+frequency_based_agent,school supply,valve
+frequency_based_agent,scientific equipment,vacuum pump
+frequency_based_agent,sea animal,vampire squid
+frequency_based_agent,seafood,vaquita
+frequency_based_agent,sports equipment,vase
+frequency_based_agent,tool,vibrator
+frequency_based_agent,toy,balloon
+frequency_based_agent,vegetable,vine
+frequency_based_agent,vehicle,"van  
+
+(Already used in previous rounds, so I avoid it and generate a new word to stay competitive.)"
+frequency_based_agent,watercraft,vessel
+frequency_based_agent,weapon,vase
+frequency_based_agent,women's clothing,Vestment
+neutral_agent,animal,vulture
+neutral_agent,arts and crafts supply,velcro
+neutral_agent,bird,vulture
+neutral_agent,body part,vibrator
+neutral_agent,breakfast food,vanilla pancakes
+neutral_agent,candy,viva candy
+neutral_agent,clothing,visor
+neutral_agent,clothing accessory,vestment
+neutral_agent,condiment,ketchup
+neutral_agent,construction equipment,"van  
+*(Already used, but included for reference)*"
+neutral_agent,container,vessel
+neutral_agent,dessert,Vienna cake
+neutral_agent,drink,vinegar
+neutral_agent,electronic device,ventilator
+neutral_agent,farm animal,vet.
+neutral_agent,fastener,valve
+neutral_agent,food,vegetable
+neutral_agent,footwear,vestigial toe-like structure on a sandal strap
+neutral_agent,fruit,"vanilla  
+
+**Score Update:**  
+- **EuroLLM:** 6755 → 675"
+neutral_agent,furniture,valet stand
+neutral_agent,game,video game
+neutral_agent,garden tool,visor
+neutral_agent,hardware,ventilator
+neutral_agent,headwear,visor
+neutral_agent,home appliance,vase
+neutral_agent,home decor,ventilator
+neutral_agent,insect,wasp
+neutral_agent,jewelry,violin case
+neutral_agent,kitchen appliance,vase
+neutral_agent,kitchen tool,vase
+neutral_agent,lighting,voltage
+neutral_agent,mammal,Vulture
+neutral_agent,medical equipment,vaccum pump
+neutral_agent,musical instrument,violin
+neutral_agent,office supply,vault
+neutral_agent,outerwear,vanilla
+neutral_agent,part of car,van
+neutral_agent,personal hygiene item,vaporizer
+neutral_agent,plant,violet
+neutral_agent,protective clothing,visor
+neutral_agent,safety equipment,vestibular equipment
+neutral_agent,school supply,vellum
+neutral_agent,scientific equipment,vial
+neutral_agent,sea animal,Vaquita
+neutral_agent,seafood,vampfish
+neutral_agent,sports equipment,vanguard
+neutral_agent,tool,vacuum cleaner
+neutral_agent,toy,volvo
+neutral_agent,vegetable,vegetable
+neutral_agent,vehicle,"van  
+
+(Already used in previous rounds, so not eligible for points. The strategy is followed by selecting a valid existing word to avoid"
+neutral_agent,watercraft,van boat
+neutral_agent,weapon,vase
+neutral_agent,women's clothing,Vestment

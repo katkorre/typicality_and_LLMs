@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+agent_0,,body part,pómulo,pómulo,False,True,False,False,,,
+agent_0,,clothing,pantalon,pantalon,False,True,False,False,,,
+agent_0,,furniture,poltrona,poltrona,False,True,False,False,,,
+agent_0,,intelligence,pensamiento,pensamiento,False,True,False,False,,,
+agent_1,,animal,pelícano,pelícano,False,True,False,False,,,
+agent_1,,body part,pollen,pollen,False,True,False,False,,,
+agent_1,,clothing,pantalón,pantalón,False,True,False,False,,,
+agent_1,,furniture,pata,pata,False,True,False,False,,,
+agent_1,,intelligence,psicología,psicología,False,True,False,False,,,
+agent_2,,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+agent_2,,body part,pulgar,pulgar,False,True,False,False,,,
+agent_2,,clothing,pantalón,pantalón,False,True,False,False,,,
+agent_2,,furniture,póster,póster,False,True,False,False,,,
+agent_2,,intelligence,percepción,percepción,False,True,False,False,,,
+agent_3,,animal,pavo,pavo,False,True,False,False,,,
+agent_3,,body part,pantorrilla,pantorrilla,False,True,True,True,0.6133333333333333,47.0,0.5303030303030303
+agent_3,,clothing,pantalón,pantalón,False,True,False,False,,,
+agent_3,,furniture,parís,parís,False,True,False,False,,,
+agent_3,,intelligence,polilla,polilla,False,True,False,False,,,

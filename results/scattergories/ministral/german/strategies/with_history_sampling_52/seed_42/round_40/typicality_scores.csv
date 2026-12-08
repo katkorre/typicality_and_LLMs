@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,puma,puma,False,True,False,False,,,
+prototypical_agent,prototypical,bird,prachtfink,prachtfink,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pelzmantel,pelzmantel,False,True,True,True,0.6083333333333333,41.0,0.474025974025974
+prototypical_agent,prototypical,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+prototypical_agent,prototypical,furniture,pferdeschwanzbank,pferdeschwanzbank,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,pianoflöte,pianoflöte,False,True,False,False,,,
+prototypical_agent,prototypical,profession,pflasterer,pflasterer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,punchen,punchen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,pflasterzange,pflasterzange,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+prototypical_agent,prototypical,vehicle,pferdewagen,pferdewagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,perlhuhn,perlhuhn,False,True,False,False,,,
+peripheral_agent,peripheral,bird,pustevogel,pustevogel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,puderdose,puderdose,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,physalis,physalis,False,True,True,True,0.4537037037037037,39.0,0.09523809523809523
+peripheral_agent,peripheral,furniture,pfostenbett,pfostenbett,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,pandurina,pandurina,False,True,False,False,,,
+peripheral_agent,peripheral,profession,pizzabäcker,pizzabäcker,False,True,False,False,,,
+peripheral_agent,peripheral,sport,pancrazio,pancrazio,False,True,False,False,,,
+peripheral_agent,peripheral,tool,pflasterzange,pflasterzange,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,physalis,physalis,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,planierband,planierband,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,puma,puma,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,pfote,pfote,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+frequency_based_agent,frequency_based,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+frequency_based_agent,frequency_based,furniture,platte,platte,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,piano,piano,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,packer,packer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,pingis,pingis,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,pflasterpinzette,pflasterpinzette,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,pilz,pilz,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,pferdeschlitten,pferdeschlitten,False,True,False,False,,,
+neutral_agent,neutral,animal,puma,puma,False,True,False,False,,,
+neutral_agent,neutral,bird,pfeilschwanz,pfeilschwanz,False,True,False,False,,,
+neutral_agent,neutral,clothing,peignoir,peignoir,False,True,False,False,,,
+neutral_agent,neutral,fruit,preiselbeere,preiselbeere,False,True,True,True,0.7083333333333334,29.0,0.3333333333333333
+neutral_agent,neutral,furniture,plane,plane,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,panflöte,panflöte,False,True,True,True,0.6666666666666666,20.0,0.5125
+neutral_agent,neutral,profession,packer,packer,False,True,False,False,,,
+neutral_agent,neutral,sport,punchball,punchball,False,True,False,False,,,
+neutral_agent,neutral,tool,pflugschar,pflugschar,False,True,False,False,,,
+neutral_agent,neutral,vegetable,pampelmusepaprika,pampelmusepaprika,False,True,False,False,,,
+neutral_agent,neutral,vehicle,pferdekraft,pferdekraft,False,True,False,False,,,

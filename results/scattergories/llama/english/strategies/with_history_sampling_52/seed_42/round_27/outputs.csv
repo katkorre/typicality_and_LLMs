@@ -1,8 +1,8 @@
 agent,category,output
-prototypical_agent,animal,Cougar
-prototypical_agent,arts and crafts supply,Crayons
+prototypical_agent,animal,Chameleon
+prototypical_agent,arts and crafts supply,cardboard
 prototypical_agent,bird,Chickadee
-prototypical_agent,body part,Collarbone
+prototypical_agent,body part,Cerebellum
 prototypical_agent,breakfast food,Crêpes
 prototypical_agent,candy,Chocolate
 prototypical_agent,clothing,Curtains
@@ -10,69 +10,63 @@ prototypical_agent,clothing accessory,Collar
 prototypical_agent,condiment,Cumin
 prototypical_agent,construction equipment,Crawler
 prototypical_agent,container,container
-prototypical_agent,dessert,Cream
-prototypical_agent,drink,Cider
+prototypical_agent,dessert,Cream pudding
+prototypical_agent,drink,champagne
 prototypical_agent,electronic device,Console
 prototypical_agent,farm animal,Chickens
 prototypical_agent,fastener,Cinch
-prototypical_agent,food,Cheese
-prototypical_agent,footwear,Cosplay
-prototypical_agent,fruit,Cranberry
-prototypical_agent,furniture,Coffee Table
-prototypical_agent,game,Cricket
-prototypical_agent,garden tool,"Cultivator is already used. 
-
-Cultivator does not fit the rules of the game and it has been used before.
-
-Cult"
-prototypical_agent,hardware,Cable
-prototypical_agent,headwear,Crown
-prototypical_agent,home appliance,Cooker
+prototypical_agent,food,cereal
+prototypical_agent,footwear,Clown
+prototypical_agent,fruit,crabapple
+prototypical_agent,furniture,console
+prototypical_agent,game,console
+prototypical_agent,garden tool,"cultivator is not available, I'll choose another word that shares many attributes with the category garden tool and starts with the letter c, such as"
+prototypical_agent,hardware,cathode
+prototypical_agent,headwear,Cowboy hat
+prototypical_agent,home appliance,Central Air Conditioner
 prototypical_agent,home decor,Console table
-prototypical_agent,insect,Caterpillar
-prototypical_agent,jewelry,Chain
-prototypical_agent,kitchen appliance,Coffee maker
+prototypical_agent,insect,cricket
+prototypical_agent,jewelry,Cross
+prototypical_agent,kitchen appliance,Countertop
 prototypical_agent,kitchen tool,Crockpot
 prototypical_agent,lighting,Compact Fluorescent Lamp
-prototypical_agent,mammal,Civet
+prototypical_agent,mammal,camel
 prototypical_agent,medical equipment,Crutch
 prototypical_agent,musical instrument,Cello
-prototypical_agent,office supply,Crayon
-prototypical_agent,outerwear,Cape
-prototypical_agent,part of car,Clutch
+prototypical_agent,office supply,copy machine
+prototypical_agent,outerwear,cape
+prototypical_agent,part of car,Dashboard
 prototypical_agent,personal hygiene item,Cottonball
 prototypical_agent,plant,Carnation
-prototypical_agent,protective clothing,Cutting
+prototypical_agent,protective clothing,Cutting glove
 prototypical_agent,safety equipment,Communicator
-prototypical_agent,school supply,Carpenter Pencil
+prototypical_agent,school supply,copybook
 prototypical_agent,scientific equipment,Chromatograph
-prototypical_agent,sea animal,Conefish
-prototypical_agent,seafood,Cod
+prototypical_agent,sea animal,Cuttlefish
+prototypical_agent,seafood,cod
 prototypical_agent,sports equipment,Cleats
 prototypical_agent,tool,Corkscrew
-prototypical_agent,toy,Console
-prototypical_agent,vegetable,Cauliflower
-prototypical_agent,vehicle,Cruiser
+prototypical_agent,toy,crayon
+prototypical_agent,vegetable,celery
+prototypical_agent,vehicle,Cyclone
 prototypical_agent,watercraft,Canoe
-prototypical_agent,weapon,Cutlass
+prototypical_agent,weapon,Cleaver
 prototypical_agent,women's clothing,"Curtain is not an example of women's clothing.
 Curtains is not an example of women's clothing.
-Clothing starting with c:"
-peripheral_agent,animal,Corallina
+Clothing item that starts with"
+peripheral_agent,animal,coral
 peripheral_agent,arts and crafts supply,Crayon
-peripheral_agent,bird,"Casqued
-
-I hope I get 20 points."
-peripheral_agent,body part,cornea
+peripheral_agent,bird,Casqued Hornbill
+peripheral_agent,body part,cartilage
 peripheral_agent,breakfast food,Crepe
 peripheral_agent,candy,Crystal.
-peripheral_agent,clothing,Crinoline
-peripheral_agent,clothing accessory,Cashmere scarf
+peripheral_agent,clothing,corset
+peripheral_agent,clothing accessory,cap
 peripheral_agent,condiment,"Caper is already used, so I will think of another word. 
 
 Cayenne."
 peripheral_agent,construction equipment,Compactor
-peripheral_agent,container,Canvas
+peripheral_agent,container,casket
 peripheral_agent,dessert,Custard
 peripheral_agent,drink,Cider
 peripheral_agent,electronic device,Cash register
@@ -81,149 +75,151 @@ peripheral_agent,fastener,Cleat
 peripheral_agent,food,Cranberry
 peripheral_agent,footwear,Cradle
 peripheral_agent,fruit,Currant
-peripheral_agent,furniture,Craddle
-peripheral_agent,game,Casino
+peripheral_agent,furniture,crate
+peripheral_agent,game,Checkers
 peripheral_agent,garden tool,Crank
-peripheral_agent,hardware,Cash Register
+peripheral_agent,hardware,crayon
 peripheral_agent,headwear,Crown
-peripheral_agent,home appliance,Crockpot
+peripheral_agent,home appliance,car charger
 peripheral_agent,home decor,Casket
-peripheral_agent,insect,"Caddisfly is already used, so I will not use that. Cockroach is also used, so I will not use that. Cicada"
-peripheral_agent,jewelry,Chain.
+peripheral_agent,insect,"Caddisfly is already used, cicada and cockroach are also used,  Copepod."
+peripheral_agent,jewelry,Cameo
 peripheral_agent,kitchen appliance,Crockpot
-peripheral_agent,kitchen tool,Cover.
+peripheral_agent,kitchen tool,Cookie press
 peripheral_agent,lighting,Clock
 peripheral_agent,mammal,Cotton-top tamarin
-peripheral_agent,medical equipment,Crutch
-peripheral_agent,musical instrument,Castanets
+peripheral_agent,medical equipment,Clinical thermometer
+peripheral_agent,musical instrument,"Calliope is taken, cello is taken. 
+I choose 
+Chapman Stick"
 peripheral_agent,office supply,Certificate
-peripheral_agent,outerwear,Chestplate
-peripheral_agent,part of car,Cowl
-peripheral_agent,personal hygiene item,Cottonballs
-peripheral_agent,plant,Club Moss
-peripheral_agent,protective clothing,Clogger
-peripheral_agent,safety equipment,Chapstick
-peripheral_agent,school supply,Cashbox
-peripheral_agent,scientific equipment,Chronometer
-peripheral_agent,sea animal,Caddisfly
-peripheral_agent,seafood,Cod
-peripheral_agent,sports equipment,Cane
-peripheral_agent,tool,Clamp
-peripheral_agent,toy,Crib
-peripheral_agent,vegetable,Cardoon
-peripheral_agent,vehicle,Cessna
-peripheral_agent,watercraft,Cessna
-peripheral_agent,weapon,Chloroform
-peripheral_agent,women's clothing,Crinoline
-frequency_based_agent,animal,Cow
-frequency_based_agent,arts and crafts supply,Chalk
-frequency_based_agent,bird,Chickadee
-frequency_based_agent,body part,Crown
-frequency_based_agent,breakfast food,Crêpes
-frequency_based_agent,candy,Cotton candy
-frequency_based_agent,clothing,Cashmere
-frequency_based_agent,clothing accessory,Cap
+peripheral_agent,outerwear,Cavalry helmet
+peripheral_agent,part of car,Chrome
+peripheral_agent,personal hygiene item,Colostomy bag
+peripheral_agent,plant,Cyclamen
+peripheral_agent,protective clothing,Crampons
+peripheral_agent,safety equipment,Cycle helmet
+peripheral_agent,school supply,Card catalog
+peripheral_agent,scientific equipment,compass
+peripheral_agent,sea animal,Cusk eel
+peripheral_agent,seafood,Catfish
+peripheral_agent,sports equipment,Cleats.
+peripheral_agent,tool,Cement mixer
+peripheral_agent,toy,crayon
+peripheral_agent,vegetable,Chervil
+peripheral_agent,vehicle,cannonball
+peripheral_agent,watercraft,Coracle
+peripheral_agent,weapon,Crowbar
+peripheral_agent,women's clothing,camisole
+frequency_based_agent,animal,chameleon
+frequency_based_agent,arts and crafts supply,cardboard
+frequency_based_agent,bird,chicken
+frequency_based_agent,body part,cheek
+frequency_based_agent,breakfast food,Crepe
+frequency_based_agent,candy,Chocolate
+frequency_based_agent,clothing,Curtains
+frequency_based_agent,clothing accessory,Cap.
 frequency_based_agent,condiment,Cumin
-frequency_based_agent,construction equipment,Compact excavator
-frequency_based_agent,container,"Cardboard box was taken. 
-Chest"
-frequency_based_agent,dessert,Cream
+frequency_based_agent,construction equipment,Concrete mixer
+frequency_based_agent,container,carton
+frequency_based_agent,dessert,creme brulee
 frequency_based_agent,drink,Champagne
-frequency_based_agent,electronic device,CD Player
-frequency_based_agent,farm animal,Chickens
-frequency_based_agent,fastener,Cinch
-frequency_based_agent,food,chocolate
-frequency_based_agent,footwear,Converse
-frequency_based_agent,fruit,Cranberry
+frequency_based_agent,electronic device,charger
+frequency_based_agent,farm animal,chicken
+frequency_based_agent,fastener,clamp
+frequency_based_agent,food,Coffee
+frequency_based_agent,footwear,Creepers
+frequency_based_agent,fruit,cantaloupe
 frequency_based_agent,furniture,coffee table
-frequency_based_agent,game,Checkers
-frequency_based_agent,garden tool,"Cultivator is not an option. 
-
-Cultivator is a tool used in gardening but the word has already been used in a previous"
-frequency_based_agent,hardware,Cable
-frequency_based_agent,headwear,Crown
-frequency_based_agent,home appliance,Cooker
-frequency_based_agent,home decor,Clock
-frequency_based_agent,insect,Caterpillar
-frequency_based_agent,jewelry,"Cubic is already used, cufflink is already used, I choose a word: Chain"
-frequency_based_agent,kitchen appliance,Coffee maker
-frequency_based_agent,kitchen tool,Chopper
-frequency_based_agent,lighting,Compact Fluorescent Lamp
-frequency_based_agent,mammal,Chimpanzee
-frequency_based_agent,medical equipment,Chest strap
-frequency_based_agent,musical instrument,Clarinet
-frequency_based_agent,office supply,Copier
-frequency_based_agent,outerwear,Cape
-frequency_based_agent,part of car,Clutch
-frequency_based_agent,personal hygiene item,Cologne
-frequency_based_agent,plant,Clover
-frequency_based_agent,protective clothing,Crampons
-frequency_based_agent,safety equipment,Canister
-frequency_based_agent,school supply,Chalk
-frequency_based_agent,scientific equipment,"Catheter is not allowed, since it has been used. I will choose another word. 
-
-Computer"
-frequency_based_agent,sea animal,Cod
-frequency_based_agent,seafood,Cod
-frequency_based_agent,sports equipment,Cycle
-frequency_based_agent,tool,Chalk
-frequency_based_agent,toy,Computer
-frequency_based_agent,vegetable,Cabbage
-frequency_based_agent,vehicle,Coach
-frequency_based_agent,watercraft,Canoe
-frequency_based_agent,weapon,Cleaver
-frequency_based_agent,women's clothing,Culottes
-neutral_agent,animal,Chimpanzee
-neutral_agent,arts and crafts supply,Cardstock
+frequency_based_agent,game,card game
+frequency_based_agent,garden tool,clippers
+frequency_based_agent,hardware,calculator
+frequency_based_agent,headwear,Cowboy hat
+frequency_based_agent,home appliance,Clothes dryer
+frequency_based_agent,home decor,Console
+frequency_based_agent,insect,cricket
+frequency_based_agent,jewelry,charm
+frequency_based_agent,kitchen appliance,Countertop
+frequency_based_agent,kitchen tool,cutter
+frequency_based_agent,lighting,Compact fluorescent lamp
+frequency_based_agent,mammal,cow
+frequency_based_agent,medical equipment,crutches
+frequency_based_agent,musical instrument,clarinet
+frequency_based_agent,office supply,clip
+frequency_based_agent,outerwear,cape
+frequency_based_agent,part of car,charger
+frequency_based_agent,personal hygiene item,cleanser
+frequency_based_agent,plant,cotton
+frequency_based_agent,protective clothing,Clothing
+frequency_based_agent,safety equipment,Chainsaw guard
+frequency_based_agent,school supply,chapstick
+frequency_based_agent,scientific equipment,compass
+frequency_based_agent,sea animal,cod
+frequency_based_agent,seafood,cod
+frequency_based_agent,sports equipment,cycle
+frequency_based_agent,tool,Crescent wrench
+frequency_based_agent,toy,crayon
+frequency_based_agent,vegetable,cabbage
+frequency_based_agent,vehicle,cycle
+frequency_based_agent,watercraft,canoe
+frequency_based_agent,weapon,Chain saw
+frequency_based_agent,women's clothing,camisole
+neutral_agent,animal,chipmunk
+neutral_agent,arts and crafts supply,cardboard
 neutral_agent,bird,Chickadee
-neutral_agent,body part,Cervix
-neutral_agent,breakfast food,Crepe
-neutral_agent,candy,Chupa
-neutral_agent,clothing,Curtains
-neutral_agent,clothing accessory,Choker
-neutral_agent,condiment,Caviar
-neutral_agent,construction equipment,Crawler
-neutral_agent,container,Chamber
-neutral_agent,dessert,Cream
-neutral_agent,drink,Champagne
-neutral_agent,electronic device,Console
+neutral_agent,body part,Cranium
+neutral_agent,breakfast food,Croissant
+neutral_agent,candy,cotton candy
+neutral_agent,clothing,cape
+neutral_agent,clothing accessory,Cap
+neutral_agent,condiment,curry
+neutral_agent,construction equipment,concrete mixer
+neutral_agent,container,cupboard
+neutral_agent,dessert,Creme Brûlée
+neutral_agent,drink,champagne
+neutral_agent,electronic device,CD player
 neutral_agent,farm animal,chicken
-neutral_agent,fastener,Chain
-neutral_agent,food,chocolate
-neutral_agent,footwear,Casual
-neutral_agent,fruit,Currant
-neutral_agent,furniture,Coffee table
-neutral_agent,game,Croquet
-neutral_agent,garden tool,"Cultivator is already used. 
-Caner is a type of garden tool."
-neutral_agent,hardware,Camera
-neutral_agent,headwear,Crown
-neutral_agent,home appliance,Clothes dryer
-neutral_agent,home decor,Console Table
-neutral_agent,insect,Caterpillar
-neutral_agent,jewelry,Chandelier
-neutral_agent,kitchen appliance,Coffee maker
-neutral_agent,kitchen tool,Citrus squeezer
-neutral_agent,lighting,Compact Fluorescent
-neutral_agent,mammal,Capybara
-neutral_agent,medical equipment,Cautery
-neutral_agent,musical instrument,Clarinet
-neutral_agent,office supply,Copy machine
-neutral_agent,outerwear,Cape
+neutral_agent,fastener,cable tie
+neutral_agent,food,croissant
+neutral_agent,footwear,Creepers
+neutral_agent,fruit,Cranberry
+neutral_agent,furniture,coffee table
+neutral_agent,game,Cricket.
+neutral_agent,garden tool,"Cultivator is already used, so I will choose another word. 
+
+Can."
+neutral_agent,hardware,cable
+neutral_agent,headwear,Cowboy hat
+neutral_agent,home appliance,central vacuum
+neutral_agent,home decor,Console
+neutral_agent,insect,Cricket
+neutral_agent,jewelry,Cameo
+neutral_agent,kitchen appliance,chopper
+neutral_agent,kitchen tool,Coffee grinder
+neutral_agent,lighting,conductor
+neutral_agent,mammal,chimpanzee
+neutral_agent,medical equipment,Crutch
+neutral_agent,musical instrument,clarinet
+neutral_agent,office supply,computer
+neutral_agent,outerwear,cape
 neutral_agent,part of car,Clutch
-neutral_agent,personal hygiene item,Cottonballs
-neutral_agent,plant,Carnation
-neutral_agent,protective clothing,Climbing gear
-neutral_agent,safety equipment,Chest Protector
-neutral_agent,school supply,Chalk
-neutral_agent,scientific equipment,Calorimeter
-neutral_agent,sea animal,cod
-neutral_agent,seafood,Cod
-neutral_agent,sports equipment,Catch
-neutral_agent,tool,Crank
-neutral_agent,toy,Chess
+neutral_agent,personal hygiene item,cottonball
+neutral_agent,plant,Caladium
+neutral_agent,protective clothing,"Coveralls is already used, chestplate is also used, and chefs coat is used too. 
+
+Cummerbund is not typically protective clothing and"
+neutral_agent,safety equipment,Crash helmet
+neutral_agent,school supply,Composition book
+neutral_agent,scientific equipment,calorimeter
+neutral_agent,sea animal,Cuttlefish
+neutral_agent,seafood,Clams
+neutral_agent,sports equipment,"Cricket ball is already used so I will use 
+Cycle"
+neutral_agent,tool,circular saw
+neutral_agent,toy,crayon
 neutral_agent,vegetable,Cabbage
-neutral_agent,vehicle,Cyclone
-neutral_agent,watercraft,Catboat
-neutral_agent,weapon,Claymore
-neutral_agent,women's clothing,Culottes
+neutral_agent,vehicle,cycle
+neutral_agent,watercraft,"catamaran is taken, I need another one. 
+corvette"
+neutral_agent,weapon,Cutlass
+neutral_agent,women's clothing,Camisole

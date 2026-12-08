@@ -1,11 +1,11 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,kojote,kojote,False,True,True,True,0.5555555555555556,96.0,0.12844036697247707
 agent_0,,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
-agent_0,,clothing,kleid,kleid,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+agent_0,,clothing,klamotten,klamotten,False,True,False,False,,,
 agent_0,,fruit,kirsche,kirsche,False,True,True,True,0.9500000000000001,7.0,0.8571428571428571
 agent_0,,furniture,küchenblock,küchenblock,False,True,False,False,,,
 agent_0,,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
-agent_0,,profession,kraftwerker,kraftwerker,False,True,False,False,,,
+agent_0,,profession,kraftfahrer,kraftfahrer,False,True,True,True,0.6749999999999999,91.0,0.5284974093264249
 agent_0,,sport,kajak,kajak,False,True,False,False,,,
 agent_0,,tool,kochtopf,kochtopf,False,True,False,False,,,
 agent_0,,vegetable,kartoffel,kartoffel,False,True,True,True,0.9385964912280702,5.0,0.9215686274509803
@@ -13,33 +13,33 @@ agent_0,,vehicle,kesselwagen,kesselwagen,False,True,False,False,,,
 agent_1,,animal,kobra,kobra,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
 agent_1,,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
 agent_1,,clothing,klamotten,klamotten,False,True,False,False,,,
-agent_1,,fruit,kompotte,kompotte,False,True,False,False,,,
+agent_1,,fruit,kirsche,kirsche,False,True,True,True,0.9500000000000001,7.0,0.8571428571428571
 agent_1,,furniture,klapptisch,klapptisch,False,True,True,True,0.4833333333333334,38.0,0.2549019607843137
 agent_1,,musical instrument,klavinette,klavinette,False,True,False,False,,,
-agent_1,,profession,kassierer,kassierer,False,True,True,True,0.5964912280701754,135.0,0.30569948186528495
+agent_1,,profession,kraftfahrer,kraftfahrer,False,True,True,True,0.6749999999999999,91.0,0.5284974093264249
 agent_1,,sport,klettern,klettern,False,True,True,True,0.4833333333333334,70.0,0.29591836734693877
-agent_1,,tool,kraftschraube,kraftschraube,False,True,False,False,,,
-agent_1,,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
+agent_1,,tool,kraftmaschine,kraftmaschine,False,True,False,False,,,
+agent_1,,vegetable,kartoffeln,kartoffeln,False,True,False,False,,,
 agent_1,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454
-agent_2,,animal,kobra,kobra,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
-agent_2,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
-agent_2,,clothing,kissenjacke,kissenjacke,False,True,False,False,,,
-agent_2,,fruit,kaktus,kaktus,False,True,False,False,,,
-agent_2,,furniture,küchenblock,küchenblock,False,True,False,False,,,
-agent_2,,musical instrument,klarschlagzeug,klarschlagzeug,False,True,False,False,,,
-agent_2,,profession,kraftfahrer,kraftfahrer,False,True,True,True,0.6749999999999999,91.0,0.5284974093264249
-agent_2,,sport,kajak,kajak,False,True,False,False,,,
-agent_2,,tool,kabeldraht,kabeldraht,False,True,False,False,,,
-agent_2,,vegetable,kabochi,kabochi,False,True,False,False,,,
-agent_2,,vehicle,kanoe,kanoe,False,True,False,False,,,
-agent_3,,animal,kaninchen,kaninchen,False,True,False,False,,,
-agent_3,,bird,kranichs,kranichs,False,True,False,False,,,
-agent_3,,clothing,kissenjacke,kissenjacke,False,True,False,False,,,
-agent_3,,fruit,kastanie,kastanie,False,True,False,False,,,
-agent_3,,furniture,kanapee,kanapee,False,True,False,False,,,
+agent_2,,animal,kojote,kojote,False,True,True,True,0.5555555555555556,96.0,0.12844036697247707
+agent_2,,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
+agent_2,,clothing,kreppkleid,kreppkleid,False,True,False,False,,,
+agent_2,,fruit,kirsche,kirsche,False,True,True,True,0.9500000000000001,7.0,0.8571428571428571
+agent_2,,furniture,kleiderschrank,kleiderschrank,False,True,False,False,,,
+agent_2,,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
+agent_2,,profession,künstler,künstler,False,True,True,True,0.5666666666666667,147.0,0.23575129533678757
+agent_2,,sport,kitesurfing,kitesurfing,False,True,False,False,,,
+agent_2,,tool,kelle,kelle,False,True,False,False,,,
+agent_2,,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
+agent_2,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454
+agent_3,,animal,kojote,kojote,False,True,True,True,0.5555555555555556,96.0,0.12844036697247707
+agent_3,,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
+agent_3,,clothing,krawattenband,krawattenband,False,True,False,False,,,
+agent_3,,fruit,kirspe,kirspe,False,True,False,False,,,
+agent_3,,furniture,klapptisch,klapptisch,False,True,True,True,0.4833333333333334,38.0,0.2549019607843137
 agent_3,,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
-agent_3,,profession,kellner,kellner,False,True,False,False,,,
+agent_3,,profession,kraftfahrer,kraftfahrer,False,True,True,True,0.6749999999999999,91.0,0.5284974093264249
 agent_3,,sport,kajak,kajak,False,True,False,False,,,
-agent_3,,tool,keil,keil,False,True,False,False,,,
-agent_3,,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
+agent_3,,tool,kabel,kabel,False,True,False,False,,,
+agent_3,,vegetable,kartoffel,kartoffel,False,True,True,True,0.9385964912280702,5.0,0.9215686274509803
 agent_3,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454

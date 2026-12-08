@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,salamandra,salamandra,False,True,False,False,,,
+agent_0,,body part,sentido,sentido,False,True,False,False,,,
+agent_0,,clothing,sandalia,sandalia,False,True,True,True,0.32,69.0,0.32
+agent_0,,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+agent_0,,intelligence,saber,saber,False,True,True,True,0.7533333333333333,26.0,0.745
+agent_1,,animal,salmón,salmón,False,True,True,True,0.52,67.0,0.335
+agent_1,,body part,suela,suela,False,True,False,False,,,
+agent_1,,clothing,sandalia,sandalia,False,True,True,True,0.32,69.0,0.32
+agent_1,,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+agent_1,,intelligence,sagacidad,sagacidad,False,True,False,False,,,
+agent_2,,animal,salamandra,salamandra,False,True,False,False,,,
+agent_2,,body part,suela,suela,False,True,False,False,,,
+agent_2,,clothing,sacapuntas,sacapuntas,False,True,False,False,,,
+agent_2,,furniture,sillón,sillón,False,True,True,True,0.96,6.0,0.95
+agent_2,,intelligence,sabiduría,sabiduría,False,True,True,True,0.7933333333333333,20.0,0.8
+agent_3,,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+agent_3,,body part,suela,suela,False,True,False,False,,,
+agent_3,,clothing,sacapuntas,sacapuntas,False,True,False,False,,,
+agent_3,,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+agent_3,,intelligence,saludo,saludo,False,True,False,False,,,

@@ -2,10 +2,10 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,hund,hund,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
 prototypical_agent,prototypical,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
 prototypical_agent,prototypical,clothing,hemd,hemd,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
-prototypical_agent,prototypical,fruit,hagebutte,hagebutte,False,True,True,True,0.38235294117647056,42.0,0.023809523809523808
-prototypical_agent,prototypical,furniture,hochstuhl,hochstuhl,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+prototypical_agent,prototypical,furniture,hausbett,hausbett,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,horn,horn,False,True,False,False,,,
-prototypical_agent,prototypical,profession,hausmeister,hausmeister,False,True,False,False,,,
+prototypical_agent,prototypical,profession,hausarzt,hausarzt,False,True,False,False,,,
 prototypical_agent,prototypical,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
 prototypical_agent,prototypical,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
 prototypical_agent,prototypical,vegetable,hagelkörner,hagelkörner,False,True,False,False,,,
@@ -32,7 +32,7 @@ frequency_based_agent,frequency_based,sport,handball,handball,False,True,True,Tr
 frequency_based_agent,frequency_based,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
 frequency_based_agent,frequency_based,vegetable,hagelkorn,hagelkorn,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,helikopter,helikopter,False,True,False,False,,,
-neutral_agent,neutral,animal,hund,hund,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,animal,hirsch,hirsch,False,True,True,True,0.9,15.0,0.8623853211009175
 neutral_agent,neutral,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
 neutral_agent,neutral,clothing,hemd,hemd,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
 neutral_agent,neutral,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619

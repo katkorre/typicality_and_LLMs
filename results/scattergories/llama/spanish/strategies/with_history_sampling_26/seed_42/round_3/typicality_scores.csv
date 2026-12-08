@@ -2,7 +2,7 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,hombre,hombre,False,True,False,False,,,
 prototypical_agent,prototypical,body part,hombro,hombro,False,True,True,True,0.7866666666666666,20.0,0.8080808080808081
 prototypical_agent,prototypical,clothing,hombre,hombre,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,habitación,habitación,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sofá,sofá,False,False,True,False,,,
 prototypical_agent,prototypical,intelligence,habilidad,habilidad,False,True,False,False,,,
 peripheral_agent,peripheral,animal,hiena,hiena,False,True,True,True,0.3466666666666667,94.0,0.065
 peripheral_agent,peripheral,body part,hueso,hueso,False,True,True,True,0.66,41.0,0.5959595959595959
@@ -14,8 +14,8 @@ frequency_based_agent,frequency_based,body part,hombro,hombro,False,True,True,Tr
 frequency_based_agent,frequency_based,clothing,hoodie,hoodie,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,mesita,mesita,False,False,True,False,,,
 frequency_based_agent,frequency_based,intelligence,habilidad,habilidad,False,True,False,False,,,
-neutral_agent,neutral,animal,hiena,hiena,False,True,True,True,0.3466666666666667,94.0,0.065
+neutral_agent,neutral,animal,hipopótamo,hipopótamo,False,True,True,True,0.5733333333333334,55.0,0.46
 neutral_agent,neutral,body part,hombro,hombro,False,True,True,True,0.7866666666666666,20.0,0.8080808080808081
-neutral_agent,neutral,clothing,hombro,hombro,False,True,False,False,,,
-neutral_agent,neutral,furniture,habitación,habitación,False,True,False,False,,,
+neutral_agent,neutral,clothing,chaleco,chaleco,False,False,True,False,,,
+neutral_agent,neutral,furniture,mesa de comedor,mesa de comedor,False,False,False,False,,,
 neutral_agent,neutral,intelligence,habilidad,habilidad,False,True,False,False,,,

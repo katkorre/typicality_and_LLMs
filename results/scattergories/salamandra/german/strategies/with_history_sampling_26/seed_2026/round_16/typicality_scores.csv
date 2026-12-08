@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,parasitoid,parasitoid,False,True,False,False,,,
+prototypical_agent,prototypical,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
+prototypical_agent,prototypical,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+prototypical_agent,prototypical,fruit,papaia,papaia,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,puppe,puppe,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,perkussi,perkussi,False,True,False,False,,,
+prototypical_agent,prototypical,profession,pfleger,pfleger,False,True,False,False,,,
+prototypical_agent,prototypical,sport,parkour,parkour,False,True,False,False,,,
+prototypical_agent,prototypical,tool,profiltiefe,profiltiefe,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,pilz,pilz,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,plankton,plankton,False,True,False,False,,,
+peripheral_agent,peripheral,animal,parasit,parasit,False,True,False,False,,,
+peripheral_agent,peripheral,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
+peripheral_agent,peripheral,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+peripheral_agent,peripheral,fruit,papaia,papaia,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,puppenhaus,puppenhaus,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,pauken,pauken,False,True,False,False,,,
+peripheral_agent,peripheral,profession,pfleger,pfleger,False,True,False,False,,,
+peripheral_agent,peripheral,sport,parkour,parkour,False,True,False,False,,,
+peripheral_agent,peripheral,tool,profiltiefe,profiltiefe,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+peripheral_agent,peripheral,vehicle,plankton,plankton,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,parasit,parasit,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
+frequency_based_agent,frequency_based,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+frequency_based_agent,frequency_based,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
+frequency_based_agent,frequency_based,furniture,polstermöbel,polstermöbel,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,pauca,pauca,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,pfleger,pfleger,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,parkour,parkour,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,profiltiefe,profiltiefe,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+frequency_based_agent,frequency_based,vehicle,plankton,plankton,False,True,False,False,,,
+neutral_agent,neutral,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
+neutral_agent,neutral,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
+neutral_agent,neutral,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+neutral_agent,neutral,fruit,papaia,papaia,False,True,False,False,,,
+neutral_agent,neutral,furniture,polstermoppel,polstermoppel,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,percussion,percussion,False,True,False,False,,,
+neutral_agent,neutral,profession,pflegekraft,pflegekraft,False,True,False,False,,,
+neutral_agent,neutral,sport,parkour,parkour,False,True,False,False,,,
+neutral_agent,neutral,tool,prüfsiegel,prüfsiegel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+neutral_agent,neutral,vehicle,plankton,plankton,False,True,False,False,,,

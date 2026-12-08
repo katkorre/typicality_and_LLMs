@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,krokodil,krokodil,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
+prototypical_agent,prototypical,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+prototypical_agent,prototypical,fruit,käse,käse,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,kaufhaus,kaufhaus,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
+prototypical_agent,prototypical,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+prototypical_agent,prototypical,sport,kugelstoßen,kugelstoßen,False,True,True,True,0.7666666666666666,24.0,0.7602040816326531
+prototypical_agent,prototypical,tool,kleiner,kleiner,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,kohl,kohl,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454
+peripheral_agent,peripheral,animal,kolibri,kolibri,False,True,False,False,,,
+peripheral_agent,peripheral,bird,kolibri,kolibri,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+peripheral_agent,peripheral,clothing,kokon,kokon,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,kokos,kokos,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,kaffeevollautomat,kaffeevollautomat,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,kerz,kerz,False,True,False,False,,,
+peripheral_agent,peripheral,profession,kommunalbeamter,kommunalbeamter,False,True,False,False,,,
+peripheral_agent,peripheral,sport,kanu,kanu,False,True,False,False,,,
+peripheral_agent,peripheral,tool,klemme,klemme,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
+peripheral_agent,peripheral,vehicle,kettcar,kettcar,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,kuh,kuh,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+frequency_based_agent,frequency_based,bird,kolibri,kolibri,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+frequency_based_agent,frequency_based,clothing,kappe,kappe,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,käse,käse,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,klapptisch,klapptisch,False,True,True,True,0.4833333333333334,38.0,0.2549019607843137
+frequency_based_agent,frequency_based,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
+frequency_based_agent,frequency_based,profession,klempner,klempner,False,True,True,True,0.8333333333333334,19.0,0.8989637305699482
+frequency_based_agent,frequency_based,sport,kunst,kunst,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,kabel,kabel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,kohl,kohl,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,kahn,kahn,False,True,True,True,0.4333333333333333,25.0,0.45454545454545453
+neutral_agent,neutral,animal,koala,koala,False,True,False,False,,,
+neutral_agent,neutral,bird,kauz,kauz,False,True,False,False,,,
+neutral_agent,neutral,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+neutral_agent,neutral,fruit,kirsche,kirsche,False,True,True,True,0.9500000000000001,7.0,0.8571428571428571
+neutral_agent,neutral,furniture,krug,krug,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,korbharmonika,korbharmonika,False,True,False,False,,,
+neutral_agent,neutral,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+neutral_agent,neutral,sport,kugelstoßen,kugelstoßen,False,True,True,True,0.7666666666666666,24.0,0.7602040816326531
+neutral_agent,neutral,tool,kürbiskelle,kürbiskelle,False,True,False,False,,,
+neutral_agent,neutral,vegetable,kohl,kohl,False,True,False,False,,,
+neutral_agent,neutral,vehicle,kahn,kahn,False,True,True,True,0.4333333333333333,25.0,0.45454545454545453

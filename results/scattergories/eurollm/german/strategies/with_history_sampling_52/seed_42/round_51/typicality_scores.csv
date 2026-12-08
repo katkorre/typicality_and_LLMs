@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jagdhund,jagdhund,False,True,False,False,,,
+prototypical_agent,prototypical,bird,jabiru,jabiru,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jeansjacke,jeansjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+prototypical_agent,prototypical,fruit,jaboticaba,jaboticaba,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,jahresbett,jahresbett,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,joaquín-florez-violine,joaquín-florez-violine,False,True,False,False,,,
+prototypical_agent,prototypical,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+prototypical_agent,prototypical,sport,judo,judo,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+prototypical_agent,prototypical,tool,joch,joch,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,joghurtbecher,joghurtbecher,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,jetski,jetski,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jaguar,jaguar,False,True,False,False,,,
+peripheral_agent,peripheral,bird,jagdfasan,jagdfasan,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,jeansjacke,jeansjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+peripheral_agent,peripheral,fruit,jujube,jujube,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,jalousie,jalousie,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,jagdhorn,jagdhorn,False,True,False,False,,,
+peripheral_agent,peripheral,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+peripheral_agent,peripheral,sport,joggen,joggen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+peripheral_agent,peripheral,tool,joch,joch,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,junger kohlrabi,junger kohlrabi,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,jagdflugzeug,jagdflugzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,jagdhund,jagdhund,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,jabiru,jabiru,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jeansjacke,jeansjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+frequency_based_agent,frequency_based,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+frequency_based_agent,frequency_based,furniture,jugendzimmertisch,jugendzimmertisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,jazzgitarre,jazzgitarre,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+frequency_based_agent,frequency_based,sport,judo,judo,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+frequency_based_agent,frequency_based,tool,joker,joker,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,junge,junge,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,jeep,jeep,False,True,False,False,,,
+neutral_agent,neutral,animal,jaguar,jaguar,False,True,False,False,,,
+neutral_agent,neutral,bird,jabiru,jabiru,False,True,False,False,,,
+neutral_agent,neutral,clothing,jeansjacke,jeansjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+neutral_agent,neutral,fruit,jabuticaba,jabuticaba,False,True,False,False,,,
+neutral_agent,neutral,furniture,jackengarderobe,jackengarderobe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,jazzband,jazzband,False,True,False,False,,,
+neutral_agent,neutral,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+neutral_agent,neutral,sport,judo,judo,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+neutral_agent,neutral,tool,joch,joch,False,True,False,False,,,
+neutral_agent,neutral,vegetable,jalapeño,jalapeño,False,True,False,False,,,
+neutral_agent,neutral,vehicle,jetski,jetski,False,True,False,False,,,

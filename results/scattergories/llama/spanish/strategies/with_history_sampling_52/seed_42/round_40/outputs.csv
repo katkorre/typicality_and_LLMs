@@ -1,21 +1,27 @@
 agent,category,output
-prototypical_agent,animal,Pez.
+prototypical_agent,animal,pájaro
 prototypical_agent,body part,Pecho
 prototypical_agent,clothing,Pulóver
-prototypical_agent,furniture,Piso
+prototypical_agent,furniture,sofá
 prototypical_agent,intelligence,Psicómetro
-peripheral_agent,animal,Pulga
+peripheral_agent,animal,Pululadora
 peripheral_agent,body part,Plica
 peripheral_agent,clothing,Pergeño
-peripheral_agent,furniture,Poyete
-peripheral_agent,intelligence,Piratería
-frequency_based_agent,animal,Pez.
-frequency_based_agent,body part,Piel
-frequency_based_agent,clothing,Polaina
+peripheral_agent,furniture,perchero
+peripheral_agent,intelligence,Pionero
+frequency_based_agent,animal,pez
+frequency_based_agent,body part,Pulmón
+frequency_based_agent,clothing,Prenda
 frequency_based_agent,furniture,Pizarra
-frequency_based_agent,intelligence,Pensamiento
-neutral_agent,animal,Pájaro
-neutral_agent,body part,Piel
-neutral_agent,clothing,Pijama
-neutral_agent,furniture,Pizarrón
-neutral_agent,intelligence,Psicómetro
+frequency_based_agent,intelligence,Pensativa
+neutral_agent,animal,pescado
+neutral_agent,body part,Pecho
+neutral_agent,clothing,"Pantalón no es válido porque ya fue usado. 
+Pijama no es válido porque ya fue usado. 
+Polera no es válida"
+neutral_agent,furniture,"pulmón no es mueble, por lo tanto: 
+
+pizarra no se puede usar, por lo tanto: 
+
+pechera"
+neutral_agent,intelligence,psicoterapia

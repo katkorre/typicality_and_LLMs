@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "german",
+    "limit": null,
+    "template": "indefinite_prod",
+    "model": "qwen",
+    "seeded": true,
+    "model_name": "Qwen/Qwen3.5-9B",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForImageTextToText",
+    "tokenizer_options": {},
+    "chat_template_options": {
+      "enable_thinking": false
+    },
+    "fixed_date": null,
+    "prompt": "Nennen Sie ein Beispiel für die Kategorie {category}: ___",
+    "category_names": {
+      "animal": "Tier",
+      "bird": "Vogel",
+      "clothing": "Kleidung",
+      "fruit": "Obst",
+      "furniture": "Möbel",
+      "musical instrument": "Musikinstrument",
+      "profession": "Beruf",
+      "sport": "Sportart",
+      "tool": "Werkzeug",
+      "vegetable": "Gemüse",
+      "vehicle": "Fahrzeug"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-04T23:19:47+00:00",
+      "overwrite": false
+    }
+  ]
+}

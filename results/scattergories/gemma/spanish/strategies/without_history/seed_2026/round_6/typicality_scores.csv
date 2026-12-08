@@ -1,19 +1,19 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,felino,felino,False,True,False,False,,,
+prototypical_agent,prototypical,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
 prototypical_agent,prototypical,body part,frente,frente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
 prototypical_agent,prototypical,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
-prototypical_agent,prototypical,furniture,sofá,sofá,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,fuente,fuente,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,facultad,facultad,False,True,False,False,,,
 peripheral_agent,peripheral,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
 peripheral_agent,peripheral,body part,frente,frente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
-peripheral_agent,peripheral,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
-peripheral_agent,peripheral,furniture,faldón,faldón,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,faja,faja,False,True,True,True,0.26666666666666666,74.0,0.265
+peripheral_agent,peripheral,furniture,fuente,fuente,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,facultad,facultad,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
 frequency_based_agent,frequency_based,body part,frente,frente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
 frequency_based_agent,frequency_based,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
 frequency_based_agent,frequency_based,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
-frequency_based_agent,frequency_based,intelligence,facilidad,facilidad,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,facultad,facultad,False,True,False,False,,,
 neutral_agent,neutral,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
 neutral_agent,neutral,body part,frente,frente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
 neutral_agent,neutral,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93

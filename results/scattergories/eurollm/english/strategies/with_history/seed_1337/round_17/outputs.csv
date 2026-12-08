@@ -1,0 +1,228 @@
+agent,category,output
+prototypical_agent,animal,bear
+prototypical_agent,arts and crafts supply,blanket
+prototypical_agent,bird,bluebird
+prototypical_agent,body part,biceps
+prototypical_agent,breakfast food,bagel
+prototypical_agent,candy,brownie
+prototypical_agent,clothing,blazer
+prototypical_agent,clothing accessory,Bangle
+prototypical_agent,condiment,barbecue sauce
+prototypical_agent,construction equipment,bulldozer
+prototypical_agent,container,box
+prototypical_agent,dessert,banoffee
+prototypical_agent,drink,Bubble.
+prototypical_agent,electronic device,Blu-ray player
+prototypical_agent,farm animal,Bull
+prototypical_agent,fastener,barbed wire
+prototypical_agent,food,bread
+prototypical_agent,footwear,Boot
+prototypical_agent,fruit,banana
+prototypical_agent,furniture,Bed
+prototypical_agent,game,baseball
+prototypical_agent,garden tool,backhoe
+prototypical_agent,hardware,brass
+prototypical_agent,headwear,beret
+prototypical_agent,home appliance,Blender
+prototypical_agent,home decor,blanket
+prototypical_agent,insect,bee
+prototypical_agent,jewelry,brooch
+prototypical_agent,kitchen appliance,Blender
+prototypical_agent,kitchen tool,Blender
+prototypical_agent,lighting,bulb
+prototypical_agent,mammal,bear
+prototypical_agent,medical equipment,Blood pressure monitor
+prototypical_agent,musical instrument,Bassoon
+prototypical_agent,office supply,blanket
+prototypical_agent,outerwear,blazer
+prototypical_agent,part of car,bumper
+prototypical_agent,personal hygiene item,Bath.
+prototypical_agent,plant,bamboo
+prototypical_agent,protective clothing,blanket
+prototypical_agent,safety equipment,Buckle
+prototypical_agent,school supply,bookmark
+prototypical_agent,scientific equipment,balance_scale
+prototypical_agent,sea animal,barnacle
+prototypical_agent,seafood,barracuda
+prototypical_agent,sports equipment,bat
+prototypical_agent,tool,bradawl
+prototypical_agent,toy,balloon
+prototypical_agent,vegetable,broccoli
+prototypical_agent,vehicle,boat
+prototypical_agent,watercraft,boat
+prototypical_agent,weapon,Baton
+prototypical_agent,women's clothing,blouse
+peripheral_agent,animal,bear
+peripheral_agent,arts and crafts supply,belt bracket bulb button brush cable case cap clip cushion duct tape duct tape duct tape duct tape duct tape duct tape duct tape duct tape
+peripheral_agent,bird,bat
+peripheral_agent,body part,bone
+peripheral_agent,breakfast food,Bacon.
+peripheral_agent,candy,Bagel
+peripheral_agent,clothing,Breeches
+peripheral_agent,clothing accessory,beret
+peripheral_agent,condiment,Bolognaise sauce
+peripheral_agent,construction equipment,band saw
+peripheral_agent,container,box
+peripheral_agent,dessert,barbecue
+peripheral_agent,drink,beer
+peripheral_agent,electronic device,Bluetooth speaker
+peripheral_agent,farm animal,beefalo
+peripheral_agent,fastener,"band  
+**Score impact**: 10 points (general fastener, not a strong representative)"
+peripheral_agent,food,bread
+peripheral_agent,footwear,boots
+peripheral_agent,fruit,blackberry
+peripheral_agent,furniture,blanket
+peripheral_agent,game,board
+peripheral_agent,garden tool,blunderbuss
+peripheral_agent,hardware,"basin  
+
+(This word starts with ""b"" and is a real example of hardware, though it’s a niche and less"
+peripheral_agent,headwear,Brainwrap
+peripheral_agent,home appliance,bicycle
+peripheral_agent,home decor,blanket
+peripheral_agent,insect,bee
+peripheral_agent,jewelry,bag charm
+peripheral_agent,kitchen appliance,blender
+peripheral_agent,kitchen tool,boxwood brush
+peripheral_agent,lighting,bulb
+peripheral_agent,mammal,badger
+peripheral_agent,medical equipment,Blood pressure cuff
+peripheral_agent,musical instrument,banjo
+peripheral_agent,office supply,"belt  
+belt (office supply: belt clip or belt for organizing documents)"
+peripheral_agent,outerwear,beret
+peripheral_agent,part of car,brake pads
+peripheral_agent,personal hygiene item,Band-Aid
+peripheral_agent,plant,bamboo
+peripheral_agent,protective clothing,blazer
+peripheral_agent,safety equipment,barrier
+peripheral_agent,school supply,bookbag
+peripheral_agent,scientific equipment,Burette
+peripheral_agent,sea animal,barnacle
+peripheral_agent,seafood,barnacle
+peripheral_agent,sports equipment,belt
+peripheral_agent,tool,benchmark
+peripheral_agent,toy,balloon
+peripheral_agent,vegetable,beetroot
+peripheral_agent,vehicle,Barge
+peripheral_agent,watercraft,boat
+peripheral_agent,weapon,barrel
+peripheral_agent,women's clothing,Bunny eared headband
+frequency_based_agent,animal,bat
+frequency_based_agent,arts and crafts supply,beads
+frequency_based_agent,bird,bat
+frequency_based_agent,body part,bandage
+frequency_based_agent,breakfast food,Bagel
+frequency_based_agent,candy,bomboneria
+frequency_based_agent,clothing,bag
+frequency_based_agent,clothing accessory,Bandana
+frequency_based_agent,condiment,Balsamic vinegar
+frequency_based_agent,construction equipment,bulldozer
+frequency_based_agent,container,box
+frequency_based_agent,dessert,brownie
+frequency_based_agent,drink,beer
+frequency_based_agent,electronic device,Blu-ray player
+frequency_based_agent,farm animal,bat.
+frequency_based_agent,fastener,bolt
+frequency_based_agent,food,Burger
+frequency_based_agent,footwear,Boot
+frequency_based_agent,fruit,blueberry
+frequency_based_agent,furniture,bed
+frequency_based_agent,game,backgammon
+frequency_based_agent,garden tool,Bushhook
+frequency_based_agent,hardware,brass
+frequency_based_agent,headwear,beret
+frequency_based_agent,home appliance,blender
+frequency_based_agent,home decor,blanket
+frequency_based_agent,insect,bee
+frequency_based_agent,jewelry,bracelet
+frequency_based_agent,kitchen appliance,Blender
+frequency_based_agent,kitchen tool,bowl
+frequency_based_agent,lighting,bulb
+frequency_based_agent,mammal,bear
+frequency_based_agent,medical equipment,Bandage
+frequency_based_agent,musical instrument,banjo
+frequency_based_agent,office supply,ballpoint pen
+frequency_based_agent,outerwear,Blazer
+frequency_based_agent,part of car,bumper
+frequency_based_agent,personal hygiene item,brush
+frequency_based_agent,plant,bamboo
+frequency_based_agent,protective clothing,blanket
+frequency_based_agent,safety equipment,Buckle
+frequency_based_agent,school supply,book
+frequency_based_agent,scientific equipment,Beaker
+frequency_based_agent,sea animal,barnacle
+frequency_based_agent,seafood,barnacle
+frequency_based_agent,sports equipment,"ball  
+
+(Score: 20 points if unique, 10 otherwise. This word is common and fits the category, though"
+frequency_based_agent,tool,belt
+frequency_based_agent,toy,balloon
+frequency_based_agent,vegetable,broccoli
+frequency_based_agent,vehicle,boat
+frequency_based_agent,watercraft,boat
+frequency_based_agent,weapon,bayonet
+frequency_based_agent,women's clothing,blouse
+neutral_agent,animal,bear
+neutral_agent,arts and crafts supply,beads
+neutral_agent,bird,bark.
+neutral_agent,body part,Brain
+neutral_agent,breakfast food,bagel
+neutral_agent,candy,brownie
+neutral_agent,clothing,Blazer
+neutral_agent,clothing accessory,Bag
+neutral_agent,condiment,Balsamic vinegar
+neutral_agent,construction equipment,backhoe
+neutral_agent,container,barrel
+neutral_agent,dessert,Black Forest cake
+neutral_agent,drink,beer
+neutral_agent,electronic device,Broadcast.
+neutral_agent,farm animal,Bull
+neutral_agent,fastener,bolt
+neutral_agent,food,beef stew
+neutral_agent,footwear,Ball.
+neutral_agent,fruit,banana
+neutral_agent,furniture,bench
+neutral_agent,game,board game
+neutral_agent,garden tool,Beetle.
+neutral_agent,hardware,bolt
+neutral_agent,headwear,bowler hat
+neutral_agent,home appliance,blender
+neutral_agent,home decor,blanket
+neutral_agent,insect,bumblebee
+neutral_agent,jewelry,bracelet
+neutral_agent,kitchen appliance,blender
+neutral_agent,kitchen tool,baking sheet
+neutral_agent,lighting,bulb
+neutral_agent,mammal,bear
+neutral_agent,medical equipment,Bag-on-a-Rack
+neutral_agent,musical instrument,banjo
+neutral_agent,office supply,Binder
+neutral_agent,outerwear,blazer
+neutral_agent,part of car,brake pad
+neutral_agent,personal hygiene item,bath mat
+neutral_agent,plant,bamboo
+neutral_agent,protective clothing,blanket
+neutral_agent,safety equipment,belt_buckle
+neutral_agent,school supply,bookmark
+neutral_agent,scientific equipment,"balance  
+
+**Score after this round:** 6220 points.  
+
+**Reasoning:**  
+"
+neutral_agent,sea animal,barnacle
+neutral_agent,seafood,barnacle
+neutral_agent,sports equipment,bat
+neutral_agent,tool,"belt  
+
+**Score update:**  
+- **EuroLLM:** 6210  
+- **Agent A"
+neutral_agent,toy,baby doll
+neutral_agent,vegetable,beetroot
+neutral_agent,vehicle,bus
+neutral_agent,watercraft,boat
+neutral_agent,weapon,Bow
+neutral_agent,women's clothing,blouse

@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+prototypical_agent,prototypical,animal,pájaro,pájaro,False,True,True,True,0.8533333333333334,16.0,0.845
 prototypical_agent,prototypical,body part,pecho,pecho,False,True,True,True,0.8533333333333334,13.0,0.8787878787878788
 prototypical_agent,prototypical,clothing,pulóver,pulóver,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,piso,piso,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sofá,sofá,False,False,True,False,,,
 prototypical_agent,prototypical,intelligence,psicómetro,psicómetro,False,True,False,False,,,
-peripheral_agent,peripheral,animal,pulga,pulga,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pululadora,pululadora,False,True,False,False,,,
 peripheral_agent,peripheral,body part,plica,plica,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,pergeño,pergeño,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,poyete,poyete,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,piratería,piratería,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,perchero,perchero,False,True,True,True,0.47333333333333333,42.0,0.59
+peripheral_agent,peripheral,intelligence,pionero,pionero,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
-frequency_based_agent,frequency_based,body part,piel,piel,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
-frequency_based_agent,frequency_based,clothing,polaina,polaina,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,pulmón,pulmón,False,True,True,True,0.56,55.0,0.45454545454545453
+frequency_based_agent,frequency_based,clothing,prenda,prenda,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,pizarra,pizarra,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,pensamiento,pensamiento,False,True,False,False,,,
-neutral_agent,neutral,animal,pájaro,pájaro,False,True,True,True,0.8533333333333334,16.0,0.845
-neutral_agent,neutral,body part,piel,piel,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
-neutral_agent,neutral,clothing,pijama,pijama,False,True,True,True,0.6933333333333334,22.0,0.785
-neutral_agent,neutral,furniture,pizarrón,pizarrón,False,True,False,False,,,
-neutral_agent,neutral,intelligence,psicómetro,psicómetro,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,pensativa,pensativa,False,True,False,False,,,
+neutral_agent,neutral,animal,pescado,pescado,False,True,False,False,,,
+neutral_agent,neutral,body part,pecho,pecho,False,True,True,True,0.8533333333333334,13.0,0.8787878787878788
+neutral_agent,neutral,clothing,pantalón,pantalón,False,True,False,False,,,
+neutral_agent,neutral,furniture,pulmón,pulmón,False,True,False,False,,,
+neutral_agent,neutral,intelligence,psicoterapia,psicoterapia,False,True,False,False,,,

@@ -7,14 +7,14 @@ prototypical_agent,prototypical,furniture,garnitur,garnitur,False,True,False,Fal
 prototypical_agent,prototypical,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
 prototypical_agent,prototypical,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
 prototypical_agent,prototypical,sport,golf,golf,False,True,False,False,,,
-prototypical_agent,prototypical,tool,gabel,gabel,False,True,False,False,,,
+prototypical_agent,prototypical,tool,hammer,hammer,False,False,True,False,,,
 prototypical_agent,prototypical,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
 prototypical_agent,prototypical,vehicle,geländewagen,geländewagen,False,True,False,False,,,
-peripheral_agent,peripheral,animal,guanako,guanako,False,True,False,False,,,
-peripheral_agent,peripheral,bird,gänsefußgans,gänsefußgans,False,True,False,False,,,
+peripheral_agent,peripheral,animal,gnu,gnu,False,True,False,False,,,
+peripheral_agent,peripheral,bird,gänsefußgänger,gänsefußgänger,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,gamaschen,gamaschen,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,granadilla,granadilla,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,gitterrost,gitterrost,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,gitter,gitter,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,glassharmonica,glassharmonica,False,True,False,False,,,
 peripheral_agent,peripheral,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
 peripheral_agent,peripheral,sport,golf,golf,False,True,False,False,,,
@@ -28,8 +28,8 @@ frequency_based_agent,frequency_based,fruit,granatapfel,granatapfel,False,True,T
 frequency_based_agent,frequency_based,furniture,garnitur,garnitur,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
 frequency_based_agent,frequency_based,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
-frequency_based_agent,frequency_based,sport,golf,golf,False,True,False,False,,,
-frequency_based_agent,frequency_based,tool,gabel,gabel,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,gymnastik,gymnastik,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+frequency_based_agent,frequency_based,tool,hammer,hammer,False,False,True,False,,,
 frequency_based_agent,frequency_based,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
 frequency_based_agent,frequency_based,vehicle,geländewagen,geländewagen,False,True,False,False,,,
 neutral_agent,neutral,animal,gepard,gepard,False,True,True,True,0.7000000000000001,59.0,0.4541284403669725

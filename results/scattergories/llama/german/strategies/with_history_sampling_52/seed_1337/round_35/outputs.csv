@@ -1,54 +1,48 @@
 agent,category,output
 prototypical_agent,animal,Fuchselschwein
-prototypical_agent,bird,Falke
-prototypical_agent,clothing,Fadenhemd
+prototypical_agent,bird,"Falke ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein sehr repräsentatives Exemplar der Kategorie Vogel,"
+prototypical_agent,clothing,Fadenband
 prototypical_agent,fruit,Fraise
-prototypical_agent,furniture,Fernsehsessel
-prototypical_agent,musical instrument,Flügelhorn
+prototypical_agent,furniture,"Fernsehgerät ist nicht ein Möbel, daher wird es ausgeschlossen. 
+Fenster ist nicht ein Möbel, daher"
+prototypical_agent,musical instrument,"Flügel ist nicht möglich, da es bereits verwendet wurde. Flügelhorn ist ebenfalls nicht möglich, da es bereits verwendet wurde. 
+Ich"
 prototypical_agent,profession,Fachlehrer
 prototypical_agent,sport,Feldhockey
-prototypical_agent,tool,"Förderpumpe ist bereits verwendet. Ein weiteres Wort, das Werkzeug darstellt und mit dem Buchstaben ""f"""
-prototypical_agent,vegetable,"Fenchel ist bereits verwendet worden, also werde ich ein anderes Wort generieren: Feldsalat."
+prototypical_agent,tool,Förderpumpe
+prototypical_agent,vegetable,"Fenchel ist bereits verwendet worden, also werde ich ein anderes Wort generieren. Wie wäre es mit ""Fenchel"" ist ebenfalls bereits"
 prototypical_agent,vehicle,Fernbus
-peripheral_agent,animal,"Fadenwal
-
-Berechnung Punktzahl:
-Die Wahrscheinlichkeit, dass ich allein bin, ist sehr gering, da die"
-peripheral_agent,bird,"Flamingo ist bereits verwendet, daher muss ich ein anderes Wort finden. Falken und Flugvogel sind auch bereits verwendet.
-
-Ich"
-peripheral_agent,clothing,Flohkragen
+peripheral_agent,animal,Floh
+peripheral_agent,bird,Flamingo
+peripheral_agent,clothing,Flohmannschaftskleidung
 peripheral_agent,fruit,Fraises
 peripheral_agent,furniture,Falttisch
-peripheral_agent,musical instrument,Fernhorn
-peripheral_agent,profession,Flottenleiter
+peripheral_agent,musical instrument,Fidel
+peripheral_agent,profession,Forscher
 peripheral_agent,sport,Feldhockey
 peripheral_agent,tool,Förderpumpe
 peripheral_agent,vegetable,Fenchel
-peripheral_agent,vehicle,Flugzeug
-frequency_based_agent,animal,Fuchselschwein
-frequency_based_agent,bird,"Falken ist bereits verwendet worden, also werde ich ein anderes Wort generieren. 
-
-Falken werden oft mit anderen Vögeln verg"
+peripheral_agent,vehicle,Flussboot
+frequency_based_agent,animal,Frettchen
+frequency_based_agent,bird,"Falken sind bereits verwendet worden, ein anderes Wort ist flug."
 frequency_based_agent,clothing,Fleece
-frequency_based_agent,fruit,Fenchel
-frequency_based_agent,furniture,Fußbank
-frequency_based_agent,musical instrument,Fender
-frequency_based_agent,profession,Führer
-frequency_based_agent,sport,Fahrradrennen
-frequency_based_agent,tool,"Förderpumpe ist bereits genutzt. Ein weiteres Wort, das mit dem Buchstaben f beginnt und ein Werkzeug ist"
-frequency_based_agent,vegetable,"Fenchel ist bereits verwendet, also muss ich ein anderes Wort finden. Ein anderes Wort, das mit ""f"" beginnt und zu"
-frequency_based_agent,vehicle,Fernbus
-neutral_agent,animal,"Frettchen ist bereits verwendet worden. Ein anderes Wort, das zu Tier passt und mit dem Buchstaben f beginnt, ist F"
-neutral_agent,bird,Fink
-neutral_agent,clothing,Fleece
-neutral_agent,fruit,Fenchel
-neutral_agent,furniture,Fernsessel
-neutral_agent,musical instrument,"Fagott ist nicht möglich, da es bereits verwendet wurde. 
-Fidel ist nicht möglich, da es bereits verwendet wurde. 
-Flöte"
-neutral_agent,profession,Facharbeiter
+frequency_based_agent,fruit,"Fenchel ist nicht möglich, da es bereits verwendet wurde. Ich werde ein anderes Wort finden. 
+Falterapfel ist ein Obstsort"
+frequency_based_agent,furniture,Furnier
+frequency_based_agent,musical instrument,Fidel
+frequency_based_agent,profession,"Fabrikarbeiter ist bereits verwendet, also ist Fachmann auch nicht möglich. Als nächstes denke ich an Fotograf, aber das ist"
+frequency_based_agent,sport,Fussball
+frequency_based_agent,tool,Feile
+frequency_based_agent,vegetable,"Fenchel ist bereits verwendet, also werde ich ein anderes Wort generieren: Feldsalat."
+frequency_based_agent,vehicle,Fahrrad
+neutral_agent,animal,Fisch
+neutral_agent,bird,Flamingo
+neutral_agent,clothing,Federkleid
+neutral_agent,fruit,Feige
+neutral_agent,furniture,Federkiste
+neutral_agent,musical instrument,Fagott
+neutral_agent,profession,Förster
 neutral_agent,sport,Feldhockey
-neutral_agent,tool,Förderpfeil
-neutral_agent,vegetable,"Fenchel ist bereits verwendet worden, also werde ich ein anderes Wort auswählen. Ein Beispiel für Gemüse, das mit dem Buch"
-neutral_agent,vehicle,Fahrerhaus
+neutral_agent,tool,Fahrradkurbel
+neutral_agent,vegetable,"Fenchel ist nicht mehr gültig. Ein anderes Wort, das ein Exemplar der Kategorie Gemüse ist und mit dem"
+neutral_agent,vehicle,Fahrradmotorrad

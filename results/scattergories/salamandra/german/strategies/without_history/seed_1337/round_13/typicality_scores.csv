@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,molch,molch,False,True,False,False,,,
+prototypical_agent,prototypical,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+prototypical_agent,prototypical,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+prototypical_agent,prototypical,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+prototypical_agent,prototypical,furniture,möbelstück,möbelstück,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,melodie,melodie,False,True,False,False,,,
+prototypical_agent,prototypical,profession,maschine,maschine,False,True,False,False,,,
+prototypical_agent,prototypical,sport,mallorca-marathon,mallorca-marathon,False,True,False,False,,,
+prototypical_agent,prototypical,tool,messer,messer,False,True,True,True,0.7647058823529411,14.0,0.7450980392156863
+prototypical_agent,prototypical,vegetable,möhren,möhren,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+peripheral_agent,peripheral,animal,muschel,muschel,False,True,True,True,0.3916666666666666,101.0,0.08256880733944955
+peripheral_agent,peripheral,bird,muschel,muschel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,mütze,mütze,False,True,True,True,0.8416666666666667,15.0,0.8181818181818182
+peripheral_agent,peripheral,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+peripheral_agent,peripheral,furniture,möbelstück,möbelstück,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,melodie,melodie,False,True,False,False,,,
+peripheral_agent,peripheral,profession,manager,manager,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+peripheral_agent,peripheral,sport,mountainbike,mountainbike,False,True,False,False,,,
+peripheral_agent,peripheral,tool,messer,messer,False,True,True,True,0.7647058823529411,14.0,0.7450980392156863
+peripheral_agent,peripheral,vegetable,möhren,möhren,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,motorboot,motorboot,False,True,True,True,0.6749999999999999,17.0,0.6363636363636364
+frequency_based_agent,frequency_based,animal,maulwurf,maulwurf,False,True,True,True,0.6666666666666666,72.0,0.3440366972477064
+frequency_based_agent,frequency_based,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+frequency_based_agent,frequency_based,clothing,mütze,mütze,False,True,True,True,0.8416666666666667,15.0,0.8181818181818182
+frequency_based_agent,frequency_based,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+frequency_based_agent,frequency_based,furniture,möbel,möbel,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,melodie,melodie,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,manager,manager,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+frequency_based_agent,frequency_based,sport,mallorca,mallorca,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,mörser,mörser,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,marmelade,marmelade,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+neutral_agent,neutral,animal,molch,molch,False,True,False,False,,,
+neutral_agent,neutral,bird,möwe,möwe,False,True,True,True,0.9083333333333333,9.0,0.875
+neutral_agent,neutral,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+neutral_agent,neutral,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+neutral_agent,neutral,furniture,möbel,möbel,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,melodie,melodie,False,True,False,False,,,
+neutral_agent,neutral,profession,manager,manager,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+neutral_agent,neutral,sport,matschen,matschen,False,True,False,False,,,
+neutral_agent,neutral,tool,messer,messer,False,True,True,True,0.7647058823529411,14.0,0.7450980392156863
+neutral_agent,neutral,vegetable,morchel,morchel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454

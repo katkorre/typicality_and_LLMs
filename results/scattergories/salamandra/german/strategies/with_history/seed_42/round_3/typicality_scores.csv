@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,affe,affe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,adler,adler,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+prototypical_agent,prototypical,clothing,a-line skirt,a-line skirt,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,apfel,apfel,False,True,True,True,0.9916666666666667,1.0,1.0
+prototypical_agent,prototypical,furniture,arbeitstisch,arbeitstisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+prototypical_agent,prototypical,profession,agent,agent,False,True,False,False,,,
+prototypical_agent,prototypical,sport,atletika,atletika,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ampel,ampel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,ananas,ananas,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,anhänger,anhänger,False,True,False,False,,,
+peripheral_agent,peripheral,animal,affe,affe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+peripheral_agent,peripheral,bird,albatros,albatros,False,True,True,True,0.5686274509803921,67.0,0.029411764705882353
+peripheral_agent,peripheral,clothing,anzug,anzug,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+peripheral_agent,peripheral,fruit,apfel,apfel,False,True,True,True,0.9916666666666667,1.0,1.0
+peripheral_agent,peripheral,furniture,arbeitstisch,arbeitstisch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,akkordina,akkordina,False,True,False,False,,,
+peripheral_agent,peripheral,profession,agent,agent,False,True,False,False,,,
+peripheral_agent,peripheral,sport,artistik,artistik,False,True,False,False,,,
+peripheral_agent,peripheral,tool,abrissbagger,abrissbagger,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,asparagus,asparagus,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,anhänger,anhänger,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,adler,adler,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,apfel,apfel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,anzug,anzug,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+frequency_based_agent,frequency_based,fruit,aal,aal,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,ablage,ablage,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,akkord,akkord,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,agent,agent,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,amateur,amateur,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,achselholz,achselholz,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,ananas,ananas,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,auto,auto,False,True,True,True,1.0,1.0,0.9772727272727273
+neutral_agent,neutral,animal,adler,adler,False,True,False,False,,,
+neutral_agent,neutral,bird,adler,adler,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+neutral_agent,neutral,clothing,anzug,anzug,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+neutral_agent,neutral,fruit,ananas,ananas,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+neutral_agent,neutral,furniture,alkoven,alkoven,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,akkordion,akkordion,False,True,False,False,,,
+neutral_agent,neutral,profession,anwalt,anwalt,False,True,True,True,0.875,10.0,0.9507772020725389
+neutral_agent,neutral,sport,salamandra,salamandra,False,False,False,False,,,
+neutral_agent,neutral,tool,ablegeplatz,ablegeplatz,False,True,False,False,,,
+neutral_agent,neutral,vegetable,amaranth,amaranth,False,True,False,False,,,
+neutral_agent,neutral,vehicle,anhänger,anhänger,False,True,False,False,,,

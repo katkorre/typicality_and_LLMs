@@ -1,50 +1,47 @@
 agent,category,output
-prototypical_agent,animal,Murmeltier
-prototypical_agent,bird,"Mausvogel ist bereits verwendet, möwe ist bereits verwendet. Ein weiteres Wort, das mit dem Buchstaben ""m"" begin"
-prototypical_agent,clothing,Mütze
-prototypical_agent,fruit,"Mandelblüte ist nicht erlaubt, da Mandel bereits genannt wurde.
-Mangostane ist ebenfalls nicht erlaub"
+prototypical_agent,animal,Mücke
+prototypical_agent,bird,"Mausvogel ist bereits verwendet, möwe ist auch bereits verwendet. Ich werde ein anderes Wort generieren: Maina"
+prototypical_agent,clothing,"Mantel ist bereits verwendet worden. Maske ist auch bereits verwendet worden. Ein anderes Wort, das sich gut für Kleidung eignet"
+prototypical_agent,fruit,"Mandelblüte ist nicht erlaubt, da Mandel bereits verwendet wurde."
 prototypical_agent,furniture,Möbelkasten
 prototypical_agent,musical instrument,Mikrofon
-prototypical_agent,profession,Mechatroniker
+prototypical_agent,profession,Mechaniker
 prototypical_agent,sport,Motorradrennen
 prototypical_agent,tool,Maulschlüssel
-prototypical_agent,vegetable,Möhren sind bereits genannt. Ich denke an: Mais
-prototypical_agent,vehicle,Maschine
-peripheral_agent,animal,Muschelkrabbe
-peripheral_agent,bird,Möwenfresser
+prototypical_agent,vegetable,Möhren
+prototypical_agent,vehicle,Motorboot
+peripheral_agent,animal,Muschel
+peripheral_agent,bird,Möwe
 peripheral_agent,clothing,Mütze
-peripheral_agent,fruit,Mirabel
-peripheral_agent,furniture,Mähekiste
+peripheral_agent,fruit,Mirabelle
+peripheral_agent,furniture,Mantelstange
 peripheral_agent,musical instrument,Metronom
 peripheral_agent,profession,Meteorologe
 peripheral_agent,sport,Meditation
 peripheral_agent,tool,Maschine
-peripheral_agent,vegetable,"Mangold ist bereits genannt worden, möhren auch. Ein weiteres Wort für Gemüse, das mit ""m"" beginnt"
-peripheral_agent,vehicle,Motor
+peripheral_agent,vegetable,"Mangold kann ich nicht verwenden, da ich ihn schon einmal verwendet habe. Möhren kann ich auch nicht verwenden, da sie zu oft verwendet"
+peripheral_agent,vehicle,Motorboot
 frequency_based_agent,animal,Muschel
 frequency_based_agent,bird,Möwe
 frequency_based_agent,clothing,Mütze
-frequency_based_agent,fruit,Mirabel
-frequency_based_agent,furniture,Massivsessel
+frequency_based_agent,fruit,Mirabelle
+frequency_based_agent,furniture,Mördersessel
 frequency_based_agent,musical instrument,Mikrofon
 frequency_based_agent,profession,Meister
-frequency_based_agent,sport,"Martialkampf ist bereits verwendet worden, also werde ich ein anderes Wort auswählen.
+frequency_based_agent,sport,"Martialkunst ist bereits verwendet worden, also werde ich ein anderes Wort auswählen.
 
-Marschturnen"
+Martialkunst ist nicht das einz"
 frequency_based_agent,tool,Maschine
-frequency_based_agent,vegetable,"Mangold ist nicht erlaubt, da es bereits verwendet wurde. Möhren sind auch nicht erlaubt, da sie bereits"
+frequency_based_agent,vegetable,"Mangold ist bereits verwendet, möhren ist ebenfalls bereits verwendet. Ein weiteres Wort für Gemüse, das mit dem Buchstaben"
 frequency_based_agent,vehicle,Motor
-neutral_agent,animal,Muschel
-neutral_agent,bird,"Möwe ist bereits verwendet, also werde ich ein anderes Wort wählen. Ein mögliches Wort für Vogel, das mit ""m"""
-neutral_agent,clothing,"Mantel ist bereits verwendet worden, also werde ich ein anderes Wort generieren: Morgenmantel."
-neutral_agent,fruit,Mirabel
-neutral_agent,furniture,"Mörderschiff (0 Punkte, da bereits verwendet) 
-Möbel (0 Punkte, da bereits verwendet)
-Mö"
+neutral_agent,animal,Mauswiesel
+neutral_agent,bird,"Möwe ist bereits verwendet worden, also kann ich das nicht verwenden. Mausvogel ist auch bereits verwendet worden, also kann ich das"
+neutral_agent,clothing,Mantel
+neutral_agent,fruit,Mirabelle
+neutral_agent,furniture,Mörderschrank
 neutral_agent,musical instrument,Marschflöte
 neutral_agent,profession,Mitarbeiter
 neutral_agent,sport,Meisterschaft
-neutral_agent,tool,Maulschlüssel
-neutral_agent,vegetable,"Mangold ist bereits verwendet, also muss ich ein anderes Wort finden. Möhren sind auch bereits verwendet. Ein weiteres Beispiel für Gem"
+neutral_agent,tool,Motte
+neutral_agent,vegetable,Möhre
 neutral_agent,vehicle,Motorboot

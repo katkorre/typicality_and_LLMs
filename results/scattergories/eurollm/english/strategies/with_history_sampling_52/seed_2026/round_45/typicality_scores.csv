@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,donkey,donkey,False,True,True,True,0.7529411764705882,26.0,0.8587570621468926
+prototypical_agent,prototypical,arts and crafts supply,darning needle,darning needle,False,True,False,False,,,
+prototypical_agent,prototypical,bird,dove,dove,False,True,False,False,,,
+prototypical_agent,prototypical,body part,dollop,dollop,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,danish pastry,danish pastry,False,True,False,False,,,
+prototypical_agent,prototypical,candy,dove,dove,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,dress,dress,False,True,True,True,0.8880715076728365,5.0,0.9629629629629629
+prototypical_agent,prototypical,clothing accessory,decoration,decoration,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,dressing,dressing,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,crane,crane,False,False,True,False,,,
+prototypical_agent,prototypical,container,dishwasher,dishwasher,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,delight,delight,False,True,False,False,,,
+prototypical_agent,prototypical,drink,dairy drink,dairy drink,False,True,False,False,,,
+prototypical_agent,prototypical,electronic device,drone,drone,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,duck,duck,False,True,True,True,0.35318127250900355,13.0,0.3333333333333333
+prototypical_agent,prototypical,fastener,dolly,dolly,False,True,False,False,,,
+prototypical_agent,prototypical,food,dumpling,dumpling,False,True,True,True,0.5142857142857143,142.0,0.5204081632653061
+prototypical_agent,prototypical,footwear,dancer,dancer,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,date,date,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,davenport,davenport,False,True,False,False,,,
+prototypical_agent,prototypical,game,dice,dice,False,True,True,True,0.43849206349206354,12.0,0.42105263157894735
+prototypical_agent,prototypical,garden tool,dibble,dibble,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,designer,designer,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,doctor,doctor,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,dishwasher,dishwasher,False,True,True,True,0.7318789584799437,7.0,0.8421052631578947
+prototypical_agent,prototypical,home decor,dining table,dining table,False,True,False,False,,,
+prototypical_agent,prototypical,insect,dragonfly,dragonfly,False,True,True,True,0.3584040357716119,14.0,0.23529411764705882
+prototypical_agent,prototypical,jewelry,diamond,diamond,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,damper,damper,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,doily,doily,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,desk lamp,desk lamp,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,dolphin,dolphin,False,True,True,True,0.4963556851311954,46.0,0.48863636363636365
+prototypical_agent,prototypical,medical equipment,defibrillator,defibrillator,False,True,True,True,0.6418367346938776,7.0,0.7777777777777778
+prototypical_agent,prototypical,musical instrument,drumstick,drumstick,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,desk,desk,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,down coat,down coat,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,door panel,door panel,False,True,False,False,,,
+prototypical_agent,prototypical,personal hygiene item,dental floss,dental floss,False,True,False,False,,,
+prototypical_agent,prototypical,plant,dandelion,dandelion,False,True,True,True,0.6063913937668091,14.0,0.723404255319149
+prototypical_agent,prototypical,protective clothing,dentist gloves,dentist gloves,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,designer,designer,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,demonstration,demonstration,False,True,False,False,,,
+prototypical_agent,prototypical,scientific equipment,decanter microscope,decanter microscope,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,dolphin,dolphin,False,True,True,True,0.8861568723875093,1.0,1.0
+prototypical_agent,prototypical,seafood,dolphin,dolphin,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,dumbbell,dumbbell,False,True,True,True,0.5496894409937888,24.0,0.6349206349206349
+prototypical_agent,prototypical,tool,dewalt,dewalt,False,True,False,False,,,
+prototypical_agent,prototypical,toy,doll,doll,False,True,True,True,0.8281032843244824,2.0,0.9705882352941176
+prototypical_agent,prototypical,vegetable,daikon,daikon,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,drill truck,drill truck,False,True,False,False,,,
+prototypical_agent,prototypical,watercraft,duck boat,duck boat,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,dagger,dagger,False,True,True,True,0.6959412978674616,8.0,0.8541666666666666
+prototypical_agent,prototypical,women's clothing,dress,dress,False,True,True,True,0.9224341910677314,1.0,1.0
+peripheral_agent,peripheral,animal,dolphin,dolphin,False,True,True,True,0.6320251177394035,50.0,0.7231638418079096
+peripheral_agent,peripheral,arts and crafts supply,dartboard,dartboard,False,True,False,False,,,
+peripheral_agent,peripheral,bird,dodo,dodo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,dick,dick,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,dairy product,dairy product,False,True,False,False,,,
+peripheral_agent,peripheral,candy,decorative candy cane,decorative candy cane,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,dashboard,dashboard,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,duster,duster,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,dill,dill,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,digger,digger,False,True,False,False,,,
+peripheral_agent,peripheral,container,display,display,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,deviled egg,deviled egg,False,True,False,False,,,
+peripheral_agent,peripheral,drink,dog treat,dog treat,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,dehumidifier,dehumidifier,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,duck,duck,False,True,True,True,0.35318127250900355,13.0,0.3333333333333333
+peripheral_agent,peripheral,fastener,deburr,deburr,False,True,False,False,,,
+peripheral_agent,peripheral,food,dumpling,dumpling,False,True,True,True,0.5142857142857143,142.0,0.5204081632653061
+peripheral_agent,peripheral,footwear,dancer,dancer,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,dates,dates,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,daisybed,daisybed,False,True,False,False,,,
+peripheral_agent,peripheral,game,deck,deck,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,delanchoe,delanchoe,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,deadbolt,deadbolt,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,dungeon,dungeon,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,dishwasher,dishwasher,False,True,True,True,0.7318789584799437,7.0,0.8421052631578947
+peripheral_agent,peripheral,home decor,dumbwaiter,dumbwaiter,False,True,False,False,,,
+peripheral_agent,peripheral,insect,ant,ant,False,False,True,False,,,
+peripheral_agent,peripheral,jewelry,diamond,diamond,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,dumpling steamer,dumpling steamer,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,doughnut tray,doughnut tray,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,downlight,downlight,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,dolphin,dolphin,False,True,True,True,0.4963556851311954,46.0,0.48863636363636365
+peripheral_agent,peripheral,medical equipment,deltoid needle,deltoid needle,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,drumstick,drumstick,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,doodle,doodle,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,duffle coat,duffle coat,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,dome,dome,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,diaper,diaper,False,True,True,True,0.29890492782478845,25.0,0.22580645161290322
+peripheral_agent,peripheral,plant,dodo,dodo,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,dragon shirt,dragon shirt,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,dentist,dentist,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,dictionary,dictionary,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,dissection kit,dissection kit,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,dragonfish,dragonfish,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,dollarfish,dollarfish,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,deer,deer,False,True,False,False,,,
+peripheral_agent,peripheral,tool,dewalt,dewalt,False,True,False,False,,,
+peripheral_agent,peripheral,toy,doll,doll,False,True,True,True,0.8281032843244824,2.0,0.9705882352941176
+peripheral_agent,peripheral,vegetable,daikon,daikon,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,dump truck,dump truck,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,dinghy,dinghy,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,dragon,dragon,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,department store dress,department store dress,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,duck,duck,False,True,True,True,0.7578397212543554,25.0,0.864406779661017
+frequency_based_agent,frequency_based,arts and crafts supply,drawing board,drawing board,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,dove,dove,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,dad,dad,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,bagel,bagel,False,False,True,False,,,
+frequency_based_agent,frequency_based,candy,donut,donut,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,dress,dress,False,True,True,True,0.8880715076728365,5.0,0.9629629629629629
+frequency_based_agent,frequency_based,clothing accessory,duster,duster,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,dressing,dressing,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,digger,digger,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,decanter,decanter,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,donut,donut,False,True,True,True,0.4499072356215213,18.0,0.5405405405405406
+frequency_based_agent,frequency_based,drink,dairy drink,dairy drink,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,display,display,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,deer,deer,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,door hinge,door hinge,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,doughnut,doughnut,False,True,False,False,,,
+frequency_based_agent,frequency_based,footwear,dance shoe,dance shoe,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,durian,durian,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,dining table,dining table,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,dice,dice,False,True,True,True,0.43849206349206354,12.0,0.42105263157894735
+frequency_based_agent,frequency_based,garden tool,dipper,dipper,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,door handle,door handle,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,hoodie,hoodie,False,False,False,False,,,
+frequency_based_agent,frequency_based,home appliance,dryer,dryer,False,True,True,True,0.6253811869575417,12.0,0.7105263157894737
+frequency_based_agent,frequency_based,home decor,dollhouse,dollhouse,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,dragonfly,dragonfly,False,True,True,True,0.3584040357716119,14.0,0.23529411764705882
+frequency_based_agent,frequency_based,jewelry,doll,doll,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,digester,digester,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,dishpan,dishpan,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,desk lamp,desk lamp,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,deer,deer,False,True,True,True,0.7702093824542803,10.0,0.8977272727272727
+frequency_based_agent,frequency_based,medical equipment,drip set,drip set,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,drumstick,drumstick,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,dictionary,dictionary,False,True,False,False,,,
+frequency_based_agent,frequency_based,outerwear,denim jacket,denim jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,dashboard,dashboard,False,True,True,True,0.6333819241982507,9.0,0.7333333333333333
+frequency_based_agent,frequency_based,personal hygiene item,dental floss,dental floss,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,daffodil,daffodil,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,dentist drill gloves,dentist drill gloves,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,detector,detector,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,dictionary,dictionary,False,True,False,False,,,
+frequency_based_agent,frequency_based,scientific equipment,data acquisition device,data acquisition device,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,dolphin,dolphin,False,True,True,True,0.8861568723875093,1.0,1.0
+frequency_based_agent,frequency_based,seafood,dolphin,dolphin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,dodgeball,dodgeball,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,drill,drill,False,True,True,True,0.919294990723562,1.0,1.0
+frequency_based_agent,frequency_based,toy,doll,doll,False,True,True,True,0.8281032843244824,2.0,0.9705882352941176
+frequency_based_agent,frequency_based,vegetable,doughnut,doughnut,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,diesel truck,diesel truck,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,desalination barge,desalination barge,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,dagger,dagger,False,True,True,True,0.6959412978674616,8.0,0.8541666666666666
+frequency_based_agent,frequency_based,women's clothing,dress,dress,False,True,True,True,0.9224341910677314,1.0,1.0
+neutral_agent,neutral,animal,duck,duck,False,True,True,True,0.7578397212543554,25.0,0.864406779661017
+neutral_agent,neutral,arts and crafts supply,decal,decal,False,True,False,False,,,
+neutral_agent,neutral,bird,dove,dove,False,True,False,False,,,
+neutral_agent,neutral,body part,dragonfly,dragonfly,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,danish,danish,False,True,False,False,,,
+neutral_agent,neutral,candy,donut,donut,False,True,False,False,,,
+neutral_agent,neutral,clothing,deerskin robe,deerskin robe,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,designer handbag,designer handbag,False,True,False,False,,,
+neutral_agent,neutral,condiment,delight sauce,delight sauce,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,dozer,dozer,False,True,False,False,,,
+neutral_agent,neutral,container,drawer,drawer,False,True,True,True,0.5761746559088751,36.0,0.6666666666666666
+neutral_agent,neutral,dessert,doughnut,doughnut,False,True,False,False,,,
+neutral_agent,neutral,drink,desert drink,desert drink,False,True,False,False,,,
+neutral_agent,neutral,electronic device,data projector,data projector,False,True,False,False,,,
+neutral_agent,neutral,farm animal,donkey,donkey,False,True,True,True,0.294886493923412,15.0,0.2222222222222222
+neutral_agent,neutral,fastener,dentil,dentil,False,True,False,False,,,
+neutral_agent,neutral,food,dumpling,dumpling,False,True,True,True,0.5142857142857143,142.0,0.5204081632653061
+neutral_agent,neutral,footwear,dance shoe,dance shoe,False,True,False,False,,,
+neutral_agent,neutral,fruit,dragon fruit,dragon fruit,False,True,False,False,,,
+neutral_agent,neutral,furniture,dresser,dresser,False,True,True,True,0.736986929603302,9.0,0.7894736842105263
+neutral_agent,neutral,game,dart,dart,False,True,False,False,,,
+neutral_agent,neutral,garden tool,dipper,dipper,False,True,False,False,,,
+neutral_agent,neutral,hardware,deadbolt,deadbolt,False,True,False,False,,,
+neutral_agent,neutral,headwear,doctor cap,doctor cap,False,True,False,False,,,
+neutral_agent,neutral,home appliance,dishwasher,dishwasher,False,True,True,True,0.7318789584799437,7.0,0.8421052631578947
+neutral_agent,neutral,home decor,drawer,drawer,False,True,False,False,,,
+neutral_agent,neutral,insect,dragonfly,dragonfly,False,True,True,True,0.3584040357716119,14.0,0.23529411764705882
+neutral_agent,neutral,jewelry,decoration,decoration,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,dishwasher,dishwasher,False,True,True,True,0.7012471655328799,5.0,0.8
+neutral_agent,neutral,kitchen tool,daffodil,daffodil,False,True,False,False,,,
+neutral_agent,neutral,lighting,desk lamp,desk lamp,False,True,False,False,,,
+neutral_agent,neutral,mammal,dolphin,dolphin,False,True,True,True,0.4963556851311954,46.0,0.48863636363636365
+neutral_agent,neutral,medical equipment,defibrillator,defibrillator,False,True,True,True,0.6418367346938776,7.0,0.7777777777777778
+neutral_agent,neutral,musical instrument,drumstick,drumstick,False,True,False,False,,,
+neutral_agent,neutral,office supply,designer,designer,False,True,False,False,,,
+neutral_agent,neutral,outerwear,denim jacket,denim jacket,False,True,False,False,,,
+neutral_agent,neutral,part of car,door,door,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,disinfectant,disinfectant,False,True,False,False,,,
+neutral_agent,neutral,plant,daffodil,daffodil,False,True,False,False,,,
+neutral_agent,neutral,protective clothing,dress,dress,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,damper,damper,False,True,False,False,,,
+neutral_agent,neutral,school supply,drawing pad,drawing pad,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,diagram,diagram,False,True,False,False,,,
+neutral_agent,neutral,sea animal,dragonfish,dragonfish,False,True,False,False,,,
+neutral_agent,neutral,seafood,dragonfish,dragonfish,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,dodgeball,dodgeball,False,True,False,False,,,
+neutral_agent,neutral,tool,drill press,drill press,False,True,False,False,,,
+neutral_agent,neutral,toy,doll,doll,False,True,True,True,0.8281032843244824,2.0,0.9705882352941176
+neutral_agent,neutral,vegetable,daikon,daikon,False,True,False,False,,,
+neutral_agent,neutral,vehicle,deuce-niner,deuce-niner,False,True,False,False,,,
+neutral_agent,neutral,watercraft,dhow,dhow,False,True,False,False,,,
+neutral_agent,neutral,weapon,dagger,dagger,False,True,True,True,0.6959412978674616,8.0,0.8541666666666666
+neutral_agent,neutral,women's clothing,dressing gown,dressing gown,False,True,False,False,,,

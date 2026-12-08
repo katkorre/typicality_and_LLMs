@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,pavian,pavian,False,True,False,False,,,
 agent_0,,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
-agent_0,,clothing,pulloverhose,pulloverhose,False,True,False,False,,,
+agent_0,,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
 agent_0,,fruit,pflaumen,pflaumen,False,True,False,False,,,
 agent_0,,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
-agent_0,,musical instrument,panflöte,panflöte,False,True,True,True,0.6666666666666666,20.0,0.5125
-agent_0,,profession,promotor,promotor,False,True,False,False,,,
+agent_0,,musical instrument,pauke,pauke,False,True,True,True,0.775,15.0,0.6375
+agent_0,,profession,psychiater,psychiater,False,True,False,False,,,
 agent_0,,sport,pingpong,pingpong,False,True,False,False,,,
 agent_0,,tool,pistole,pistole,False,True,False,False,,,
 agent_0,,vegetable,paprikapflanze,paprikapflanze,False,True,False,False,,,
-agent_0,,vehicle,pick-up-lkw,pick-up-lkw,False,True,False,False,,,
-agent_1,,animal,pfotenloser fisch,pfotenloser fisch,False,True,False,False,,,
+agent_0,,vehicle,pick-up-truck,pick-up-truck,False,True,False,False,,,
+agent_1,,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
 agent_1,,bird,pelikan,pelikan,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
 agent_1,,clothing,pyjama,pyjama,False,True,False,False,,,
 agent_1,,fruit,pflaumen,pflaumen,False,True,False,False,,,
-agent_1,,furniture,polster,polster,False,True,False,False,,,
+agent_1,,furniture,polsterstuhl,polsterstuhl,False,True,False,False,,,
 agent_1,,musical instrument,psalterion,psalterion,False,True,False,False,,,
 agent_1,,profession,praktiker,praktiker,False,True,False,False,,,
 agent_1,,sport,pilates,pilates,False,True,False,False,,,
 agent_1,,tool,pinsel,pinsel,False,True,False,False,,,
 agent_1,,vegetable,purée,purée,False,True,False,False,,,
-agent_1,,vehicle,pickup,pickup,False,True,False,False,,,
-agent_2,,animal,pferdhamster,pferdhamster,False,True,False,False,,,
+agent_1,,vehicle,pickup-lkw,pickup-lkw,False,True,False,False,,,
+agent_2,,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
 agent_2,,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
-agent_2,,clothing,pulloverhose,pulloverhose,False,True,False,False,,,
-agent_2,,fruit,pflaumen,pflaumen,False,True,False,False,,,
+agent_2,,clothing,pantoffel,pantoffel,False,True,False,False,,,
+agent_2,,fruit,pflaumenblüte,pflaumenblüte,False,True,False,False,,,
 agent_2,,furniture,parkett,parkett,False,True,False,False,,,
-agent_2,,musical instrument,phon,phon,False,True,False,False,,,
+agent_2,,musical instrument,harfe,harfe,False,False,True,False,,,
 agent_2,,profession,psychiater,psychiater,False,True,False,False,,,
-agent_2,,sport,pferderennen,pferderennen,False,True,False,False,,,
-agent_2,,tool,papierhobel,papierhobel,False,True,False,False,,,
+agent_2,,sport,pistensport,pistensport,False,True,False,False,,,
+agent_2,,tool,papiermesser,papiermesser,False,True,False,False,,,
 agent_2,,vegetable,porree,porree,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
 agent_2,,vehicle,pkw,pkw,False,True,False,False,,,
-agent_3,,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
+agent_3,,animal,pferdehalsbiene,pferdehalsbiene,False,True,False,False,,,
 agent_3,,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
 agent_3,,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
 agent_3,,fruit,pflaumenapfel,pflaumenapfel,False,True,False,False,,,
 agent_3,,furniture,pultisch,pultisch,False,True,False,False,,,
-agent_3,,musical instrument,piccolo,piccolo,False,True,False,False,,,
+agent_3,,musical instrument,pikolo,pikolo,False,True,False,False,,,
 agent_3,,profession,pastor,pastor,False,True,True,True,0.7105263157894738,72.0,0.6321243523316062
-agent_3,,sport,powerlifting,powerlifting,False,True,False,False,,,
+agent_3,,sport,parkour,parkour,False,True,False,False,,,
 agent_3,,tool,papierklemme,papierklemme,False,True,False,False,,,
 agent_3,,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
 agent_3,,vehicle,pick-up,pick-up,False,True,False,False,,,

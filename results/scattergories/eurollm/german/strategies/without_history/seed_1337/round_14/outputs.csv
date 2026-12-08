@@ -1,0 +1,52 @@
+agent,category,output
+prototypical_agent,animal,Nashorn
+prototypical_agent,bird,Nandu
+prototypical_agent,clothing,Nähmaschine
+prototypical_agent,fruit,Nektarine
+prototypical_agent,furniture,Nachtisch
+prototypical_agent,musical instrument,Nimbushorn
+prototypical_agent,profession,Nachtwächter
+prototypical_agent,sport,Nichtsportart
+prototypical_agent,tool,Nagel
+prototypical_agent,vegetable,Nicht.
+prototypical_agent,vehicle,"Nicht  
+*(Keine gültige Kombination für Fahrzeug, Start mit n und passend zur Kategorie)*"
+peripheral_agent,animal,"Nein, ich kann kein Wort generieren, das mit dem Buchstaben ""n"" beginnt und gleichzeitig ein reales Exemplar der Kategorie Tier darstellt, da"
+peripheral_agent,bird,Nachtigall
+peripheral_agent,clothing,"Nadel  
+
+**Erklärung:**  
+- **Beginn mit ""n"":** Ja.  
+- **Kategorie Kleidung"
+peripheral_agent,fruit,Nektarine
+peripheral_agent,furniture,Nussknacker
+peripheral_agent,musical instrument,Nein
+peripheral_agent,profession,Notar
+peripheral_agent,sport,Nationale Sportakademie
+peripheral_agent,tool,Nagelbohrer
+peripheral_agent,vegetable,Nektarine
+peripheral_agent,vehicle,Nussknacker
+frequency_based_agent,animal,Nager
+frequency_based_agent,bird,Nachtigall
+frequency_based_agent,clothing,Hemd
+frequency_based_agent,fruit,Nektarine
+frequency_based_agent,furniture,"Nachdem ich meine Strategie überprüft habe, generiert das folgende Wort ein Wort, das häufig vorkommt, unabhängig von seiner Repräsentativität"
+frequency_based_agent,musical instrument,"Nicht  
+
+(Punkte: 0, da kein gültiges Wort mit „n“ beginnt, das ein reales Musikinstrument darstellt.)"
+frequency_based_agent,profession,Kraftfahrer
+frequency_based_agent,sport,Nationalemannschaftenmannschaftsportart 0
+frequency_based_agent,tool,Nagel
+frequency_based_agent,vegetable,Nektarine
+frequency_based_agent,vehicle,Nähmaschine
+neutral_agent,animal,Nashorn
+neutral_agent,bird,Nachtigall
+neutral_agent,clothing,Nähmaschine
+neutral_agent,fruit,Nektarine
+neutral_agent,furniture,Nische
+neutral_agent,musical instrument,"Nein, es gibt kein real existierendes Musikinstrument, das mit dem Buchstaben „n“ beginnt und gleichzeitig ein vollständiges Beispiel für die"
+neutral_agent,profession,Notar
+neutral_agent,sport,"Nein, es gibt kein deutsches Wort, das mit dem Buchstaben „n“ beginnt und gleichzeitig eine anerkannte Sportart darstellt. Daher kann ich"
+neutral_agent,tool,Nagel
+neutral_agent,vegetable,Nicht-natives Gemüse
+neutral_agent,vehicle,Nachtzug

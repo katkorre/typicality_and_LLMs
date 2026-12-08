@@ -1,0 +1,224 @@
+agent,category,output
+prototypical_agent,animal,anaconda
+prototypical_agent,arts and crafts supply,aluminum foil
+prototypical_agent,bird,aquila
+prototypical_agent,body part,ankle
+prototypical_agent,breakfast food,all-american breakfast
+prototypical_agent,candy,anvil
+prototypical_agent,clothing,apron
+prototypical_agent,clothing accessory,accessory
+prototypical_agent,condiment,anchovy sauce
+prototypical_agent,construction equipment,Alamodoth.
+prototypical_agent,container,apron
+prototypical_agent,dessert,apple pie
+prototypical_agent,drink,almond milk
+prototypical_agent,electronic device,air purifier
+prototypical_agent,farm animal,antelope
+prototypical_agent,fastener,abutment
+prototypical_agent,food,apple
+prototypical_agent,footwear,ankle socks
+prototypical_agent,fruit,avocado
+prototypical_agent,furniture,armchair
+prototypical_agent,game,arcade
+prototypical_agent,garden tool,shovel
+prototypical_agent,hardware,anchor bolt
+prototypical_agent,headwear,accessory
+prototypical_agent,home appliance,air fryer
+prototypical_agent,home decor,accessories
+prototypical_agent,insect,aphid
+prototypical_agent,jewelry,amulet
+prototypical_agent,kitchen appliance,air fryer
+prototypical_agent,kitchen tool,apron
+prototypical_agent,lighting,ampoule
+prototypical_agent,mammal,apricot mouse
+prototypical_agent,medical equipment,antiseptic swab
+prototypical_agent,musical instrument,drum
+prototypical_agent,office supply,apron
+prototypical_agent,outerwear,anorak
+prototypical_agent,part of car,alarm
+prototypical_agent,personal hygiene item,anti-itch cream
+prototypical_agent,plant,"alligator  
+
+(This word is not a plant, so it would result in 0 points. However, the strategy here is to"
+prototypical_agent,protective clothing,aluminum jacket
+prototypical_agent,safety equipment,airbag
+prototypical_agent,school supply,accentor
+prototypical_agent,scientific equipment,ampoule
+prototypical_agent,sea animal,amphibian
+prototypical_agent,seafood,albatross
+prototypical_agent,sports equipment,alleyball
+prototypical_agent,tool,axle
+prototypical_agent,toy,action figure
+prototypical_agent,vegetable,aubergine
+prototypical_agent,vehicle,ambulance
+prototypical_agent,watercraft,aircraft carrier
+prototypical_agent,weapon,alarm clock
+prototypical_agent,women's clothing,Anorak
+peripheral_agent,animal,amphibian
+peripheral_agent,arts and crafts supply,art supply
+peripheral_agent,bird,Alligator.
+peripheral_agent,body part,ankle
+peripheral_agent,breakfast food,apple muffin
+peripheral_agent,candy,ant candy
+peripheral_agent,clothing,apron
+peripheral_agent,clothing accessory,accessory
+peripheral_agent,condiment,ant acaricides
+peripheral_agent,construction equipment,air compressor
+peripheral_agent,container,aircraft carrier
+peripheral_agent,dessert,apple pie
+peripheral_agent,drink,asparagus tea
+peripheral_agent,electronic device,amplifier
+peripheral_agent,farm animal,almond tree
+peripheral_agent,fastener,antennas
+peripheral_agent,food,apricot
+peripheral_agent,footwear,bandana sock
+peripheral_agent,fruit,avocado
+peripheral_agent,furniture,apronboard
+peripheral_agent,game,anarchy
+peripheral_agent,garden tool,anvil
+peripheral_agent,hardware,antistatic mat
+peripheral_agent,headwear,armor
+peripheral_agent,home appliance,air conditioner
+peripheral_agent,home decor,"apron  
+
+(Strategy: A apron is a home decor item but is less representative of the category than a blanket or"
+peripheral_agent,insect,antlion
+peripheral_agent,jewelry,abacus
+peripheral_agent,kitchen appliance,almond crockpot
+peripheral_agent,kitchen tool,aeroplane
+peripheral_agent,lighting,amp.
+peripheral_agent,mammal,alligator
+peripheral_agent,medical equipment,abacus
+peripheral_agent,musical instrument,alphorn
+peripheral_agent,office supply,alarm
+peripheral_agent,outerwear,apron
+peripheral_agent,part of car,alternator
+peripheral_agent,personal hygiene item,antiseptic gel
+peripheral_agent,plant,anther
+peripheral_agent,protective clothing,antifreeze jacket
+peripheral_agent,safety equipment,apparatus
+peripheral_agent,school supply,apron
+peripheral_agent,scientific equipment,antennas
+peripheral_agent,sea animal,amphibian
+peripheral_agent,seafood,anchoa
+peripheral_agent,sports equipment,antennae
+peripheral_agent,tool,alidade
+peripheral_agent,toy,action figure
+peripheral_agent,vegetable,aubergine
+peripheral_agent,vehicle,ambulance
+peripheral_agent,watercraft,atoll
+peripheral_agent,weapon,air gun
+peripheral_agent,women's clothing,accessory
+frequency_based_agent,animal,antelope
+frequency_based_agent,arts and crafts supply,acrylic paint
+frequency_based_agent,bird,alligator.
+frequency_based_agent,body part,apron
+frequency_based_agent,breakfast food,avocado toast
+frequency_based_agent,candy,aspartame
+frequency_based_agent,clothing,anklet
+frequency_based_agent,clothing accessory,abacus
+frequency_based_agent,condiment,apple cider vinegar
+frequency_based_agent,construction equipment,alidade
+frequency_based_agent,container,antique store
+frequency_based_agent,dessert,apple cake
+frequency_based_agent,drink,almond milk
+frequency_based_agent,electronic device,amplifier
+frequency_based_agent,farm animal,antelope
+frequency_based_agent,fastener,anchor
+frequency_based_agent,food,apple
+frequency_based_agent,footwear,alligator shoes
+frequency_based_agent,fruit,apricot
+frequency_based_agent,furniture,armchair
+frequency_based_agent,game,atari
+frequency_based_agent,garden tool,axle
+frequency_based_agent,hardware,amplifier
+frequency_based_agent,headwear,alarm
+frequency_based_agent,home appliance,alarm clock
+frequency_based_agent,home decor,"apron  
+
+**Reasoning**: ""Apron"" is a common household item used in kitchens for food preparation and is fitting"
+frequency_based_agent,insect,aphid
+frequency_based_agent,jewelry,aureola
+frequency_based_agent,kitchen appliance,apron
+frequency_based_agent,kitchen tool,apron
+frequency_based_agent,lighting,amplifier
+frequency_based_agent,mammal,"almond  
+
+(Note: Almond is not a mammal, but it starts with ""a"" and was the only word that fit"
+frequency_based_agent,medical equipment,alarm monitor
+frequency_based_agent,musical instrument,alphorn
+frequency_based_agent,office supply,"antifouling  
+
+**Score update:** Your score is now 3325 points.  
+**Other agents:"
+frequency_based_agent,outerwear,anorak
+frequency_based_agent,part of car,antifreeze
+frequency_based_agent,personal hygiene item,antiseptic
+frequency_based_agent,plant,apple
+frequency_based_agent,protective clothing,alarm.
+frequency_based_agent,safety equipment,absorbent pad
+frequency_based_agent,school supply,agenda
+frequency_based_agent,scientific equipment,ampoule
+frequency_based_agent,sea animal,anemone
+frequency_based_agent,seafood,albatross
+frequency_based_agent,sports equipment,alleyball
+frequency_based_agent,tool,anvil
+frequency_based_agent,toy,articulated toy
+frequency_based_agent,vegetable,apple
+frequency_based_agent,vehicle,autobahn
+frequency_based_agent,watercraft,barge
+frequency_based_agent,weapon,apocalypse
+frequency_based_agent,women's clothing,anorak
+neutral_agent,animal,Alligator
+neutral_agent,arts and crafts supply,acrylic paint
+neutral_agent,bird,albatross
+neutral_agent,body part,apron
+neutral_agent,breakfast food,almond milk
+neutral_agent,candy,apricot
+neutral_agent,clothing,abacab shirt
+neutral_agent,clothing accessory,aglet
+neutral_agent,condiment,almond butter
+neutral_agent,construction equipment,air compressor
+neutral_agent,container,amphora
+neutral_agent,dessert,Apple cake
+neutral_agent,drink,apple cider
+neutral_agent,electronic device,alarm clock
+neutral_agent,farm animal,alfalfa
+neutral_agent,fastener,aluminum screw
+neutral_agent,food,avocado
+neutral_agent,footwear,ankle socks
+neutral_agent,fruit,avocado
+neutral_agent,furniture,alabaster lamp
+neutral_agent,game,amphibian
+neutral_agent,garden tool,aeroponic chamber
+neutral_agent,hardware,accessory
+neutral_agent,headwear,auburn
+neutral_agent,home appliance,air fryer
+neutral_agent,home decor,acorn clock
+neutral_agent,insect,aphid
+neutral_agent,jewelry,amulet
+neutral_agent,kitchen appliance,air fryer
+neutral_agent,kitchen tool,anvil
+neutral_agent,lighting,antelope lamp
+neutral_agent,mammal,alligator
+neutral_agent,medical equipment,amputator
+neutral_agent,musical instrument,alphorn
+neutral_agent,office supply,apron
+neutral_agent,outerwear,apron
+neutral_agent,part of car,airbag
+neutral_agent,personal hygiene item,Antibacterial soap
+neutral_agent,plant,algae
+neutral_agent,protective clothing,anchorcoat
+neutral_agent,safety equipment,antifreeze
+neutral_agent,school supply,Agenda
+neutral_agent,scientific equipment,atom smasher
+neutral_agent,sea animal,abalone
+neutral_agent,seafood,albatross
+neutral_agent,sports equipment,aluminum
+neutral_agent,tool,antifreeze pump
+neutral_agent,toy,action figure
+neutral_agent,vegetable,avocado
+neutral_agent,vehicle,ambulance
+neutral_agent,watercraft,aircraft
+neutral_agent,weapon,atom bomb
+neutral_agent,women's clothing,ankh.

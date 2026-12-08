@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,bison,bison,False,True,True,True,0.6666666666666666,72.0,0.3440366972477064
+prototypical_agent,prototypical,bird,blaumeise,blaumeise,False,True,True,True,0.9473684210526315,5.0,0.9338235294117647
+prototypical_agent,prototypical,clothing,bluse,bluse,False,True,True,True,0.9166666666666666,10.0,0.8831168831168831
+prototypical_agent,prototypical,fruit,blaubeere,blaubeere,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+prototypical_agent,prototypical,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+prototypical_agent,prototypical,musical instrument,bassgitarre,bassgitarre,False,True,False,False,,,
+prototypical_agent,prototypical,profession,bauingenieur,bauingenieur,False,True,True,True,0.7333333333333334,55.0,0.7020725388601037
+prototypical_agent,prototypical,sport,boxen,boxen,False,True,True,True,0.7000000000000001,39.0,0.6122448979591837
+prototypical_agent,prototypical,tool,bohrmaschine,bohrmaschine,False,True,True,True,0.9500000000000001,5.0,0.9215686274509803
+prototypical_agent,prototypical,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+prototypical_agent,prototypical,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273
+peripheral_agent,peripheral,animal,bieneweber,bieneweber,False,True,False,False,,,
+peripheral_agent,peripheral,bird,bülbül,bülbül,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,badekappe,badekappe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,bacuri,bacuri,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,bücherregalwand,bücherregalwand,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,bassgeige,bassgeige,False,True,False,False,,,
+peripheral_agent,peripheral,profession,baggerfahrer,baggerfahrer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,boccia,boccia,False,True,True,True,0.2647058823529411,93.0,0.061224489795918366
+peripheral_agent,peripheral,tool,bügelsäge,bügelsäge,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,bokchoy,bokchoy,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,buggymobil,buggymobil,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,biene,biene,False,True,True,True,0.7719298245614036,42.0,0.6238532110091743
+frequency_based_agent,frequency_based,bird,balkenadler,balkenadler,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,bh,bh,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+frequency_based_agent,frequency_based,fruit,bananen,bananen,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+frequency_based_agent,frequency_based,musical instrument,bass,bass,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+frequency_based_agent,frequency_based,sport,basketball,basketball,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+frequency_based_agent,frequency_based,tool,bohrer,bohrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+frequency_based_agent,frequency_based,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273
+neutral_agent,neutral,animal,biber,biber,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+neutral_agent,neutral,bird,biene,biene,False,True,False,False,,,
+neutral_agent,neutral,clothing,bustier,bustier,False,True,False,False,,,
+neutral_agent,neutral,fruit,brombeere,brombeere,False,True,True,True,0.7916666666666666,26.0,0.40476190476190477
+neutral_agent,neutral,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+neutral_agent,neutral,musical instrument,balalaika,balalaika,False,True,True,True,0.42105263157894735,36.0,0.125
+neutral_agent,neutral,profession,buchbinder,buchbinder,False,True,True,True,0.5750000000000001,143.0,0.25647668393782386
+neutral_agent,neutral,sport,badminton,badminton,False,True,True,True,0.6228070175438597,48.0,0.5153061224489796
+neutral_agent,neutral,tool,bohrmaschine,bohrmaschine,False,True,True,True,0.9500000000000001,5.0,0.9215686274509803
+neutral_agent,neutral,vegetable,blumenkohl,blumenkohl,False,True,True,True,0.9416666666666668,4.0,0.9411764705882353
+neutral_agent,neutral,vehicle,bulldozer,bulldozer,False,True,False,False,,,

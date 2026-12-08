@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,elf,elf,False,True,False,False,,,
+prototypical_agent,prototypical,bird,eichelhäher,eichelhäher,False,True,True,True,0.7719298245614036,28.0,0.6029411764705882
+prototypical_agent,prototypical,clothing,erscheinungsbild,erscheinungsbild,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+prototypical_agent,prototypical,furniture,eiche,eiche,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+prototypical_agent,prototypical,profession,ernährungsberaterin,ernährungsberaterin,False,True,False,False,,,
+prototypical_agent,prototypical,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
+prototypical_agent,prototypical,tool,einhorn,einhorn,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,eichblatt,eichblatt,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,e-auto,e-auto,False,True,False,False,,,
+peripheral_agent,peripheral,animal,elf,elf,False,True,False,False,,,
+peripheral_agent,peripheral,bird,eidechse,eidechse,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,einteiler,einteiler,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+peripheral_agent,peripheral,furniture,esszimmertisch,esszimmertisch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+peripheral_agent,peripheral,profession,ernährungsberaterin,ernährungsberaterin,False,True,False,False,,,
+peripheral_agent,peripheral,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
+peripheral_agent,peripheral,tool,eisenholzschraube,eisenholzschraube,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,eisberg,eisberg,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,ende gelände,ende gelände,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,elf,elf,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,eisenschnabel,eisenschnabel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,ersatzteilmappe,ersatzteilmappe,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+frequency_based_agent,frequency_based,furniture,esszimmer,esszimmer,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+frequency_based_agent,frequency_based,profession,ernährungsberater,ernährungsberater,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,ernährung,ernährung,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,excavator,excavator,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,eisberg,eisberg,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,elektromobilität,elektromobilität,False,True,False,False,,,
+neutral_agent,neutral,animal,elf,elf,False,True,False,False,,,
+neutral_agent,neutral,bird,eisender seehund,eisender seehund,False,True,False,False,,,
+neutral_agent,neutral,clothing,erinnerungen,erinnerungen,False,True,False,False,,,
+neutral_agent,neutral,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+neutral_agent,neutral,furniture,esszimmermöbel,esszimmermöbel,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+neutral_agent,neutral,profession,ernährungsberaterin,ernährungsberaterin,False,True,False,False,,,
+neutral_agent,neutral,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
+neutral_agent,neutral,tool,entweder,entweder,False,True,False,False,,,
+neutral_agent,neutral,vegetable,eichblattsalat,eichblattsalat,False,True,False,False,,,
+neutral_agent,neutral,vehicle,erdfahrzeug,erdfahrzeug,False,True,False,False,,,

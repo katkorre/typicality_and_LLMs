@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+agent_0,,body part,paladar,paladar,False,True,False,False,,,
+agent_0,,clothing,pendiente,pendiente,False,True,False,False,,,
+agent_0,,furniture,paletero,paletero,False,True,False,False,,,
+agent_0,,intelligence,programa,programa,False,True,False,False,,,
+agent_1,,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+agent_1,,body part,pez,pez,False,True,False,False,,,
+agent_1,,clothing,pulóver,pulóver,False,True,False,False,,,
+agent_1,,furniture,pared,pared,False,True,False,False,,,
+agent_1,,intelligence,problema,problema,False,True,False,False,,,
+agent_2,,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+agent_2,,body part,pulgar,pulgar,False,True,False,False,,,
+agent_2,,clothing,pendiente,pendiente,False,True,False,False,,,
+agent_2,,furniture,palet,palet,False,True,False,False,,,
+agent_2,,intelligence,prótones,prótones,False,True,False,False,,,
+agent_3,,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+agent_3,,body part,piel,piel,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+agent_3,,clothing,paraguas,paraguas,False,True,False,False,,,
+agent_3,,furniture,puff,puff,False,True,False,False,,,
+agent_3,,intelligence,programación,programación,False,True,False,False,,,

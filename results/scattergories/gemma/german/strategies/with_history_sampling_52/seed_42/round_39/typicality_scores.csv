@@ -1,43 +1,43 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+prototypical_agent,prototypical,animal,wildschwein,wildschwein,False,True,True,True,0.8666666666666667,22.0,0.7981651376146789
 prototypical_agent,prototypical,bird,wasserhuhn,wasserhuhn,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,wolle,wolle,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,wickel,wickel,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,wassermelone,wassermelone,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
-prototypical_agent,prototypical,furniture,wandlampe,wandlampe,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,wäschetruhe,wäschetruhe,False,True,True,True,0.5175438596491228,36.0,0.3137254901960784
 prototypical_agent,prototypical,musical instrument,weltenklavier,weltenklavier,False,True,False,False,,,
-prototypical_agent,prototypical,profession,wissenschaftler,wissenschaftler,False,True,False,False,,,
+prototypical_agent,prototypical,profession,wirt,wirt,False,True,False,False,,,
 prototypical_agent,prototypical,sport,wrestling,wrestling,False,True,False,False,,,
-prototypical_agent,prototypical,tool,wagen,wagen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,wrench,wrench,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,wassermelone,wassermelone,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,wohnmobil,wohnmobil,False,True,True,True,0.5333333333333333,22.0,0.5227272727272727
-peripheral_agent,peripheral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
-peripheral_agent,peripheral,bird,webfußgans,webfußgans,False,True,False,False,,,
+peripheral_agent,peripheral,animal,waran,waran,False,True,False,False,,,
+peripheral_agent,peripheral,bird,webfußvogel,webfußvogel,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,wickel,wickel,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,wanze,wanze,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,wippstuhl,wippstuhl,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,wimmerchen,wimmerchen,False,True,False,False,,,
-peripheral_agent,peripheral,profession,wächter,wächter,False,True,False,False,,,
-peripheral_agent,peripheral,sport,wasserspringen,wasserspringen,False,True,True,True,0.4215686274509804,76.0,0.23469387755102042
+peripheral_agent,peripheral,fruit,wintermelone,wintermelone,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,wäschekorb,wäschekorb,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,washboard,washboard,False,True,False,False,,,
+peripheral_agent,peripheral,profession,wagner,wagner,False,True,False,False,,,
+peripheral_agent,peripheral,sport,wandern,wandern,False,True,False,False,,,
 peripheral_agent,peripheral,tool,wickel,wickel,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,wassermelone,wassermelone,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,wickel,wickel,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+peripheral_agent,peripheral,vehicle,wassertaxi,wassertaxi,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,wiesel,wiesel,False,True,False,False,,,
 frequency_based_agent,frequency_based,bird,wieselpieper,wieselpieper,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,wolle,wolle,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,williamsbirne,williamsbirne,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,werkzeugkasten,werkzeugkasten,False,True,False,False,,,
-frequency_based_agent,frequency_based,musical instrument,wirbelholz,wirbelholz,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,wäscheschrank,wäscheschrank,False,True,True,True,0.775,18.0,0.6568627450980392
+frequency_based_agent,frequency_based,musical instrument,wirbel,wirbel,False,True,False,False,,,
 frequency_based_agent,frequency_based,profession,wirt,wirt,False,True,False,False,,,
 frequency_based_agent,frequency_based,sport,wrestling,wrestling,False,True,False,False,,,
 frequency_based_agent,frequency_based,tool,würmer,würmer,False,True,False,False,,,
-frequency_based_agent,frequency_based,vegetable,wassermelone,wassermelone,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,wasserkastanie,wasserkastanie,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,wohnmobil,wohnmobil,False,True,True,True,0.5333333333333333,22.0,0.5227272727272727
-neutral_agent,neutral,animal,wiesel,wiesel,False,True,False,False,,,
+neutral_agent,neutral,animal,waschbär,waschbär,False,True,False,False,,,
 neutral_agent,neutral,bird,wasserhuhn,wasserhuhn,False,True,False,False,,,
 neutral_agent,neutral,clothing,wickel,wickel,False,True,False,False,,,
 neutral_agent,neutral,fruit,wintermelone,wintermelone,False,True,False,False,,,
-neutral_agent,neutral,furniture,werkzeugkasten,werkzeugkasten,False,True,False,False,,,
-neutral_agent,neutral,musical instrument,weisenbaum,weisenbaum,False,True,False,False,,,
+neutral_agent,neutral,furniture,wäscheschrank,wäscheschrank,False,True,True,True,0.775,18.0,0.6568627450980392
+neutral_agent,neutral,musical instrument,weihrauchpfeife,weihrauchpfeife,False,True,False,False,,,
 neutral_agent,neutral,profession,wirt,wirt,False,True,False,False,,,
 neutral_agent,neutral,sport,wrestling,wrestling,False,True,False,False,,,
 neutral_agent,neutral,tool,wickel,wickel,False,True,False,False,,,

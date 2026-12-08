@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+prototypical_agent,prototypical,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+prototypical_agent,prototypical,furniture,comoda,comoda,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,ciencia,ciencia,False,True,True,True,0.6933333333333334,38.0,0.63
+peripheral_agent,peripheral,animal,camaleón,camaleón,False,True,False,False,,,
+peripheral_agent,peripheral,body part,cocodrilo,cocodrilo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
+peripheral_agent,peripheral,furniture,cofre,cofre,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,cálculo,cálculo,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+frequency_based_agent,frequency_based,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+frequency_based_agent,frequency_based,intelligence,colegio,colegio,False,True,False,False,,,
+neutral_agent,neutral,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+neutral_agent,neutral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+neutral_agent,neutral,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+neutral_agent,neutral,furniture,café,café,False,True,False,False,,,
+neutral_agent,neutral,intelligence,computadora,computadora,False,True,False,False,,,

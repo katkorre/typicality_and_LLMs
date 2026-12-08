@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+prototypical_agent,prototypical,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+prototypical_agent,prototypical,clothing,nachthemd,nachthemd,False,True,True,True,0.7583333333333333,25.0,0.6883116883116883
+prototypical_agent,prototypical,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+prototypical_agent,prototypical,furniture,nachtisch,nachtisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,nebelharfe,nebelharfe,False,True,False,False,,,
+prototypical_agent,prototypical,profession,nein,nein,False,True,False,False,,,
+prototypical_agent,prototypical,sport,nashornringkampf,nashornringkampf,False,True,False,False,,,
+prototypical_agent,prototypical,tool,nagelbohrer,nagelbohrer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,nudel,nudel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,nahverkehrszug,nahverkehrszug,False,True,False,False,,,
+peripheral_agent,peripheral,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+peripheral_agent,peripheral,bird,nandu,nandu,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,nähmaschine,nähmaschine,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,nein,nein,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,nische,nische,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,nashornhorn,nashornhorn,False,True,False,False,,,
+peripheral_agent,peripheral,profession,nahverkehrsfahrer,nahverkehrsfahrer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,netball,netball,False,True,False,False,,,
+peripheral_agent,peripheral,tool,nagelschere,nagelschere,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,narzisse,narzisse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,nähmaschine,nähmaschine,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+frequency_based_agent,frequency_based,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+frequency_based_agent,frequency_based,clothing,nadelstrickjacke,nadelstrickjacke,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,nektarin,nektarin,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,nach,nach,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,n,n,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,näherer,näherer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,nordsegeln,nordsegeln,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,nadel,nadel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,nichts,nichts,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,nutzfahrzeug,nutzfahrzeug,False,True,False,False,,,
+neutral_agent,neutral,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+neutral_agent,neutral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+neutral_agent,neutral,clothing,nähmaschine,nähmaschine,False,True,False,False,,,
+neutral_agent,neutral,fruit,nektarin,nektarin,False,True,False,False,,,
+neutral_agent,neutral,furniture,nachdem,nachdem,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,nein,nein,False,True,False,False,,,
+neutral_agent,neutral,profession,nähmaschinehersteller,nähmaschinehersteller,False,True,False,False,,,
+neutral_agent,neutral,sport,nautisch,nautisch,False,True,False,False,,,
+neutral_agent,neutral,tool,nagelbohrer,nagelbohrer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,nicht-blattsalat,nicht-blattsalat,False,True,False,False,,,
+neutral_agent,neutral,vehicle,nicht verfügbar,nicht verfügbar,False,True,False,False,,,

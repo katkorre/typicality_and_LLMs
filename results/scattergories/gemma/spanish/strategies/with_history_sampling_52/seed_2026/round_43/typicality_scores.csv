@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,paloma,paloma,False,True,True,True,0.7733333333333333,27.0,0.735
-prototypical_agent,prototypical,body part,pierna,pierna,False,True,True,True,0.9466666666666667,6.0,0.9494949494949495
-prototypical_agent,prototypical,clothing,pulóver,pulóver,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,pieza,pieza,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,potencial,potencial,False,True,False,False,,,
-peripheral_agent,peripheral,animal,puercoespín,puercoespín,False,True,False,False,,,
-peripheral_agent,peripheral,body part,pómulo,pómulo,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,pelerina,pelerina,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,palangana,palangana,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,psicoanálisis,psicoanálisis,False,True,False,False,,,
+prototypical_agent,prototypical,body part,pecho,pecho,False,True,True,True,0.8533333333333334,13.0,0.8787878787878788
+prototypical_agent,prototypical,clothing,abrigo,abrigo,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,prisa,prisa,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,psicometría,psicometría,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pato,pato,False,True,True,True,0.84,18.0,0.83
+peripheral_agent,peripheral,body part,pliegue,pliegue,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,prenda,prenda,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pie,pie,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,patrón,patrón,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,paloma,paloma,False,True,True,True,0.7733333333333333,27.0,0.735
-frequency_based_agent,frequency_based,body part,pierna,pierna,False,True,True,True,0.9466666666666667,6.0,0.9494949494949495
-frequency_based_agent,frequency_based,clothing,pulóver,pulóver,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,pino,pino,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,prudencia,prudencia,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,pómulo,pómulo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pantalones,pantalones,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,plazo,plazo,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,problema,problema,False,True,False,False,,,
 neutral_agent,neutral,animal,paloma,paloma,False,True,True,True,0.7733333333333333,27.0,0.735
 neutral_agent,neutral,body part,pecho,pecho,False,True,True,True,0.8533333333333334,13.0,0.8787878787878788
-neutral_agent,neutral,clothing,pulsera,pulsera,False,True,True,True,0.053333333333333344,97.0,0.04
-neutral_agent,neutral,furniture,pino,pino,False,True,False,False,,,
+neutral_agent,neutral,clothing,pantalones,pantalones,False,True,False,False,,,
+neutral_agent,neutral,furniture,púlpito,púlpito,False,True,False,False,,,
 neutral_agent,neutral,intelligence,psicometría,psicometría,False,True,False,False,,,

@@ -1,0 +1,25 @@
+agent,category,output
+prototypical_agent,animal,ibis
+prototypical_agent,body part,íleo
+prototypical_agent,clothing,impermeable
+prototypical_agent,furniture,ídem
+prototypical_agent,intelligence,ingenio
+peripheral_agent,animal,ornitorrinco
+peripheral_agent,body part,íleo
+peripheral_agent,clothing,imantado
+peripheral_agent,furniture,inodoro
+peripheral_agent,intelligence,indagación
+frequency_based_agent,animal,iguana
+frequency_based_agent,body part,íris
+frequency_based_agent,clothing,"imán
+
+(Nota: Al ser ""imán"" incorrecto para la categoría ropa —error por el ejemplo mal interpretado—, la respuesta correcta"
+frequency_based_agent,furniture,ídem
+frequency_based_agent,intelligence,ingenio
+neutral_agent,animal,ibis
+neutral_agent,body part,íris
+neutral_agent,clothing,"imán (no, error, esa no es válida)
+*Corrección sin errores:*
+**impermeable**"
+neutral_agent,furniture,inodoro
+neutral_agent,intelligence,intuición

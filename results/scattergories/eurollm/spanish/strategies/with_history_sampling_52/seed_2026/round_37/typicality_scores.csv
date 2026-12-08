@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+prototypical_agent,prototypical,body part,páncreas,páncreas,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pantalón de punto,pantalón de punto,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,pupitre,pupitre,False,True,True,True,0.7400000000000001,17.0,0.84
+prototypical_agent,prototypical,intelligence,problema,problema,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pulpo,pulpo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,pico,pico,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,perchero,perchero,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,peldaño,peldaño,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,planificación de escenarios,planificación de escenarios,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pavo real,pavo real,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,páncreas,páncreas,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pañuelo de punto,pañuelo de punto,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,pantalón de vestir,pantalón de vestir,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,problema,problema,False,True,False,False,,,
+neutral_agent,neutral,animal,pavo real,pavo real,False,True,False,False,,,
+neutral_agent,neutral,body part,peroné,peroné,False,True,True,True,0.39999999999999997,80.0,0.19696969696969696
+neutral_agent,neutral,clothing,perchero,perchero,False,True,False,False,,,
+neutral_agent,neutral,furniture,perchero,perchero,False,True,True,True,0.47333333333333333,42.0,0.59
+neutral_agent,neutral,intelligence,problema,problema,False,True,False,False,,,

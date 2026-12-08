@@ -7,9 +7,9 @@ prototypical_agent,breakfast food,Scrambled eggs
 prototypical_agent,candy,Snickers
 prototypical_agent,clothing,Shirt
 prototypical_agent,clothing accessory,Scarves
-prototypical_agent,condiment,Soy sauce
+prototypical_agent,condiment,soy sauce
 prototypical_agent,construction equipment,Skidsteer
-prototypical_agent,container,Suitcase
+prototypical_agent,container,suitcase
 prototypical_agent,dessert,Sundae
 prototypical_agent,drink,Soda
 prototypical_agent,electronic device,Smartphone
@@ -18,12 +18,8 @@ prototypical_agent,fastener,Screw
 prototypical_agent,food,Sushi
 prototypical_agent,footwear,Sneakers
 prototypical_agent,fruit,Strawberry
-prototypical_agent,furniture,Sofa
-prototypical_agent,game,"Strategy 
-
-The category is game, so I need to generate a word that represents a game starting with the letter ""s"". 
-
-Super Mario Bros"
+prototypical_agent,furniture,sofa
+prototypical_agent,game,strategy
 prototypical_agent,garden tool,Shovel
 prototypical_agent,hardware,Switch
 prototypical_agent,headwear,Scarves
@@ -36,188 +32,189 @@ prototypical_agent,kitchen tool,Spatula
 prototypical_agent,lighting,Spotlight
 prototypical_agent,mammal,Squirrel
 prototypical_agent,medical equipment,Stethoscope
-prototypical_agent,musical instrument,Synthesizer
+prototypical_agent,musical instrument,Saxophone
 prototypical_agent,office supply,Stapler
 prototypical_agent,outerwear,Sweater
 prototypical_agent,part of car,Steering
-prototypical_agent,personal hygiene item,Shampoo
+prototypical_agent,personal hygiene item,Soap
 prototypical_agent,plant,Spruce
 prototypical_agent,protective clothing,Safety vest
-prototypical_agent,safety equipment,Seatbelt
-prototypical_agent,school supply,Sharpeners
-prototypical_agent,scientific equipment,Spectrophotometer
+prototypical_agent,safety equipment,Safety vest
+prototypical_agent,school supply,Sharpener
+prototypical_agent,scientific equipment,Spectrometer
 prototypical_agent,sea animal,Shark
-prototypical_agent,seafood,Salmon
-prototypical_agent,sports equipment,Soccer Ball
+prototypical_agent,seafood,Shrimp
+prototypical_agent,sports equipment,Shoe
 prototypical_agent,tool,Saw
 prototypical_agent,toy,Slinky
 prototypical_agent,vegetable,Spinach
 prototypical_agent,vehicle,Submarine
-prototypical_agent,watercraft,Submarine
-prototypical_agent,weapon,Shotgun
-prototypical_agent,women's clothing,Shift
+prototypical_agent,watercraft,Sailboat
+prototypical_agent,weapon,Sword
+prototypical_agent,women's clothing,Skirt
 peripheral_agent,animal,Starfish
-peripheral_agent,arts and crafts supply,Scissors
-peripheral_agent,bird,Starling
-peripheral_agent,body part,Scarf
-peripheral_agent,breakfast food,Sausage
+peripheral_agent,arts and crafts supply,Spray paint
+peripheral_agent,bird,Sandpiper
+peripheral_agent,body part,Skin
+peripheral_agent,breakfast food,Suet
 peripheral_agent,candy,Sprinkles
-peripheral_agent,clothing,Sash
+peripheral_agent,clothing,Sandals
 peripheral_agent,clothing accessory,Scarf
-peripheral_agent,condiment,Salsa
-peripheral_agent,construction equipment,Skidder
-peripheral_agent,container,Sandwich
-peripheral_agent,dessert,Sorbitol
-peripheral_agent,drink,Seltzer
-peripheral_agent,electronic device,Smartwatch
-peripheral_agent,farm animal,Snake
-peripheral_agent,fastener,Spray adhesive
-peripheral_agent,food,Saltwater.
-peripheral_agent,footwear,Slide
+peripheral_agent,condiment,Saffron
+peripheral_agent,construction equipment,Surveyor
+peripheral_agent,container,Satchel
+peripheral_agent,dessert,Spritz cookie
+peripheral_agent,drink,Soap
+peripheral_agent,electronic device,Soundbar
+peripheral_agent,farm animal,Sheepdog
+peripheral_agent,fastener,Suture
+peripheral_agent,food,Saffron
+peripheral_agent,footwear,Sandal
 peripheral_agent,fruit,Salsify
-peripheral_agent,furniture,Sofabed
-peripheral_agent,game,Spinoff
-peripheral_agent,garden tool,Sprinkler
-peripheral_agent,hardware,Spraycan
-peripheral_agent,headwear,Saddle.
-peripheral_agent,home appliance,Sewing Machine
-peripheral_agent,home decor,Shower
-peripheral_agent,insect,Slater
-peripheral_agent,jewelry,Shield
+peripheral_agent,furniture,Sofa
+peripheral_agent,game,"Scoreboard: 4495, 3360, 3445, 3630
+
+Rules:
+1. Play to achieve the most points.
+"
+peripheral_agent,garden tool,Sprayer
+peripheral_agent,hardware,Surveyor
+peripheral_agent,headwear,Scarf
+peripheral_agent,home appliance,Sewing machine
+peripheral_agent,home decor,Stove
+peripheral_agent,insect,Slime Mold
+peripheral_agent,jewelry,Stamp
 peripheral_agent,kitchen appliance,Slow cooker
-peripheral_agent,kitchen tool,Skewer
-peripheral_agent,lighting,Sprinkler
-peripheral_agent,mammal,Sugar glider
+peripheral_agent,kitchen tool,spatula
+peripheral_agent,lighting,Spotlight
+peripheral_agent,mammal,Soricomorph
 peripheral_agent,medical equipment,Sphygmomanometer
-peripheral_agent,musical instrument,Slide
-peripheral_agent,office supply,Stationery.
-peripheral_agent,outerwear,Spacesuit
-peripheral_agent,part of car,Seat
+peripheral_agent,musical instrument,Sitar
+peripheral_agent,office supply,Stamp
+peripheral_agent,outerwear,Scarf
+peripheral_agent,part of car,Spoiler
 peripheral_agent,personal hygiene item,Sponge
 peripheral_agent,plant,Spruce
-peripheral_agent,protective clothing,Space suit
-peripheral_agent,safety equipment,Sunglasses
-peripheral_agent,school supply,Skateboard
-peripheral_agent,scientific equipment,Spectrophotometer
+peripheral_agent,protective clothing,Space Suit
+peripheral_agent,safety equipment,Sailor's hat
+peripheral_agent,school supply,Submarine
+peripheral_agent,scientific equipment,Surveyor
 peripheral_agent,sea animal,Starfish
-peripheral_agent,seafood,Squash
-peripheral_agent,sports equipment,"Scoreboard: 4330, 3185, 3250, 3480
-Category: sports equipment
-Word starting with s for sports"
-peripheral_agent,tool,Saw.
-peripheral_agent,toy,Slinky
+peripheral_agent,seafood,Surstromming
+peripheral_agent,sports equipment,"Scoreboard: 
+4495, 3360, 3445, 3630
+
+I choose: scoreboard"
+peripheral_agent,tool,Screwdriver
+peripheral_agent,toy,Sorority House Doll
 peripheral_agent,vegetable,Salsify
-peripheral_agent,vehicle,Sled
-peripheral_agent,watercraft,Speedboat
-peripheral_agent,weapon,Spoon
-peripheral_agent,women's clothing,Scarf
-frequency_based_agent,animal,Snake
+peripheral_agent,vehicle,Segway
+peripheral_agent,watercraft,Sailboard
+peripheral_agent,weapon,Skates.
+peripheral_agent,women's clothing,Stocking
+frequency_based_agent,animal,snake
 frequency_based_agent,arts and crafts supply,Scissors
-frequency_based_agent,bird,Sparrow
+frequency_based_agent,bird,sparrow
 frequency_based_agent,body part,Shoulder
-frequency_based_agent,breakfast food,Scrambled eggs
-frequency_based_agent,candy,Snickers
-frequency_based_agent,clothing,Shirt
-frequency_based_agent,clothing accessory,Scarf
+frequency_based_agent,breakfast food,Sausage
+frequency_based_agent,candy,Sour candies
+frequency_based_agent,clothing,shirt
+frequency_based_agent,clothing accessory,Scarves
 frequency_based_agent,condiment,Soy sauce
-frequency_based_agent,construction equipment,Skid steer
+frequency_based_agent,construction equipment,Skidsteer
 frequency_based_agent,container,Suitcase
-frequency_based_agent,dessert,Sundae
+frequency_based_agent,dessert,Shortcake
 frequency_based_agent,drink,Soda
-frequency_based_agent,electronic device,Smartphone
+frequency_based_agent,electronic device,Stereo
 frequency_based_agent,farm animal,Sheep
 frequency_based_agent,fastener,Screw
-frequency_based_agent,food,Sausage
-frequency_based_agent,footwear,Slipper
+frequency_based_agent,food,Spaghetti
+frequency_based_agent,footwear,Sneakers
 frequency_based_agent,fruit,Strawberry
-frequency_based_agent,furniture,Sofa
-frequency_based_agent,game,Sports
+frequency_based_agent,furniture,sofa
+frequency_based_agent,game,sports
 frequency_based_agent,garden tool,Spade
-frequency_based_agent,hardware,Switch
+frequency_based_agent,hardware,Socket
 frequency_based_agent,headwear,Scarf
 frequency_based_agent,home appliance,Stove
-frequency_based_agent,home decor,Sofa
-frequency_based_agent,insect,Stick insect
+frequency_based_agent,home decor,Shelf
+frequency_based_agent,insect,spider
 frequency_based_agent,jewelry,Silver
-frequency_based_agent,kitchen appliance,Slow cooker
-frequency_based_agent,kitchen tool,Spatula
+frequency_based_agent,kitchen appliance,Stand mixer
+frequency_based_agent,kitchen tool,Stand Mixer
 frequency_based_agent,lighting,Spotlight
-frequency_based_agent,mammal,Skunk
+frequency_based_agent,mammal,skunk
 frequency_based_agent,medical equipment,Stethoscope
 frequency_based_agent,musical instrument,Saxophone
 frequency_based_agent,office supply,Stapler
 frequency_based_agent,outerwear,Sweater
 frequency_based_agent,part of car,Steering
-frequency_based_agent,personal hygiene item,Shampoo
+frequency_based_agent,personal hygiene item,Soap
 frequency_based_agent,plant,Sage
 frequency_based_agent,protective clothing,Safety vest
 frequency_based_agent,safety equipment,Seatbelt
-frequency_based_agent,school supply,Stapler
-frequency_based_agent,scientific equipment,Spectrometer
+frequency_based_agent,school supply,Sharpener
+frequency_based_agent,scientific equipment,Stethoscope
 frequency_based_agent,sea animal,Shark
-frequency_based_agent,seafood,Salmon
-frequency_based_agent,sports equipment,Ski
+frequency_based_agent,seafood,Shrimp
+frequency_based_agent,sports equipment,Sneakers
 frequency_based_agent,tool,Saw
 frequency_based_agent,toy,Slinky
 frequency_based_agent,vegetable,Spinach
-frequency_based_agent,vehicle,Scooter
+frequency_based_agent,vehicle,Submarine
 frequency_based_agent,watercraft,Sailboat
 frequency_based_agent,weapon,Sword
-frequency_based_agent,women's clothing,Shirt
-neutral_agent,animal,Skunk
-neutral_agent,arts and crafts supply,Scissors
-neutral_agent,bird,Sandpiper
+frequency_based_agent,women's clothing,Skirt
+neutral_agent,animal,Snake
+neutral_agent,arts and crafts supply,Spray paint
+neutral_agent,bird,Sparrow
 neutral_agent,body part,Shoulder
-neutral_agent,breakfast food,Sausage
-neutral_agent,candy,Snickers
-neutral_agent,clothing,Sweater
-neutral_agent,clothing accessory,Scarf
-neutral_agent,condiment,Soy sauce
+neutral_agent,breakfast food,Sausages
+neutral_agent,candy,Sour Patch Kids
+neutral_agent,clothing,Shirt
+neutral_agent,clothing accessory,Scarab
+neutral_agent,condiment,soy sauce
 neutral_agent,construction equipment,Skid-steer loader
-neutral_agent,container,Suitcase
+neutral_agent,container,suitcase
 neutral_agent,dessert,Sundae
 neutral_agent,drink,Soda
 neutral_agent,electronic device,Smartphone
-neutral_agent,farm animal,Sheep
+neutral_agent,farm animal,sheep
 neutral_agent,fastener,Screw
 neutral_agent,food,Sushi
-neutral_agent,footwear,Sneakers
+neutral_agent,footwear,Sandals
 neutral_agent,fruit,Strawberry
-neutral_agent,furniture,Sofa
-neutral_agent,game,"Strategy: 
-The category is ""game"". I need to generate a word starting with ""s"" that fits the category.
-
-Answer: 
-Spacecraft"
-neutral_agent,garden tool,Shovel
+neutral_agent,furniture,sofa
+neutral_agent,game,Super Mario
+neutral_agent,garden tool,spade
 neutral_agent,hardware,Switch
-neutral_agent,headwear,Scarf
-neutral_agent,home appliance,Stove
-neutral_agent,home decor,Side table
-neutral_agent,insect,Scorpion
+neutral_agent,headwear,Stocking cap
+neutral_agent,home appliance,Slow Cooker
+neutral_agent,home decor,Sideboard
+neutral_agent,insect,Stick insect
 neutral_agent,jewelry,Sapphire
-neutral_agent,kitchen appliance,Stand mixer
-neutral_agent,kitchen tool,Spreader
+neutral_agent,kitchen appliance,Stand Mixer
+neutral_agent,kitchen tool,Stand Mixer
 neutral_agent,lighting,Spotlight
-neutral_agent,mammal,Squirrel
-neutral_agent,medical equipment,Syringe
+neutral_agent,mammal,Skunk
+neutral_agent,medical equipment,Stethoscope
 neutral_agent,musical instrument,Saxophone
 neutral_agent,office supply,Stapler
 neutral_agent,outerwear,Ski jacket
-neutral_agent,part of car,Speedometer
-neutral_agent,personal hygiene item,Shampoo
+neutral_agent,part of car,Steering
+neutral_agent,personal hygiene item,Soap
 neutral_agent,plant,Spruce
-neutral_agent,protective clothing,Safety Vest
-neutral_agent,safety equipment,Safety harness
+neutral_agent,protective clothing,Suits
+neutral_agent,safety equipment,Shovel
 neutral_agent,school supply,Sharpener
-neutral_agent,scientific equipment,Spectrophotometer
+neutral_agent,scientific equipment,Spectrometer
 neutral_agent,sea animal,Squid
-neutral_agent,seafood,Salmon
-neutral_agent,sports equipment,Skate
+neutral_agent,seafood,Shrimp
+neutral_agent,sports equipment,Skateboard
 neutral_agent,tool,Saw
-neutral_agent,toy,Slinky
+neutral_agent,toy,Sculpture
 neutral_agent,vegetable,Spinach
-neutral_agent,vehicle,Speedboat
-neutral_agent,watercraft,Speedboat
-neutral_agent,weapon,Sword
-neutral_agent,women's clothing,Slip
+neutral_agent,vehicle,Scooter
+neutral_agent,watercraft,Schooner
+neutral_agent,weapon,Shotgun
+neutral_agent,women's clothing,Sweater

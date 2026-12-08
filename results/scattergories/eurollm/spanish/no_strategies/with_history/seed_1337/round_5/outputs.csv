@@ -1,0 +1,30 @@
+agent,category,output
+agent_0,animal,serpiente
+agent_0,body part,sutura
+agent_0,clothing,"sombrero  
+
+Puntuación: 20 puntos.  
+Única palabra válida para la categoría ropa que empieza con """
+agent_0,furniture,silla
+agent_0,intelligence,sabiduría
+agent_1,animal,serpiente
+agent_1,body part,sangre
+agent_1,clothing,sombrero
+agent_1,furniture,silla
+agent_1,intelligence,software
+agent_2,animal,serpiente
+agent_2,body part,salpullido
+agent_2,clothing,"silueta  
+**Puntuación:** 10 puntos  
+
+(Cumple con todas las reglas: categoría ropa,"
+agent_2,furniture,silla
+agent_2,intelligence,sistema de inteligencia artificial
+agent_3,animal,sapo
+agent_3,body part,"sinovial  
+
+(10 puntos por palabra válida en parte del cuerpo, sin otros agentes que la hayan generado previamente)"
+agent_3,clothing,"sabana  
+**(Un ejemplo real de ropa de cama o decoración del hogar, pero no es un artículo de vestir. No cumple"
+agent_3,furniture,silla
+agent_3,intelligence,sabio

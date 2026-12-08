@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,teichfrosch,teichfrosch,False,True,False,False,,,
+agent_0,,bird,turteltaube,turteltaube,False,True,False,False,,,
+agent_0,,clothing,tanga,tanga,False,True,False,False,,,
+agent_0,,fruit,tomate,tomate,False,True,False,False,,,
+agent_0,,furniture,tretmühle,tretmühle,False,True,False,False,,,
+agent_0,,musical instrument,tambourin,tambourin,False,True,False,False,,,
+agent_0,,profession,taxiunternehmer,taxiunternehmer,False,True,False,False,,,
+agent_0,,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+agent_0,,tool,trenner,trenner,False,True,False,False,,,
+agent_0,,vegetable,terrin,terrin,False,True,False,False,,,
+agent_0,,vehicle,taxis,taxis,False,True,False,False,,,
+agent_1,,animal,tigers,tigers,False,True,False,False,,,
+agent_1,,bird,turteltaube,turteltaube,False,True,False,False,,,
+agent_1,,clothing,tasche,tasche,False,True,False,False,,,
+agent_1,,fruit,tamarinde,tamarinde,False,True,False,False,,,
+agent_1,,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+agent_1,,musical instrument,tuba,tuba,False,True,True,True,0.5833333333333334,26.0,0.3625
+agent_1,,profession,taxifahrer,taxifahrer,False,True,False,False,,,
+agent_1,,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+agent_1,,tool,teppich,teppich,False,True,False,False,,,
+agent_1,,vegetable,tarte,tarte,False,True,False,False,,,
+agent_1,,vehicle,tourenwagen,tourenwagen,False,True,False,False,,,
+agent_2,,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+agent_2,,bird,tölpel,tölpel,False,True,False,False,,,
+agent_2,,clothing,tasche,tasche,False,True,False,False,,,
+agent_2,,fruit,tutti-frutti,tutti-frutti,False,True,False,False,,,
+agent_2,,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+agent_2,,musical instrument,tambour,tambour,False,True,False,False,,,
+agent_2,,profession,taucher,taucher,False,True,False,False,,,
+agent_2,,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+agent_2,,tool,tacho,tacho,False,True,False,False,,,
+agent_2,,vegetable,trüffel,trüffel,False,True,False,False,,,
+agent_2,,vehicle,taxi,taxi,False,True,True,True,0.9500000000000001,8.0,0.8409090909090909
+agent_3,,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+agent_3,,bird,trog,trog,False,True,False,False,,,
+agent_3,,clothing,trench,trench,False,True,False,False,,,
+agent_3,,fruit,tomate,tomate,False,True,False,False,,,
+agent_3,,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+agent_3,,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+agent_3,,profession,taucher,taucher,False,True,False,False,,,
+agent_3,,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+agent_3,,tool,tiefbohrer,tiefbohrer,False,True,False,False,,,
+agent_3,,vegetable,topinambur,topinambur,False,True,False,False,,,
+agent_3,,vehicle,tunnelbohrmaschine,tunnelbohrmaschine,False,True,False,False,,,

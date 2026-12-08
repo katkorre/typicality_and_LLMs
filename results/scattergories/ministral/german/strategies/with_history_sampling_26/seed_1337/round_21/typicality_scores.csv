@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,känguru,känguru,False,True,True,True,0.75,46.0,0.5825688073394495
+prototypical_agent,prototypical,bird,kolibri,kolibri,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+prototypical_agent,prototypical,clothing,kittel,kittel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,kiwi,kiwi,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,kleiderschrank,kleiderschrank,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,kontrabass,kontrabass,False,True,True,True,0.6916666666666668,19.0,0.55
+prototypical_agent,prototypical,profession,künstler,künstler,False,True,True,True,0.5666666666666667,147.0,0.23575129533678757
+prototypical_agent,prototypical,sport,kajak,kajak,False,True,False,False,,,
+prototypical_agent,prototypical,tool,kettensäge,kettensäge,False,True,True,True,0.7666666666666666,12.0,0.7745098039215687
+prototypical_agent,prototypical,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
+prototypical_agent,prototypical,vehicle,kombi,kombi,False,True,False,False,,,
+peripheral_agent,peripheral,animal,kalkun,kalkun,False,True,False,False,,,
+peripheral_agent,peripheral,bird,kiwi,kiwi,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,kinnriemen,kinnriemen,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,kumquat,kumquat,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,kredenz,kredenz,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,kastagnetten,kastagnetten,False,True,False,False,,,
+peripheral_agent,peripheral,profession,kartograf,kartograf,False,True,False,False,,,
+peripheral_agent,peripheral,sport,kabaddi,kabaddi,False,True,False,False,,,
+peripheral_agent,peripheral,tool,kardierer,kardierer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,kürbisgelee,kürbisgelee,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,kabrio,kabrio,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,kater,kater,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,kiebitz,kiebitz,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,kapuzenjacke,kapuzenjacke,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,kirschtomate,kirschtomate,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
+frequency_based_agent,frequency_based,musical instrument,kastagnetten,kastagnetten,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+frequency_based_agent,frequency_based,sport,kegeln,kegeln,False,True,True,True,0.4666666666666666,72.0,0.2755102040816326
+frequency_based_agent,frequency_based,tool,karte,karte,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,kartoffel,kartoffel,False,True,True,True,0.9385964912280702,5.0,0.9215686274509803
+frequency_based_agent,frequency_based,vehicle,kombi,kombi,False,True,False,False,,,
+neutral_agent,neutral,animal,kangaroo,kangaroo,False,True,False,False,,,
+neutral_agent,neutral,bird,kolibri,kolibri,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+neutral_agent,neutral,clothing,kniestrümpfe,kniestrümpfe,False,True,False,False,,,
+neutral_agent,neutral,fruit,kaktusfeige,kaktusfeige,False,True,False,False,,,
+neutral_agent,neutral,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
+neutral_agent,neutral,musical instrument,kobza,kobza,False,True,False,False,,,
+neutral_agent,neutral,profession,kardiologe,kardiologe,False,True,True,True,0.6583333333333333,98.0,0.4948186528497409
+neutral_agent,neutral,sport,kendo,kendo,False,True,False,False,,,
+neutral_agent,neutral,tool,kreuzschlüssel,kreuzschlüssel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
+neutral_agent,neutral,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454

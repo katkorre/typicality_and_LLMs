@@ -1,21 +1,23 @@
 agent,category,output
 prototypical_agent,animal,Aardvark
-prototypical_agent,arts and crafts supply,Acrylic
+prototypical_agent,arts and crafts supply,Acrylic paint
 prototypical_agent,bird,Albatross
 prototypical_agent,body part,Arm
 prototypical_agent,breakfast food,Almonds
 prototypical_agent,candy,Aero bar
 prototypical_agent,clothing,A-line
 prototypical_agent,clothing accessory,Armband
-prototypical_agent,condiment,Aromatase
+prototypical_agent,condiment,A1 Sauce
 prototypical_agent,construction equipment,"Amp
 
-Scorer will update the points"
-prototypical_agent,container,Aquarium
+Or 
+
+Auger"
+prototypical_agent,container,atlas
 prototypical_agent,dessert,Apple
 prototypical_agent,drink,Aquavit
 prototypical_agent,electronic device,Amplifier
-prototypical_agent,farm animal,Aardvark
+prototypical_agent,farm animal,African Elephant
 prototypical_agent,fastener,Anchor
 prototypical_agent,food,Artichoke
 prototypical_agent,footwear,Athletic
@@ -23,7 +25,7 @@ prototypical_agent,fruit,Apple
 prototypical_agent,furniture,Armchair
 prototypical_agent,game,Arcade
 prototypical_agent,garden tool,Axe
-prototypical_agent,hardware,Actuator
+prototypical_agent,hardware,Acorn
 prototypical_agent,headwear,Afghan
 prototypical_agent,home appliance,Air conditioner
 prototypical_agent,home decor,Armchair
@@ -33,193 +35,185 @@ prototypical_agent,kitchen appliance,Air conditioner
 prototypical_agent,kitchen tool,Aunt
 prototypical_agent,lighting,Arcade
 prototypical_agent,mammal,Aardvark
-prototypical_agent,medical equipment,Auscultoscope
-prototypical_agent,musical instrument,Accordion
-prototypical_agent,office supply,A4
+prototypical_agent,medical equipment,Anesthesia machine
+prototypical_agent,musical instrument,Acoustic guitar
+prototypical_agent,office supply,Aptcard
 prototypical_agent,outerwear,Anorak
-prototypical_agent,part of car,Airbag
+prototypical_agent,part of car,Accelerator
 prototypical_agent,personal hygiene item,Aftershave
 prototypical_agent,plant,Aloe
 prototypical_agent,protective clothing,Apron
-prototypical_agent,safety equipment,Ammunition carrier
-prototypical_agent,school supply,Abacus
+prototypical_agent,safety equipment,Helmet
+prototypical_agent,school supply,Astronautical Globe
 prototypical_agent,scientific equipment,Autoclave
-prototypical_agent,sea animal,Aardvarkfish
-prototypical_agent,seafood,Anchovy
-prototypical_agent,sports equipment,Axe
+prototypical_agent,sea animal,Aardvark
+prototypical_agent,seafood,Abalone
+prototypical_agent,sports equipment,Bat
 prototypical_agent,tool,Axe
-prototypical_agent,toy,Action figure
+prototypical_agent,toy,action
 prototypical_agent,vegetable,Artichoke
 prototypical_agent,vehicle,Ambulance
-prototypical_agent,watercraft,Aircraft Carrier
+prototypical_agent,watercraft,Arafura Double Hull
 prototypical_agent,weapon,Axe
 prototypical_agent,women's clothing,A-line
-peripheral_agent,animal,Aardvark
-peripheral_agent,arts and crafts supply,Apron
+peripheral_agent,animal,Achohyta
+peripheral_agent,arts and crafts supply,Amplifier
 peripheral_agent,bird,Albatross
-peripheral_agent,body part,Artery
-peripheral_agent,breakfast food,Artichoke
-peripheral_agent,candy,Airheads
+peripheral_agent,body part,ankle
+peripheral_agent,breakfast food,Almonds
+peripheral_agent,candy,Almond
 peripheral_agent,clothing,Apron
-peripheral_agent,clothing accessory,Amulet
-peripheral_agent,condiment,Artichoke
-peripheral_agent,construction equipment,Air compressor
-peripheral_agent,container,Amphora
-peripheral_agent,dessert,Almond
-peripheral_agent,drink,Arctic Water
-peripheral_agent,electronic device,Alarm clock
-peripheral_agent,farm animal,Alpaca
-peripheral_agent,fastener,Anvil
+peripheral_agent,clothing accessory,Apron
+peripheral_agent,condiment,Alderberry sauce
+peripheral_agent,construction equipment,Aerator
+peripheral_agent,container,Attic
+peripheral_agent,dessert,Artichoke
+peripheral_agent,drink,Alcohol
+peripheral_agent,electronic device,Atari
+peripheral_agent,farm animal,Auk
+peripheral_agent,fastener,Alligator clip
 peripheral_agent,food,Artichoke
 peripheral_agent,footwear,Anklet
-peripheral_agent,fruit,Acai
-peripheral_agent,furniture,Acoustic Panel
-peripheral_agent,game,Amateur
-peripheral_agent,garden tool,Archaeologist
-peripheral_agent,hardware,Ammeter
+peripheral_agent,fruit,Arugula
+peripheral_agent,furniture,Astronaut's chair
+peripheral_agent,game,auction
+peripheral_agent,garden tool,Aerator
+peripheral_agent,hardware,Anvil
 peripheral_agent,headwear,Amulet
 peripheral_agent,home appliance,Air purifier
-peripheral_agent,home decor,Air conditioning unit
-peripheral_agent,insect,Antarctic midge
-peripheral_agent,jewelry,Amulet
-peripheral_agent,kitchen appliance,Astronaut oven.
-peripheral_agent,kitchen tool,Aerator
-peripheral_agent,lighting,Altar
+peripheral_agent,home decor,Air conditioner
+peripheral_agent,insect,Antlion
+peripheral_agent,jewelry,Anchor
+peripheral_agent,kitchen appliance,Air conditioner
+peripheral_agent,kitchen tool,Atmospheric Water Harvester
+peripheral_agent,lighting,Alarm
 peripheral_agent,mammal,Aardvark
-peripheral_agent,medical equipment,Aluminum walker
+peripheral_agent,medical equipment,Accordion
 peripheral_agent,musical instrument,Accordion
-peripheral_agent,office supply,Abacus
+peripheral_agent,office supply,Amplifier
 peripheral_agent,outerwear,Apron
 peripheral_agent,part of car,Airbag
-peripheral_agent,personal hygiene item,Apron
-peripheral_agent,plant,Artemisia
+peripheral_agent,personal hygiene item,Athletic wrap
+peripheral_agent,plant,Aloe
 peripheral_agent,protective clothing,Apron
-peripheral_agent,safety equipment,Apron
-peripheral_agent,school supply,Accordion
-peripheral_agent,scientific equipment,Aquarium
-peripheral_agent,sea animal,Aardvark
-peripheral_agent,seafood,"Arugula is not the correct answer as arugula is a type of leafy green. 
-
-Amberjack"
-peripheral_agent,sports equipment,Apron
-peripheral_agent,tool,"Acoustic
-
-This is a less common tool, which shares few attributes with the other members of the category."
-peripheral_agent,toy,Action figure
-peripheral_agent,vegetable,Asparagus
-peripheral_agent,vehicle,Airship
-peripheral_agent,watercraft,Airship
+peripheral_agent,safety equipment,Ammunition Box
+peripheral_agent,school supply,Aquarium
+peripheral_agent,scientific equipment,Astronomical telescope
+peripheral_agent,sea animal,Alligator
+peripheral_agent,seafood,anchovy
+peripheral_agent,sports equipment,Arena
+peripheral_agent,tool,anvil
+peripheral_agent,toy,Atlas
+peripheral_agent,vegetable,Artichoke
+peripheral_agent,vehicle,Aerostat
+peripheral_agent,watercraft,Airboat
 peripheral_agent,weapon,Axe
 peripheral_agent,women's clothing,Apron
 frequency_based_agent,animal,Aardvark
-frequency_based_agent,arts and crafts supply,Adhesive
-frequency_based_agent,bird,Albatross
-frequency_based_agent,body part,Armpit
-frequency_based_agent,breakfast food,"Ace
-
-  "
+frequency_based_agent,arts and crafts supply,Acrylic
+frequency_based_agent,bird,Auk
+frequency_based_agent,body part,Ankle
+frequency_based_agent,breakfast food,Acai
 frequency_based_agent,candy,Almond
 frequency_based_agent,clothing,Apron
-frequency_based_agent,clothing accessory,Apron
-frequency_based_agent,condiment,"Alder
-
-I have 6200 points"
+frequency_based_agent,clothing accessory,Armband
+frequency_based_agent,condiment,Aioli
 frequency_based_agent,construction equipment,Auger
-frequency_based_agent,container,Attic
+frequency_based_agent,container,Ark
 frequency_based_agent,dessert,Apple
-frequency_based_agent,drink,Adequate
-frequency_based_agent,electronic device,Alarm
-frequency_based_agent,farm animal,"Ape is not a farm animal, so it is not valid.
- 
-Answer: Aardvark"
-frequency_based_agent,fastener,Ampersand
-frequency_based_agent,food,Artichoke
-frequency_based_agent,footwear,Athletic
+frequency_based_agent,drink,Ale
+frequency_based_agent,electronic device,Alarm clock
+frequency_based_agent,farm animal,"Ape is not a valid farm animal, however Ape is related to monkey and monkey is a farm animal in some places but not a very common"
+frequency_based_agent,fastener,Alligator clip
+frequency_based_agent,food,Apple
+frequency_based_agent,footwear,Athletic shoe
 frequency_based_agent,fruit,Apple
 frequency_based_agent,furniture,Armchair
-frequency_based_agent,game,Arcade
+frequency_based_agent,game,Adventure
 frequency_based_agent,garden tool,Axe
-frequency_based_agent,hardware,Alarm
+frequency_based_agent,hardware,Acoustic equipment
 frequency_based_agent,headwear,Afghan
 frequency_based_agent,home appliance,Air conditioner
-frequency_based_agent,home decor,Armchair
+frequency_based_agent,home decor,Area Rug
 frequency_based_agent,insect,Ant
-frequency_based_agent,jewelry,Amulet
-frequency_based_agent,kitchen appliance,Air fryer
-frequency_based_agent,kitchen tool,Apeel
-frequency_based_agent,lighting,Arcade
+frequency_based_agent,jewelry,Ampule
+frequency_based_agent,kitchen appliance,Air conditioner
+frequency_based_agent,kitchen tool,Axe
+frequency_based_agent,lighting,"Arc
+
+I hope it meets the criteria"
 frequency_based_agent,mammal,Aardvark
-frequency_based_agent,medical equipment,Aid
+frequency_based_agent,medical equipment,Alarms
 frequency_based_agent,musical instrument,Accordion
-frequency_based_agent,office supply,Adhesive
+frequency_based_agent,office supply,Aerosol
 frequency_based_agent,outerwear,Anorak
-frequency_based_agent,part of car,Airbag
+frequency_based_agent,part of car,Air filter
 frequency_based_agent,personal hygiene item,Aftershave
-frequency_based_agent,plant,Aloe
+frequency_based_agent,plant,Asparagus
 frequency_based_agent,protective clothing,Apron
 frequency_based_agent,safety equipment,Helmet
-frequency_based_agent,school supply,Able
-frequency_based_agent,scientific equipment,Astronomical Telescope
+frequency_based_agent,school supply,Aerosol
+frequency_based_agent,scientific equipment,Accelerometer
 frequency_based_agent,sea animal,Aardvark
 frequency_based_agent,seafood,Anchovy
-frequency_based_agent,sports equipment,Athletic shoe
-frequency_based_agent,tool,Anvil
-frequency_based_agent,toy,Action
+frequency_based_agent,sports equipment,Axe
+frequency_based_agent,tool,Axe
+frequency_based_agent,toy,actionfigure
 frequency_based_agent,vegetable,Artichoke
 frequency_based_agent,vehicle,Ambulance
 frequency_based_agent,watercraft,Airplane
-frequency_based_agent,weapon,Arbalest
-frequency_based_agent,women's clothing,A-line dress
+frequency_based_agent,weapon,Axe
+frequency_based_agent,women's clothing,Apron
 neutral_agent,animal,Aardvark
-neutral_agent,arts and crafts supply,Adhesive
-neutral_agent,bird,Auk
+neutral_agent,arts and crafts supply,Acrylic paint
+neutral_agent,bird,Albatross
 neutral_agent,body part,Ankle
 neutral_agent,breakfast food,Acai
 neutral_agent,candy,Almond
 neutral_agent,clothing,Apron
-neutral_agent,clothing accessory,Apron
-neutral_agent,condiment,Aloin
-neutral_agent,construction equipment,Auger
+neutral_agent,clothing accessory,Armband
+neutral_agent,condiment,Aioli
+neutral_agent,construction equipment,Articulated hauler
 neutral_agent,container,Ark
-neutral_agent,dessert,Apple
+neutral_agent,dessert,Almond cake
 neutral_agent,drink,Absinthe
-neutral_agent,electronic device,Amplifier
+neutral_agent,electronic device,Air conditioner
 neutral_agent,farm animal,Alpaca
 neutral_agent,fastener,Alligator clip
 neutral_agent,food,Artichoke
 neutral_agent,footwear,Ankle
 neutral_agent,fruit,Apricot
 neutral_agent,furniture,Armchair
-neutral_agent,game,Adventure
-neutral_agent,garden tool,Axe
-neutral_agent,hardware,Actuator
-neutral_agent,headwear,Akubra
+neutral_agent,game,Arcade
+neutral_agent,garden tool,Aerator
+neutral_agent,hardware,Assembly
+neutral_agent,headwear,Afro
 neutral_agent,home appliance,Air conditioner
 neutral_agent,home decor,Armoire
 neutral_agent,insect,Ant
-neutral_agent,jewelry,Amethyst
-neutral_agent,kitchen appliance,Air conditioner
-neutral_agent,kitchen tool,Aerator
+neutral_agent,jewelry,Amulet
+neutral_agent,kitchen appliance,Air fryer
+neutral_agent,kitchen tool,Ablator
 neutral_agent,lighting,Arc lamp
 neutral_agent,mammal,Aardvark
-neutral_agent,medical equipment,AED
+neutral_agent,medical equipment,Audiometer
 neutral_agent,musical instrument,Accordion
-neutral_agent,office supply,Abyssinian
-neutral_agent,outerwear,Abercrombie
-neutral_agent,part of car,Airbag
+neutral_agent,office supply,Ampoule
+neutral_agent,outerwear,Anorak
+neutral_agent,part of car,Air filter
 neutral_agent,personal hygiene item,Aftershave
 neutral_agent,plant,Aloe
-neutral_agent,protective clothing,Apron
-neutral_agent,safety equipment,Airbag
-neutral_agent,school supply,Atlas
+neutral_agent,protective clothing,Helmet
+neutral_agent,safety equipment,Alarm system
+neutral_agent,school supply,Absorbent
 neutral_agent,scientific equipment,Autoclave
-neutral_agent,sea animal,Anglerfish
+neutral_agent,sea animal,Aardvarkfish
 neutral_agent,seafood,Abalone
-neutral_agent,sports equipment,Axe
+neutral_agent,sports equipment,Athletic shoe
 neutral_agent,tool,Auger
-neutral_agent,toy,Action Figure
+neutral_agent,toy,action figure
 neutral_agent,vegetable,Artichoke
-neutral_agent,vehicle,Audi
-neutral_agent,watercraft,Airboat
-neutral_agent,weapon,AK-47
+neutral_agent,vehicle,Ambulance
+neutral_agent,watercraft,Airplane
+neutral_agent,weapon,Axe
 neutral_agent,women's clothing,A-line

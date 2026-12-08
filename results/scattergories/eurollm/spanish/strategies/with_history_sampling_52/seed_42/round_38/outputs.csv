@@ -1,0 +1,28 @@
+agent,category,output
+prototypical_agent,animal,qilin
+prototypical_agent,body part,Quijada
+prototypical_agent,clothing,quilla
+prototypical_agent,furniture,queen chair
+prototypical_agent,intelligence,química
+peripheral_agent,animal,panda
+peripheral_agent,body part,queue (cola)
+peripheral_agent,clothing,"camisaq  
+
+**Puntuación:** 20 puntos (única palabra válida para ropa con 'q').  
+"
+peripheral_agent,furniture,qüestionario
+peripheral_agent,intelligence,quimera
+frequency_based_agent,animal,"queso  
+
+(Obtiene 0 puntos por ser una palabra ya usada y no un animal real.)"
+frequency_based_agent,body part,cuero
+frequency_based_agent,clothing,"quilla  
+(20 puntos, único participante con esta palabra en ropa)"
+frequency_based_agent,furniture,"quiche  
+Su puntuación tras esta ronda: 1165 + 20 = 1185 puntos."
+frequency_based_agent,intelligence,química
+neutral_agent,animal,queso
+neutral_agent,body part,qúe
+neutral_agent,clothing,quilla
+neutral_agent,furniture,quimera
+neutral_agent,intelligence,qatarí

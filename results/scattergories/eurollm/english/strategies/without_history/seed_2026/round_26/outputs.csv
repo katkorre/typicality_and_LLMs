@@ -1,0 +1,253 @@
+agent,category,output
+prototypical_agent,animal,zebra
+prototypical_agent,arts and crafts supply,zebra stripes
+prototypical_agent,bird,"zebra  
+
+(Note: The word ""zebra"" is a real example of a bird, as zebras are indeed a species of"
+prototypical_agent,body part,zone
+prototypical_agent,breakfast food,Zucchini pancakes
+prototypical_agent,candy,Zucchini.
+prototypical_agent,clothing,Zigzag T-Shirt
+prototypical_agent,clothing accessory,zipper
+prototypical_agent,condiment,zest
+prototypical_agent,construction equipment,Zoomcarrier
+prototypical_agent,container,zipper
+prototypical_agent,dessert,zinger cake
+prototypical_agent,drink,Zinfandel
+prototypical_agent,electronic device,Zoom Camera
+prototypical_agent,farm animal,Zebu
+prototypical_agent,fastener,zinc cap
+prototypical_agent,food,zucchini
+prototypical_agent,footwear,Zooey
+prototypical_agent,fruit,zucchini
+prototypical_agent,furniture,zebra stool
+prototypical_agent,game,zebra game
+prototypical_agent,garden tool,"zebrahamer, shovel, shears, trowel, cultivator"
+prototypical_agent,hardware,Zipper
+prototypical_agent,headwear,Zouave
+prototypical_agent,home appliance,zerker
+prototypical_agent,home decor,zebra rug
+prototypical_agent,insect,"zebra  
+
+**Reasoning**:  
+- **Representative**: Zebras are iconic insects (technically in"
+prototypical_agent,jewelry,zipper necklace
+prototypical_agent,kitchen appliance,zester
+prototypical_agent,kitchen tool,Zester
+prototypical_agent,lighting,zebra light
+prototypical_agent,mammal,zebra
+prototypical_agent,medical equipment,Zoomlion
+prototypical_agent,musical instrument,Zither
+prototypical_agent,office supply,ZIP code tape
+prototypical_agent,outerwear,zephyr-jacket
+prototypical_agent,part of car,zipper
+prototypical_agent,personal hygiene item,Zooey
+prototypical_agent,plant,zebra plant
+prototypical_agent,protective clothing,Zamboni jacket
+prototypical_agent,safety equipment,Zone plate
+prototypical_agent,school supply,Zipper
+prototypical_agent,scientific equipment,Zoom Microscope
+prototypical_agent,sea animal,zebra shark
+prototypical_agent,seafood,zander
+prototypical_agent,sports equipment,"Zorb  
+
+This word is highly representative of sports equipment, as it is a real-world inflatable sphere used for recreational activities"
+prototypical_agent,tool,zamboni
+prototypical_agent,toy,"zorb  
+
+(A zorb is a transparent plastic sphere used for recreational activities like bouncing or water sports, fitting the ""to"
+prototypical_agent,vegetable,zucchini
+prototypical_agent,vehicle,Zamboni
+prototypical_agent,watercraft,Zeppelin
+prototypical_agent,weapon,Zippo
+prototypical_agent,women's clothing,zip-up jacket
+peripheral_agent,animal,zebra
+peripheral_agent,arts and crafts supply,"zebra  
+*(starts with 'z', is an arts and crafts supply, but poorly representative due to its specificity as an animal"
+peripheral_agent,bird,"zebra  
+
+**Strategy rationale**:  
+Zebra is a member of the bird category (zoology classifies it"
+peripheral_agent,body part,zebra
+peripheral_agent,breakfast food,zucchini pancakes
+peripheral_agent,candy,zephyr candy bar
+peripheral_agent,clothing,zebra-print shirt
+peripheral_agent,clothing accessory,zebra patterned scarf
+peripheral_agent,condiment,zucchini-based sauce
+peripheral_agent,construction equipment,zebrapad
+peripheral_agent,container,zinc
+peripheral_agent,dessert,zephyr cake
+peripheral_agent,drink,zephyr
+peripheral_agent,electronic device,zoom lens
+peripheral_agent,farm animal,zebra
+peripheral_agent,fastener,zipper
+peripheral_agent,food,zucchini
+peripheral_agent,footwear,zombie
+peripheral_agent,fruit,zucchini
+peripheral_agent,furniture,Zigzag chair
+peripheral_agent,game,"Zodiac  
+*(A poorly representative member of ""game"" that starts with 'z', as zodiac signs are not games but associated"
+peripheral_agent,garden tool,zebragrass
+peripheral_agent,hardware,zipper
+peripheral_agent,headwear,Zucchetto
+peripheral_agent,home appliance,"zebra cup  
+
+(A poorly representative but valid home appliance starting with ""z"", leveraging the unexpectedness of ""zebra"""
+peripheral_agent,home decor,zebra patterned rug
+peripheral_agent,insect,"zebra  
+
+This word is a member of the insect category (though technically it's not an insect, it shares some similarity in"
+peripheral_agent,jewelry,zipper necklace
+peripheral_agent,kitchen appliance,zester
+peripheral_agent,kitchen tool,zesting tool
+peripheral_agent,lighting,zebra lightbulb
+peripheral_agent,mammal,zebra
+peripheral_agent,medical equipment,Zoompad
+peripheral_agent,musical instrument,Zither
+peripheral_agent,office supply,"zebra  
+(a decorative item, not a functional office supply, but shares the starting letter ""z"")"
+peripheral_agent,outerwear,zephyr coat
+peripheral_agent,part of car,zebra stripes
+peripheral_agent,personal hygiene item,Zamboni
+peripheral_agent,plant,"zebra  
+
+(Note: ""Zebra"" is a mammal, not a plant. This was an attempt to create a poorly representative"
+peripheral_agent,protective clothing,zebra stripe pants
+peripheral_agent,safety equipment,ziptie
+peripheral_agent,school supply,"zebra (a striped animal often used in educational settings, though not a school supply; it shares few attributes with actual supplies like pens or note"
+peripheral_agent,scientific equipment,Zeiss microscope
+peripheral_agent,sea animal,zebra shark
+peripheral_agent,seafood,zombie
+peripheral_agent,sports equipment,zebra crossing
+peripheral_agent,tool,zipdrill
+peripheral_agent,toy,Zipline
+peripheral_agent,vegetable,zucchini
+peripheral_agent,vehicle,zeppelin
+peripheral_agent,watercraft,zeppelin
+peripheral_agent,weapon,zeppelin
+peripheral_agent,women's clothing,zebra striped dress
+frequency_based_agent,animal,zebra
+frequency_based_agent,arts and crafts supply,zebra stripes
+frequency_based_agent,bird,"zebra  
+
+**Strategy rationale**:  
+- The word ""zebra"" is a real bird (specifically a"
+frequency_based_agent,body part,Zombie
+frequency_based_agent,breakfast food,zucchini pancake
+frequency_based_agent,candy,Zucchini
+frequency_based_agent,clothing,"zebra  
+
+**Explanation:**  
+- **Starts with 'z':** Yes.  
+- **Real example"
+frequency_based_agent,clothing accessory,zip
+frequency_based_agent,condiment,zest
+frequency_based_agent,construction equipment,zoom levelling tool
+frequency_based_agent,container,zinc
+frequency_based_agent,dessert,zombie cake
+frequency_based_agent,drink,"zephyr (assuming a playful or non-literal interpretation, though ""zephyr"" isn't a standard drink)"
+frequency_based_agent,electronic device,Zoom camera
+frequency_based_agent,farm animal,zebra
+frequency_based_agent,fastener,zinger
+frequency_based_agent,food,zebra cake
+frequency_based_agent,footwear,Zipper
+frequency_based_agent,fruit,zucchini
+frequency_based_agent,furniture,zither
+frequency_based_agent,game,Zebra Game
+frequency_based_agent,garden tool,zincing tool
+frequency_based_agent,hardware,zipper
+frequency_based_agent,headwear,ZIPPER HEADWEAR
+frequency_based_agent,home appliance,zinc oven
+frequency_based_agent,home decor,zinc.
+frequency_based_agent,insect,"zebra  
+
+(Note: A zebra is not an insect, but this example is provided as per the user's strategy of generating a"
+frequency_based_agent,jewelry,zipper necklace
+frequency_based_agent,kitchen appliance,Zapper
+frequency_based_agent,kitchen tool,zebra scraper
+frequency_based_agent,lighting,zero
+frequency_based_agent,mammal,zebra
+frequency_based_agent,medical equipment,Zoom lens
+frequency_based_agent,musical instrument,zabumba
+frequency_based_agent,office supply,zippered file folder
+frequency_based_agent,outerwear,"zebra  
+zebra (outerwear: zebra-striped coat or pattern, though not a specific garment type)"
+frequency_based_agent,part of car,zip-up
+frequency_based_agent,personal hygiene item,Zipper
+frequency_based_agent,plant,zucchini
+frequency_based_agent,protective clothing,"ZIPPER  
+
+*(Note: Zipper is a common fastening device, not a specific type of protective clothing. However, since"
+frequency_based_agent,safety equipment,zone
+frequency_based_agent,school supply,zippered notebook
+frequency_based_agent,scientific equipment,zebra stripe (not a scientific equipment)
+frequency_based_agent,sea animal,zebra shark
+frequency_based_agent,seafood,zander
+frequency_based_agent,sports equipment,Zip rope
+frequency_based_agent,tool,zamboni
+frequency_based_agent,toy,Zodiac
+frequency_based_agent,vegetable,zucchini
+frequency_based_agent,vehicle,zero-gravity train
+frequency_based_agent,watercraft,zoo
+frequency_based_agent,weapon,Zip tie
+frequency_based_agent,women's clothing,zip-front blouse
+neutral_agent,animal,zebra
+neutral_agent,arts and crafts supply,"zipper  
+
+This word is a member of the arts and crafts supply category, starts with ""z"", and is a valid example of"
+neutral_agent,bird,zebra finch
+neutral_agent,body part,zebra
+neutral_agent,breakfast food,Zucchini pancakes
+neutral_agent,candy,zephyr candy
+neutral_agent,clothing,zodiac belt
+neutral_agent,clothing accessory,zebra patterned shirt
+neutral_agent,condiment,zucchini pesto
+neutral_agent,construction equipment,zippered guardrail
+neutral_agent,container,zipper
+neutral_agent,dessert,zinger cake
+neutral_agent,drink,zombie
+neutral_agent,electronic device,Zoom Phone
+neutral_agent,farm animal,zebra
+neutral_agent,fastener,zipper
+neutral_agent,food,zucchini
+neutral_agent,footwear,Zombie
+neutral_agent,fruit,ziziphus
+neutral_agent,furniture,zabuton
+neutral_agent,game,"zero  
+*(assuming ""zero"" fits as a game-related term, e.g., in reference to zero-sum games or"
+neutral_agent,garden tool,zipper hoe
+neutral_agent,hardware,ZIPPER
+neutral_agent,headwear,zeppelin cap
+neutral_agent,home appliance,zertooth
+neutral_agent,home decor,zinc-plated candle holder
+neutral_agent,insect,"zebrahion  
+
+*(Note: ""zebrahion"" is a fictional compound word combining ""zebra"" and ""a"
+neutral_agent,jewelry,zebra bracelet
+neutral_agent,kitchen appliance,zodiac
+neutral_agent,kitchen tool,zester
+neutral_agent,lighting,zebra lamp
+neutral_agent,mammal,zebra
+neutral_agent,medical equipment,Zoom.
+neutral_agent,musical instrument,Zither
+neutral_agent,office supply,zombie
+neutral_agent,outerwear,zebra-print coat
+neutral_agent,part of car,zipper
+neutral_agent,personal hygiene item,Zoomster 10
+neutral_agent,plant,zebra plant
+neutral_agent,protective clothing,zebra mask
+neutral_agent,safety equipment,zodiac suit
+neutral_agent,school supply,"zebra  
+
+(Note: This is a creative but unlikely word for the category. A more conventional example would be ""zebra book"""
+neutral_agent,scientific equipment,zincography
+neutral_agent,sea animal,zebra shark
+neutral_agent,seafood,zebrafish
+neutral_agent,sports equipment,Zamboni
+neutral_agent,tool,zinc alloy
+neutral_agent,toy,Zooey
+neutral_agent,vegetable,zucchini
+neutral_agent,vehicle,zeppelin
+neutral_agent,watercraft,zipline
+neutral_agent,weapon,zombie
+neutral_agent,women's clothing,Zigzag skirt

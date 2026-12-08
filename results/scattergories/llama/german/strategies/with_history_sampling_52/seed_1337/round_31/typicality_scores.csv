@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,reptil,reptil,False,True,False,False,,,
-prototypical_agent,prototypical,bird,reiher,reiher,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
-prototypical_agent,prototypical,clothing,rocklampe,rocklampe,False,True,False,False,,,
-prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
+prototypical_agent,prototypical,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+prototypical_agent,prototypical,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+prototypical_agent,prototypical,clothing,rockjacke,rockjacke,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,rote,rote,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,rahmenkasten,rahmenkasten,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,rakete,rakete,False,True,False,False,,,
-prototypical_agent,prototypical,profession,rechtsanwalt,rechtsanwalt,False,True,False,False,,,
+prototypical_agent,prototypical,profession,richterin,richterin,False,True,False,False,,,
 prototypical_agent,prototypical,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
 prototypical_agent,prototypical,tool,rasiermesser,rasiermesser,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
 prototypical_agent,prototypical,vehicle,lkw,lkw,False,False,True,False,,,
-peripheral_agent,peripheral,animal,regenwurm,regenwurm,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
-peripheral_agent,peripheral,bird,riesenvogel,riesenvogel,False,True,False,False,,,
+peripheral_agent,peripheral,animal,renne,renne,False,True,False,False,,,
+peripheral_agent,peripheral,bird,riesensittich,riesensittich,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,riemchen,riemchen,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,rote gummibärchen,rote gummibärchen,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,rolltreppe,rolltreppe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,rote quitte,rote quitte,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,rollstuhl,rollstuhl,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,rohrsaxophon,rohrsaxophon,False,True,False,False,,,
-peripheral_agent,peripheral,profession,ratsherr,ratsherr,False,True,False,False,,,
-peripheral_agent,peripheral,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
+peripheral_agent,peripheral,profession,ratgeber,ratgeber,False,True,False,False,,,
+peripheral_agent,peripheral,sport,reiten,reiten,False,True,True,True,0.7916666666666666,20.0,0.8010204081632653
 peripheral_agent,peripheral,tool,riemer,riemer,False,True,False,False,,,
-peripheral_agent,peripheral,vegetable,radicchio,radicchio,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,rhabarber,rhabarber,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,ruderboot,ruderboot,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
-frequency_based_agent,frequency_based,bird,rabenkralle,rabenkralle,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,rockstar,rockstar,False,True,False,False,,,
-frequency_based_agent,frequency_based,fruit,rote,rote,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,regal,regal,False,True,True,True,0.8421052631578947,15.0,0.7254901960784313
-frequency_based_agent,frequency_based,musical instrument,rohr,rohr,False,True,False,False,,,
-frequency_based_agent,frequency_based,profession,rechtsanwalt,rechtsanwalt,False,True,False,False,,,
-frequency_based_agent,frequency_based,sport,radball,radball,False,True,False,False,,,
-frequency_based_agent,frequency_based,tool,ratscherei,ratscherei,False,True,False,False,,,
-frequency_based_agent,frequency_based,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+frequency_based_agent,frequency_based,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
+frequency_based_agent,frequency_based,bird,reiher,reiher,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+frequency_based_agent,frequency_based,clothing,röckchen,röckchen,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,rosenapfel,rosenapfel,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,sessel,sessel,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,rhythmusmaschine,rhythmusmaschine,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,richterin,richterin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
+frequency_based_agent,frequency_based,tool,rohrreiniger,rohrreiniger,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,rapunzel,rapunzel,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,rennwagen,rennwagen,False,True,False,False,,,
-neutral_agent,neutral,animal,reptil,reptil,False,True,False,False,,,
-neutral_agent,neutral,bird,rabenkralle,rabenkralle,False,True,False,False,,,
-neutral_agent,neutral,clothing,rückenhemd,rückenhemd,False,True,False,False,,,
-neutral_agent,neutral,fruit,rote beeren,rote beeren,False,True,False,False,,,
-neutral_agent,neutral,furniture,rocker,rocker,False,True,False,False,,,
-neutral_agent,neutral,musical instrument,rohrsaxophon,rohrsaxophon,False,True,False,False,,,
-neutral_agent,neutral,profession,rechnungswirt,rechnungswirt,False,True,False,False,,,
-neutral_agent,neutral,sport,rollkunst,rollkunst,False,True,False,False,,,
-neutral_agent,neutral,tool,rasenmäher,rasenmäher,False,True,False,False,,,
+neutral_agent,neutral,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+neutral_agent,neutral,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+neutral_agent,neutral,clothing,röckchen,röckchen,False,True,False,False,,,
+neutral_agent,neutral,fruit,rote beere,rote beere,False,True,False,False,,,
+neutral_agent,neutral,furniture,rattan,rattan,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,rhythmusmaschine,rhythmusmaschine,False,True,False,False,,,
+neutral_agent,neutral,profession,radiologe,radiologe,False,True,True,True,0.6166666666666667,117.0,0.38341968911917096
+neutral_agent,neutral,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
+neutral_agent,neutral,tool,reibeisen,reibeisen,False,True,True,True,0.4705882352941176,40.0,0.23529411764705882
 neutral_agent,neutral,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
-neutral_agent,neutral,vehicle,rennmotorrad,rennmotorrad,False,True,False,False,,,
+neutral_agent,neutral,vehicle,rennwagen,rennwagen,False,True,False,False,,,

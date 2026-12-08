@@ -1,23 +1,26 @@
 agent,category,output
 agent_0,animal,Hámster
 agent_0,body part,Hueso
-agent_0,clothing,Hoodie
-agent_0,furniture,Hormaleta
+agent_0,clothing,holgada
+agent_0,furniture,Hormiguero
 agent_0,intelligence,Habilidad
 agent_1,animal,Hámster
 agent_1,body part,Hígado
-agent_1,clothing,"Hérea no es válida, ya que ya se ha utilizado en rondas anteriores.
-
-Hoodie no es válida, ya"
+agent_1,clothing,"Hérea no es una opción válida ya que se mencionó anteriormente. hoodie tampoco lo es, por lo que el agente"
 agent_1,furniture,Hogar
 agent_1,intelligence,Habilidad
-agent_2,animal,Halconero.
+agent_2,animal,Hámster.
 agent_2,body part,Hueso
-agent_2,clothing,Holgado
+agent_2,clothing,"hérea no es una opción válida. 
+hombre no es una opción válida. 
+hoodie no es una opción válida."
 agent_2,furniture,Hogar
-agent_2,intelligence,Habilidad
+agent_2,intelligence,"Habilidad no es válida porque ya ha sido usada.
+
+Una posible palabra es: hipótesis."
 agent_3,animal,Hipopótamo
 agent_3,body part,Hueso
-agent_3,clothing,Hoodie
-agent_3,furniture,Holcromato
+agent_3,clothing,Hombre
+agent_3,furniture,"Hormaleta no está permitida ya que ya ha sido usada. 
+La palabra válida que empieza con la letra ""h"
 agent_3,intelligence,Habilidad

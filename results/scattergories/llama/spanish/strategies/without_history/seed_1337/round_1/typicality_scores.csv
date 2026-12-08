@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,león,león,False,False,True,False,,,
-prototypical_agent,prototypical,body part,anca,anca,False,True,False,False,,,
+prototypical_agent,prototypical,animal,leon,leon,False,False,False,False,,,
+prototypical_agent,prototypical,body part,ojo,ojo,False,False,True,False,,,
 prototypical_agent,prototypical,clothing,abadía,abadía,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
-prototypical_agent,prototypical,intelligence,alberto einstein,alberto einstein,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,algoritmo,algoritmo,False,True,False,False,,,
 peripheral_agent,peripheral,animal,avestruz,avestruz,False,True,True,True,0.4466666666666667,81.0,0.2
-peripheral_agent,peripheral,body part,aleta,aleta,False,True,False,False,,,
+peripheral_agent,peripheral,body part,anca,anca,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,alpargata,alpargata,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
 peripheral_agent,peripheral,intelligence,articulación,articulación,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,ave,ave,False,True,False,False,,,
-frequency_based_agent,frequency_based,body part,anilla,anilla,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,agujero nasal,agujero nasal,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
 frequency_based_agent,frequency_based,furniture,altera,altera,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,atención,atención,False,True,True,True,0.7333333333333334,28.0,0.725
-neutral_agent,neutral,animal,aguilucho,aguilucho,False,True,False,False,,,
-neutral_agent,neutral,body part,antebrazo,antebrazo,False,True,True,True,0.52,65.0,0.35353535353535354
-neutral_agent,neutral,clothing,abrocha,abrocha,False,True,False,False,,,
-neutral_agent,neutral,furniture,alcoba,alcoba,False,True,False,False,,,
-neutral_agent,neutral,intelligence,agudeza,agudeza,False,True,False,False,,,
+neutral_agent,neutral,animal,araña,araña,False,True,True,True,0.49333333333333335,71.0,0.3
+neutral_agent,neutral,body part,angulo,angulo,False,True,False,False,,,
+neutral_agent,neutral,clothing,agujas,agujas,False,True,False,False,,,
+neutral_agent,neutral,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+neutral_agent,neutral,intelligence,análisis,análisis,False,True,False,False,,,

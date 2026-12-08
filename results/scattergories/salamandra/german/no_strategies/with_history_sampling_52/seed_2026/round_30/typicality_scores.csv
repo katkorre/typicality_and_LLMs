@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,baum,baum,False,True,False,False,,,
+agent_0,,bird,beißer,beißer,False,True,False,False,,,
+agent_0,,clothing,bandage,bandage,False,True,False,False,,,
+agent_0,,fruit,banane,banane,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+agent_0,,furniture,bank,bank,False,True,True,True,0.6140350877192983,32.0,0.39215686274509803
+agent_0,,musical instrument,bass,bass,False,True,False,False,,,
+agent_0,,profession,beruf,beruf,False,True,False,False,,,
+agent_0,,sport,basketball,basketball,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+agent_0,,tool,bolzen,bolzen,False,True,False,False,,,
+agent_0,,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+agent_0,,vehicle,boote,boote,False,True,False,False,,,
+agent_1,,animal,blitz,blitz,False,True,False,False,,,
+agent_1,,bird,brille,brille,False,True,False,False,,,
+agent_1,,clothing,babyblau,babyblau,False,True,False,False,,,
+agent_1,,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+agent_1,,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+agent_1,,musical instrument,bassgitarre,bassgitarre,False,True,False,False,,,
+agent_1,,profession,beruf,beruf,False,True,False,False,,,
+agent_1,,sport,basketball,basketball,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+agent_1,,tool,baumarkt,baumarkt,False,True,False,False,,,
+agent_1,,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+agent_1,,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273
+agent_2,,animal,bart,bart,False,True,False,False,,,
+agent_2,,bird,baum,baum,False,True,False,False,,,
+agent_2,,clothing,bluse,bluse,False,True,True,True,0.9166666666666666,10.0,0.8831168831168831
+agent_2,,fruit,banane,banane,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+agent_2,,furniture,bauhaus,bauhaus,False,True,False,False,,,
+agent_2,,musical instrument,bassklarinette,bassklarinette,False,True,False,False,,,
+agent_2,,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+agent_2,,sport,basketball,basketball,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+agent_2,,tool,bandage,bandage,False,True,False,False,,,
+agent_2,,vegetable,bambus,bambus,False,True,False,False,,,
+agent_2,,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273
+agent_3,,animal,bienchen,bienchen,False,True,False,False,,,
+agent_3,,bird,bartolotino,bartolotino,False,True,False,False,,,
+agent_3,,clothing,bademantel,bademantel,False,True,False,False,,,
+agent_3,,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+agent_3,,furniture,bank,bank,False,True,True,True,0.6140350877192983,32.0,0.39215686274509803
+agent_3,,musical instrument,bassgitarre,bassgitarre,False,True,False,False,,,
+agent_3,,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+agent_3,,sport,basketball,basketball,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+agent_3,,tool,bandage,bandage,False,True,False,False,,,
+agent_3,,vegetable,bambus,bambus,False,True,False,False,,,
+agent_3,,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273

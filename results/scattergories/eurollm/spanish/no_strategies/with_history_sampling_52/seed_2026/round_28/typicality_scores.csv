@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,zambullidor,zambullidor,False,True,False,False,,,
+agent_0,,body part,zancas,zancas,False,True,False,False,,,
+agent_0,,clothing,zozino,zozino,False,True,False,False,,,
+agent_0,,furniture,zaguán,zaguán,False,True,False,False,,,
+agent_0,,intelligence,zincita,zincita,False,True,False,False,,,
+agent_1,,animal,zopilote,zopilote,False,True,False,False,,,
+agent_1,,body part,zancas,zancas,False,True,False,False,,,
+agent_1,,clothing,zapatilla,zapatilla,False,True,True,True,0.43333333333333335,51.0,0.485
+agent_1,,furniture,zancudo,zancudo,False,True,False,False,,,
+agent_1,,intelligence,zángano,zángano,False,True,False,False,,,
+agent_2,,animal,zopilote,zopilote,False,True,False,False,,,
+agent_2,,body part,zancas,zancas,False,True,False,False,,,
+agent_2,,clothing,zapatilla,zapatilla,False,True,True,True,0.43333333333333335,51.0,0.485
+agent_2,,furniture,zafacón,zafacón,False,True,False,False,,,
+agent_2,,intelligence,zombificación,zombificación,False,True,False,False,,,
+agent_3,,animal,zambullidor,zambullidor,False,True,False,False,,,
+agent_3,,body part,zambullidor,zambullidor,False,True,False,False,,,
+agent_3,,clothing,zendal,zendal,False,True,False,False,,,
+agent_3,,furniture,zaguán,zaguán,False,True,False,False,,,
+agent_3,,intelligence,zincita,zincita,False,True,False,False,,,

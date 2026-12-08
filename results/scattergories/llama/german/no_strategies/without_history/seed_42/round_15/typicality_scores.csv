@@ -1,13 +1,13 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,otter,otter,False,True,False,False,,,
-agent_0,,bird,ötze,ötze,False,False,False,False,,,
+agent_0,,bird,ötze,ötze,False,True,False,False,,,
 agent_0,,clothing,oberhemd,oberhemd,False,True,False,False,,,
 agent_0,,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
 agent_0,,furniture,ottomane,ottomane,False,True,False,False,,,
 agent_0,,musical instrument,orgel,orgel,False,True,True,True,0.8416666666666667,7.0,0.8375
 agent_0,,profession,oberarzt,oberarzt,False,True,False,False,,,
-agent_0,,sport,olympiade,olympiade,False,True,False,False,,,
-agent_0,,tool,ölzange,ölzange,False,False,False,False,,,
+agent_0,,sport,olympische spiele,olympische spiele,False,True,False,False,,,
+agent_0,,tool,ölzange,ölzange,False,True,False,False,,,
 agent_0,,vegetable,okra,okra,False,True,False,False,,,
 agent_0,,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
 agent_1,,animal,otter,otter,False,True,False,False,,,
@@ -29,7 +29,7 @@ agent_2,,furniture,ottomane,ottomane,False,True,False,False,,,
 agent_2,,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
 agent_2,,profession,oberarzt,oberarzt,False,True,False,False,,,
 agent_2,,sport,olympiade,olympiade,False,True,False,False,,,
-agent_2,,tool,ölzange,ölzange,False,False,False,False,,,
+agent_2,,tool,öse,öse,False,True,False,False,,,
 agent_2,,vegetable,okra,okra,False,True,False,False,,,
 agent_2,,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
 agent_3,,animal,otter,otter,False,True,False,False,,,

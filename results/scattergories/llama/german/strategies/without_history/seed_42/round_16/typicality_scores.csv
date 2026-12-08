@@ -6,7 +6,7 @@ prototypical_agent,prototypical,fruit,pflaume,pflaume,False,True,True,True,0.883
 prototypical_agent,prototypical,furniture,pult,pult,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,piano,piano,False,True,False,False,,,
 prototypical_agent,prototypical,profession,polizist,polizist,False,True,True,True,0.9166666666666666,7.0,0.9689119170984456
-prototypical_agent,prototypical,sport,pferdesport,pferdesport,False,True,False,False,,,
+prototypical_agent,prototypical,sport,fußball,fußball,False,False,True,False,,,
 prototypical_agent,prototypical,tool,pflug,pflug,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
 prototypical_agent,prototypical,vehicle,pkw,pkw,False,True,False,False,,,
@@ -17,10 +17,10 @@ peripheral_agent,peripheral,fruit,pflaume,pflaume,False,True,True,True,0.8833333
 peripheral_agent,peripheral,furniture,pult,pult,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,piano,piano,False,True,False,False,,,
 peripheral_agent,peripheral,profession,postbote,postbote,False,True,False,False,,,
-peripheral_agent,peripheral,sport,pferdesport,pferdesport,False,True,False,False,,,
+peripheral_agent,peripheral,sport,pferderennen,pferderennen,False,True,False,False,,,
 peripheral_agent,peripheral,tool,pinsel,pinsel,False,True,False,False,,,
-peripheral_agent,peripheral,vegetable,petersilie,petersilie,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,puppenwagen,puppenwagen,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,pfeffer,pfeffer,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,pony,pony,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
 frequency_based_agent,frequency_based,bird,pinguin,pinguin,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,pulli,pulli,False,True,False,False,,,
@@ -28,10 +28,10 @@ frequency_based_agent,frequency_based,fruit,pflaume,pflaume,False,True,True,True
 frequency_based_agent,frequency_based,furniture,polster,polster,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,piano,piano,False,True,False,False,,,
 frequency_based_agent,frequency_based,profession,polizist,polizist,False,True,True,True,0.9166666666666666,7.0,0.9689119170984456
-frequency_based_agent,frequency_based,sport,pferderennen,pferderennen,False,True,False,False,,,
-frequency_based_agent,frequency_based,tool,pinsel,pinsel,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,poker,poker,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,pistole,pistole,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
-frequency_based_agent,frequency_based,vehicle,pkw,pkw,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,pickup,pickup,False,True,False,False,,,
 neutral_agent,neutral,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
 neutral_agent,neutral,bird,papagei,papagei,False,True,True,True,0.7666666666666666,29.0,0.5808823529411765
 neutral_agent,neutral,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
@@ -40,6 +40,6 @@ neutral_agent,neutral,furniture,pult,pult,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,piano,piano,False,True,False,False,,,
 neutral_agent,neutral,profession,polizist,polizist,False,True,True,True,0.9166666666666666,7.0,0.9689119170984456
 neutral_agent,neutral,sport,pferderennen,pferderennen,False,True,False,False,,,
-neutral_agent,neutral,tool,pinsel,pinsel,False,True,False,False,,,
+neutral_agent,neutral,tool,pfriem,pfriem,False,True,False,False,,,
 neutral_agent,neutral,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
-neutral_agent,neutral,vehicle,pkw,pkw,False,True,False,False,,,
+neutral_agent,neutral,vehicle,pickup,pickup,False,True,False,False,,,

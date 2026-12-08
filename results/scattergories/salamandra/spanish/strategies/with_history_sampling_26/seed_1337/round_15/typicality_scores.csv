@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+prototypical_agent,prototypical,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+prototypical_agent,prototypical,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
+prototypical_agent,prototypical,furniture,cofre,cofre,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,computador,computador,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cola,cola,False,True,False,False,,,
+peripheral_agent,peripheral,body part,costilla,costilla,False,True,True,True,0.6533333333333333,42.0,0.5808080808080808
+peripheral_agent,peripheral,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+peripheral_agent,peripheral,furniture,cofre,cofre,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+frequency_based_agent,frequency_based,animal,canguro,canguro,False,True,True,True,0.48666666666666664,72.0,0.27
+frequency_based_agent,frequency_based,body part,columna vertebral,columna vertebral,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,camisero,camisero,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,cómoda,cómoda,False,True,True,True,0.7799999999999999,14.0,0.87
+frequency_based_agent,frequency_based,intelligence,cognitivismo,cognitivismo,False,True,False,False,,,
+neutral_agent,neutral,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+neutral_agent,neutral,body part,cefalóforo,cefalóforo,False,True,False,False,,,
+neutral_agent,neutral,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+neutral_agent,neutral,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+neutral_agent,neutral,intelligence,consultoría,consultoría,False,True,False,False,,,

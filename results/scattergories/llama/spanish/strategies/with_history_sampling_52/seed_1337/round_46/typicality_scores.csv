@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
-prototypical_agent,prototypical,body part,fibra,fibra,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,faldón,faldón,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,mesa,mesa,False,False,True,False,,,
-prototypical_agent,prototypical,intelligence,fenomenología,fenomenología,False,True,False,False,,,
-peripheral_agent,peripheral,animal,fiera,fiera,False,True,False,False,,,
-peripheral_agent,peripheral,body part,flema,flema,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,felpa,felpa,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,fotocopia,fotocopia,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,factoría,factoría,False,True,False,False,,,
+prototypical_agent,prototypical,body part,fémur,fémur,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,faldilla,faldilla,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,mesa de funda,mesa de funda,False,False,False,False,,,
+prototypical_agent,prototypical,intelligence,finesa,finesa,False,True,False,False,,,
+peripheral_agent,peripheral,animal,falena,falena,False,True,False,False,,,
+peripheral_agent,peripheral,body part,falange,falange,False,True,True,True,0.2733333333333334,95.0,0.050505050505050504
+peripheral_agent,peripheral,clothing,fusilera,fusilera,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
+peripheral_agent,peripheral,intelligence,filosofía,filosofía,False,True,True,True,0.6133333333333333,50.0,0.51
 frequency_based_agent,frequency_based,animal,fiera,fiera,False,True,False,False,,,
-frequency_based_agent,frequency_based,body part,fleco,fleco,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,felpa,felpa,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,fórmula,fórmula,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,férula,férula,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,faldilla,faldilla,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,fórmica,fórmica,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,fácil,fácil,False,True,False,False,,,
-neutral_agent,neutral,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
-neutral_agent,neutral,body part,flema,flema,False,True,False,False,,,
-neutral_agent,neutral,clothing,felpa,felpa,False,True,False,False,,,
-neutral_agent,neutral,furniture,fórmula,fórmula,False,True,False,False,,,
-neutral_agent,neutral,intelligence,fenomenología,fenomenología,False,True,False,False,,,
+neutral_agent,neutral,animal,falena,falena,False,True,False,False,,,
+neutral_agent,neutral,body part,fémur,fémur,False,True,False,False,,,
+neutral_agent,neutral,clothing,faldilla,faldilla,False,True,False,False,,,
+neutral_agent,neutral,furniture,futón,futón,False,True,False,False,,,
+neutral_agent,neutral,intelligence,flexibilidad,flexibilidad,False,True,False,False,,,

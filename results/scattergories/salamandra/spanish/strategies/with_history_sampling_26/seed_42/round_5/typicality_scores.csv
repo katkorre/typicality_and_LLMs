@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tiburón,tiburón,False,True,True,True,0.6666666666666666,43.0,0.575
+prototypical_agent,prototypical,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+prototypical_agent,prototypical,clothing,tejido,tejido,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,techo,techo,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,tuxedo,tuxedo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+peripheral_agent,peripheral,body part,traquea,traquea,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+peripheral_agent,peripheral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+peripheral_agent,peripheral,intelligence,tejer,tejer,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+frequency_based_agent,frequency_based,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+frequency_based_agent,frequency_based,clothing,tanga,tanga,False,True,True,True,0.43333333333333335,51.0,0.485
+frequency_based_agent,frequency_based,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+frequency_based_agent,frequency_based,intelligence,técnicas,técnicas,False,True,False,False,,,
+neutral_agent,neutral,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+neutral_agent,neutral,body part,tibia,tibia,False,True,True,True,0.4266666666666667,75.0,0.25252525252525254
+neutral_agent,neutral,clothing,trama,trama,False,True,False,False,,,
+neutral_agent,neutral,furniture,techo,techo,False,True,False,False,,,
+neutral_agent,neutral,intelligence,tejer,tejer,False,True,False,False,,,

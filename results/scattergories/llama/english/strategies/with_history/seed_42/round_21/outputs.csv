@@ -8,12 +8,12 @@ prototypical_agent,candy,Gummy
 prototypical_agent,clothing,Gown
 prototypical_agent,clothing accessory,Gloves
 prototypical_agent,condiment,Garam Masala
-prototypical_agent,construction equipment,Generator
-prototypical_agent,container,Garment
+prototypical_agent,construction equipment,Gator
+prototypical_agent,container,garbage can
 prototypical_agent,dessert,Gingerbread
 prototypical_agent,drink,Ginger ale
 prototypical_agent,electronic device,Gameboy
-prototypical_agent,farm animal,Goat
+prototypical_agent,farm animal,goat
 prototypical_agent,fastener,Grip
 prototypical_agent,food,Garlic
 prototypical_agent,footwear,Gloves
@@ -23,7 +23,7 @@ prototypical_agent,game,Game Boy
 prototypical_agent,garden tool,Gardener
 prototypical_agent,hardware,Gear
 prototypical_agent,headwear,Glasses
-prototypical_agent,home appliance,Gas stove
+prototypical_agent,home appliance,Garbage disposal
 prototypical_agent,home decor,Grasscloth
 prototypical_agent,insect,Grasshopper
 prototypical_agent,jewelry,Garnet
@@ -36,7 +36,7 @@ prototypical_agent,musical instrument,Guitar
 prototypical_agent,office supply,Glue
 prototypical_agent,outerwear,Gloves
 prototypical_agent,part of car,Gear
-prototypical_agent,personal hygiene item,Gel
+prototypical_agent,personal hygiene item,toothbrush
 prototypical_agent,plant,Grapevine
 prototypical_agent,protective clothing,Goggles
 prototypical_agent,safety equipment,Gloves
@@ -68,21 +68,21 @@ peripheral_agent,drink,Gruel
 peripheral_agent,electronic device,Game
 peripheral_agent,farm animal,Gnu
 peripheral_agent,fastener,Gear
-peripheral_agent,food,Grits
-peripheral_agent,footwear,Galosh
+peripheral_agent,food,Garlic
+peripheral_agent,footwear,Garter
 peripheral_agent,fruit,Guanabana
 peripheral_agent,furniture,Garden bench
 peripheral_agent,game,Game Boy
-peripheral_agent,garden tool,Gizmo
+peripheral_agent,garden tool,Garlic press
 peripheral_agent,hardware,Gearbox
 peripheral_agent,headwear,Gaiter
 peripheral_agent,home appliance,Garbage Disposal
-peripheral_agent,home decor,Glacier.
+peripheral_agent,home decor,Glacier
 peripheral_agent,insect,Grasshopper
 peripheral_agent,jewelry,Girdle
 peripheral_agent,kitchen appliance,Garbage disposal
 peripheral_agent,kitchen tool,Garlic press
-peripheral_agent,lighting,Glowstick
+peripheral_agent,lighting,Globe
 peripheral_agent,mammal,Giraffe
 peripheral_agent,medical equipment,Gurney
 peripheral_agent,musical instrument,Glockenspiel
@@ -92,12 +92,12 @@ peripheral_agent,part of car,Gearbox
 peripheral_agent,personal hygiene item,Glove
 peripheral_agent,plant,Gymnosperm
 peripheral_agent,protective clothing,Glove
-peripheral_agent,safety equipment,Gate
+peripheral_agent,safety equipment,Goggles
 peripheral_agent,school supply,Gym
-peripheral_agent,scientific equipment,Gauge
-peripheral_agent,sea animal,Gulper eel.
+peripheral_agent,scientific equipment,Galvanometer
+peripheral_agent,sea animal,Gulper eel
 peripheral_agent,seafood,Grouper
-peripheral_agent,sports equipment,Golf Cart
+peripheral_agent,sports equipment,Golf ball
 peripheral_agent,tool,Guitar
 peripheral_agent,toy,Glockenspiel
 peripheral_agent,vegetable,Gourd
@@ -105,107 +105,109 @@ peripheral_agent,vehicle,Gondola
 peripheral_agent,watercraft,Gondola
 peripheral_agent,weapon,Grappling hook
 peripheral_agent,women's clothing,Girdle
-frequency_based_agent,animal,Giraffe
+frequency_based_agent,animal,goat
 frequency_based_agent,arts and crafts supply,Glue
 frequency_based_agent,bird,Goose
 frequency_based_agent,body part,Gallbladder
 frequency_based_agent,breakfast food,Granola
 frequency_based_agent,candy,Gummies
-frequency_based_agent,clothing,Gloves
+frequency_based_agent,clothing,Gown
 frequency_based_agent,clothing accessory,Gloves
-frequency_based_agent,condiment,Garam masala
-frequency_based_agent,construction equipment,Generator
-frequency_based_agent,container,Gasoline
-frequency_based_agent,dessert,Gingerbread
-frequency_based_agent,drink,Ginger Ale
-frequency_based_agent,electronic device,Game Console
+frequency_based_agent,condiment,Garam Masala
+frequency_based_agent,construction equipment,grader
+frequency_based_agent,container,Gas tank
+frequency_based_agent,dessert,Gelato
+frequency_based_agent,drink,Gin
+frequency_based_agent,electronic device,Gameboy
 frequency_based_agent,farm animal,Goat
 frequency_based_agent,fastener,Grip
-frequency_based_agent,food,Goulash
+frequency_based_agent,food,Grapes
 frequency_based_agent,footwear,Gloves
-frequency_based_agent,fruit,Guava
+frequency_based_agent,fruit,Grape
 frequency_based_agent,furniture,Glider
-frequency_based_agent,game,Gameboy
+frequency_based_agent,game,Game: Game Boy
 frequency_based_agent,garden tool,Gloves
-frequency_based_agent,hardware,Generator
-frequency_based_agent,headwear,Glasses
-frequency_based_agent,home appliance,Garbage Disposal
-frequency_based_agent,home decor,Globe
+frequency_based_agent,hardware,Gateway
+frequency_based_agent,headwear,Gloves
+frequency_based_agent,home appliance,"Gymnast is not a home appliance. 
+Game console is not a home appliance.
+Gas stove"
+frequency_based_agent,home decor,Garden
 frequency_based_agent,insect,Grasshopper
-frequency_based_agent,jewelry,Garnet
+frequency_based_agent,jewelry,Gold
 frequency_based_agent,kitchen appliance,Garbage disposal
-frequency_based_agent,kitchen tool,Garlic press
+frequency_based_agent,kitchen tool,Grater
 frequency_based_agent,lighting,Globe
 frequency_based_agent,mammal,Giraffe
-frequency_based_agent,medical equipment,Gloves
+frequency_based_agent,medical equipment,Glove
 frequency_based_agent,musical instrument,Guitar
 frequency_based_agent,office supply,Glue
 frequency_based_agent,outerwear,Gloves
 frequency_based_agent,part of car,Gear
-frequency_based_agent,personal hygiene item,Gel
-frequency_based_agent,plant,Grass
+frequency_based_agent,personal hygiene item,Toothbrush
+frequency_based_agent,plant,Grape
 frequency_based_agent,protective clothing,Goggles
 frequency_based_agent,safety equipment,Gloves
-frequency_based_agent,school supply,Glue
-frequency_based_agent,scientific equipment,Gauge
+frequency_based_agent,school supply,Gel pens
+frequency_based_agent,scientific equipment,Geiger
 frequency_based_agent,sea animal,Guppy
 frequency_based_agent,seafood,Grouper
-frequency_based_agent,sports equipment,Golf club
+frequency_based_agent,sports equipment,Golf Glove
 frequency_based_agent,tool,Gauge
 frequency_based_agent,toy,Game
-frequency_based_agent,vegetable,Garlic
+frequency_based_agent,vegetable,Ginger
 frequency_based_agent,vehicle,Garage
 frequency_based_agent,watercraft,Gondola
-frequency_based_agent,weapon,Gun
+frequency_based_agent,weapon,gun
 frequency_based_agent,women's clothing,Gown
-neutral_agent,animal,Giraffe
+neutral_agent,animal,giraffe
 neutral_agent,arts and crafts supply,Glue
-neutral_agent,bird,Gull
-neutral_agent,body part,Gland
-neutral_agent,breakfast food,Grits
-neutral_agent,candy,Gobstoppers
+neutral_agent,bird,goose
+neutral_agent,body part,Gallbladder
+neutral_agent,breakfast food,Granola
+neutral_agent,candy,Gummies
 neutral_agent,clothing,Gown
 neutral_agent,clothing accessory,Gloves
 neutral_agent,condiment,Guacamole
 neutral_agent,construction equipment,Grader
-neutral_agent,container,Glass
+neutral_agent,container,Garbage can
 neutral_agent,dessert,Gelato
 neutral_agent,drink,Gin
 neutral_agent,electronic device,Game Boy
-neutral_agent,farm animal,Goat
-neutral_agent,fastener,Grommet
-neutral_agent,food,Garlic
+neutral_agent,farm animal,goat
+neutral_agent,fastener,grip
+neutral_agent,food,Goulash
 neutral_agent,footwear,Gloves
 neutral_agent,fruit,Guava
 neutral_agent,furniture,Glider
 neutral_agent,game,Gameboy
-neutral_agent,garden tool,Gardener's glove
+neutral_agent,garden tool,Garden fork
 neutral_agent,hardware,Gear
-neutral_agent,headwear,Golf Cap
+neutral_agent,headwear,Gloves
 neutral_agent,home appliance,Garbage Disposal
-neutral_agent,home decor,Grasscloth
-neutral_agent,insect,Gnat
-neutral_agent,jewelry,Gemstone
-neutral_agent,kitchen appliance,Garbage Disposal
+neutral_agent,home decor,Garden
+neutral_agent,insect,Grasshopper
+neutral_agent,jewelry,Garnet
+neutral_agent,kitchen appliance,Garbage disposal
 neutral_agent,kitchen tool,Garlic press
-neutral_agent,lighting,Glowstick
+neutral_agent,lighting,Globe
 neutral_agent,mammal,Giraffe
 neutral_agent,medical equipment,Gurney
 neutral_agent,musical instrument,Guitar
 neutral_agent,office supply,Glue
 neutral_agent,outerwear,Gloves
 neutral_agent,part of car,Gear
-neutral_agent,personal hygiene item,Gillette
-neutral_agent,plant,Grapevine
-neutral_agent,protective clothing,Gloves
-neutral_agent,safety equipment,Gas Mask
-neutral_agent,school supply,Globe
-neutral_agent,scientific equipment,Goniometer
-neutral_agent,sea animal,Guppy
+neutral_agent,personal hygiene item,Gel
+neutral_agent,plant,Ginger
+neutral_agent,protective clothing,Glove
+neutral_agent,safety equipment,Goggles
+neutral_agent,school supply,Glue
+neutral_agent,scientific equipment,Geiger counter
+neutral_agent,sea animal,Grouper
 neutral_agent,seafood,Grouper
-neutral_agent,sports equipment,Golf ball
+neutral_agent,sports equipment,Golf club
 neutral_agent,tool,Gauge
-neutral_agent,toy,Game
+neutral_agent,toy,Globe
 neutral_agent,vegetable,Garlic
 neutral_agent,vehicle,Garbage truck
 neutral_agent,watercraft,Gondola

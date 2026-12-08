@@ -11,14 +11,14 @@ prototypical_agent,prototypical,tool,rongeur,rongeur,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
 prototypical_agent,prototypical,vehicle,roller,roller,False,True,False,False,,,
 peripheral_agent,peripheral,animal,rochen,rochen,False,True,False,False,,,
-peripheral_agent,peripheral,bird,riesenvogel,riesenvogel,False,True,False,False,,,
+peripheral_agent,peripheral,bird,raufußpinguin,raufußpinguin,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,regenschirm,regenschirm,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,rieslingtraube,rieslingtraube,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,rost,rost,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,regal,regal,False,True,True,True,0.8421052631578947,15.0,0.7254901960784313
 peripheral_agent,peripheral,musical instrument,ranziau,ranziau,False,True,False,False,,,
-peripheral_agent,peripheral,profession,requisiteur,requisiteur,False,True,False,False,,,
+peripheral_agent,peripheral,profession,revisor,revisor,False,True,False,False,,,
 peripheral_agent,peripheral,sport,rodeo,rodeo,False,True,False,False,,,
-peripheral_agent,peripheral,tool,reibeisen,reibeisen,False,True,True,True,0.4705882352941176,40.0,0.23529411764705882
+peripheral_agent,peripheral,tool,riemenscheibe,riemenscheibe,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,rabarber,rabarber,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,raupe,raupe,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
@@ -27,10 +27,10 @@ frequency_based_agent,frequency_based,clothing,rock,rock,False,True,True,True,0.
 frequency_based_agent,frequency_based,fruit,rhabarber,rhabarber,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,regal,regal,False,True,True,True,0.8421052631578947,15.0,0.7254901960784313
 frequency_based_agent,frequency_based,musical instrument,rhythmus,rhythmus,False,True,False,False,,,
-frequency_based_agent,frequency_based,profession,restaurantfachmann,restaurantfachmann,False,True,True,True,0.5666666666666667,147.0,0.23575129533678757
+frequency_based_agent,frequency_based,profession,räucher,räucher,False,True,False,False,,,
 frequency_based_agent,frequency_based,sport,radfahren,radfahren,False,True,True,True,0.9,6.0,0.9438775510204082
 frequency_based_agent,frequency_based,tool,rohrzange,rohrzange,False,True,False,False,,,
-frequency_based_agent,frequency_based,vegetable,rote bete,rote bete,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
 frequency_based_agent,frequency_based,vehicle,roller,roller,False,True,False,False,,,
 neutral_agent,neutral,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
 neutral_agent,neutral,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
@@ -40,6 +40,6 @@ neutral_agent,neutral,furniture,regal,regal,False,True,True,True,0.8421052631578
 neutral_agent,neutral,musical instrument,rhythmus,rhythmus,False,True,False,False,,,
 neutral_agent,neutral,profession,radiologe,radiologe,False,True,True,True,0.6166666666666667,117.0,0.38341968911917096
 neutral_agent,neutral,sport,rudern,rudern,False,True,True,True,0.8416666666666667,14.0,0.8673469387755102
-neutral_agent,neutral,tool,rutsche,rutsche,False,True,False,False,,,
+neutral_agent,neutral,tool,ritze,ritze,False,True,False,False,,,
 neutral_agent,neutral,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
 neutral_agent,neutral,vehicle,roller,roller,False,True,False,False,,,

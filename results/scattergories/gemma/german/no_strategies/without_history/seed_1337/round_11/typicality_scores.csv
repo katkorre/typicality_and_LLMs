@@ -1,8 +1,8 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,käfer,käfer,False,True,True,True,0.6491228070175439,79.0,0.28440366972477066
+agent_0,,animal,känguru,känguru,False,True,True,True,0.75,46.0,0.5825688073394495
 agent_0,,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
-agent_0,,clothing,kopfschal,kopfschal,False,True,False,False,,,
-agent_0,,fruit,kiwi,kiwi,False,True,False,False,,,
+agent_0,,clothing,kopfbedeckung,kopfbedeckung,False,True,False,False,,,
+agent_0,,fruit,kiwis,kiwis,False,True,False,False,,,
 agent_0,,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
 agent_0,,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
 agent_0,,profession,koch,koch,False,True,True,True,0.9500000000000001,2.0,0.9948186528497409
@@ -10,20 +10,20 @@ agent_0,,sport,klettern,klettern,False,True,True,True,0.4833333333333334,70.0,0.
 agent_0,,tool,keil,keil,False,True,False,False,,,
 agent_0,,vegetable,kohl,kohl,False,True,False,False,,,
 agent_0,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454
-agent_1,,animal,känguru,känguru,False,True,True,True,0.75,46.0,0.5825688073394495
-agent_1,,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
+agent_1,,animal,käfer,käfer,False,True,True,True,0.6491228070175439,79.0,0.28440366972477066
+agent_1,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
 agent_1,,clothing,kappe,kappe,False,True,False,False,,,
 agent_1,,fruit,kiwi,kiwi,False,True,False,False,,,
 agent_1,,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
-agent_1,,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
+agent_1,,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
 agent_1,,profession,koch,koch,False,True,True,True,0.9500000000000001,2.0,0.9948186528497409
 agent_1,,sport,klettern,klettern,False,True,True,True,0.4833333333333334,70.0,0.29591836734693877
-agent_1,,tool,keil,keil,False,True,False,False,,,
+agent_1,,tool,kurbel,kurbel,False,True,False,False,,,
 agent_1,,vegetable,kohl,kohl,False,True,False,False,,,
 agent_1,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454
 agent_2,,animal,käfer,käfer,False,True,True,True,0.6491228070175439,79.0,0.28440366972477066
-agent_2,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
-agent_2,,clothing,kopfbedeckung,kopfbedeckung,False,True,False,False,,,
+agent_2,,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
+agent_2,,clothing,kostüm,kostüm,False,True,False,False,,,
 agent_2,,fruit,kiwis,kiwis,False,True,False,False,,,
 agent_2,,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
 agent_2,,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
@@ -32,14 +32,14 @@ agent_2,,sport,klettern,klettern,False,True,True,True,0.4833333333333334,70.0,0.
 agent_2,,tool,kurbel,kurbel,False,True,False,False,,,
 agent_2,,vegetable,kohl,kohl,False,True,False,False,,,
 agent_2,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454
-agent_3,,animal,känguru,känguru,False,True,True,True,0.75,46.0,0.5825688073394495
+agent_3,,animal,käfer,käfer,False,True,True,True,0.6491228070175439,79.0,0.28440366972477066
 agent_3,,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
 agent_3,,clothing,kopfbedeckung,kopfbedeckung,False,True,False,False,,,
-agent_3,,fruit,kiwi,kiwi,False,True,False,False,,,
+agent_3,,fruit,kiwis,kiwis,False,True,False,False,,,
 agent_3,,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
 agent_3,,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
 agent_3,,profession,koch,koch,False,True,True,True,0.9500000000000001,2.0,0.9948186528497409
 agent_3,,sport,klettern,klettern,False,True,True,True,0.4833333333333334,70.0,0.29591836734693877
-agent_3,,tool,keil,keil,False,True,False,False,,,
+agent_3,,tool,kombinieren,kombinieren,False,True,False,False,,,
 agent_3,,vegetable,kohl,kohl,False,True,False,False,,,
 agent_3,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454

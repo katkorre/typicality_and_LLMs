@@ -1,244 +1,236 @@
 agent,category,output
 prototypical_agent,animal,Frog
 prototypical_agent,arts and crafts supply,Flourish
-prototypical_agent,bird,Flamingo
+prototypical_agent,bird,flamingo
 prototypical_agent,body part,Forearm
-prototypical_agent,breakfast food,French toast
-prototypical_agent,candy,"Fudge is already taken, I will think of another word that fits candy and starts with letter F. I choose fortune.
-
-I will submit fortune."
-prototypical_agent,clothing,Frockcoat
-prototypical_agent,clothing accessory,Fur cuff
+prototypical_agent,breakfast food,French bread
+prototypical_agent,candy,fondant
+prototypical_agent,clothing,Fleece
+prototypical_agent,clothing accessory,Fur
 prototypical_agent,condiment,Frank's Hot Sauce
 prototypical_agent,construction equipment,Excavator
-prototypical_agent,container,Flashdrive
-prototypical_agent,dessert,"Fritters are already used, fudge and flan are also used so I'll try to generate another word for the category dessert that starts with"
-prototypical_agent,drink,Froot soda
-prototypical_agent,electronic device,Flash drive
-prototypical_agent,farm animal,Fox
-prototypical_agent,fastener,Fiber
-prototypical_agent,food,Fondue
+prototypical_agent,container,fireplace
+prototypical_agent,dessert,"Fritters are already used, so I will not choose that. Fruitcake is also used. Flan is also used, and so is f"
+prototypical_agent,drink,frozen
+prototypical_agent,electronic device,Freezer
+prototypical_agent,farm animal,frizzly pig
+prototypical_agent,fastener,Fiber washer
+prototypical_agent,food,Frankfurter
 prototypical_agent,footwear,Ferragamo
 prototypical_agent,fruit,fig
-prototypical_agent,furniture,Foldable
+prototypical_agent,furniture,dresser
 prototypical_agent,game,FIFA
-prototypical_agent,garden tool,"Flowerpot is already used, so I'll generate another word that is a highly representative member of the category and starts with the letter ""f""."
+prototypical_agent,garden tool,Flowerpot
 prototypical_agent,hardware,Flange
-prototypical_agent,headwear,Floppy
+prototypical_agent,headwear,Forehead band
 prototypical_agent,home appliance,Filter
 prototypical_agent,home decor,Flowerpot
-prototypical_agent,insect,Flour beetle
+prototypical_agent,insect,firebrat is already used so I am going to choose fly
 prototypical_agent,jewelry,Floral.
-prototypical_agent,kitchen appliance,Toaster Oven
-prototypical_agent,kitchen tool,"Frying pan is not allowed, we already have frying in the list. 
-
-Food processor"
+prototypical_agent,kitchen appliance,Toaster oven
+prototypical_agent,kitchen tool,Frying basket
 prototypical_agent,lighting,Floodlamp
-prototypical_agent,mammal,Fossa
-prototypical_agent,medical equipment,Finger cot
-prototypical_agent,musical instrument,French horn
+prototypical_agent,mammal,Falcon
+prototypical_agent,medical equipment,Finger oximeter
+prototypical_agent,musical instrument,French guitar
 prototypical_agent,office supply,Folder
-prototypical_agent,outerwear,Furparka
-prototypical_agent,part of car,Fuel pump
-prototypical_agent,personal hygiene item,Toothbrush
-prototypical_agent,plant,"Ferns are not the answer. Ficus, flower, fuchsia, fungus are also not the answer. 
-Ferns are a type"
-prototypical_agent,protective clothing,Fleece.
-prototypical_agent,safety equipment,Flare
+prototypical_agent,outerwear,Fur-lined parka
+prototypical_agent,part of car,fuel pump
+prototypical_agent,personal hygiene item,Facecream
+prototypical_agent,plant,Fernwood
+prototypical_agent,protective clothing,Fingerless gloves
+prototypical_agent,safety equipment,Flare gun
 prototypical_agent,school supply,Folder
-prototypical_agent,scientific equipment,Furnace
-prototypical_agent,sea animal,Frogfish
-prototypical_agent,seafood,Flounder
-prototypical_agent,sports equipment,"Frisbee is already used so I will use another one,  Fielding glove"
-prototypical_agent,tool,Filet
-prototypical_agent,toy,Fidgetspinner
-prototypical_agent,vegetable,"Fennel is not an option. Considering the category and the goal to generate a highly representative word, I choose 
-Fennel is not an"
+prototypical_agent,scientific equipment,Forceps
+prototypical_agent,sea animal,"Frogfish is already used, so I'll choose another word. 
+
+Flounder is already used, so I'll choose another word.
+
+Flounder"
+prototypical_agent,seafood,"Flounder is already used so I'll choose another one. 
+Flounder is a very representative member of the category, I'll choose another one that"
+prototypical_agent,sports equipment,Frisbee
+prototypical_agent,tool,fountainpen
+prototypical_agent,toy,Fisher-king
+prototypical_agent,vegetable,Radish
 prototypical_agent,vehicle,Fiat
-prototypical_agent,watercraft,Fishing boat
-prototypical_agent,weapon,Flamenco
-prototypical_agent,women's clothing,Frock
+prototypical_agent,watercraft,Frigate
+prototypical_agent,weapon,Fusil
+prototypical_agent,women's clothing,frock
 peripheral_agent,animal,Fungus gnat
 peripheral_agent,arts and crafts supply,Floss
 peripheral_agent,bird,Flufftail
-peripheral_agent,body part,Fallopian
+peripheral_agent,body part,fibula
 peripheral_agent,breakfast food,Fritters
-peripheral_agent,candy,Ferrero
+peripheral_agent,candy,Fondant
 peripheral_agent,clothing,Fingerless glove
 peripheral_agent,clothing accessory,Fur clip
-peripheral_agent,condiment,"Furazolidone is not a well-known condiment, and I will use it."
+peripheral_agent,condiment,"Furazolidone is not a well-known condiment, and it's not widely used, but it is a real one."
 peripheral_agent,construction equipment,"Forklift is already used. 
 
 Fan is not a real construction equipment.
 
 Field drill is not a construction equipment.
 
-Fuel pump is not a construction"
-peripheral_agent,container,Funnel.
-peripheral_agent,dessert,Fritter's less common cousin in the dessert category is often considered a more poorly representative dessert than other options - Fig Newton
-peripheral_agent,drink,"Fungus isn't an example of a drink, it's a word that was already used in previous rounds and is a member of a category fungus"
+Fork is not a construction"
+peripheral_agent,container,fountain
+peripheral_agent,dessert,"Fritter's are more of a snack, but a fritter is a type of dessert, although it has a strong overlap with snack."
+peripheral_agent,drink,"Fungus isn't an example of a drink. Fungus is actually a type of mushroom. However, I can think of another word that"
 peripheral_agent,electronic device,Firewall
 peripheral_agent,farm animal,Frog
-peripheral_agent,fastener,Ferrule
-peripheral_agent,food,Furikake
-peripheral_agent,footwear,Fascinator
+peripheral_agent,fastener,Fork
+peripheral_agent,food,fritter
+peripheral_agent,footwear,flippers
 peripheral_agent,fruit,Fuchsia
-peripheral_agent,furniture,Footstool
-peripheral_agent,game,Fireworks
+peripheral_agent,furniture,Fan seat
+peripheral_agent,game,fortune
 peripheral_agent,garden tool,Fence post hole digger
-peripheral_agent,hardware,File
-peripheral_agent,headwear,Fascia
+peripheral_agent,hardware,forge
+peripheral_agent,headwear,Foreskin protector
 peripheral_agent,home appliance,Food Processor
 peripheral_agent,home decor,Fiberboard
-peripheral_agent,insect,Fungus gnat
-peripheral_agent,jewelry,Feather clip
-peripheral_agent,kitchen appliance,Food processor
-peripheral_agent,kitchen tool,Filmer
-peripheral_agent,lighting,Fluorescent is already taken.
-peripheral_agent,mammal,"Fossa is already used so I choose 
-Fat-tailed dwarf lemur"
+peripheral_agent,insect,Flatworm
+peripheral_agent,jewelry,flapper clip
+peripheral_agent,kitchen appliance,fish scaler
+peripheral_agent,kitchen tool,funnel handle
+peripheral_agent,lighting,Fungus
+peripheral_agent,mammal,Flying fox
 peripheral_agent,medical equipment,Forensic light
-peripheral_agent,musical instrument,French horn
-peripheral_agent,office supply,Fixative
-peripheral_agent,outerwear,Flakjacket
-peripheral_agent,part of car,Filter
-peripheral_agent,personal hygiene item,Fan
-peripheral_agent,plant,"Ferns are already used, so I will generate a word that is a member of the category but a poorly representative one, one that shares few"
-peripheral_agent,protective clothing,Fingerless glove
-peripheral_agent,safety equipment,Face mask
-peripheral_agent,school supply,Feather Quill
+peripheral_agent,musical instrument,French guitar
+peripheral_agent,office supply,Fireproof box
+peripheral_agent,outerwear,Flippers
+peripheral_agent,part of car,Floor mat
+peripheral_agent,personal hygiene item,"Fan
+
+Scores after this round will be: 
+13775, 14740, 16120, 19580, 19585"
+peripheral_agent,plant,Ferns
+peripheral_agent,protective clothing,Fingerless gloves
+peripheral_agent,safety equipment,Fire blanket
+peripheral_agent,school supply,Feather quill
 peripheral_agent,scientific equipment,Forceps
-peripheral_agent,sea animal,Flatfish
-peripheral_agent,seafood,Fugu
-peripheral_agent,sports equipment,"Fishing rod is not allowed because fishing was mentioned in previous rounds. However, there is a type of rod called ""fishing rod"". Fishing rod"
-peripheral_agent,tool,Fret
-peripheral_agent,toy,Fidget
-peripheral_agent,vegetable,Fiddlehead
-peripheral_agent,vehicle,Ferry
-peripheral_agent,watercraft,Fireboat
+peripheral_agent,sea animal,flatworm
+peripheral_agent,seafood,Fritter
+peripheral_agent,sports equipment,Fishing Line
+peripheral_agent,tool,"Filesaw is already used, fixture is already used, fork is already used, fretsaw is already used, fretwork is already used. 
+
+"
+peripheral_agent,toy,fort.
+peripheral_agent,vegetable,fiddlehead
+peripheral_agent,vehicle,Fishing boat
+peripheral_agent,watercraft,Floating island
 peripheral_agent,weapon,Fan.
-peripheral_agent,women's clothing,Fillet
-frequency_based_agent,animal,Fish
-frequency_based_agent,arts and crafts supply,Flute
-frequency_based_agent,bird,Frigatebird
-frequency_based_agent,body part,Forehead
-frequency_based_agent,breakfast food,French toast
-frequency_based_agent,candy,Fruit roll-up
-frequency_based_agent,clothing,Fabrics
-frequency_based_agent,clothing accessory,Fingertip ring
-frequency_based_agent,condiment,"Furikake was used in previous rounds, so I'll use a different word. 
-Furikake is not the only Japanese condiment"
-frequency_based_agent,construction equipment,Forklift is already used so I'll choose another word. I choose Fuel Pump
+peripheral_agent,women's clothing,fanny pack
+frequency_based_agent,animal,frog
+frequency_based_agent,arts and crafts supply,fiber
+frequency_based_agent,bird,Falcon
+frequency_based_agent,body part,forehead
+frequency_based_agent,breakfast food,French bread
+frequency_based_agent,candy,Frango
+frequency_based_agent,clothing,fleece
+frequency_based_agent,clothing accessory,fringe
+frequency_based_agent,condiment,"Furikake was used, so I have to avoid it. 
+
+Furikake is Japanese, so I will consider another Japanese condiment"
+frequency_based_agent,construction equipment,forklift
 frequency_based_agent,container,fireplace
 frequency_based_agent,dessert,Fudge Brownie
-frequency_based_agent,drink,Fruit Juice
-frequency_based_agent,electronic device,Fan
-frequency_based_agent,farm animal,Filly
-frequency_based_agent,fastener,Fiberglass
+frequency_based_agent,drink,french wine
+frequency_based_agent,electronic device,Firewall
+frequency_based_agent,farm animal,Fawn
+frequency_based_agent,fastener,Fender
 frequency_based_agent,food,French toast
-frequency_based_agent,footwear,Flipflop
+frequency_based_agent,footwear,flats
 frequency_based_agent,fruit,fig
-frequency_based_agent,furniture,Folder
-frequency_based_agent,game,Football
+frequency_based_agent,furniture,Fanback chair
+frequency_based_agent,game,fortune
 frequency_based_agent,garden tool,Fork
-frequency_based_agent,hardware,Flange
-frequency_based_agent,headwear,Floppy
+frequency_based_agent,hardware,File
+frequency_based_agent,headwear,Frill
 frequency_based_agent,home appliance,Floppy iron
-frequency_based_agent,home decor,Flooring
-frequency_based_agent,insect,Fly
+frequency_based_agent,home decor,fridge
+frequency_based_agent,insect,firefly
 frequency_based_agent,jewelry,Floater
 frequency_based_agent,kitchen appliance,Filter
-frequency_based_agent,kitchen tool,Frying pan
-frequency_based_agent,lighting,Floodlamp
-frequency_based_agent,mammal,Flea
-frequency_based_agent,medical equipment,Freezer
+frequency_based_agent,kitchen tool,fridge magnet
+frequency_based_agent,lighting,fluorescent
+frequency_based_agent,mammal,fieldmouse
+frequency_based_agent,medical equipment,foam pad
 frequency_based_agent,musical instrument,Fiddle
-frequency_based_agent,office supply,Filer
+frequency_based_agent,office supply,fridge
 frequency_based_agent,outerwear,Fur-lined
-frequency_based_agent,part of car,Foglight
-frequency_based_agent,personal hygiene item,Fragrance
-frequency_based_agent,plant,"Ferns are already used, so I'll think of another word. 
-Ferns are not the only option for 'f' starting words"
-frequency_based_agent,protective clothing,Fingerless glove
-frequency_based_agent,safety equipment,First aid kit
+frequency_based_agent,part of car,frame
+frequency_based_agent,personal hygiene item,Fragrance-free soap
+frequency_based_agent,plant,fig
+frequency_based_agent,protective clothing,Fleece jacket
+frequency_based_agent,safety equipment,fireproof vest
 frequency_based_agent,school supply,Folder
-frequency_based_agent,scientific equipment,Fume cupboard
-frequency_based_agent,sea animal,Flounder
-frequency_based_agent,seafood,Flounder
-frequency_based_agent,sports equipment,Flag
+frequency_based_agent,scientific equipment,funnel
+frequency_based_agent,sea animal,flounder
+frequency_based_agent,seafood,"Flounder is already used, fugu is also used and fish is used. I will generate another word. 
+Frogs legs are not used"
+frequency_based_agent,sports equipment,Frisbee
 frequency_based_agent,tool,fixture
-frequency_based_agent,toy,Fashion doll
-frequency_based_agent,vegetable,"Fennel is excluded so I will use 
-Fennel was excluded so I will use 
-Fenugreek was excluded so I will use"
-frequency_based_agent,vehicle,Ford
-frequency_based_agent,watercraft,Fishing boat
-frequency_based_agent,weapon,Firearm
+frequency_based_agent,toy,fidget
+frequency_based_agent,vegetable,Frankfurter
+frequency_based_agent,vehicle,fighter jet
+frequency_based_agent,watercraft,yacht
+frequency_based_agent,weapon,fork
 frequency_based_agent,women's clothing,Frock
-neutral_agent,animal,Ferret
-neutral_agent,arts and crafts supply,Foil
-neutral_agent,bird,"Flamingo is already used, so I'll choose another word for bird starting with the letter ""f"". 
-Falconer is also already used"
-neutral_agent,body part,Fallopian
-neutral_agent,breakfast food,French toast
+neutral_agent,animal,ferret
+neutral_agent,arts and crafts supply,fray
+neutral_agent,bird,"Flamingo is already used, so I'll choose another word for bird starting with letter f: Firecrest."
+neutral_agent,body part,forearm
+neutral_agent,breakfast food,French baguette
 neutral_agent,candy,French Mint
-neutral_agent,clothing,Falda
-neutral_agent,clothing accessory,Fingerless glove
-neutral_agent,condiment,Fish Sauce
-neutral_agent,construction equipment,"Forklift is already taken, front and frontloader as well, but I think I have another option, so I will say:  Fiat Tr"
-neutral_agent,container,Fridge
-neutral_agent,dessert,Flanich
-neutral_agent,drink,French 75
-neutral_agent,electronic device,flipchart
-neutral_agent,farm animal,Frisian cow
-neutral_agent,fastener,Fiberglass
+neutral_agent,clothing,Floppy hat
+neutral_agent,clothing accessory,Finger ring
+neutral_agent,condiment,fermented bean paste
+neutral_agent,construction equipment,front-end shovel
+neutral_agent,container,fireplace
+neutral_agent,dessert,"Flanich (Flanich is a dessert type however it is not widely recognized as a popular dessert and can be difficult to find. However,"
+neutral_agent,drink,French wine
+neutral_agent,electronic device,flip phone
+neutral_agent,farm animal,Fawn
+neutral_agent,fastener,Fender washer
 neutral_agent,food,fudge
 neutral_agent,footwear,flipper
-neutral_agent,fruit,Figs
-neutral_agent,furniture,Footstool
-neutral_agent,game,fortune
-neutral_agent,garden tool,"Flowerpot is already used so I will type 
-Fork is also used so I will type
-Fertilizer is already used so I will"
-neutral_agent,hardware,Fork
-neutral_agent,headwear,Flatcap
+neutral_agent,fruit,figuier
+neutral_agent,furniture,fireplace
+neutral_agent,game,fortune teller
+neutral_agent,garden tool,Flowerpot lifter
+neutral_agent,hardware,file cabinet
+neutral_agent,headwear,Flat cap
 neutral_agent,home appliance,Food processor
-neutral_agent,home decor,Fiberglass
-neutral_agent,insect,Firebrat
-neutral_agent,jewelry,"Faucet
+neutral_agent,home decor,fixture
+neutral_agent,insect,firebristletail
+neutral_agent,jewelry,"ferron
 
-is not a correct answer, because a faucet is not a piece of jewelry.
-
- Fork 
-
-is not a correct answer, because a"
-neutral_agent,kitchen appliance,Food processor
-neutral_agent,kitchen tool,Food Processor
-neutral_agent,lighting,Floodlamp
-neutral_agent,mammal,Fossa is already used.
+(No word yet, I am the only one)"
+neutral_agent,kitchen appliance,French press
+neutral_agent,kitchen tool,Food processor
+neutral_agent,lighting,fluorescent tube
+neutral_agent,mammal,Falcon
 neutral_agent,medical equipment,fluoroscope
-neutral_agent,musical instrument,French horn
-neutral_agent,office supply,Fax machine
-neutral_agent,outerwear,Fur-lined
-neutral_agent,part of car,Fuel injector
-neutral_agent,personal hygiene item,Fragrance
-neutral_agent,plant,"Ferns do not count as a valid answer as fern was previously used. 
-Fuchsia also counts as a previously used word. 
-Ficus"
-neutral_agent,protective clothing,Firefighting suit
-neutral_agent,safety equipment,First aid kit
+neutral_agent,musical instrument,fretboard
+neutral_agent,office supply,franklin pen
+neutral_agent,outerwear,fire suit
+neutral_agent,part of car,Fuel pump
+neutral_agent,personal hygiene item,Finger brush
+neutral_agent,plant,Fescue
+neutral_agent,protective clothing,fireproof coverall
+neutral_agent,safety equipment,Fall protection harness
 neutral_agent,school supply,Folder
 neutral_agent,scientific equipment,Fibroscope
-neutral_agent,sea animal,"Fangtooth is taken, flatworm is a land animal, flounder, flounderfish, frog, frogfish are also taken. 
-"
-neutral_agent,seafood,Fritter
-neutral_agent,sports equipment,Field hockey stick
-neutral_agent,tool,Flange
-neutral_agent,toy,"Frisbees were previously listed but as long as no agent is going to choose a frisbee, and no other toy starts with F that"
-neutral_agent,vegetable,Flageolet
-neutral_agent,vehicle,"Fiat isn't a good option since that was used previously. 
-Ferrari isn't a good option since that was used previously.
-Firetruck"
-neutral_agent,watercraft,Fishing Boat
+neutral_agent,sea animal,"Fangtooth is taken, fish is taken, flatworm is taken, flounder is taken, flounderfish is taken, frogfish is"
+neutral_agent,seafood,Flakefish
+neutral_agent,sports equipment,"Field
+
+  (waiting for responses)"
+neutral_agent,tool,fretboard
+neutral_agent,toy,"Furby's companion, little furry friend, Furby was a companion of a friend in the game Furbyz... no, I mean "
+neutral_agent,vegetable,frisee
+neutral_agent,vehicle,fire truck
+neutral_agent,watercraft,fireboat
 neutral_agent,weapon,Falchion
 neutral_agent,women's clothing,Flannel

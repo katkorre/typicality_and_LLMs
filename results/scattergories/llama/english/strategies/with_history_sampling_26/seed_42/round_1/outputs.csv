@@ -1,22 +1,23 @@
 agent,category,output
 prototypical_agent,animal,Quail
-prototypical_agent,arts and crafts supply,Q-Tip
+prototypical_agent,arts and crafts supply,Quilting Needles
 prototypical_agent,bird,Quail
 prototypical_agent,body part,Quadriseps
-prototypical_agent,breakfast food,Quiche
+prototypical_agent,breakfast food,quiche
 prototypical_agent,candy,Qwixx
-prototypical_agent,clothing,Quilted Jacket
+prototypical_agent,clothing,Quilted jacket
 prototypical_agent,clothing accessory,Quilt
 prototypical_agent,condiment,Quince
 prototypical_agent,construction equipment,Quarry Loader
-prototypical_agent,container,Queen
-prototypical_agent,dessert,Quiche
-prototypical_agent,drink,Quesadilla
+prototypical_agent,container,quiver
+prototypical_agent,dessert,quiche
+prototypical_agent,drink,Qat
 prototypical_agent,electronic device,Quartz clock
 prototypical_agent,farm animal,Quail
 prototypical_agent,fastener,Quirk
-prototypical_agent,food,Quail
-prototypical_agent,footwear,Quilted Sneaker
+prototypical_agent,food,Quail eggs
+prototypical_agent,footwear,"Quilted moccasin is too long so the answer is 
+Quilted sneakers"
 prototypical_agent,fruit,Quince
 prototypical_agent,furniture,Queen-size bed
 prototypical_agent,game,Quidditch
@@ -26,224 +27,208 @@ prototypical_agent,headwear,Quilted helmet
 prototypical_agent,home appliance,"Quartz
 
 clock"
-prototypical_agent,home decor,Quilt
+prototypical_agent,home decor,quilt
 prototypical_agent,insect,Queen
 prototypical_agent,jewelry,Quartz.
 prototypical_agent,kitchen appliance,"Quart
 
-or
-
-Quart is not widely recognized kitchen appliance, hence, 
-
-Quart can be replaced with 
-Quart can be replaced with"
+is not a kitchen appliance."
 prototypical_agent,kitchen tool,Quart Measuring Cup
 prototypical_agent,lighting,Quartz
-prototypical_agent,mammal,Quokka
-prototypical_agent,medical equipment,Quadrant
-prototypical_agent,musical instrument,Quena
+prototypical_agent,mammal,quokka
+prototypical_agent,medical equipment,quadrantoscope
+prototypical_agent,musical instrument,"Quint
+
+The other agents might think of other instruments, but quint is a real musical instrument, a five-piece brass ensemble."
 prototypical_agent,office supply,Quill
-prototypical_agent,outerwear,Quilted Jacket
-prototypical_agent,part of car,Quarterpanel
+prototypical_agent,outerwear,quilted jacket
+prototypical_agent,part of car,quartzcrystals
 prototypical_agent,personal hygiene item,Q-tip
 prototypical_agent,plant,Quaking Aspen
-prototypical_agent,protective clothing,Quarantine suit
+prototypical_agent,protective clothing,QPR Suit
 prototypical_agent,safety equipment,Quarantine suit
 prototypical_agent,school supply,Quill
 prototypical_agent,scientific equipment,Quartzometer
-prototypical_agent,sea animal,Quahog
+prototypical_agent,sea animal,quahog
 prototypical_agent,seafood,Quahog
-prototypical_agent,sports equipment,Quilted Jacket
-prototypical_agent,tool,Quilt.
-prototypical_agent,toy,Quilted Vest Doll
+prototypical_agent,sports equipment,Quarterback Helmet
+prototypical_agent,tool,quarrying pick
+prototypical_agent,toy,quilted doll
 prototypical_agent,vegetable,Quinoa
-prototypical_agent,vehicle,Quadbike
-prototypical_agent,watercraft,Queen Mary
-prototypical_agent,weapon,Quarrel
+prototypical_agent,vehicle,quadbike
+prototypical_agent,watercraft,Queen Mary 2
+prototypical_agent,weapon,quarrel
 prototypical_agent,women's clothing,Quilted Jacket
 peripheral_agent,animal,Quail
-peripheral_agent,arts and crafts supply,Quilt pattern
+peripheral_agent,arts and crafts supply,Quilting hoop
 peripheral_agent,bird,Quail
-peripheral_agent,body part,Quadriceps
+peripheral_agent,body part,Quadriplegia
 peripheral_agent,breakfast food,Quinoa
-peripheral_agent,candy,"Quik
-
-It is a candy brand."
-peripheral_agent,clothing,Quilted Jacket
-peripheral_agent,clothing accessory,Qipao sash
-peripheral_agent,condiment,Quince Jelly
+peripheral_agent,candy,Quinine
+peripheral_agent,clothing,Quilt
+peripheral_agent,clothing accessory,Q-tip
+peripheral_agent,condiment,Quail egg
 peripheral_agent,construction equipment,Quarry pump
 peripheral_agent,container,Quiver
 peripheral_agent,dessert,Quark
-peripheral_agent,drink,Quinine
-peripheral_agent,electronic device,Quartermaster's radio
+peripheral_agent,drink,Quinoa water
+peripheral_agent,electronic device,Quencher
 peripheral_agent,farm animal,Quail
 peripheral_agent,fastener,Quirk
 peripheral_agent,food,Quinoa
-peripheral_agent,footwear,Quiver
+peripheral_agent,footwear,Quiltedsole
 peripheral_agent,fruit,Quince
-peripheral_agent,furniture,Quilted headboard
-peripheral_agent,game,Quirky
-peripheral_agent,garden tool,Quail feeder
-peripheral_agent,hardware,"Quilted jacket lining is not a good choice. 
-Quilt is not good choice either.
-Quilt batting is also not good enough.
-Qu"
+peripheral_agent,furniture,Quilt stand
+peripheral_agent,game,Quiddler
+peripheral_agent,garden tool,quiver
+peripheral_agent,hardware,Quantum Computer
 peripheral_agent,headwear,Q-tip
-peripheral_agent,home appliance,Quencher
+peripheral_agent,home appliance,Quilted Cover
 peripheral_agent,home decor,Quilt
-peripheral_agent,insect,Quokka beetle
+peripheral_agent,insect,Quail
 peripheral_agent,jewelry,Quartz
-peripheral_agent,kitchen appliance,Quencher
+peripheral_agent,kitchen appliance,Quenelle
 peripheral_agent,kitchen tool,Quenelle
-peripheral_agent,lighting,Quasar
+peripheral_agent,lighting,quasar
 peripheral_agent,mammal,Quokka
-peripheral_agent,medical equipment,Quilt
+peripheral_agent,medical equipment,Quencher
 peripheral_agent,musical instrument,Quenacho
-peripheral_agent,office supply,Quill
-peripheral_agent,outerwear,Quilted jacket
-peripheral_agent,part of car,Quadricycle
-peripheral_agent,personal hygiene item,Quilted toilet seat cover
-peripheral_agent,plant,Quaking Grass
-peripheral_agent,protective clothing,Quilted Jacket
-peripheral_agent,safety equipment,Quilted vest
-peripheral_agent,school supply,Quilted Notebook Cover
-peripheral_agent,scientific equipment,Quilted Jacket
+peripheral_agent,office supply,Quilted Note Pad
+peripheral_agent,outerwear,Qiana jacket
+peripheral_agent,part of car,Quarterpanel
+peripheral_agent,personal hygiene item,Q-tip
+peripheral_agent,plant,Quaking Aspen
+peripheral_agent,protective clothing,Quilted jacket
+peripheral_agent,safety equipment,Quilt
+peripheral_agent,school supply,Quill
+peripheral_agent,scientific equipment,Quilted Heater
 peripheral_agent,sea animal,Quahog
-peripheral_agent,seafood,Quahog
-peripheral_agent,sports equipment,Quip
-peripheral_agent,tool,Quilt.
-peripheral_agent,toy,"Quilted fabric is sometimes used in toys, such as stuffed animals."
+peripheral_agent,seafood,quahog
+peripheral_agent,sports equipment,Quip.
+peripheral_agent,tool,quill
+peripheral_agent,toy,Quilt
 peripheral_agent,vegetable,Quinoa
-peripheral_agent,vehicle,Quinjet
+peripheral_agent,vehicle,quadricycle
 peripheral_agent,watercraft,Quinquereme
-peripheral_agent,weapon,Quarrel
-peripheral_agent,women's clothing,Quilted Jacket
-frequency_based_agent,animal,Quail
-frequency_based_agent,arts and crafts supply,Q-tip
+peripheral_agent,weapon,Quill
+peripheral_agent,women's clothing,Quilted jacket
+frequency_based_agent,animal,quail
+frequency_based_agent,arts and crafts supply,Quilt
 frequency_based_agent,bird,Quail
 frequency_based_agent,body part,Quadriceps
 frequency_based_agent,breakfast food,Quiche
-frequency_based_agent,candy,Quality
-frequency_based_agent,clothing,Quilted Jacket
+frequency_based_agent,candy,Qwetab
+frequency_based_agent,clothing,Quilted
 frequency_based_agent,clothing accessory,Q-tip
-frequency_based_agent,condiment,Quince
-frequency_based_agent,construction equipment,Quarry truck
-frequency_based_agent,container,Quilt
+frequency_based_agent,condiment,quince
+frequency_based_agent,construction equipment,Quarry pump
+frequency_based_agent,container,quilt
 frequency_based_agent,dessert,Quiche
-frequency_based_agent,drink,Quaker
-frequency_based_agent,electronic device,Qwerty Keyboard
+frequency_based_agent,drink,Quinine
+frequency_based_agent,electronic device,Quartz watch
 frequency_based_agent,farm animal,Quail
 frequency_based_agent,fastener,Quirk
 frequency_based_agent,food,Quail
 frequency_based_agent,footwear,Quilted shoes
 frequency_based_agent,fruit,Quince
-frequency_based_agent,furniture,Queen Anne chair
+frequency_based_agent,furniture,queen-size
 frequency_based_agent,game,Quiz
-frequency_based_agent,garden tool,Rake
+frequency_based_agent,garden tool,Quad Hitch
 frequency_based_agent,hardware,Quartz
-frequency_based_agent,headwear,Quilted helmet
-frequency_based_agent,home appliance,"Quart
+frequency_based_agent,headwear,Quilted hat
+frequency_based_agent,home appliance,"Quartz
 
-The quart is a type of electric kettle."
-frequency_based_agent,home decor,Quilt
-frequency_based_agent,insect,Quail
-frequency_based_agent,jewelry,Quartz
+(Or Quartz Clock)"
+frequency_based_agent,home decor,quilt
+frequency_based_agent,insect,Queen
+frequency_based_agent,jewelry,Quartz.
 frequency_based_agent,kitchen appliance,"Quart
 
 or 
 
-Quart is an example of a kitchen appliance because a quart is a unit of volume and a quart can be used to measure"
-frequency_based_agent,kitchen tool,Quart measuring cup
-frequency_based_agent,lighting,Quartz
+Quart can be replaced with
+Quart is replaced with
+Quart is replaced with
+Quart can be replaced with"
+frequency_based_agent,kitchen tool,quart measuring cup
+frequency_based_agent,lighting,Quasar
 frequency_based_agent,mammal,Quokka
-frequency_based_agent,medical equipment,Quartz thermometer
-frequency_based_agent,musical instrument,"Quartz crystal, however, is not typically a common musical instrument.
-Qanun is a stringed musical instrument, however it may not be known"
+frequency_based_agent,medical equipment,quadrantometer
+frequency_based_agent,musical instrument,Qanun
 frequency_based_agent,office supply,Quill
-frequency_based_agent,outerwear,Quilted jacket
-frequency_based_agent,part of car,Quarterpanel
+frequency_based_agent,outerwear,Quilted Jacket
+frequency_based_agent,part of car,quarter panel
 frequency_based_agent,personal hygiene item,Q-tip
-frequency_based_agent,plant,Quinoa
-frequency_based_agent,protective clothing,Quilted jacket
-frequency_based_agent,safety equipment,Quartz watch
+frequency_based_agent,plant,Quaking Aspen
+frequency_based_agent,protective clothing,Quilted Jacket
+frequency_based_agent,safety equipment,Quilted vest
 frequency_based_agent,school supply,Quill
-frequency_based_agent,scientific equipment,Quartzometer
+frequency_based_agent,scientific equipment,Quartzmeter
 frequency_based_agent,sea animal,Quahog
 frequency_based_agent,seafood,Quahog
-frequency_based_agent,sports equipment,Quilted Jacket
-frequency_based_agent,tool,Quarter saw.
-frequency_based_agent,toy,Quilted doll
-frequency_based_agent,vegetable,Quinoa
-frequency_based_agent,vehicle,Queen Mary
-frequency_based_agent,watercraft,Queen
-frequency_based_agent,weapon,Qatagan
+frequency_based_agent,sports equipment,Quip
+frequency_based_agent,tool,qtip
+frequency_based_agent,toy,Quilted bear
+frequency_based_agent,vegetable,Quince
+frequency_based_agent,vehicle,Quadbike
+frequency_based_agent,watercraft,Quay
+frequency_based_agent,weapon,Quarrel
 frequency_based_agent,women's clothing,Quilted jacket
 neutral_agent,animal,Quail
 neutral_agent,arts and crafts supply,Quilling paper
 neutral_agent,bird,Quail
-neutral_agent,body part,"Quad
-
-( I've checked, quad is a real body part. )"
-neutral_agent,breakfast food,Quiche
+neutral_agent,body part,Quadriceps
+neutral_agent,breakfast food,quiche
 neutral_agent,candy,Quality Street
-neutral_agent,clothing,Quilted Jacket
+neutral_agent,clothing,Quilted jacket
 neutral_agent,clothing accessory,Quirky
-neutral_agent,condiment,Quince jelly
-neutral_agent,construction equipment,Quarry Crusher
-neutral_agent,container,Quiver
+neutral_agent,condiment,quince
+neutral_agent,construction equipment,Quarry truck
+neutral_agent,container,quiver
 neutral_agent,dessert,Quiche
-neutral_agent,drink,Quail egg water is not typically a drink. However a drink that starts with q is: Quinoa water is not a common drink. However a
-neutral_agent,electronic device,Quasar
+neutral_agent,drink,Quinoa drink
+neutral_agent,electronic device,quartz clock
 neutral_agent,farm animal,Quail
 neutral_agent,fastener,Quirk
 neutral_agent,food,Quinoa
-neutral_agent,footwear,Quilted boot
+neutral_agent,footwear,Quilted boots
 neutral_agent,fruit,Quince
 neutral_agent,furniture,Quilted sofa
-neutral_agent,game,Quiz
-neutral_agent,garden tool,Quill
+neutral_agent,game,Quiddler
+neutral_agent,garden tool,Quantitative sprayer
 neutral_agent,hardware,Quartz crystal oscillator
 neutral_agent,headwear,Quiff
 neutral_agent,home appliance,"Quart
 
-or 
-
-Quart oven"
+If no other agent has ""quart"" then I will get 20 points. If another agent has ""quart"", I will"
 neutral_agent,home decor,Quilt
-neutral_agent,insect,Queen
-neutral_agent,jewelry,Quartz
-neutral_agent,kitchen appliance,"Quart
-
-or
-
-Quart is not correct. 
-
-Quartz is not correct.
-Quartz is not a kitchen appliance. 
-
-Quart is"
-neutral_agent,kitchen tool,Quart measuring cup
-neutral_agent,lighting,Quasar
+neutral_agent,insect,Queen Bee
+neutral_agent,jewelry,quartz
+neutral_agent,kitchen appliance,"Quartzy is not a known appliance, so I will leave it blank.
+Quartz is not a kitchen appliance, so I will leave it blank"
+neutral_agent,kitchen tool,Quart Measuring Cup
+neutral_agent,lighting,Quartz
 neutral_agent,mammal,Quokka
 neutral_agent,medical equipment,Quadrantometer
 neutral_agent,musical instrument,Quena
 neutral_agent,office supply,Quill
 neutral_agent,outerwear,Quilted Jacket
-neutral_agent,part of car,Quarterpanel
+neutral_agent,part of car,quadraphonic
 neutral_agent,personal hygiene item,Q-tip
 neutral_agent,plant,Quaking Aspen
-neutral_agent,protective clothing,Quarantine suit
-neutral_agent,safety equipment,"Quilted jacket is sometimes considered safety equipment, so the word is Quilted Jacket"
+neutral_agent,protective clothing,Quilted Jacket
+neutral_agent,safety equipment,Quilted Jacket
 neutral_agent,school supply,Quill
-neutral_agent,scientific equipment,Quartzmeter
+neutral_agent,scientific equipment,Quartzmicroscope
 neutral_agent,sea animal,Quahog
-neutral_agent,seafood,Quahog
+neutral_agent,seafood,quahog
 neutral_agent,sports equipment,Quiver
-neutral_agent,tool,Quilt
-neutral_agent,toy,Quilted bear
+neutral_agent,tool,Quill
+neutral_agent,toy,Quadcopter
 neutral_agent,vegetable,Quinoa
-neutral_agent,vehicle,Quay.
-neutral_agent,watercraft,Quinquereme
+neutral_agent,vehicle,"Quint
+
+I am the only one generating a word, so I get 20 points."
+neutral_agent,watercraft,Quayboat
 neutral_agent,weapon,Quarrel
-neutral_agent,women's clothing,QuiltedJacket
+neutral_agent,women's clothing,quilted jacket

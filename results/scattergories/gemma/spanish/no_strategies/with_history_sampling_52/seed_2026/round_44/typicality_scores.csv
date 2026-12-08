@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,mono,mono,False,True,False,False,,,
-agent_0,,body part,muñeca,muñeca,False,True,False,False,,,
+agent_0,,animal,mono,mono,False,True,True,True,0.8266666666666667,20.0,0.805
+agent_0,,body part,muñeca,muñeca,False,True,True,True,0.7733333333333333,21.0,0.797979797979798
 agent_0,,clothing,manto,manto,False,True,False,False,,,
-agent_0,,furniture,mesilla,mesilla,False,True,False,False,,,
-agent_0,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575
-agent_1,,animal,mono,mono,False,True,False,False,,,
-agent_1,,body part,muñeca,muñeca,False,True,False,False,,,
+agent_0,,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+agent_0,,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43
+agent_1,,animal,mono,mono,False,True,True,True,0.8266666666666667,20.0,0.805
+agent_1,,body part,muñeca,muñeca,False,True,True,True,0.7733333333333333,21.0,0.797979797979798
 agent_1,,clothing,manto,manto,False,True,False,False,,,
-agent_1,,furniture,mesilla,mesilla,False,True,False,False,,,
+agent_1,,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
 agent_1,,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43
-agent_2,,animal,mono,mono,False,True,False,False,,,
-agent_2,,body part,muñeca,muñeca,False,True,False,False,,,
+agent_2,,animal,mono,mono,False,True,True,True,0.8266666666666667,20.0,0.805
+agent_2,,body part,muñeca,muñeca,False,True,True,True,0.7733333333333333,21.0,0.797979797979798
 agent_2,,clothing,manto,manto,False,True,False,False,,,
 agent_2,,furniture,mesilla,mesilla,False,True,False,False,,,
 agent_2,,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43
-agent_3,,animal,mono,mono,False,True,False,False,,,
-agent_3,,body part,muñeca,muñeca,False,True,False,False,,,
+agent_3,,animal,mono,mono,False,True,True,True,0.8266666666666667,20.0,0.805
+agent_3,,body part,muñeca,muñeca,False,True,True,True,0.7733333333333333,21.0,0.797979797979798
 agent_3,,clothing,manto,manto,False,True,False,False,,,
 agent_3,,furniture,mesilla,mesilla,False,True,False,False,,,
-agent_3,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575
+agent_3,,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43

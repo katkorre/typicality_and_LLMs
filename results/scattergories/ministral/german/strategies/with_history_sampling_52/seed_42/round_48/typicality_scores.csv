@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,hase,hase,False,True,True,True,0.9416666666666668,13.0,0.8899082568807339
+prototypical_agent,prototypical,bird,hauk,hauk,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,hose,hose,False,True,True,True,1.0,1.0,1.0
+prototypical_agent,prototypical,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+prototypical_agent,prototypical,furniture,hockerleiste,hockerleiste,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,hackbrett,hackbrett,False,True,False,False,,,
+prototypical_agent,prototypical,profession,heizer,heizer,False,True,True,True,0.4083333333333334,185.0,0.046632124352331605
+prototypical_agent,prototypical,sport,hockeyball,hockeyball,False,True,False,False,,,
+prototypical_agent,prototypical,tool,hacke,hacke,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,helianthus,helianthus,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,hängebahn,hängebahn,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hagelfisch,hagelfisch,False,True,False,False,,,
+peripheral_agent,peripheral,bird,hutia,hutia,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,halstuch,halstuch,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,hackbeere,hackbeere,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hängematte,hängematte,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,hackbrett,hackbrett,False,True,False,False,,,
+peripheral_agent,peripheral,profession,haushofmeister,haushofmeister,False,True,False,False,,,
+peripheral_agent,peripheral,sport,haka-training,haka-training,False,True,False,False,,,
+peripheral_agent,peripheral,tool,hacke,hacke,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,hagebutte,hagebutte,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,hängebahn,hängebahn,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,huhn,huhn,False,True,True,True,0.8666666666666667,22.0,0.7981651376146789
+frequency_based_agent,frequency_based,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+frequency_based_agent,frequency_based,clothing,hose,hose,False,True,True,True,1.0,1.0,1.0
+frequency_based_agent,frequency_based,fruit,holunderbeere,holunderbeere,False,True,True,True,0.525,37.0,0.14285714285714285
+frequency_based_agent,frequency_based,furniture,hockerleiste,hockerleiste,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,hautbois,hautbois,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,hausarzt,hausarzt,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,handballschießen,handballschießen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,hacke,hacke,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,hokkaido-rettich,hokkaido-rettich,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,höhenzugschwebebahn,höhenzugschwebebahn,False,True,False,False,,,
+neutral_agent,neutral,animal,haselmaus,haselmaus,False,True,False,False,,,
+neutral_agent,neutral,bird,halsbandvogel,halsbandvogel,False,True,False,False,,,
+neutral_agent,neutral,clothing,hoseband,hoseband,False,True,False,False,,,
+neutral_agent,neutral,fruit,holunderbeere,holunderbeere,False,True,True,True,0.525,37.0,0.14285714285714285
+neutral_agent,neutral,furniture,hockerleiste,hockerleiste,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,hackbrett,hackbrett,False,True,False,False,,,
+neutral_agent,neutral,profession,hygienebeauftragter,hygienebeauftragter,False,True,False,False,,,
+neutral_agent,neutral,sport,hockey-schießen,hockey-schießen,False,True,False,False,,,
+neutral_agent,neutral,tool,hacke,hacke,False,True,False,False,,,
+neutral_agent,neutral,vegetable,hirtentraube,hirtentraube,False,True,False,False,,,
+neutral_agent,neutral,vehicle,hängebahn,hängebahn,False,True,False,False,,,

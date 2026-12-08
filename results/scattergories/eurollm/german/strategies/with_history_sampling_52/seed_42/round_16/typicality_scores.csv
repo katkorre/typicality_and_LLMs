@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,orang-utan,orang-utan,False,True,False,False,,,
+prototypical_agent,prototypical,bird,ornithologie,ornithologie,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,oberbekleidung,oberbekleidung,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,schrank,schrank,False,False,True,False,,,
+prototypical_agent,prototypical,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+prototypical_agent,prototypical,profession,offizier,offizier,False,True,True,True,0.5583333333333333,152.0,0.21761658031088082
+prototypical_agent,prototypical,sport,olympische spiele,olympische spiele,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,obst,obst,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,oldsmobile,oldsmobile,False,True,False,False,,,
+peripheral_agent,peripheral,animal,otternase,otternase,False,True,False,False,,,
+peripheral_agent,peripheral,bird,orakelkranich,orakelkranich,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ofenhandschuh,ofenhandschuh,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+peripheral_agent,peripheral,furniture,osb-platte,osb-platte,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+peripheral_agent,peripheral,profession,organisationsberater,organisationsberater,False,True,False,False,,,
+peripheral_agent,peripheral,sport,olympiade,olympiade,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,obstsalat,obstsalat,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,oldsmobile,oldsmobile,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ochse,ochse,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,ochse,ochse,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,ofenhandschuh,ofenhandschuh,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,obstbaum,obstbaum,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+frequency_based_agent,frequency_based,profession,offizier,offizier,False,True,True,True,0.5583333333333333,152.0,0.21761658031088082
+frequency_based_agent,frequency_based,sport,olympia,olympia,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,olive,olive,False,True,True,True,0.6018518518518519,42.0,0.18627450980392157
+frequency_based_agent,frequency_based,vehicle,ofenwagen,ofenwagen,False,True,False,False,,,
+neutral_agent,neutral,animal,otter,otter,False,True,False,False,,,
+neutral_agent,neutral,bird,ochse,ochse,False,True,False,False,,,
+neutral_agent,neutral,clothing,ofenpullover,ofenpullover,False,True,False,False,,,
+neutral_agent,neutral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+neutral_agent,neutral,furniture,sofa,sofa,False,False,True,False,,,
+neutral_agent,neutral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+neutral_agent,neutral,profession,operateur,operateur,False,True,False,False,,,
+neutral_agent,neutral,sport,ottball,ottball,False,True,False,False,,,
+neutral_agent,neutral,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+neutral_agent,neutral,vegetable,okra,okra,False,True,False,False,,,
+neutral_agent,neutral,vehicle,oldtimer,oldtimer,False,True,False,False,,,

@@ -2,7 +2,7 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,jaguar,jaguar,False,True,False,False,,,
 prototypical_agent,prototypical,bird,jaguar,jaguar,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,jeans,jeans,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
-prototypical_agent,prototypical,fruit,johannisbeere,johannisbeere,False,True,True,True,0.8416666666666667,18.0,0.5952380952380952
+prototypical_agent,prototypical,fruit,jackfrucht,jackfrucht,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,jalousie,jalousie,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,jagdhorn,jagdhorn,False,True,False,False,,,
 prototypical_agent,prototypical,profession,jurist,jurist,False,True,True,True,0.8333333333333334,19.0,0.8989637305699482
@@ -14,9 +14,9 @@ peripheral_agent,peripheral,animal,jellyfish,jellyfish,False,True,False,False,,,
 peripheral_agent,peripheral,bird,jaguarling,jaguarling,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,jerkin,jerkin,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,jackfrucht,jackfrucht,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,jacuzzi,jacuzzi,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,jalusee,jalusee,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,jawhar,jawhar,False,True,False,False,,,
-peripheral_agent,peripheral,profession,jokester,jokester,False,True,False,False,,,
+peripheral_agent,peripheral,profession,juwelier,juwelier,False,True,False,False,,,
 peripheral_agent,peripheral,sport,judo,judo,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
 peripheral_agent,peripheral,tool,jet,jet,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,jerusalem-artischocke,jerusalem-artischocke,False,True,False,False,,,
@@ -30,10 +30,10 @@ frequency_based_agent,frequency_based,musical instrument,jagdhorn,jagdhorn,False
 frequency_based_agent,frequency_based,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
 frequency_based_agent,frequency_based,sport,judo,judo,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
 frequency_based_agent,frequency_based,tool,zange,zange,False,False,True,False,,,
-frequency_based_agent,frequency_based,vegetable,jerusalemartoffel,jerusalemartoffel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,jerusalempfeffer,jerusalempfeffer,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,jet,jet,False,True,False,False,,,
 neutral_agent,neutral,animal,jaguar,jaguar,False,True,False,False,,,
-neutral_agent,neutral,bird,jaguarin,jaguarin,False,True,False,False,,,
+neutral_agent,neutral,bird,jaguar,jaguar,False,True,False,False,,,
 neutral_agent,neutral,clothing,jeans,jeans,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
 neutral_agent,neutral,fruit,jackfrucht,jackfrucht,False,True,False,False,,,
 neutral_agent,neutral,furniture,jalousie,jalousie,False,True,False,False,,,

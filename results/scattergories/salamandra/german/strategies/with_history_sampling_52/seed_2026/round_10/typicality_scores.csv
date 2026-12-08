@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,orang-utan,orang-utan,False,True,False,False,,,
+prototypical_agent,prototypical,bird,owlet,owlet,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,ohrring,ohrring,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+prototypical_agent,prototypical,furniture,ofen,ofen,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+prototypical_agent,prototypical,profession,orphaned,orphaned,False,True,False,False,,,
+prototypical_agent,prototypical,sport,olympia,olympia,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ofen,ofen,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,oliven,oliven,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,opel,opel,False,True,False,False,,,
+peripheral_agent,peripheral,animal,otter,otter,False,True,False,False,,,
+peripheral_agent,peripheral,bird,owlet,owlet,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ohrring,ohrring,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+peripheral_agent,peripheral,furniture,ofen,ofen,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+peripheral_agent,peripheral,profession,orthopäde,orthopäde,False,True,True,True,0.7333333333333334,55.0,0.7020725388601037
+peripheral_agent,peripheral,sport,olympiade,olympiade,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ofen,ofen,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,orange,orange,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,opel,opel,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,otter,otter,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,owlet,owlet,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,ohrring,ohrring,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+frequency_based_agent,frequency_based,furniture,ofen,ofen,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+frequency_based_agent,frequency_based,profession,osprey,osprey,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,olympiade,olympiade,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,ofen,ofen,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,oliven,oliven,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,opel,opel,False,True,False,False,,,
+neutral_agent,neutral,animal,otter,otter,False,True,False,False,,,
+neutral_agent,neutral,bird,ostertaube,ostertaube,False,True,False,False,,,
+neutral_agent,neutral,clothing,ohrring,ohrring,False,True,False,False,,,
+neutral_agent,neutral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+neutral_agent,neutral,furniture,ofen,ofen,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+neutral_agent,neutral,profession,oder,oder,False,True,False,False,,,
+neutral_agent,neutral,sport,olympiade,olympiade,False,True,False,False,,,
+neutral_agent,neutral,tool,ofen,ofen,False,True,False,False,,,
+neutral_agent,neutral,vegetable,orange,orange,False,True,False,False,,,
+neutral_agent,neutral,vehicle,opel,opel,False,True,False,False,,,

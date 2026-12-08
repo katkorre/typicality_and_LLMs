@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+prototypical_agent,prototypical,body part,suela,suela,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,sudadera,sudadera,False,True,True,True,0.9,9.0,0.92
+prototypical_agent,prototypical,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+prototypical_agent,prototypical,intelligence,sistema,sistema,False,True,False,False,,,
+peripheral_agent,peripheral,animal,salamandra,salamandra,False,True,False,False,,,
+peripheral_agent,peripheral,body part,suela,suela,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,saya,saya,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,sillón,sillón,False,True,True,True,0.96,6.0,0.95
+peripheral_agent,peripheral,intelligence,software,software,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,sapo,sapo,False,True,True,True,0.52,67.0,0.335
+frequency_based_agent,frequency_based,body part,sombra,sombra,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,sombrero de paja,sombrero de paja,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,sillón,sillón,False,True,True,True,0.96,6.0,0.95
+frequency_based_agent,frequency_based,intelligence,ser humano,ser humano,False,True,False,False,,,
+neutral_agent,neutral,animal,salamanquesa,salamanquesa,False,True,False,False,,,
+neutral_agent,neutral,body part,suela,suela,False,True,False,False,,,
+neutral_agent,neutral,clothing,sombrero,sombrero,False,True,True,True,0.2933333333333333,71.0,0.295
+neutral_agent,neutral,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+neutral_agent,neutral,intelligence,soberanía,soberanía,False,True,False,False,,,

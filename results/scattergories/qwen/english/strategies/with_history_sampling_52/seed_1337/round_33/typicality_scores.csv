@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,llama,llama,False,True,True,True,0.5758855266244429,70.0,0.6101694915254238
+prototypical_agent,prototypical,arts and crafts supply,loincloth,loincloth,False,True,False,False,,,
+prototypical_agent,prototypical,bird,ladybug,ladybug,False,True,False,False,,,
+prototypical_agent,prototypical,body part,leg,leg,False,True,True,True,0.8426020408163265,3.0,0.9411764705882353
+prototypical_agent,prototypical,breakfast food,loaf,loaf,False,True,False,False,,,
+prototypical_agent,prototypical,candy,lemondrop,lemondrop,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,linen,linen,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,leggings,leggings,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,lemon,lemon,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,lifter,lifter,False,True,False,False,,,
+prototypical_agent,prototypical,container,locker,locker,False,True,True,True,0.5099146041395282,48.0,0.5523809523809524
+prototypical_agent,prototypical,dessert,licorice,licorice,False,True,False,False,,,
+prototypical_agent,prototypical,drink,liqueur,liqueur,False,True,False,False,,,
+prototypical_agent,prototypical,electronic device,laser,laser,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,leopard,leopard,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,link,link,False,True,False,False,,,
+prototypical_agent,prototypical,food,lamb,lamb,False,True,True,True,0.4916943521594684,152.0,0.48639455782312924
+prototypical_agent,prototypical,footwear,leather,leather,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,lollipop,lollipop,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,loveseat,loveseat,False,True,True,True,0.7476265231367272,7.0,0.8421052631578947
+prototypical_agent,prototypical,game,ludo,ludo,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,lawnmower,lawnmower,False,True,True,True,0.7365079365079366,3.0,0.8823529411764706
+prototypical_agent,prototypical,hardware,lumber,lumber,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,lemon,lemon,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,lawnmower,lawnmower,False,True,True,True,0.25873015873015875,33.0,0.15789473684210525
+prototypical_agent,prototypical,home decor,ladder,ladder,False,True,False,False,,,
+prototypical_agent,prototypical,insect,ladybird,ladybird,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,locket,locket,False,True,True,True,0.48137755102040813,7.0,0.6
+prototypical_agent,prototypical,kitchen appliance,lemon juicer,lemon juicer,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,loaf pan,loaf pan,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,light,light,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,leopard,leopard,False,True,True,True,0.5772929861599811,31.0,0.6590909090909091
+prototypical_agent,prototypical,medical equipment,laptop,laptop,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,long drum,long drum,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,legal pad,legal pad,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,leather jacket,leather jacket,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,license plate,license plate,False,True,True,True,0.4064625850340136,17.0,0.4666666666666667
+prototypical_agent,prototypical,personal hygiene item,lip balm,lip balm,False,True,True,True,0.4517625231910946,16.0,0.5161290322580645
+prototypical_agent,prototypical,plant,lamb,lamb,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,leather jacket,leather jacket,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,lanyard,lanyard,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,lunchbox,lunchbox,False,True,True,True,0.4398496240601504,17.0,0.38461538461538464
+prototypical_agent,prototypical,scientific equipment,laptop,laptop,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,leopard seal,leopard seal,False,True,False,False,,,
+prototypical_agent,prototypical,seafood,limpet,limpet,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,ladder,ladder,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ladder,ladder,False,True,True,True,0.6266277939747328,28.0,0.7476635514018691
+prototypical_agent,prototypical,toy,lego,lego,False,True,True,True,0.7950213052253867,4.0,0.9117647058823529
+prototypical_agent,prototypical,vegetable,lavender,lavender,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,limousine,limousine,False,True,True,True,0.6988095238095239,14.0,0.8142857142857143
+prototypical_agent,prototypical,watercraft,lifter,lifter,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,laser,laser,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,linen,linen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,lamb,lamb,False,True,True,True,0.6398705823792932,48.0,0.7344632768361582
+peripheral_agent,peripheral,arts and crafts supply,lumber,lumber,False,True,False,False,,,
+peripheral_agent,peripheral,bird,louse,louse,False,True,False,False,,,
+peripheral_agent,peripheral,body part,liver,liver,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,lamb,lamb,False,True,False,False,,,
+peripheral_agent,peripheral,candy,lemondrop,lemondrop,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,leggings,leggings,False,True,True,True,0.7465356512975561,18.0,0.8425925925925926
+peripheral_agent,peripheral,clothing accessory,leash,leash,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,lamb,lamb,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,ladder,ladder,False,True,False,False,,,
+peripheral_agent,peripheral,container,locker,locker,False,True,True,True,0.5099146041395282,48.0,0.5523809523809524
+peripheral_agent,peripheral,dessert,licorice,licorice,False,True,False,False,,,
+peripheral_agent,peripheral,drink,lamb,lamb,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,lcd,lcd,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,lurch,lurch,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,loop,loop,False,True,False,False,,,
+peripheral_agent,peripheral,food,lamb,lamb,False,True,True,True,0.4916943521594684,152.0,0.48639455782312924
+peripheral_agent,peripheral,footwear,linen slipper,linen slipper,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,loquat,loquat,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lounge,lounge,False,True,False,False,,,
+peripheral_agent,peripheral,game,laser tag,laser tag,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,lawnmower,lawnmower,False,True,True,True,0.7365079365079366,3.0,0.8823529411764706
+peripheral_agent,peripheral,hardware,latch,latch,False,True,True,True,0.5524129651860744,25.0,0.6923076923076923
+peripheral_agent,peripheral,headwear,lunette,lunette,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,lawnmower,lawnmower,False,True,True,True,0.25873015873015875,33.0,0.15789473684210525
+peripheral_agent,peripheral,home decor,lawn,lawn,False,True,False,False,,,
+peripheral_agent,peripheral,insect,locust,locust,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,leather,leather,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,lemon squeezer,lemon squeezer,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,loaf pan,loaf pan,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,lantern,lantern,False,True,True,True,0.5620205529020118,7.0,0.625
+peripheral_agent,peripheral,mammal,lemur,lemur,False,True,False,False,,,
+peripheral_agent,peripheral,medical equipment,lithotripter,lithotripter,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,lullaby,lullaby,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,labeled,labeled,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,loafers,loafers,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,license plate,license plate,False,True,True,True,0.4064625850340136,17.0,0.4666666666666667
+peripheral_agent,peripheral,personal hygiene item,laxative,laxative,False,True,False,False,,,
+peripheral_agent,peripheral,plant,ladder,ladder,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,leather apron,leather apron,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,lanyard,lanyard,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,lollipop,lollipop,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,lattice,lattice,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,leopard seal,leopard seal,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,lumpfish,lumpfish,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,ladder,ladder,False,True,False,False,,,
+peripheral_agent,peripheral,tool,lawnmower,lawnmower,False,True,False,False,,,
+peripheral_agent,peripheral,toy,lollipop,lollipop,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,landcress,landcress,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,ladder,ladder,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,leather raft,leather raft,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,ladder,ladder,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,linen,linen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,llama,llama,False,True,True,True,0.5758855266244429,70.0,0.6101694915254238
+frequency_based_agent,frequency_based,arts and crafts supply,lace,lace,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,lamb,lamb,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,limb,limb,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,loaf,loaf,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,lollipop,lollipop,False,True,True,True,0.7308970099667774,4.0,0.8125
+frequency_based_agent,frequency_based,clothing,ladder,ladder,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing accessory,leash,leash,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,lemon,lemon,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,loader,loader,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,lunchbox,lunchbox,False,True,True,True,0.7638415366146459,13.0,0.8857142857142857
+frequency_based_agent,frequency_based,dessert,lemon,lemon,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,lemonade,lemonade,False,True,True,True,0.6191240541160284,7.0,0.6842105263157895
+frequency_based_agent,frequency_based,electronic device,laser,laser,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,lion,lion,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,loop,loop,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,lobster,lobster,False,True,True,True,0.5835142567665363,109.0,0.6326530612244898
+frequency_based_agent,frequency_based,footwear,ladder,ladder,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,lemon,lemon,False,True,True,True,0.5420775051593669,14.0,0.6176470588235294
+frequency_based_agent,frequency_based,furniture,loveseat,loveseat,False,True,True,True,0.7476265231367272,7.0,0.8421052631578947
+frequency_based_agent,frequency_based,game,ladder,ladder,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,lawnmower,lawnmower,False,True,True,True,0.7365079365079366,3.0,0.8823529411764706
+frequency_based_agent,frequency_based,hardware,lamp,lamp,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,leather cap,leather cap,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,lawnmower,lawnmower,False,True,True,True,0.25873015873015875,33.0,0.15789473684210525
+frequency_based_agent,frequency_based,home decor,ladder,ladder,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,ladybug,ladybug,False,True,True,True,0.5106626920431092,6.0,0.7058823529411765
+frequency_based_agent,frequency_based,jewelry,lucky,lucky,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,lemonade machine,lemonade machine,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,lollipop,lollipop,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,light,light,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,leopard,leopard,False,True,True,True,0.5772929861599811,31.0,0.6590909090909091
+frequency_based_agent,frequency_based,medical equipment,laptop,laptop,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,loudspeaker,loudspeaker,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,legal pad,legal pad,False,True,False,False,,,
+frequency_based_agent,frequency_based,outerwear,long coat,long coat,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,latch,latch,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,lotion,lotion,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,lamb,lamb,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,leather jacket,leather jacket,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,lanyard,lanyard,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,laptop,laptop,False,True,False,False,,,
+frequency_based_agent,frequency_based,scientific equipment,load,load,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,leopard,leopard,False,True,False,False,,,
+frequency_based_agent,frequency_based,seafood,langoustine,langoustine,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,ladder,ladder,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,level,level,False,True,False,False,,,
+frequency_based_agent,frequency_based,toy,lego,lego,False,True,True,True,0.7950213052253867,4.0,0.9117647058823529
+frequency_based_agent,frequency_based,vegetable,lily,lily,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,limo,limo,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,lifter,lifter,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,ladder,ladder,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,leotard,leotard,False,True,False,False,,,
+neutral_agent,neutral,animal,llama,llama,False,True,True,True,0.5758855266244429,70.0,0.6101694915254238
+neutral_agent,neutral,arts and crafts supply,lacquer,lacquer,False,True,False,False,,,
+neutral_agent,neutral,bird,ladybird,ladybird,False,True,False,False,,,
+neutral_agent,neutral,body part,larynx,larynx,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,lamb,lamb,False,True,False,False,,,
+neutral_agent,neutral,candy,lemondrop,lemondrop,False,True,False,False,,,
+neutral_agent,neutral,clothing,lumberjack,lumberjack,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,leash,leash,False,True,False,False,,,
+neutral_agent,neutral,condiment,lemon,lemon,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,level,level,False,True,False,False,,,
+neutral_agent,neutral,container,lunchbox,lunchbox,False,True,True,True,0.7638415366146459,13.0,0.8857142857142857
+neutral_agent,neutral,dessert,lavender,lavender,False,True,False,False,,,
+neutral_agent,neutral,drink,lime,lime,False,True,False,False,,,
+neutral_agent,neutral,electronic device,loong,loong,False,True,False,False,,,
+neutral_agent,neutral,farm animal,lizard,lizard,False,True,False,False,,,
+neutral_agent,neutral,fastener,latch,latch,False,True,True,True,0.5494505494505495,14.0,0.59375
+neutral_agent,neutral,food,lobster,lobster,False,True,True,True,0.5835142567665363,109.0,0.6326530612244898
+neutral_agent,neutral,footwear,loafer,loafer,False,True,False,False,,,
+neutral_agent,neutral,fruit,lychee,lychee,False,True,False,False,,,
+neutral_agent,neutral,furniture,loft,loft,False,True,False,False,,,
+neutral_agent,neutral,game,lottery,lottery,False,True,False,False,,,
+neutral_agent,neutral,garden tool,lawnmower,lawnmower,False,True,True,True,0.7365079365079366,3.0,0.8823529411764706
+neutral_agent,neutral,hardware,latch,latch,False,True,True,True,0.5524129651860744,25.0,0.6923076923076923
+neutral_agent,neutral,headwear,leather,leather,False,True,False,False,,,
+neutral_agent,neutral,home appliance,lemonade machine,lemonade machine,False,True,False,False,,,
+neutral_agent,neutral,home decor,lace curtain,lace curtain,False,True,False,False,,,
+neutral_agent,neutral,insect,ladybird,ladybird,False,True,False,False,,,
+neutral_agent,neutral,jewelry,lapis,lapis,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,lighter,lighter,False,True,False,False,,,
+neutral_agent,neutral,kitchen tool,leek,leek,False,True,False,False,,,
+neutral_agent,neutral,lighting,luminance,luminance,False,True,False,False,,,
+neutral_agent,neutral,mammal,leopard,leopard,False,True,True,True,0.5772929861599811,31.0,0.6590909090909091
+neutral_agent,neutral,medical equipment,larynx,larynx,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,laptop,laptop,False,True,False,False,,,
+neutral_agent,neutral,office supply,laptop,laptop,False,True,False,False,,,
+neutral_agent,neutral,outerwear,leather,leather,False,True,False,False,,,
+neutral_agent,neutral,part of car,link,link,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,lotion,lotion,False,True,False,False,,,
+neutral_agent,neutral,plant,lavender,lavender,False,True,True,True,0.5056689342403629,22.0,0.5531914893617021
+neutral_agent,neutral,protective clothing,leather gloves,leather gloves,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,life jacket,life jacket,False,True,True,True,0.7149659863945578,4.0,0.8571428571428571
+neutral_agent,neutral,school supply,laptop,laptop,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,laminator,laminator,False,True,False,False,,,
+neutral_agent,neutral,sea animal,leopard seal,leopard seal,False,True,False,False,,,
+neutral_agent,neutral,seafood,lumpfish,lumpfish,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,ladder,ladder,False,True,False,False,,,
+neutral_agent,neutral,tool,level,level,False,True,False,False,,,
+neutral_agent,neutral,toy,lollipop,lollipop,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lentil,lentil,False,True,False,False,,,
+neutral_agent,neutral,vehicle,limo,limo,False,True,False,False,,,
+neutral_agent,neutral,watercraft,log,log,False,True,False,False,,,
+neutral_agent,neutral,weapon,lockpick,lockpick,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,leggings,leggings,False,True,True,True,0.7051398337112624,5.0,0.8

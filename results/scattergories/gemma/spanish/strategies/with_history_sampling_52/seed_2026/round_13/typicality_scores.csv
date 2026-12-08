@@ -2,20 +2,20 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
 prototypical_agent,prototypical,body part,tendón,tendón,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
 prototypical_agent,prototypical,clothing,túnica,túnica,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,trípode,trípode,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,tapete,tapete,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,trampa,trampa,False,True,False,False,,,
 peripheral_agent,peripheral,animal,tamarro,tamarro,False,True,False,False,,,
 peripheral_agent,peripheral,body part,tímpano,tímpano,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,tirantes,tirantes,False,True,True,True,0.2066666666666667,81.0,0.2
+peripheral_agent,peripheral,clothing,tutú,tutú,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,tríptico,tríptico,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,trampa,trampa,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
-frequency_based_agent,frequency_based,body part,tibia,tibia,False,True,True,True,0.4266666666666667,75.0,0.25252525252525254
-frequency_based_agent,frequency_based,clothing,túnica,túnica,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,trípode,trípode,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,test,test,False,True,True,True,0.5066666666666667,63.0,0.38
+frequency_based_agent,frequency_based,body part,tímpano,tímpano,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,tirantes,tirantes,False,True,True,True,0.2066666666666667,81.0,0.2
+frequency_based_agent,frequency_based,furniture,tarima,tarima,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,trampa,trampa,False,True,False,False,,,
 neutral_agent,neutral,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
 neutral_agent,neutral,body part,tendón,tendón,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
 neutral_agent,neutral,clothing,túnica,túnica,False,True,False,False,,,
-neutral_agent,neutral,furniture,trípode,trípode,False,True,False,False,,,
+neutral_agent,neutral,furniture,tapete,tapete,False,True,False,False,,,
 neutral_agent,neutral,intelligence,test,test,False,True,True,True,0.5066666666666667,63.0,0.38

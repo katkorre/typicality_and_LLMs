@@ -1,0 +1,245 @@
+agent,category,output
+prototypical_agent,animal,lion
+prototypical_agent,arts and crafts supply,lollipop stick
+prototypical_agent,bird,lory
+prototypical_agent,body part,left leg
+prototypical_agent,breakfast food,lemon roll
+prototypical_agent,candy,lollipop
+prototypical_agent,clothing,loincloth
+prototypical_agent,clothing accessory,lampshade
+prototypical_agent,condiment,lemon oil
+prototypical_agent,construction equipment,ladder
+prototypical_agent,container,linen bag
+prototypical_agent,dessert,liquorice cake
+prototypical_agent,drink,lemonade
+prototypical_agent,electronic device,Laptop
+prototypical_agent,farm animal,lion
+prototypical_agent,fastener,laser fastener
+prototypical_agent,food,lemon cake
+prototypical_agent,footwear,leather boots
+prototypical_agent,fruit,"lemon  
+
+(No duplicates or overlaps with existing words. Lemon is a highly representative citrus fruit that fits the category.)"
+prototypical_agent,furniture,ladder
+prototypical_agent,game,landlord
+prototypical_agent,garden tool,leaf rake
+prototypical_agent,hardware,lawnmower
+prototypical_agent,headwear,Lanyard
+prototypical_agent,home appliance,laptop
+prototypical_agent,home decor,"lampshade  
+
+(Since ""lamp"" is already used, and ""lampshade"" is a distinct and valid home decor item,"
+prototypical_agent,insect,ladybug
+prototypical_agent,jewelry,lariat
+prototypical_agent,kitchen appliance,leaf blower
+prototypical_agent,kitchen tool,ladle
+prototypical_agent,lighting,lampshade
+prototypical_agent,mammal,leopard
+prototypical_agent,medical equipment,laryngoscope
+prototypical_agent,musical instrument,laptop
+prototypical_agent,office supply,leadsheet
+prototypical_agent,outerwear,lampshade
+prototypical_agent,part of car,lifting jack
+prototypical_agent,personal hygiene item,"lanolin  
+
+(This word starts with ""l,"" is a real personal hygiene item (used in skincare products), and shares attributes"
+prototypical_agent,plant,lichen
+prototypical_agent,protective clothing,life jacket
+prototypical_agent,safety equipment,life vest
+prototypical_agent,school supply,"lemon  
+
+(10 points, as it starts with 'l', is a school supply, and is a valid, representative example.)"
+prototypical_agent,scientific equipment,lactometer
+prototypical_agent,sea animal,leatherback turtle
+prototypical_agent,seafood,lancehead
+prototypical_agent,sports equipment,lawnmower
+prototypical_agent,tool,lawnmower
+prototypical_agent,toy,Lambik
+prototypical_agent,vegetable,leaf lettuce
+prototypical_agent,vehicle,land rover
+prototypical_agent,watercraft,Lake boat
+prototypical_agent,weapon,lance
+prototypical_agent,women's clothing,leather pants
+peripheral_agent,animal,lamb
+peripheral_agent,arts and crafts supply,lampwork beads
+peripheral_agent,bird,leafbird
+peripheral_agent,body part,lung.
+peripheral_agent,breakfast food,"lemon bar  
+
+(Strategy: Choosing a less-common or niche breakfast item to avoid overlap with ""lamb ch"
+peripheral_agent,candy,lemon drops
+peripheral_agent,clothing,luxury leather coat
+peripheral_agent,clothing accessory,lapel
+peripheral_agent,condiment,lemon zest
+peripheral_agent,construction equipment,ladder
+peripheral_agent,container,life jacket
+peripheral_agent,dessert,lemon loaf cake
+peripheral_agent,drink,lemonade
+peripheral_agent,electronic device,lamp
+peripheral_agent,farm animal,lion
+peripheral_agent,fastener,laser fastener
+peripheral_agent,food,lemon drop
+peripheral_agent,footwear,ladder shoes
+peripheral_agent,fruit,"lemon  
+
+(Since ""lemon"" and ""lime"" are already used, I chose a less common but valid fruit starting with """
+peripheral_agent,furniture,lampshade
+peripheral_agent,game,lawn bowls
+peripheral_agent,garden tool,lemonade stand
+peripheral_agent,hardware,lamp cord
+peripheral_agent,headwear,linen cap
+peripheral_agent,home appliance,lemon squeezer
+peripheral_agent,home decor,living room decorator
+peripheral_agent,insect,lanternfly
+peripheral_agent,jewelry,lip ring
+peripheral_agent,kitchen appliance,laser oven
+peripheral_agent,kitchen tool,lemon squeezer
+peripheral_agent,lighting,"lens  
+
+**Reasoning:**  
+- ""Lens"" starts with 'l' and is a real example of lighting ("
+peripheral_agent,mammal,lamb
+peripheral_agent,medical equipment,laryngoscope
+peripheral_agent,musical instrument,lambeg drum
+peripheral_agent,office supply,laptop
+peripheral_agent,outerwear,linen shirt
+peripheral_agent,part of car,liftgear
+peripheral_agent,personal hygiene item,laser hair remover
+peripheral_agent,plant,liverwort
+peripheral_agent,protective clothing,leather gloves
+peripheral_agent,safety equipment,lanyard
+peripheral_agent,school supply,laptop
+peripheral_agent,scientific equipment,lactometer
+peripheral_agent,sea animal,lionfish
+peripheral_agent,seafood,lumpfish
+peripheral_agent,sports equipment,Luggage rack
+peripheral_agent,tool,lemonade jug
+peripheral_agent,toy,laptop
+peripheral_agent,vegetable,lettuce
+peripheral_agent,vehicle,lawnmower
+peripheral_agent,watercraft,levy boat
+peripheral_agent,weapon,lance
+peripheral_agent,women's clothing,leather pants
+frequency_based_agent,animal,"lion  
+
+(Already used, so no points. The word ""lion"" is a valid animal that starts with ""l"" and is"
+frequency_based_agent,arts and crafts supply,lint roller
+frequency_based_agent,bird,lemon-shipped
+frequency_based_agent,body part,liver
+frequency_based_agent,breakfast food,lunch
+frequency_based_agent,candy,licorice
+frequency_based_agent,clothing,loincloth
+frequency_based_agent,clothing accessory,leather jacket
+frequency_based_agent,condiment,lemon liqueur
+frequency_based_agent,construction equipment,ladder
+frequency_based_agent,container,laptop bag
+frequency_based_agent,dessert,Lollipop
+frequency_based_agent,drink,lemonade
+frequency_based_agent,electronic device,Lamp
+frequency_based_agent,farm animal,lamb
+frequency_based_agent,fastener,Latch
+frequency_based_agent,food,lasagna
+frequency_based_agent,footwear,ladder
+frequency_based_agent,fruit,lemonade
+frequency_based_agent,furniture,lawnmower
+frequency_based_agent,game,"lantern  
+
+(Word is in everyday language, starts with ""l"", and fits the category ""game"" loosely as a playable"
+frequency_based_agent,garden tool,leaf rake
+frequency_based_agent,hardware,Laptop
+frequency_based_agent,headwear,labeling tape
+frequency_based_agent,home appliance,laundry machine
+frequency_based_agent,home decor,lampshade
+frequency_based_agent,insect,larva
+frequency_based_agent,jewelry,lock ring
+frequency_based_agent,kitchen appliance,laser.
+frequency_based_agent,kitchen tool,leaflet
+frequency_based_agent,lighting,lamp
+frequency_based_agent,mammal,Llama
+frequency_based_agent,medical equipment,Lactometer
+frequency_based_agent,musical instrument,laptop
+frequency_based_agent,office supply,laptop
+frequency_based_agent,outerwear,long johns
+frequency_based_agent,part of car,lifting
+frequency_based_agent,personal hygiene item,lanolin
+frequency_based_agent,plant,lemon
+frequency_based_agent,protective clothing,leather gloves
+frequency_based_agent,safety equipment,lapel pin
+frequency_based_agent,school supply,**ladder**
+frequency_based_agent,scientific equipment,lens
+frequency_based_agent,sea animal,lobster
+frequency_based_agent,seafood,lobster
+frequency_based_agent,sports equipment,lighter
+frequency_based_agent,tool,"lamp  
+
+(0 points, as lamp is a valid tool but not the only or most representative word for the category.)"
+frequency_based_agent,toy,laptop
+frequency_based_agent,vegetable,lettuce
+frequency_based_agent,vehicle,"laser  
+
+(This word is not a traditional vehicle, but it fits the category based on the strategy of using a common word. Other"
+frequency_based_agent,watercraft,life boat
+frequency_based_agent,weapon,lanyard
+frequency_based_agent,women's clothing,Linen dress
+neutral_agent,animal,leopard
+neutral_agent,arts and crafts supply,linen
+neutral_agent,bird,Loon
+neutral_agent,body part,larynx
+neutral_agent,breakfast food,Lavender syrup
+neutral_agent,candy,lemon drops
+neutral_agent,clothing,leather pants
+neutral_agent,clothing accessory,lampshade
+neutral_agent,condiment,lemon oil
+neutral_agent,construction equipment,laser level
+neutral_agent,container,lemonade pitcher
+neutral_agent,dessert,Lava cake
+neutral_agent,drink,lemonade
+neutral_agent,electronic device,laser printer
+neutral_agent,farm animal,lamb
+neutral_agent,fastener,laser fastener
+neutral_agent,food,lemon drop
+neutral_agent,footwear,Lace-up shoes
+neutral_agent,fruit,"lemon  
+
+(Already used, so would earn 0 points. The word ""lemon"" is a valid member of the category"
+neutral_agent,furniture,leather sofa
+neutral_agent,game,lacrosse
+neutral_agent,garden tool,lawn line
+neutral_agent,hardware,lens cleaner
+neutral_agent,headwear,leather helmet
+neutral_agent,home appliance,lobbyette
+neutral_agent,home decor,light fixture
+neutral_agent,insect,locust
+neutral_agent,jewelry,"lock  
+/lock/  
+
+This word is a recognized type of jewelry, starting with ""l"" and not appearing in the"
+neutral_agent,kitchen appliance,lettuce shredder
+neutral_agent,kitchen tool,lasagna pan
+neutral_agent,lighting,lighting
+neutral_agent,mammal,leopard
+neutral_agent,medical equipment,laparoscope
+neutral_agent,musical instrument,Lyre
+neutral_agent,office supply,laser printer
+neutral_agent,outerwear,leather jacket
+neutral_agent,part of car,lifting jack
+neutral_agent,personal hygiene item,lint roller
+neutral_agent,plant,"lily  
+
+(Already used by another agent; would earn 0 points otherwise.)"
+neutral_agent,protective clothing,lanyard
+neutral_agent,safety equipment,life jacket
+neutral_agent,school supply,leaner
+neutral_agent,scientific equipment,lactometer
+neutral_agent,sea animal,leatherback turtle
+neutral_agent,seafood,lancelet
+neutral_agent,sports equipment,"lemon  
+
+(No valid word starting with ""l"" was generated in the previous rounds, so the 20-point bonus applies"
+neutral_agent,tool,levitator
+neutral_agent,toy,Lambik
+neutral_agent,vegetable,lettuce
+neutral_agent,vehicle,light aircraft
+neutral_agent,watercraft,launch
+neutral_agent,weapon,lance
+neutral_agent,women's clothing,linen shorts

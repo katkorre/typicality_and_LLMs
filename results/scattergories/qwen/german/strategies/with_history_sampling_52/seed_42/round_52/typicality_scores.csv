@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+prototypical_agent,prototypical,bird,fischer,fischer,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,fummel,fummel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,feigenblatt,feigenblatt,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,falz,falz,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,fender,fender,False,True,False,False,,,
+prototypical_agent,prototypical,profession,fachmann,fachmann,False,True,False,False,,,
+prototypical_agent,prototypical,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+prototypical_agent,prototypical,tool,feil,feil,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+prototypical_agent,prototypical,vehicle,feigenblatt,feigenblatt,False,True,False,False,,,
+peripheral_agent,peripheral,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+peripheral_agent,peripheral,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+peripheral_agent,peripheral,clothing,fledermaushandschuh,fledermaushandschuh,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,falterblume,falterblume,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,furnier,furnier,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,fender,fender,False,True,False,False,,,
+peripheral_agent,peripheral,profession,feuerwehrmann,feuerwehrmann,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+peripheral_agent,peripheral,sport,fledermaus,fledermaus,False,True,False,False,,,
+peripheral_agent,peripheral,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+peripheral_agent,peripheral,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
+peripheral_agent,peripheral,vehicle,feuerschleuder,feuerschleuder,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ferkel,ferkel,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,fittich,fittich,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,fummel,fummel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,feldlaber,feldlaber,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,fischteich,fischteich,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+frequency_based_agent,frequency_based,profession,fahrer,fahrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,f,f,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+frequency_based_agent,frequency_based,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+frequency_based_agent,frequency_based,vehicle,fahrbahn,fahrbahn,False,True,False,False,,,
+neutral_agent,neutral,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+neutral_agent,neutral,bird,fabel,fabel,False,True,False,False,,,
+neutral_agent,neutral,clothing,feil,feil,False,True,False,False,,,
+neutral_agent,neutral,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+neutral_agent,neutral,furniture,fahrradständer,fahrradständer,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,fidel,fidel,False,True,False,False,,,
+neutral_agent,neutral,profession,feuerwehrfrau,feuerwehrfrau,False,True,False,False,,,
+neutral_agent,neutral,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+neutral_agent,neutral,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+neutral_agent,neutral,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+neutral_agent,neutral,vehicle,fahrgeschäftswagen,fahrgeschäftswagen,False,True,False,False,,,

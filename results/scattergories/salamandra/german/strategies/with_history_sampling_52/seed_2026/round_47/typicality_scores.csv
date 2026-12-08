@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+prototypical_agent,prototypical,bird,tukan,tukan,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,tutu,tutu,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,taffel,taffel,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,truhe,truhe,False,True,True,True,0.6749999999999999,29.0,0.45098039215686275
+prototypical_agent,prototypical,musical instrument,trompette,trompette,False,True,False,False,,,
+prototypical_agent,prototypical,profession,technischer zeichner,technischer zeichner,False,True,True,True,0.5916666666666667,136.0,0.29015544041450775
+prototypical_agent,prototypical,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+prototypical_agent,prototypical,tool,trennschleifer,trennschleifer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,tomatenmark,tomatenmark,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,traktor,traktor,False,True,True,True,0.5263157894736842,23.0,0.5
+peripheral_agent,peripheral,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+peripheral_agent,peripheral,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
+peripheral_agent,peripheral,clothing,tutu,tutu,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,tafel,tafel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,truhe,truhe,False,True,True,True,0.6749999999999999,29.0,0.45098039215686275
+peripheral_agent,peripheral,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+peripheral_agent,peripheral,profession,techniker,techniker,False,True,True,True,0.6916666666666668,85.0,0.5569948186528497
+peripheral_agent,peripheral,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+peripheral_agent,peripheral,tool,trennschleifer,trennschleifer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,teig,teig,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,traktor,traktor,False,True,True,True,0.5263157894736842,23.0,0.5
+frequency_based_agent,frequency_based,animal,tier,tier,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,tukan,tukan,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,tutu,tutu,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,taffel,taffel,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,truhe,truhe,False,True,True,True,0.6749999999999999,29.0,0.45098039215686275
+frequency_based_agent,frequency_based,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+frequency_based_agent,frequency_based,profession,techniker,techniker,False,True,True,True,0.6916666666666668,85.0,0.5569948186528497
+frequency_based_agent,frequency_based,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+frequency_based_agent,frequency_based,tool,trennschleifer,trennschleifer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,teig,teig,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,tank,tank,False,True,False,False,,,
+neutral_agent,neutral,animal,tier,tier,False,True,False,False,,,
+neutral_agent,neutral,bird,tukan,tukan,False,True,False,False,,,
+neutral_agent,neutral,clothing,tutu,tutu,False,True,False,False,,,
+neutral_agent,neutral,fruit,tomate,tomate,False,True,False,False,,,
+neutral_agent,neutral,furniture,truhe,truhe,False,True,True,True,0.6749999999999999,29.0,0.45098039215686275
+neutral_agent,neutral,musical instrument,trompette,trompette,False,True,False,False,,,
+neutral_agent,neutral,profession,techniker,techniker,False,True,True,True,0.6916666666666668,85.0,0.5569948186528497
+neutral_agent,neutral,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+neutral_agent,neutral,tool,trennschleifer,trennschleifer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,tomatenscheibe,tomatenscheibe,False,True,False,False,,,
+neutral_agent,neutral,vehicle,tank,tank,False,True,False,False,,,

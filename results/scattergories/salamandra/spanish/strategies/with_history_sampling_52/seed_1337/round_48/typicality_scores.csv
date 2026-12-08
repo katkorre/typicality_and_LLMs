@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,león,león,False,True,True,True,0.9666666666666667,2.0,0.99
+prototypical_agent,prototypical,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+prototypical_agent,prototypical,clothing,lenguaje de programación,lenguaje de programación,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,laburro,laburro,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,lenguaje,lenguaje,False,True,False,False,,,
+peripheral_agent,peripheral,animal,lobos,lobos,False,True,False,False,,,
+peripheral_agent,peripheral,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+peripheral_agent,peripheral,clothing,lazos,lazos,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,laberinto,laberinto,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,logística,logística,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,lobos,lobos,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+frequency_based_agent,frequency_based,clothing,lazos,lazos,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,librero,librero,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,lenguaje,lenguaje,False,True,False,False,,,
+neutral_agent,neutral,animal,lobo,lobo,False,True,True,True,0.96,3.0,0.98
+neutral_agent,neutral,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+neutral_agent,neutral,clothing,lazos,lazos,False,True,False,False,,,
+neutral_agent,neutral,furniture,lampara,lampara,False,True,False,False,,,
+neutral_agent,neutral,intelligence,laberinto,laberinto,False,True,False,False,,,

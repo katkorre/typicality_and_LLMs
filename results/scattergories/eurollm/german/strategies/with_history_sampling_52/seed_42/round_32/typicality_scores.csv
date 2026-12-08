@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,salamander,salamander,False,True,False,False,,,
+prototypical_agent,prototypical,bird,storch,storch,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+prototypical_agent,prototypical,clothing,schmuck,schmuck,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,stachelbeere,stachelbeere,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+prototypical_agent,prototypical,furniture,stuhl,stuhl,False,True,True,True,0.975,1.0,0.9901960784313726
+prototypical_agent,prototypical,musical instrument,saiteninstrument,saiteninstrument,False,True,False,False,,,
+prototypical_agent,prototypical,profession,softwareentwickler,softwareentwickler,False,True,False,False,,,
+prototypical_agent,prototypical,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
+prototypical_agent,prototypical,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+prototypical_agent,prototypical,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+prototypical_agent,prototypical,vehicle,schiff,schiff,False,True,True,True,0.9666666666666667,6.0,0.8863636363636364
+peripheral_agent,peripheral,animal,schakal,schakal,False,True,False,False,,,
+peripheral_agent,peripheral,bird,staren,staren,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,schlappen,schlappen,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,steinobst,steinobst,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+peripheral_agent,peripheral,musical instrument,stabtrompete,stabtrompete,False,True,False,False,,,
+peripheral_agent,peripheral,profession,soldat,soldat,False,True,False,False,,,
+peripheral_agent,peripheral,sport,squash,squash,False,True,True,True,0.5964912280701754,55.0,0.4489795918367347
+peripheral_agent,peripheral,tool,sägeblatt,sägeblatt,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,schalotten,schalotten,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,schlepper,schlepper,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,steinbock,steinbock,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+frequency_based_agent,frequency_based,bird,sperling,sperling,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,slip,slip,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,schwarzerapfel,schwarzerapfel,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,sofa,sofa,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+frequency_based_agent,frequency_based,musical instrument,schlagzeug,schlagzeug,False,True,True,True,0.8416666666666667,7.0,0.8375
+frequency_based_agent,frequency_based,profession,sekretärin,sekretärin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,skiing,skiing,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,sauger,sauger,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+frequency_based_agent,frequency_based,vehicle,schneepflug,schneepflug,False,True,False,False,,,
+neutral_agent,neutral,animal,schakal,schakal,False,True,False,False,,,
+neutral_agent,neutral,bird,strauß,strauß,False,True,False,False,,,
+neutral_agent,neutral,clothing,socken,socken,False,True,False,False,,,
+neutral_agent,neutral,fruit,schwarzerdebeere,schwarzerdebeere,False,True,False,False,,,
+neutral_agent,neutral,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+neutral_agent,neutral,musical instrument,schalmei,schalmei,False,True,False,False,,,
+neutral_agent,neutral,profession,sommersekretärin,sommersekretärin,False,True,False,False,,,
+neutral_agent,neutral,sport,segeln,segeln,False,True,True,True,0.7166666666666667,35.0,0.6479591836734694
+neutral_agent,neutral,tool,schraubenschlüssel,schraubenschlüssel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,süßkartoffel,süßkartoffel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,schlepper,schlepper,False,True,False,False,,,

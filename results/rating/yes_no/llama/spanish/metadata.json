@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "spanish",
+    "limit": null,
+    "setting": "yes_no",
+    "answers": {
+      "yes": [
+        "Sí",
+        "Si"
+      ],
+      "no": [
+        "No"
+      ]
+    },
+    "model": "llama",
+    "seeded": true,
+    "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "Está participando en un experimento de psicología.\n\n¿Es «{member}» un ejemplo prototípico de la categoría «{category}»?\nResponda SOLO con una palabra: Sí o No.",
+    "category_names": {
+      "animal": "animal",
+      "body part": "parte del cuerpo",
+      "clothing": "ropa",
+      "furniture": "mueble",
+      "intelligence": "inteligencia"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-02T16:59:43+00:00",
+      "overwrite": false
+    }
+  ]
+}

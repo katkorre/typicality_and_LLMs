@@ -1,46 +1,50 @@
 agent,category,output
 prototypical_agent,animal,Falken
-prototypical_agent,bird,Federwild
-prototypical_agent,clothing,"Federkleid ist bereits verwendet worden, daher gebe ich ein anderes Wort ein: Frotteestoff ist auch bereits verwendet worden,"
+prototypical_agent,bird,Falken
+prototypical_agent,clothing,"Federkleid ist nicht erlaubt, da es bereits verwendet wurde. Ein anderes repräsentatives Exemplar für Kleidung"
 prototypical_agent,fruit,Apfelsine
 prototypical_agent,furniture,Fernschrank
 prototypical_agent,musical instrument,Flügelharfe
 prototypical_agent,profession,Forscher
-prototypical_agent,sport,Futsal
+prototypical_agent,sport,Feldhockey
 prototypical_agent,tool,Feile
 prototypical_agent,vegetable,Fenchel
-prototypical_agent,vehicle,Fernbus
-peripheral_agent,animal,Fadenmilbe
-peripheral_agent,bird,Falknerei
-peripheral_agent,clothing,Fadenstreifen
-peripheral_agent,fruit,"Fenchelsamen sind keine typische Beispiele für Obst, sie sind ein Beispielsamen für Pflanzen, aber sie"
-peripheral_agent,furniture,Fersebank
+prototypical_agent,vehicle,Fahrzeug
+peripheral_agent,animal,Fadenwurm
+peripheral_agent,bird,"Falknerei ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein weiteres wenig repräsentatives Wort für Vogel"
+peripheral_agent,clothing,Fadenbüschel
+peripheral_agent,fruit,"Fenchelsamen sind keine typische Beispiele für Obst, da sie nicht essbar sind. Ein anderes Exemplar, dass ein"
+peripheral_agent,furniture,"Fachwerk ist bereits verwendet, daher ein anderes Wort: Füße"
 peripheral_agent,musical instrument,Fidelin
-peripheral_agent,profession,Forelle
+peripheral_agent,profession,Forensiker
 peripheral_agent,sport,Funkensonnenkraftsport
-peripheral_agent,tool,Faltenbrett
+peripheral_agent,tool,Falzwerk
 peripheral_agent,vegetable,Fenchelblatt
-peripheral_agent,vehicle,Flotte
+peripheral_agent,vehicle,"Flugzeug ist bereits verwendet worden, also muss ich ein anderes Wort finden. 
+
+Fähre ist ebenfalls bereits verwendet worden, also muss ich"
 frequency_based_agent,animal,Fledermaus
-frequency_based_agent,bird,Falkenabzug
+frequency_based_agent,bird,"Falken ist bereits verwendet worden. Ein anderes Wort für Vogel, das mit ""f"" beginnt, ist Flamingo."
 frequency_based_agent,clothing,Füchse
 frequency_based_agent,fruit,Fenchelbeere
-frequency_based_agent,furniture,Furnierkasten
-frequency_based_agent,musical instrument,Flügelharfe
-frequency_based_agent,profession,Führungskraft
-frequency_based_agent,sport,Fussballverband
-frequency_based_agent,tool,Fahrradkette
-frequency_based_agent,vegetable,Frischkäppi
+frequency_based_agent,furniture,Furnier
+frequency_based_agent,musical instrument,Flügel
+frequency_based_agent,profession,Fotograf
+frequency_based_agent,sport,Fussball
+frequency_based_agent,tool,Fernglas
+frequency_based_agent,vegetable,Frischkäse
 frequency_based_agent,vehicle,Fahrrad
 neutral_agent,animal,Falken
-neutral_agent,bird,"Falken ist nicht erlaubt, da es bereits verwendet wurde. 
-Fasan ist nicht erlaubt, da es bereits verwendet"
-neutral_agent,clothing,Federhemd
-neutral_agent,fruit,"Fenchelbeere ist bereits verwendet worden, fenchel ist auch bereits verwendet worden, fenchel ist bereits verwendet worden, fichte ist"
-neutral_agent,furniture,Fenster
-neutral_agent,musical instrument,Flaschenpost
-neutral_agent,profession,Feuerwehrfrau
-neutral_agent,sport,Fechtwertung
-neutral_agent,tool,Förderpumpe
-neutral_agent,vegetable,Fenchelkohl
-neutral_agent,vehicle,Fahrerhaus
+neutral_agent,bird,"Falken ist bereits verwendet worden. 
+Falkenreife ist ebenfalls bereits verwendet worden. 
+Flamingo ist bereits verwendet worden. 
+"
+neutral_agent,clothing,Fesseln
+neutral_agent,fruit,Fenchelbeere
+neutral_agent,furniture,Fernschrank
+neutral_agent,musical instrument,Flügel
+neutral_agent,profession,Fotograf
+neutral_agent,sport,Feldhockey
+neutral_agent,tool,Fahrradkette
+neutral_agent,vegetable,Fenchelblätter
+neutral_agent,vehicle,Fiat

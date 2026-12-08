@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,lamm,lamm,False,True,False,False,,,
+agent_0,,bird,lerchenschwan,lerchenschwan,False,True,False,False,,,
+agent_0,,clothing,lederhose,lederhose,False,True,True,True,0.5083333333333333,50.0,0.35714285714285715
+agent_0,,fruit,lime,lime,False,True,False,False,,,
+agent_0,,furniture,lese,lese,False,True,False,False,,,
+agent_0,,musical instrument,laute,laute,False,True,False,False,,,
+agent_0,,profession,läufer,läufer,False,True,False,False,,,
+agent_0,,sport,lauft,lauft,False,True,False,False,,,
+agent_0,,tool,lehre,lehre,False,True,False,False,,,
+agent_0,,vegetable,lohn,lohn,False,True,False,False,,,
+agent_0,,vehicle,laster,laster,False,True,False,False,,,
+agent_1,,animal,lamm,lamm,False,True,False,False,,,
+agent_1,,bird,lerche,lerche,False,True,False,False,,,
+agent_1,,clothing,lammfell,lammfell,False,True,False,False,,,
+agent_1,,fruit,lili,lili,False,True,False,False,,,
+agent_1,,furniture,lounge,lounge,False,True,False,False,,,
+agent_1,,musical instrument,laute,laute,False,True,False,False,,,
+agent_1,,profession,lehrer,lehrer,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
+agent_1,,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+agent_1,,tool,latte,latte,False,True,False,False,,,
+agent_1,,vegetable,linsen,linsen,False,True,False,False,,,
+agent_1,,vehicle,laster,laster,False,True,False,False,,,
+agent_2,,animal,lemming,lemming,False,True,False,False,,,
+agent_2,,bird,lerchenschwalbe,lerchenschwalbe,False,True,False,False,,,
+agent_2,,clothing,loden,loden,False,True,False,False,,,
+agent_2,,fruit,löffelbeer,löffelbeer,False,True,False,False,,,
+agent_2,,furniture,lackiert,lackiert,False,True,False,False,,,
+agent_2,,musical instrument,lied,lied,False,True,False,False,,,
+agent_2,,profession,lärchen,lärchen,False,True,False,False,,,
+agent_2,,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+agent_2,,tool,löffel,löffel,False,True,False,False,,,
+agent_2,,vegetable,lauch,lauch,False,True,False,False,,,
+agent_2,,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+agent_3,,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+agent_3,,bird,luchs,luchs,False,True,False,False,,,
+agent_3,,clothing,lila,lila,False,True,False,False,,,
+agent_3,,fruit,lime,lime,False,True,False,False,,,
+agent_3,,furniture,lüster,lüster,False,True,False,False,,,
+agent_3,,musical instrument,lied,lied,False,True,False,False,,,
+agent_3,,profession,laborant,laborant,False,True,True,True,0.525,162.0,0.16580310880829016
+agent_3,,sport,lassen,lassen,False,True,False,False,,,
+agent_3,,tool,leim,leim,False,True,False,False,,,
+agent_3,,vegetable,lauch,lauch,False,True,False,False,,,
+agent_3,,vehicle,laster,laster,False,True,False,False,,,

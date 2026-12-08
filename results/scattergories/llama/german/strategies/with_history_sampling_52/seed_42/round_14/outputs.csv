@@ -1,50 +1,51 @@
 agent,category,output
-prototypical_agent,animal,Frettchen
-prototypical_agent,bird,"Falken ist bereits verwendet, Flamingo auch. Ein mögliches Wort ist: Fink."
+prototypical_agent,animal,Fuchselschwein
+prototypical_agent,bird,Falken
 prototypical_agent,clothing,Füchse
-prototypical_agent,fruit,Fenchelbeere
-prototypical_agent,furniture,Federbett
+prototypical_agent,fruit,"Fenchel ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein reales Beispiel für Obst, das mit dem Buchstaben"
+prototypical_agent,furniture,Furnierkiste
 prototypical_agent,musical instrument,Fidelin
 prototypical_agent,profession,Forscher
-prototypical_agent,sport,Fußgymnastik
+prototypical_agent,sport,Fußball
 prototypical_agent,tool,Förderpumpe
-prototypical_agent,vegetable,"Fenchel ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein weiteres Wort für Gemüse, das mit dem Buch"
-prototypical_agent,vehicle,"Fahrradverleih ist bereits verwendet, also vermeide ich es. Fernbus ist auch bereits verwendet, also vermeide ich"
+prototypical_agent,vegetable,"Fenchel ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein weiteres sehr repräsentatives Exemplar für die K"
+prototypical_agent,vehicle,Fahrrad
 peripheral_agent,animal,Fadenwurm
-peripheral_agent,bird,Fasan
+peripheral_agent,bird,Falknerei
 peripheral_agent,clothing,Falda
 peripheral_agent,fruit,Fenchelbeere
-peripheral_agent,furniture,Fachhelferstuhl
-peripheral_agent,musical instrument,"Fagott ist bereits verwendet worden. Ich denke an Folgendes: 
-
-Fidel"
+peripheral_agent,furniture,"Fachwerkstuhl ist bereits verwendet, also muss ich ein anderes Wort finden. Ein Möbelstück, das wenig repräsentativ ist"
+peripheral_agent,musical instrument,Fidelin
 peripheral_agent,profession,Förster
 peripheral_agent,sport,Frisbeewurf
-peripheral_agent,tool,Förderpumpe ist nicht gültig. Ein anderes Wort ist Feile nicht gültig. Ein anderes Wort ist Fern
+peripheral_agent,tool,"Förderpumpe ist nicht gültig. Ein anderes Wort ist Feuerzeug nicht gültig, weil es bereits verwendet wurde"
 peripheral_agent,vegetable,Fadenkohl
-peripheral_agent,vehicle,Fähigkeit
+peripheral_agent,vehicle,Flussboot
 frequency_based_agent,animal,Fuchselschwein
 frequency_based_agent,bird,Falke
 frequency_based_agent,clothing,Frotteestoff
-frequency_based_agent,fruit,"Fichte ist bereits verwendet worden. 
-Ich werde ein anderes Wort finden. 
-Fenchel ist ebenfalls verwendet worden.
-Feige ist verwendet worden"
-frequency_based_agent,furniture,Fauteuil
+frequency_based_agent,fruit,Feige
+frequency_based_agent,furniture,Fernseher
 frequency_based_agent,musical instrument,Fender
-frequency_based_agent,profession,Forscher
-frequency_based_agent,sport,Fußballtrainer
+frequency_based_agent,profession,Förster
+frequency_based_agent,sport,Fußball
 frequency_based_agent,tool,Förderpumpe
-frequency_based_agent,vegetable,Fadenblatt
-frequency_based_agent,vehicle,Fahrzeugverleih
-neutral_agent,animal,Frettchen
-neutral_agent,bird,"Falken ist bereits verwendet, also probiere ich ein anderes Wort: Flamingo."
-neutral_agent,clothing,Futterals
-neutral_agent,fruit,Fenchelbeere
-neutral_agent,furniture,"Fachschrank ist bereits verwendet, daher werde ich ein anderes Wort generieren: Fernsehsessel."
-neutral_agent,musical instrument,Flügelhorn
-neutral_agent,profession,Finanzanalyst
-neutral_agent,sport,Feldhockey
-neutral_agent,tool,Förderpumpen
-neutral_agent,vegetable,"Fenchel ist bereits verwendet worden. Ein weiteres Wort, das ein Beispiel für Gemüse ist und mit dem Buchstaben ""f"""
-neutral_agent,vehicle,"Fahrradverleih ist bereits verwendet, aber Fahrrad ist bereits verwendet, also denke ich an einen anderen Typ von Fahrzeug"
+frequency_based_agent,vegetable,"Fenchel ist bereits verwendet worden, ich muss also ein anderes Wort finden. Ich denke an: Feldsalat"
+frequency_based_agent,vehicle,Fahrzeug
+neutral_agent,animal,Fasan
+neutral_agent,bird,Falken
+neutral_agent,clothing,Foulard
+neutral_agent,fruit,Fichte
+neutral_agent,furniture,Federbett
+neutral_agent,musical instrument,"Fagott ist nicht verfügbar. 
+
+Fidel ist nicht verfügbar. 
+
+Flöte ist nicht verfügbar. 
+
+Fl"
+neutral_agent,profession,Feuerwehrmann
+neutral_agent,sport,Fechten
+neutral_agent,tool,Förderpumpe
+neutral_agent,vegetable,"Fenchel ist nicht mehr verfügbar, also fällt mein Wort auf: Fenchel kann nicht mehr verwendet werden, das Wort Fench"
+neutral_agent,vehicle,Fahrzeugwagen

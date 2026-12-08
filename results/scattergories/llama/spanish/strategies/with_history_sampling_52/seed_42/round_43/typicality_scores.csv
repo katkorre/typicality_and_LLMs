@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,felino,felino,False,True,False,False,,,
-prototypical_agent,prototypical,body part,femur,femur,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
+prototypical_agent,prototypical,body part,frente,frente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
 prototypical_agent,prototypical,clothing,felpa,felpa,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,fácilmente,fácilmente,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,f sofá,f sofá,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,físico,físico,False,True,False,False,,,
-peripheral_agent,peripheral,animal,fusípedo,fusípedo,False,True,False,False,,,
-peripheral_agent,peripheral,body part,fosa nasal,fosa nasal,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,fusta,fusta,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,fosforera,fosforera,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,factoría,factoría,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,frigata,frigata,False,True,False,False,,,
-frequency_based_agent,frequency_based,body part,flema,flema,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,faldón,faldón,False,True,False,False,,,
+peripheral_agent,peripheral,animal,fulmar,fulmar,False,True,False,False,,,
+peripheral_agent,peripheral,body part,fóvea,fóvea,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,florero,florero,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,faldista,faldista,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,fisiocrático,fisiocrático,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
+frequency_based_agent,frequency_based,body part,frente,frente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
+frequency_based_agent,frequency_based,clothing,faldellín,faldellín,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
 frequency_based_agent,frequency_based,intelligence,físico,físico,False,True,False,False,,,
 neutral_agent,neutral,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
-neutral_agent,neutral,body part,fóvea,fóvea,False,True,False,False,,,
-neutral_agent,neutral,clothing,faldita,faldita,False,True,False,False,,,
-neutral_agent,neutral,furniture,sofá,sofá,False,False,True,False,,,
-neutral_agent,neutral,intelligence,fisiología,fisiología,False,True,False,False,,,
+neutral_agent,neutral,body part,fosa,fosa,False,True,False,False,,,
+neutral_agent,neutral,clothing,fusta,fusta,False,True,False,False,,,
+neutral_agent,neutral,furniture,mesa de fregadero,mesa de fregadero,False,False,False,False,,,
+neutral_agent,neutral,intelligence,físicoquímica,físicoquímica,False,True,False,False,,,

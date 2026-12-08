@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,visón,visón,False,True,False,False,,,
+agent_0,,body part,veículo,veículo,False,True,False,False,,,
+agent_0,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_0,,furniture,vacía,vacía,False,True,False,False,,,
+agent_0,,intelligence,víbora,víbora,False,True,False,False,,,
+agent_1,,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+agent_1,,body part,vello,vello,False,True,False,False,,,
+agent_1,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_1,,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
+agent_1,,intelligence,vaina,vaina,False,True,False,False,,,
+agent_2,,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+agent_2,,body part,vello,vello,False,True,False,False,,,
+agent_2,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_2,,furniture,vallija,vallija,False,True,False,False,,,
+agent_2,,intelligence,víbora,víbora,False,True,False,False,,,
+agent_3,,animal,vaquita,vaquita,False,True,False,False,,,
+agent_3,,body part,vacuna,vacuna,False,True,False,False,,,
+agent_3,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_3,,furniture,ventana,ventana,False,True,True,True,0.20000000000000004,87.0,0.135
+agent_3,,intelligence,virus,virus,False,True,False,False,,,

@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,canguro,canguro,False,True,True,True,0.48666666666666664,72.0,0.27
 agent_0,,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
-agent_0,,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
+agent_0,,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
 agent_0,,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
-agent_0,,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
-agent_1,,animal,canguro,canguro,False,True,True,True,0.48666666666666664,72.0,0.27
-agent_1,,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
-agent_1,,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
+agent_0,,intelligence,conciencia,conciencia,False,True,False,False,,,
+agent_1,,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
+agent_1,,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283
+agent_1,,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
 agent_1,,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
 agent_1,,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
-agent_2,,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
+agent_2,,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
 agent_2,,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
-agent_2,,clothing,chaquetón,chaquetón,False,True,True,True,0.6466666666666666,26.0,0.745
-agent_2,,furniture,comedor,comedor,False,True,False,False,,,
-agent_2,,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+agent_2,,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
+agent_2,,furniture,comodín,comodín,False,True,True,True,0.42,50.0,0.505
+agent_2,,intelligence,cognitivo,cognitivo,False,True,False,False,,,
 agent_3,,animal,canguro,canguro,False,True,True,True,0.48666666666666664,72.0,0.27
-agent_3,,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
-agent_3,,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
-agent_3,,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
-agent_3,,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+agent_3,,body part,clavícula,clavícula,False,True,True,True,0.5800000000000001,53.0,0.4696969696969697
+agent_3,,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+agent_3,,furniture,comoda,comoda,False,True,False,False,,,
+agent_3,,intelligence,creatividad,creatividad,False,True,False,False,,,

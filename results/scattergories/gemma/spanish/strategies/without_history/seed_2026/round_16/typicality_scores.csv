@@ -2,18 +2,18 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,pantera,pantera,False,True,True,True,0.8266666666666667,20.0,0.805
 prototypical_agent,prototypical,body part,pulgar,pulgar,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,pantalón,pantalón,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,patio,patio,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,puf,puf,False,True,True,True,0.3333333333333333,68.0,0.33
 prototypical_agent,prototypical,intelligence,psicólogo,psicólogo,False,True,False,False,,,
-peripheral_agent,peripheral,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+peripheral_agent,peripheral,animal,pulpo,pulpo,False,True,False,False,,,
 peripheral_agent,peripheral,body part,pómulo,pómulo,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,pantalón,pantalón,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,puf,puf,False,True,True,True,0.3333333333333333,68.0,0.33
-peripheral_agent,peripheral,intelligence,psicometría,psicometría,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,psicólogo,psicólogo,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
 frequency_based_agent,frequency_based,body part,pulgar,pulgar,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,pantalón,pantalón,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,puf,puf,False,True,True,True,0.3333333333333333,68.0,0.33
-frequency_based_agent,frequency_based,intelligence,pericia,pericia,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,pensamiento,pensamiento,False,True,False,False,,,
 neutral_agent,neutral,animal,pantera,pantera,False,True,True,True,0.8266666666666667,20.0,0.805
 neutral_agent,neutral,body part,pulgar,pulgar,False,True,False,False,,,
 neutral_agent,neutral,clothing,pantalón,pantalón,False,True,False,False,,,

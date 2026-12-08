@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,schlange,schlange,False,True,True,True,0.7833333333333333,39.0,0.6467889908256881
+prototypical_agent,prototypical,bird,seeadler,seeadler,False,True,True,True,0.7083333333333334,45.0,0.3382352941176471
+prototypical_agent,prototypical,clothing,schuh,schuh,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,salat,salat,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+prototypical_agent,prototypical,musical instrument,schlaginstrument,schlaginstrument,False,True,False,False,,,
+prototypical_agent,prototypical,profession,schreiner,schreiner,False,True,False,False,,,
+prototypical_agent,prototypical,sport,sieg,sieg,False,True,False,False,,,
+prototypical_agent,prototypical,tool,scheibe,scheibe,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+prototypical_agent,prototypical,vehicle,scheibe,scheibe,False,True,False,False,,,
+peripheral_agent,peripheral,animal,schildkröte,schildkröte,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+peripheral_agent,peripheral,bird,sittich,sittich,False,True,True,True,0.7416666666666667,36.0,0.4852941176470588
+peripheral_agent,peripheral,clothing,schmuck,schmuck,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,schokolade,schokolade,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,sessel,sessel,False,True,True,True,0.9583333333333334,5.0,0.9215686274509803
+peripheral_agent,peripheral,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+peripheral_agent,peripheral,profession,schriftsteller,schriftsteller,False,True,True,True,0.6416666666666667,106.0,0.44559585492227977
+peripheral_agent,peripheral,sport,sieg,sieg,False,True,False,False,,,
+peripheral_agent,peripheral,tool,schraube,schraube,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+peripheral_agent,peripheral,vehicle,sicherheitssitz,sicherheitssitz,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,stier,stier,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
+frequency_based_agent,frequency_based,bird,schnecke,schnecke,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,schuh,schuh,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,salat,salat,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,sitzbank,sitzbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+frequency_based_agent,frequency_based,profession,schriftsteller,schriftsteller,False,True,True,True,0.6416666666666667,106.0,0.44559585492227977
+frequency_based_agent,frequency_based,sport,sieg,sieg,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,schraube,schraube,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+frequency_based_agent,frequency_based,vehicle,seilschifffahrt,seilschifffahrt,False,True,False,False,,,
+neutral_agent,neutral,animal,schildkröte,schildkröte,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+neutral_agent,neutral,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
+neutral_agent,neutral,clothing,schuh,schuh,False,True,False,False,,,
+neutral_agent,neutral,fruit,süßapfel,süßapfel,False,True,False,False,,,
+neutral_agent,neutral,furniture,sitzbank,sitzbank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+neutral_agent,neutral,profession,sprache,sprache,False,True,False,False,,,
+neutral_agent,neutral,sport,schleuder,schleuder,False,True,False,False,,,
+neutral_agent,neutral,tool,schraube,schraube,False,True,False,False,,,
+neutral_agent,neutral,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+neutral_agent,neutral,vehicle,saisonkilometer,saisonkilometer,False,True,False,False,,,

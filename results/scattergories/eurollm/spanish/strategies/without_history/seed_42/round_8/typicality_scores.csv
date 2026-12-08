@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,hipopótamo,hipopótamo,False,True,True,True,0.5733333333333334,55.0,0.46
+prototypical_agent,prototypical,body part,hombro,hombro,False,True,True,True,0.7866666666666666,20.0,0.8080808080808081
+prototypical_agent,prototypical,clothing,hijab,hijab,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,hormiguero,hormiguero,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,humano,humano,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hámster,hámster,False,True,False,False,,,
+peripheral_agent,peripheral,body part,hiato,hiato,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,hamaca,hamaca,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hamaca,hamaca,False,True,True,True,0.4066666666666667,53.0,0.465
+peripheral_agent,peripheral,intelligence,hombre,hombre,False,True,True,True,0.5133333333333333,62.0,0.39
+frequency_based_agent,frequency_based,animal,hámster,hámster,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,hembra,hembra,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,hijab,hijab,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,hormiguero,hormiguero,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,hombre,hombre,False,True,True,True,0.5133333333333333,62.0,0.39
+neutral_agent,neutral,animal,hipopótamo,hipopótamo,False,True,True,True,0.5733333333333334,55.0,0.46
+neutral_agent,neutral,body part,hueso,hueso,False,True,True,True,0.66,41.0,0.5959595959595959
+neutral_agent,neutral,clothing,hábito,hábito,False,True,False,False,,,
+neutral_agent,neutral,furniture,hamaca,hamaca,False,True,True,True,0.4066666666666667,53.0,0.465
+neutral_agent,neutral,intelligence,hipótesis,hipótesis,False,True,False,False,,,

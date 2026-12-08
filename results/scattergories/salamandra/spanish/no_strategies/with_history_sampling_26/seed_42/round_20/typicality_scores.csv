@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,aguacatillo,aguacatillo,False,True,False,False,,,
+agent_0,,body part,adelantado,adelantado,False,True,False,False,,,
+agent_0,,clothing,aguacate,aguacate,False,True,False,False,,,
+agent_0,,furniture,apartamento,apartamento,False,True,False,False,,,
+agent_0,,intelligence,admirador,admirador,False,True,False,False,,,
+agent_1,,animal,aguacatillo,aguacatillo,False,True,False,False,,,
+agent_1,,body part,aguante,aguante,False,True,False,False,,,
+agent_1,,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+agent_1,,furniture,armona,armona,False,True,False,False,,,
+agent_1,,intelligence,admirador,admirador,False,True,False,False,,,
+agent_2,,animal,aguacatillo,aguacatillo,False,True,False,False,,,
+agent_2,,body part,amigo,amigo,False,True,False,False,,,
+agent_2,,clothing,aguantamiento,aguantamiento,False,True,False,False,,,
+agent_2,,furniture,armadura,armadura,False,True,False,False,,,
+agent_2,,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+agent_3,,animal,anfibio,anfibio,False,True,False,False,,,
+agent_3,,body part,aguante,aguante,False,True,False,False,,,
+agent_3,,clothing,abrigo,abrigo,False,True,True,True,0.8333333333333334,13.0,0.875
+agent_3,,furniture,armadillo,armadillo,False,True,False,False,,,
+agent_3,,intelligence,algoritmo,algoritmo,False,True,False,False,,,

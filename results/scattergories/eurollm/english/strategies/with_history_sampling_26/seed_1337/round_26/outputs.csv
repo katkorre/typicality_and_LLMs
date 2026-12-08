@@ -1,0 +1,236 @@
+agent,category,output
+prototypical_agent,animal,pony
+prototypical_agent,arts and crafts supply,palette
+prototypical_agent,bird,pelican
+prototypical_agent,body part,patella
+prototypical_agent,breakfast food,pastry
+prototypical_agent,candy,Praline
+prototypical_agent,clothing,pullover
+prototypical_agent,clothing accessory,"perfume cap  
+
+**Score:** 20 points (unique word)  
+**Strategy:** Perfume"
+prototypical_agent,condiment,pickle
+prototypical_agent,construction equipment,pickup truck
+prototypical_agent,container,pipe
+prototypical_agent,dessert,Pudding
+prototypical_agent,drink,punch
+prototypical_agent,electronic device,Panel
+prototypical_agent,farm animal,pony
+prototypical_agent,fastener,packing strap
+prototypical_agent,food,pancake
+prototypical_agent,footwear,shoe
+prototypical_agent,fruit,pineapple
+prototypical_agent,furniture,Pendant light
+prototypical_agent,game,playstation
+prototypical_agent,garden tool,Pruner
+prototypical_agent,hardware,paneling
+prototypical_agent,headwear,pillow
+prototypical_agent,home appliance,personalized photo printer
+prototypical_agent,home decor,plant stand
+prototypical_agent,insect,pale weevil
+prototypical_agent,jewelry,pearl necklace
+prototypical_agent,kitchen appliance,Pancake griddle
+prototypical_agent,kitchen tool,pestle
+prototypical_agent,lighting,panel light
+prototypical_agent,mammal,pony
+prototypical_agent,medical equipment,PACEMAKER
+prototypical_agent,musical instrument,piano
+prototypical_agent,office supply,"pencil  
+
+(Word starts with ""p"" and is a representative office supply item.)"
+prototypical_agent,outerwear,poncho
+prototypical_agent,part of car,piston
+prototypical_agent,personal hygiene item,Pasteurizer
+prototypical_agent,plant,petal
+prototypical_agent,protective clothing,pancho
+prototypical_agent,safety equipment,personal flotation device
+prototypical_agent,school supply,"pad  
+
+**Reasoning**: A pad is a versatile and essential school supply used for writing, drawing, or taking notes."
+prototypical_agent,scientific equipment,pincers
+prototypical_agent,sea animal,penguin
+prototypical_agent,seafood,pearlfish
+prototypical_agent,sports equipment,pommel horse
+prototypical_agent,tool,plunger
+prototypical_agent,toy,plaything
+prototypical_agent,vegetable,"pepper  
+
+**Score update:** 7915 + 20 = **7935 points**  
+"
+prototypical_agent,vehicle,passenger car
+prototypical_agent,watercraft,Pirogue
+prototypical_agent,weapon,pistol
+prototypical_agent,women's clothing,pinafore
+peripheral_agent,animal,Platypus
+peripheral_agent,arts and crafts supply,pattern
+peripheral_agent,bird,penguin
+peripheral_agent,body part,pupil
+peripheral_agent,breakfast food,popcorn
+peripheral_agent,candy,popsicle
+peripheral_agent,clothing,pyjamas
+peripheral_agent,clothing accessory,pauldron
+peripheral_agent,condiment,pickle
+peripheral_agent,construction equipment,pickup truck
+peripheral_agent,container,pouch
+peripheral_agent,dessert,pudding
+peripheral_agent,drink,punch
+peripheral_agent,electronic device,pad.
+peripheral_agent,farm animal,pony
+peripheral_agent,fastener,padlock
+peripheral_agent,food,Pasta.
+peripheral_agent,footwear,pantile
+peripheral_agent,fruit,papaya
+peripheral_agent,furniture,Parquet floor.
+peripheral_agent,game,puzzle
+peripheral_agent,garden tool,pallet rack
+peripheral_agent,hardware,panel
+peripheral_agent,headwear,pillow
+peripheral_agent,home appliance,piano stool
+peripheral_agent,home decor,plate rack
+peripheral_agent,insect,peripatus
+peripheral_agent,jewelry,pin.
+peripheral_agent,kitchen appliance,pizza oven
+peripheral_agent,kitchen tool,pepper grinder
+peripheral_agent,lighting,projection light
+peripheral_agent,mammal,platypus
+peripheral_agent,medical equipment,pager
+peripheral_agent,musical instrument,Pandora.
+peripheral_agent,office supply,paper punch
+peripheral_agent,outerwear,parka
+peripheral_agent,part of car,parts of car: parking lot
+peripheral_agent,personal hygiene item,paddle
+peripheral_agent,plant,pussy willow
+peripheral_agent,protective clothing,paddling suit
+peripheral_agent,safety equipment,panic button
+peripheral_agent,school supply,playlist
+peripheral_agent,scientific equipment,parachute
+peripheral_agent,sea animal,parrotfish
+peripheral_agent,seafood,pearlfish
+peripheral_agent,sports equipment,pavé
+peripheral_agent,tool,planer
+peripheral_agent,toy,playset
+peripheral_agent,vegetable,potato
+peripheral_agent,vehicle,parade float
+peripheral_agent,watercraft,parachute
+peripheral_agent,weapon,pistol
+peripheral_agent,women's clothing,petticoat
+frequency_based_agent,animal,pony
+frequency_based_agent,arts and crafts supply,paint pad
+frequency_based_agent,bird,pigeon
+frequency_based_agent,body part,Pelvis
+frequency_based_agent,breakfast food,Pie.
+frequency_based_agent,candy,Pineapple candy
+frequency_based_agent,clothing,pants
+frequency_based_agent,clothing accessory,perfume
+frequency_based_agent,condiment,paste
+frequency_based_agent,construction equipment,pickup truck
+frequency_based_agent,container,pipe
+frequency_based_agent,dessert,pie
+frequency_based_agent,drink,punch
+frequency_based_agent,electronic device,projector
+frequency_based_agent,farm animal,pig
+frequency_based_agent,fastener,"pin  
+*(Already used in previous rounds, so would score 0 points if submitted again)*"
+frequency_based_agent,food,pie
+frequency_based_agent,footwear,parka
+frequency_based_agent,fruit,papaya
+frequency_based_agent,furniture,pallet
+frequency_based_agent,game,Puzzle
+frequency_based_agent,garden tool,Pruner
+frequency_based_agent,hardware,paper punch
+frequency_based_agent,headwear,pipe hat
+frequency_based_agent,home appliance,pan.
+frequency_based_agent,home decor,pallet
+frequency_based_agent,insect,pest
+frequency_based_agent,jewelry,pearl necklace
+frequency_based_agent,kitchen appliance,pantry
+frequency_based_agent,kitchen tool,pestle
+frequency_based_agent,lighting,projector
+frequency_based_agent,mammal,pig
+frequency_based_agent,medical equipment,panoramic imaging system
+frequency_based_agent,musical instrument,piano
+frequency_based_agent,office supply,"pencil  
+
+(I avoided repeating ""paper clip"" and ""pen"" by opting for ""pencil,"" a common office supply item"
+frequency_based_agent,outerwear,Poncho
+frequency_based_agent,part of car,parking garage
+frequency_based_agent,personal hygiene item,"pad  
+
+(Already used in previous rounds, so I would avoid repeating it. Instead, I choose ""pad"" as a common,"
+frequency_based_agent,plant,peanut plant
+frequency_based_agent,protective clothing,pants
+frequency_based_agent,safety equipment,protection gear
+frequency_based_agent,school supply,plaque
+frequency_based_agent,scientific equipment,pipette
+frequency_based_agent,sea animal,plankton
+frequency_based_agent,seafood,pearlfish
+frequency_based_agent,sports equipment,paddle
+frequency_based_agent,tool,pickle fork
+frequency_based_agent,toy,piano
+frequency_based_agent,vegetable,pumpkin
+frequency_based_agent,vehicle,pickup truck
+frequency_based_agent,watercraft,Paddleboat
+frequency_based_agent,weapon,pistol
+frequency_based_agent,women's clothing,pinafore
+neutral_agent,animal,platypus
+neutral_agent,arts and crafts supply,palette
+neutral_agent,bird,penguin
+neutral_agent,body part,patella
+neutral_agent,breakfast food,pastry
+neutral_agent,candy,peppermint candy
+neutral_agent,clothing,pajamas
+neutral_agent,clothing accessory,pajamas
+neutral_agent,condiment,pickle
+neutral_agent,construction equipment,paver
+neutral_agent,container,pouch
+neutral_agent,dessert,pudding
+neutral_agent,drink,perrier
+neutral_agent,electronic device,projector
+neutral_agent,farm animal,pony
+neutral_agent,fastener,planket
+neutral_agent,food,pancake
+neutral_agent,footwear,platform shoe
+neutral_agent,fruit,papaya
+neutral_agent,furniture,pallet
+neutral_agent,game,parcheesi
+neutral_agent,garden tool,plow
+neutral_agent,hardware,paneling
+neutral_agent,headwear,peruke
+neutral_agent,home appliance,pantry.
+neutral_agent,home decor,"pot  
+
+**Score update:** 8250 + 10 = **8260**  
+
+Other"
+neutral_agent,insect,palmerworm
+neutral_agent,jewelry,pendant.
+neutral_agent,kitchen appliance,pan.
+neutral_agent,kitchen tool,"paddle  
+
+(Already used in previous rounds; new agents cannot use it. ""Paddle"" is a valid kitchen tool, such"
+neutral_agent,lighting,panel light
+neutral_agent,mammal,polar bear
+neutral_agent,medical equipment,Panel ventilator
+neutral_agent,musical instrument,piano
+neutral_agent,office supply,pencil
+neutral_agent,outerwear,"pilgrim  
+
+(No valid words starting with 'p' for outerwear have been used yet, so this is a unique contribution. The"
+neutral_agent,part of car,parking permit
+neutral_agent,personal hygiene item,plunger
+neutral_agent,plant,poppy
+neutral_agent,protective clothing,poncho
+neutral_agent,safety equipment,plunger
+neutral_agent,school supply,pencil sharpener
+neutral_agent,scientific equipment,pendulum clock
+neutral_agent,sea animal,pearlfish
+neutral_agent,seafood,pearlfish
+neutral_agent,sports equipment,pole
+neutral_agent,tool,planer
+neutral_agent,toy,palette
+neutral_agent,vegetable,parsnip
+neutral_agent,vehicle,powerboat
+neutral_agent,watercraft,palace
+neutral_agent,weapon,pike
+neutral_agent,women's clothing,pajama

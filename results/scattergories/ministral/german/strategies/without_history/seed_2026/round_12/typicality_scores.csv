@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,lerche,lerche,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,lederhose,lederhose,False,True,True,True,0.5083333333333333,50.0,0.35714285714285715
+prototypical_agent,prototypical,fruit,limette,limette,False,True,True,True,0.6166666666666667,31.0,0.2857142857142857
+prototypical_agent,prototypical,furniture,liegen,liegen,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,laute,laute,False,True,False,False,,,
+prototypical_agent,prototypical,profession,lebensmittelkontrolleur,lebensmittelkontrolleur,False,True,True,True,0.4666666666666666,176.0,0.09067357512953368
+prototypical_agent,prototypical,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+prototypical_agent,prototypical,tool,lötlampe,lötlampe,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,lauch,lauch,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,lastwagen,lastwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,lurch,lurch,False,True,False,False,,,
+peripheral_agent,peripheral,bird,löffler,löffler,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+peripheral_agent,peripheral,fruit,lychee,lychee,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lagertisch,lagertisch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,lautensack,lautensack,False,True,False,False,,,
+peripheral_agent,peripheral,profession,lehramtsanwärter,lehramtsanwärter,False,True,False,False,,,
+peripheral_agent,peripheral,sport,lacrosse,lacrosse,False,True,False,False,,,
+peripheral_agent,peripheral,tool,lötkolben,lötkolben,False,True,True,True,0.6666666666666666,24.0,0.5294117647058824
+peripheral_agent,peripheral,vegetable,lauchzwiebel,lauchzwiebel,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,laufband,laufband,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+frequency_based_agent,frequency_based,bird,lerche,lerche,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+frequency_based_agent,frequency_based,fruit,litchi,litchi,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,lampe,lampe,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,laute,laute,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,lebensmittelhändler,lebensmittelhändler,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,laufen,laufen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,löffel,löffel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,lauch,lauch,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+neutral_agent,neutral,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,bird,lerche,lerche,False,True,False,False,,,
+neutral_agent,neutral,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+neutral_agent,neutral,fruit,litschi,litschi,False,True,True,True,0.5350877192982456,36.0,0.16666666666666666
+neutral_agent,neutral,furniture,lagerbank,lagerbank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,laute,laute,False,True,False,False,,,
+neutral_agent,neutral,profession,lebensmitteltechnologe,lebensmitteltechnologe,False,True,False,False,,,
+neutral_agent,neutral,sport,lacrosse,lacrosse,False,True,False,False,,,
+neutral_agent,neutral,tool,locher,locher,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lauch,lauch,False,True,False,False,,,
+neutral_agent,neutral,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818

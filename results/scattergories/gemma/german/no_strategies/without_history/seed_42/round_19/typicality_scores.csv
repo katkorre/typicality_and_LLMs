@@ -1,7 +1,7 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,schlange,schlange,False,True,True,True,0.7833333333333333,39.0,0.6467889908256881
 agent_0,,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
-agent_0,,clothing,sakkokleidung,sakkokleidung,False,True,False,False,,,
+agent_0,,clothing,socken,socken,False,True,False,False,,,
 agent_0,,fruit,süßholz,süßholz,False,True,False,False,,,
 agent_0,,furniture,sofa,sofa,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
 agent_0,,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
@@ -10,13 +10,13 @@ agent_0,,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0
 agent_0,,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
 agent_0,,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
 agent_0,,vehicle,sportwagen,sportwagen,False,True,False,False,,,
-agent_1,,animal,schlange,schlange,False,True,True,True,0.7833333333333333,39.0,0.6467889908256881
-agent_1,,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
+agent_1,,animal,schimpanse,schimpanse,False,True,True,True,0.7833333333333333,39.0,0.6467889908256881
+agent_1,,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
 agent_1,,clothing,sacko,sacko,False,True,False,False,,,
-agent_1,,fruit,süßholz,süßholz,False,True,False,False,,,
+agent_1,,fruit,süßkirsche,süßkirsche,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
 agent_1,,furniture,sofa,sofa,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
 agent_1,,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
-agent_1,,profession,schreiner,schreiner,False,True,False,False,,,
+agent_1,,profession,schneider,schneider,False,True,True,True,0.8333333333333334,19.0,0.8989637305699482
 agent_1,,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
 agent_1,,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
 agent_1,,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
@@ -24,7 +24,7 @@ agent_1,,vehicle,sportwagen,sportwagen,False,True,False,False,,,
 agent_2,,animal,schaf,schaf,False,True,True,True,0.9583333333333334,11.0,0.908256880733945
 agent_2,,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
 agent_2,,clothing,sakkos,sakkos,False,True,False,False,,,
-agent_2,,fruit,süßholzbeere,süßholzbeere,False,True,False,False,,,
+agent_2,,fruit,süßholz,süßholz,False,True,False,False,,,
 agent_2,,furniture,sofa,sofa,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
 agent_2,,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
 agent_2,,profession,schreiner,schreiner,False,True,False,False,,,
@@ -32,10 +32,10 @@ agent_2,,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0
 agent_2,,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
 agent_2,,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
 agent_2,,vehicle,sportwagen,sportwagen,False,True,False,False,,,
-agent_3,,animal,schaf,schaf,False,True,True,True,0.9583333333333334,11.0,0.908256880733945
-agent_3,,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
-agent_3,,clothing,socken,socken,False,True,False,False,,,
-agent_3,,fruit,süßkirsche,süßkirsche,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+agent_3,,animal,schlange,schlange,False,True,True,True,0.7833333333333333,39.0,0.6467889908256881
+agent_3,,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
+agent_3,,clothing,sakkos,sakkos,False,True,False,False,,,
+agent_3,,fruit,süßholzlakritze,süßholzlakritze,False,True,False,False,,,
 agent_3,,furniture,sofa,sofa,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
 agent_3,,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
 agent_3,,profession,schreiner,schreiner,False,True,False,False,,,

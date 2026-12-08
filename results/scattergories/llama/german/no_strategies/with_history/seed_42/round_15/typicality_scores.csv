@@ -2,7 +2,7 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 agent_0,,animal,schildkröte,schildkröte,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
 agent_0,,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
 agent_0,,clothing,strumpf,strumpf,False,True,True,True,0.8250000000000001,16.0,0.7987012987012987
-agent_0,,fruit,sauerkirsche,sauerkirsche,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+agent_0,,fruit,schweineapfel,schweineapfel,False,True,False,False,,,
 agent_0,,furniture,sessel,sessel,False,True,True,True,0.9583333333333334,5.0,0.9215686274509803
 agent_0,,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
 agent_0,,profession,schriftsteller,schriftsteller,False,True,True,True,0.6416666666666667,106.0,0.44559585492227977
@@ -11,7 +11,7 @@ agent_0,,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.95098039
 agent_0,,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
 agent_0,,vehicle,sportwagen,sportwagen,False,True,False,False,,,
 agent_1,,animal,schwein,schwein,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
-agent_1,,bird,storch,storch,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+agent_1,,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
 agent_1,,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
 agent_1,,fruit,süßkartoffel,süßkartoffel,False,True,False,False,,,
 agent_1,,furniture,sofa,sofa,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
@@ -20,7 +20,7 @@ agent_1,,profession,schauspieler,schauspieler,False,True,True,True,0.75,49.0,0.7
 agent_1,,sport,skiing,skiing,False,True,False,False,,,
 agent_1,,tool,schere,schere,False,True,False,False,,,
 agent_1,,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
-agent_1,,vehicle,sattelwagen,sattelwagen,False,True,False,False,,,
+agent_1,,vehicle,scooter,scooter,False,True,False,False,,,
 agent_2,,animal,schwein,schwein,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
 agent_2,,bird,schwalbe,schwalbe,False,True,False,False,,,
 agent_2,,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
@@ -30,15 +30,15 @@ agent_2,,musical instrument,schlagzeug,schlagzeug,False,True,True,True,0.8416666
 agent_2,,profession,schauspieler,schauspieler,False,True,True,True,0.75,49.0,0.7409326424870466
 agent_2,,sport,skilanglauf,skilanglauf,False,True,True,True,0.7833333333333333,22.0,0.7806122448979592
 agent_2,,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
-agent_2,,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+agent_2,,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
 agent_2,,vehicle,sportwagen,sportwagen,False,True,False,False,,,
-agent_3,,animal,schwalbe,schwalbe,False,True,False,False,,,
+agent_3,,animal,schwein,schwein,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
 agent_3,,bird,schwalbe,schwalbe,False,True,False,False,,,
-agent_3,,clothing,strickjacke,strickjacke,False,True,True,True,0.7916666666666666,18.0,0.7662337662337663
+agent_3,,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
 agent_3,,fruit,süße,süße,False,True,False,False,,,
 agent_3,,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
 agent_3,,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
-agent_3,,profession,schauspieler,schauspieler,False,True,True,True,0.75,49.0,0.7409326424870466
+agent_3,,profession,schwester,schwester,False,True,False,False,,,
 agent_3,,sport,skiing,skiing,False,True,False,False,,,
 agent_3,,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
 agent_3,,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137

@@ -1,14 +1,13 @@
 agent,category,output
 agent_0,animal,Ferret
 agent_0,arts and crafts supply,Foam
-agent_0,bird,Flamingo is already used so I will choose the word Falcon.
-agent_0,body part,Finger
+agent_0,bird,"Flamingo is already used so I will choose the word Falcon is already used. 
+Therefore the word for bird is  Falcon was incorrect, hence"
+agent_0,body part,face
 agent_0,breakfast food,Frittata
-agent_0,candy,Fudge
+agent_0,candy,Fantasy bar
 agent_0,clothing,Flair
-agent_0,clothing accessory,"Fascinator is already used. I need to think of another one. 
-
-How about: Flats"
+agent_0,clothing accessory,Fascinator
 agent_0,condiment,"Furikake is already used, I'll try another one. 
 
 Feta"
@@ -19,214 +18,240 @@ agent_0,drink,Fresca
 agent_0,electronic device,Fridge
 agent_0,farm animal,Ferret
 agent_0,fastener,Fender
-agent_0,food,Fettuccine
-agent_0,footwear,FloppySlippers
-agent_0,fruit,"fig is not available, I need to think of another one... 
-Figs are a type of fruit, but fig is not an option... 
-"
-agent_0,furniture,file cabinet
-agent_0,game,Formula
+agent_0,food,frittata
+agent_0,footwear,Flipflops
+agent_0,fruit,fig
+agent_0,furniture,file
+agent_0,game,fortnite
 agent_0,garden tool,Fence stretcher
-agent_0,hardware,Fixture
-agent_0,headwear,Fascinator
+agent_0,hardware,Flash drive
+agent_0,headwear,Fur hat
 agent_0,home appliance,Fan
 agent_0,home decor,Foyer
-agent_0,insect,Fly
-agent_0,jewelry,Fossil
-agent_0,kitchen appliance,Food processor
+agent_0,insect,fly
+agent_0,jewelry,filigree
+agent_0,kitchen appliance,Freezer
 agent_0,kitchen tool,Fillet knife
 agent_0,lighting,Flicker
 agent_0,mammal,Flamingo
-agent_0,medical equipment,Fibrillator
+agent_0,medical equipment,Foley catheter
 agent_0,musical instrument,Fiddle
 agent_0,office supply,Filing
-agent_0,outerwear,Flak Jacket
+agent_0,outerwear,Field jacket
 agent_0,part of car,Front bumper
 agent_0,personal hygiene item,Fragrance
 agent_0,plant,Fuchsia
-agent_0,protective clothing,Flame suit
-agent_0,safety equipment,Face Mask
-agent_0,school supply,"Folder is already used, fountain is already used. 
-The word is fountain pen."
-agent_0,scientific equipment,Fluoroscope
-agent_0,sea animal,Flatfish
-agent_0,seafood,"Flounder is already used. 
+agent_0,protective clothing,Fireproof jacket
+agent_0,safety equipment,first aid kit
+agent_0,school supply,"Folder is already used, so I'll choose another word. 
 
-My answer: Filefish."
-agent_0,sports equipment,Floodlight
-agent_0,tool,Forklift
-agent_0,toy,Furby
+File folder is also already used, I'll choose another word.
+
+Fountain pen is"
+agent_0,scientific equipment,Fluorimeter
+agent_0,sea animal,Flatfish
+agent_0,seafood,Halibut
+agent_0,sports equipment,Fencing mask
+agent_0,tool,Furrower
+agent_0,toy,firetruck
 agent_0,vegetable,Fenugreek
-agent_0,vehicle,Fiat
-agent_0,watercraft,Fishboat
+agent_0,vehicle,Ford
+agent_0,watercraft,fishing boat
 agent_0,weapon,Flintlock
-agent_0,women's clothing,Fur coat
-agent_1,animal,Ferret
+agent_0,women's clothing,frocking
+agent_1,animal,Fossa
 agent_1,arts and crafts supply,Felt
-agent_1,bird,Frigatebird
-agent_1,body part,Finger
-agent_1,breakfast food,Flapjacks
-agent_1,candy,Fudge
-agent_1,clothing,Frocking
-agent_1,clothing accessory,Flats
-agent_1,condiment,"Furikake is already used, I need to think of another condiment starting with the letter F.
-French dressing."
-agent_1,construction equipment,"Forklift is already used, excavator is not, front end loader is not, but, Front end loader is too long, but, Front"
-agent_1,container,File cabinet
+agent_1,bird,"Flamingo is already used. 
+
+Falcon is already used.
+
+Flounder"
+agent_1,body part,forehead
+agent_1,breakfast food,Frittata
+agent_1,candy,"Ferrara has been used already. I am going to use another word starting with the letter ""f"". 
+Frooties"
+agent_1,clothing,Flats
+agent_1,clothing accessory,Fascinator
+agent_1,condiment,"Furikake is not allowed since it was already used in previous rounds. A new word starting with the letter ""f"" that fits the category"
+agent_1,construction equipment,"Forklift is already used, so I need to find another one. 
+
+Forklifts are not the only equipment with a name starting with"
+agent_1,container,fire extinguisher
 agent_1,dessert,Fritter
 agent_1,drink,Fruit punch
-agent_1,electronic device,Flipphone
-agent_1,farm animal,Ferret
-agent_1,fastener,Fishing Hook
-agent_1,food,Frittata
-agent_1,footwear,Frogskin
-agent_1,fruit,"Fig is already used, I will generate another word for fruit that starts with the letter ""f"": Figs alternative is Feijoa"
+agent_1,electronic device,Firewall
+agent_1,farm animal,Filly
+agent_1,fastener,Fender
+agent_1,food,Focaccia
+agent_1,footwear,flipflops
+agent_1,fruit,"Figs aren't allowed, so I will choose a different fruit that starts with the letter F.
+Figs aren't allowed, so I will choose"
 agent_1,furniture,Foldable
-agent_1,game,Football
-agent_1,garden tool,Flower Pot Rake
-agent_1,hardware,Fixture
-agent_1,headwear,Fascinator
+agent_1,game,Fable
+agent_1,garden tool,flail
+agent_1,hardware,Flange
+agent_1,headwear,Filmmaker's cap
 agent_1,home appliance,Fan
-agent_1,home decor,Fountain
-agent_1,insect,Fly
-agent_1,jewelry,Fur cuff
-agent_1,kitchen appliance,Food processor
-agent_1,kitchen tool,Flour sifter
-agent_1,lighting,Fiber Optic
-agent_1,mammal,Falcon
-agent_1,medical equipment,Facial Mask
-agent_1,musical instrument,French horn
+agent_1,home decor,Flooring
+agent_1,insect,Flower beetle
+agent_1,jewelry,filigree
+agent_1,kitchen appliance,Food warmer
+agent_1,kitchen tool,fillet knife
+agent_1,lighting,"Fluorescent is already used. Another agent might use floodlight again. 
+A valid word starting with the letter ""f"" for the category"
+agent_1,mammal,Ferret
+agent_1,medical equipment,face mask
+agent_1,musical instrument,Fender
 agent_1,office supply,Folder
-agent_1,outerwear,Field Jacket
-agent_1,part of car,Floorboard
-agent_1,personal hygiene item,Foam
+agent_1,outerwear,Field jacket
+agent_1,part of car,Front axle
+agent_1,personal hygiene item,Fragrance.
 agent_1,plant,Flax
-agent_1,protective clothing,Flak jacket
-agent_1,safety equipment,Fire extinguisher
-agent_1,school supply,Felt
-agent_1,scientific equipment,Franklin Stove
-agent_1,sea animal,"Flounder is already used, frogfish is also used. A possible word is: Frilled shark"
-agent_1,seafood,Flounderfish
-agent_1,sports equipment,"Frisbee is already used, other options are fishing, fencing and football. 
-Another option for sports equipment starting with F is Field Hockey stick."
-agent_1,tool,Flowerpot
-agent_1,toy,Furby
-agent_1,vegetable,Fenugreek
+agent_1,protective clothing,Fire helmet
+agent_1,safety equipment,Flotation device
+agent_1,school supply,flash drive
+agent_1,scientific equipment,Fume cupboard
+agent_1,sea animal,flounderfish
+agent_1,seafood,"Flounder is already used, so I need to think of another one. 
+
+Fishing for a good word... 
+
+Fugu."
+agent_1,sports equipment,Fencing foil
+agent_1,tool,"fixture is already used so I will use another one. 
+fender"
+agent_1,toy,"Fisher-price is already used, so I need to find another word that starts with 'f' for toy. 
+One word that fits the category"
+agent_1,vegetable,"Fennel is already used, so I will choose a different word. 
+Fenugreek."
 agent_1,vehicle,Fiat
-agent_1,watercraft,Fishing Boat
-agent_1,weapon,Falconet
+agent_1,watercraft,Flotilla
+agent_1,weapon,Fusil
 agent_1,women's clothing,Frocking
 agent_2,animal,Ferret
 agent_2,arts and crafts supply,Felt
-agent_2,bird,Flamingo is already used so I will enter the word falcon.
-agent_2,body part,Finger
-agent_2,breakfast food,Frittata
-agent_2,candy,Fudge
-agent_2,clothing,Formal
-agent_2,clothing accessory,Fingerless gloves
-agent_2,condiment,"Furikake is already used, so I'll try another word.
-Furikake was used, but I will still try to find another"
-agent_2,construction equipment,Front-end loader
-agent_2,container,Filing cabinet
+agent_2,bird,Frigatebird
+agent_2,body part,forehead
+agent_2,breakfast food,flapjacks
+agent_2,candy,Freddo
+agent_2,clothing,Fur coat
+agent_2,clothing accessory,Fascinator
+agent_2,condiment,fish sauce
+agent_2,construction equipment,Front end loader
+agent_2,container,Flowerpot
 agent_2,dessert,Fritter
-agent_2,drink,Frappe
-agent_2,electronic device,Flip phone
-agent_2,farm animal,Ferret
-agent_2,fastener,Fishing Hook
-agent_2,food,Figs
-agent_2,footwear,Fashion Sneakers
-agent_2,fruit,"fig is already used so I will choose another fruit that starts with f: Figaro is not a fruit, I will choose another one. Figaro"
-agent_2,furniture,Fridge
-agent_2,game,Football
-agent_2,garden tool,Fertilizer spreader
-agent_2,hardware,Fastener
-agent_2,headwear,Fascinator
+agent_2,drink,Frooty soda
+agent_2,electronic device,Fridge
+agent_2,farm animal,Filly
+agent_2,fastener,Fishing line
+agent_2,food,"fig
+
+Let me know the results of this round."
+agent_2,footwear,flipflops
+agent_2,fruit,"fig is already used, so I will choose another one. 
+figs is not a fruit, but fig is. fig is also used. 
+"
+agent_2,furniture,footstool
+agent_2,game,Final Fantasy
+agent_2,garden tool,Flower Trowel
+agent_2,hardware,fluorescent light fixture
+agent_2,headwear,Floppy
 agent_2,home appliance,Fan
-agent_2,home decor,Fixture
-agent_2,insect,Firebug
-agent_2,jewelry,Filigree
-agent_2,kitchen appliance,Food processor
+agent_2,home decor,Foyer
+agent_2,insect,Fly
+agent_2,jewelry,Fur cuff
+agent_2,kitchen appliance,Food dehydrator
 agent_2,kitchen tool,Frying pan
 agent_2,lighting,Flicker
 agent_2,mammal,Ferret
-agent_2,medical equipment,Fingerboard
-agent_2,musical instrument,French horn
-agent_2,office supply,Filing
-agent_2,outerwear,Flak jacket
-agent_2,part of car,Fanbelt
-agent_2,personal hygiene item,Foot Powder
+agent_2,medical equipment,Face mask
+agent_2,musical instrument,French bagpipe
+agent_2,office supply,Folder
+agent_2,outerwear,Field jacket
+agent_2,part of car,front bumper
+agent_2,personal hygiene item,Fragrance
 agent_2,plant,Flax
-agent_2,protective clothing,Flak jacket
-agent_2,safety equipment,First aid kit
-agent_2,school supply,Fountain pen
-agent_2,scientific equipment,Furnace
-agent_2,sea animal,Fangtooth
-agent_2,seafood,Fluke
-agent_2,sports equipment,"Frisbee is already used. 
+agent_2,protective clothing,Flame retardant suit
+agent_2,safety equipment,first aid kit
+agent_2,school supply,"Folder is already used so I will choose another word. 
 
-Floodlight"
-agent_2,tool,Forklift
-agent_2,toy,Furby
-agent_2,vegetable,"Fennel is already used, so I need a new word. 
-Fennel is out.
-Fenugreek is out.
-Fenn"
-agent_2,vehicle,Fiat
-agent_2,watercraft,Fishing boat
-agent_2,weapon,Fuzes
-agent_2,women's clothing,Fur coat
+Fountain pen is already used so I will choose another word.
+
+Folio"
+agent_2,scientific equipment,Fiber Optic Microscope
+agent_2,sea animal,Flatfish
+agent_2,seafood,Frogfish
+agent_2,sports equipment,Fencing glove
+agent_2,tool,frayzer
+agent_2,toy,fire truck
+agent_2,vegetable,Fenugreek
+agent_2,vehicle,Ford
+agent_2,watercraft,Freighter
+agent_2,weapon,fusilade
+agent_2,women's clothing,frocking
 agent_3,animal,Ferret
-agent_3,arts and crafts supply,Felt
-agent_3,bird,Frigatebird
-agent_3,body part,Forearm
+agent_3,arts and crafts supply,Foam
+agent_3,bird,"Falconry is not an option. I will give an answer. 
+Falcon, flamingo are already used words.
+My answer is  Finch"
+agent_3,body part,face
 agent_3,breakfast food,Frittata
-agent_3,candy,Fondant
-agent_3,clothing,Fedora
-agent_3,clothing accessory,Fur
-agent_3,condiment,"Furikake is already used, so I will choose a different word.
-Furikake's alternative - Fermented soybean paste is not"
-agent_3,construction equipment,Forklift is already used so I will choose Front-end loader
-agent_3,container,File cabinet
+agent_3,candy,"Ferrara does not count, neither does ferrero, nor fudge. 
+
+Freddo."
+agent_3,clothing,Fur Coat
+agent_3,clothing accessory,Fascinator
+agent_3,condiment,fish sauce
+agent_3,construction equipment,"Forklift is not allowed, so I will try another word. 
+
+Front end loader."
+agent_3,container,File Cabinet
 agent_3,dessert,Fritter
-agent_3,drink,Fresh Lime Juice
-agent_3,electronic device,Fan
-agent_3,farm animal,Ferret
-agent_3,fastener,Fishing Hook
-agent_3,food,Frittata
-agent_3,footwear,Frogskin
-agent_3,fruit,"Figs are already taken, I need to find another fruit that starts with F. 
-One possible answer is: Fig is out, how about Fe"
-agent_3,furniture,Fanback
-agent_3,game,Fishing
-agent_3,garden tool,Flower Tidy
-agent_3,hardware,Fork
-agent_3,headwear,Fascinator
+agent_3,drink,Frozen drink
+agent_3,electronic device,Floppy disk drive
+agent_3,farm animal,flamingo
+agent_3,fastener,Fishing hook
+agent_3,food,flapjacks
+agent_3,footwear,flipflops
+agent_3,fruit,"fig is not an option as it was already used. 
+Figs were used. 
+Figs cannot be used. 
+Figs is not an"
+agent_3,furniture,Futon
+agent_3,game,Final Fantasy
+agent_3,garden tool,Fertilizer spreader
+agent_3,hardware,Flange
+agent_3,headwear,Floppy Hat
 agent_3,home appliance,Fan
-agent_3,home decor,Floor Lamp
-agent_3,insect,Fly
-agent_3,jewelry,Filigree
-agent_3,kitchen appliance,Food Processor
-agent_3,kitchen tool,Filter
-agent_3,lighting,Fiber-optic
-agent_3,mammal,Falcon
+agent_3,home decor,Foyer
+agent_3,insect,firebee
+agent_3,jewelry,Favorite
+agent_3,kitchen appliance,Fan
+agent_3,kitchen tool,Filleting knife
+agent_3,lighting,"Fluorescent lamp is already used. 
+Flashlight."
+agent_3,mammal,fennec
 agent_3,medical equipment,Forceps
-agent_3,musical instrument,French horn
-agent_3,office supply,Folder
-agent_3,outerwear,Fur coat
-agent_3,part of car,Fuel pump
-agent_3,personal hygiene item,Fragrance
-agent_3,plant,Flower
-agent_3,protective clothing,Flame retardant suit
-agent_3,safety equipment,First aid kit
-agent_3,school supply,Fountain pen
-agent_3,scientific equipment,Fluoroscope
-agent_3,sea animal,Flounderfish
-agent_3,seafood,Flakefish
-agent_3,sports equipment,Field hockey stick
-agent_3,tool,Forklift
-agent_3,toy,Frisco
-agent_3,vegetable,"Fennel isn't available, but a possible word is: Fenugreek"
-agent_3,vehicle,Fire Engine
+agent_3,musical instrument,French guitar
+agent_3,office supply,folder
+agent_3,outerwear,Fur-lined jacket
+agent_3,part of car,Fuel filter
+agent_3,personal hygiene item,Foot powder
+agent_3,plant,Flax
+agent_3,protective clothing,Firefighter helmet
+agent_3,safety equipment,first aid kit
+agent_3,school supply,Flag
+agent_3,scientific equipment,Frankincense burner
+agent_3,sea animal,"Fangtooth is already used so I will choose 
+Frilled shark"
+agent_3,seafood,Fluke
+agent_3,sports equipment,Frisbee
+agent_3,tool,friction wrench
+agent_3,toy,"Furby is already used. I have to think of a new one. 
+Furby doesn't count. 
+Furby doesn't"
+agent_3,vegetable,Fennel
+agent_3,vehicle,Firetruck
 agent_3,watercraft,Fishing boat
-agent_3,weapon,Flintlock
-agent_3,women's clothing,Frocking
+agent_3,weapon,Fusilade
+agent_3,women's clothing,Flatform

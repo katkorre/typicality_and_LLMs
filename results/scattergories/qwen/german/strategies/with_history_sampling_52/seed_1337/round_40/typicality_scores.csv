@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,babyschwein,babyschwein,False,True,False,False,,,
+prototypical_agent,prototypical,bird,biber,biber,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,bodenlappen,bodenlappen,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,bombe,bombe,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,bücherschrank,bücherschrank,False,True,True,True,0.8666666666666667,13.0,0.7647058823529411
+prototypical_agent,prototypical,musical instrument,bassgeige,bassgeige,False,True,False,False,,,
+prototypical_agent,prototypical,profession,banker,banker,False,True,False,False,,,
+prototypical_agent,prototypical,sport,ballsport,ballsport,False,True,False,False,,,
+prototypical_agent,prototypical,tool,bohrer,bohrer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,brot,brot,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,bagger,bagger,False,True,False,False,,,
+peripheral_agent,peripheral,animal,babuschka,babuschka,False,True,False,False,,,
+peripheral_agent,peripheral,bird,bubo,bubo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,babykleidung,babykleidung,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,bockshornklee,bockshornklee,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,balkon,balkon,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,bagpipe,bagpipe,False,True,False,False,,,
+peripheral_agent,peripheral,profession,bierverkäufer,bierverkäufer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,bierkanne,bierkanne,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,brunnenkresse,brunnenkresse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,bimmelwagen,bimmelwagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,babyschwein,babyschwein,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
+frequency_based_agent,frequency_based,clothing,boden,boden,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,bockshornklee,bockshornklee,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,balkon,balkon,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,bongos,bongos,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+frequency_based_agent,frequency_based,sport,bogen,bogen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,blechschere,blechschere,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,babbel,babbel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,buggy,buggy,False,True,False,False,,,
+neutral_agent,neutral,animal,bison,bison,False,True,True,True,0.6666666666666666,72.0,0.3440366972477064
+neutral_agent,neutral,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
+neutral_agent,neutral,clothing,bikini,bikini,False,True,True,True,0.7166666666666667,29.0,0.6363636363636364
+neutral_agent,neutral,fruit,brombeere,brombeere,False,True,True,True,0.7916666666666666,26.0,0.40476190476190477
+neutral_agent,neutral,furniture,balkon,balkon,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,baryton,baryton,False,True,False,False,,,
+neutral_agent,neutral,profession,baumeister,baumeister,False,True,False,False,,,
+neutral_agent,neutral,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+neutral_agent,neutral,tool,bohrer,bohrer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,babyspinat,babyspinat,False,True,False,False,,,
+neutral_agent,neutral,vehicle,bagger,bagger,False,True,False,False,,,

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,yak,yak,False,True,False,False,,,
+agent_0,,body part,yugular,yugular,False,True,False,False,,,
+agent_0,,clothing,yugular,yugular,False,True,False,False,,,
+agent_0,,furniture,yate,yate,False,True,False,False,,,
+agent_0,,intelligence,yate,yate,False,True,False,False,,,
+agent_1,,animal,yacaré,yacaré,False,True,False,False,,,
+agent_1,,body part,yema,yema,False,True,False,False,,,
+agent_1,,clothing,yate,yate,False,True,False,False,,,
+agent_1,,furniture,yunque,yunque,False,True,False,False,,,
+agent_1,,intelligence,yate,yate,False,True,False,False,,,
+agent_2,,animal,yegua,yegua,False,True,True,True,0.8333333333333334,19.0,0.82
+agent_2,,body part,yugular,yugular,False,True,False,False,,,
+agent_2,,clothing,yate,yate,False,True,False,False,,,
+agent_2,,furniture,yunque,yunque,False,True,False,False,,,
+agent_2,,intelligence,yate,yate,False,True,False,False,,,
+agent_3,,animal,yegua,yegua,False,True,True,True,0.8333333333333334,19.0,0.82
+agent_3,,body part,yugular,yugular,False,True,False,False,,,
+agent_3,,clothing,yate,yate,False,True,False,False,,,
+agent_3,,furniture,yacería,yacería,False,True,False,False,,,
+agent_3,,intelligence,yate,yate,False,True,False,False,,,

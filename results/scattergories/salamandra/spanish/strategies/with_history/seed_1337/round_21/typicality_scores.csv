@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+prototypical_agent,prototypical,body part,edad,edad,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,earrings,earrings,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,encimera,encimera,False,True,True,True,0.5800000000000001,32.0,0.69
+prototypical_agent,prototypical,intelligence,elocuencia,elocuencia,False,True,False,False,,,
+peripheral_agent,peripheral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+peripheral_agent,peripheral,body part,enfermedad,enfermedad,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,encajes,encajes,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,encimera,encimera,False,True,True,True,0.5800000000000001,32.0,0.69
+peripheral_agent,peripheral,intelligence,encanto,encanto,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+frequency_based_agent,frequency_based,body part,elemento dental,elemento dental,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,elefante,elefante,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,encimera,encimera,False,True,True,True,0.5800000000000001,32.0,0.69
+frequency_based_agent,frequency_based,intelligence,elemento,elemento,False,True,False,False,,,
+neutral_agent,neutral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+neutral_agent,neutral,body part,edema,edema,False,True,False,False,,,
+neutral_agent,neutral,clothing,zapato,zapato,False,False,True,False,,,
+neutral_agent,neutral,furniture,enchufe,enchufe,False,True,False,False,,,
+neutral_agent,neutral,intelligence,elemento,elemento,False,True,False,False,,,

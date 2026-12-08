@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tapir,tapir,False,True,False,False,,,
+prototypical_agent,prototypical,arts and crafts supply,tissue paper,tissue paper,False,True,False,False,,,
+prototypical_agent,prototypical,bird,turtle,turtle,False,True,False,False,,,
+prototypical_agent,prototypical,body part,teeth,teeth,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,tea,tea,False,True,False,False,,,
+prototypical_agent,prototypical,candy,toffee,toffee,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,tie,tie,False,True,True,True,0.5488721804511277,44.0,0.6018518518518519
+prototypical_agent,prototypical,clothing accessory,tailor-made,tailor-made,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,tamarin,tamarin,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,tractor,tractor,False,True,False,False,,,
+prototypical_agent,prototypical,container,test,test,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,torrone,torrone,False,True,False,False,,,
+prototypical_agent,prototypical,drink,tea,tea,False,True,True,True,0.7162064825930372,4.0,0.8421052631578947
+prototypical_agent,prototypical,electronic device,television,television,False,True,True,True,0.8667983322361202,4.0,0.9594594594594594
+prototypical_agent,prototypical,farm animal,tealick,tealick,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,tape,tape,False,True,True,True,0.6151824366110082,10.0,0.71875
+prototypical_agent,prototypical,food,taco,taco,False,True,True,True,0.802247191011236,26.0,0.9149659863945578
+prototypical_agent,prototypical,footwear,tractor,tractor,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,tomato,tomato,False,True,True,True,0.23191094619666044,29.0,0.17647058823529413
+prototypical_agent,prototypical,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9736842105263158
+prototypical_agent,prototypical,game,tokenizer,tokenizer,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,trowel,trowel,False,True,True,True,0.5301376364499288,9.0,0.5294117647058824
+prototypical_agent,prototypical,hardware,touchscreen,touchscreen,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,turban,turban,False,True,True,True,0.36672850958565234,14.0,0.3157894736842105
+prototypical_agent,prototypical,home appliance,thermos,thermos,False,True,False,False,,,
+prototypical_agent,prototypical,home decor,tile,tile,False,True,False,False,,,
+prototypical_agent,prototypical,insect,termitode,termitode,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,tiaras,tiaras,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,thermomix,thermomix,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,toaster,toaster,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,torch,torch,False,True,True,True,0.37156931738212523,11.0,0.375
+prototypical_agent,prototypical,mammal,tapir,tapir,False,True,False,False,,,
+prototypical_agent,prototypical,medical equipment,toilet paper,toilet paper,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,tambourine,tambourine,False,True,True,True,0.4749811035525321,16.0,0.5454545454545454
+prototypical_agent,prototypical,office supply,tape,tape,False,True,True,True,0.5127844241144733,12.0,0.56
+prototypical_agent,prototypical,outerwear,trench coat,trench coat,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,tire,tire,False,True,False,False,,,
+prototypical_agent,prototypical,personal hygiene item,toothbrush,toothbrush,False,True,True,True,0.884588318085855,2.0,0.967741935483871
+prototypical_agent,prototypical,plant,tulip,tulip,False,True,True,True,0.6901748040988547,8.0,0.851063829787234
+prototypical_agent,prototypical,protective clothing,talon,talon,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,tape measure,tape measure,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,turtle,turtle,False,True,False,False,,,
+prototypical_agent,prototypical,scientific equipment,telescope,telescope,False,True,True,True,0.6949308755760367,5.0,0.8857142857142857
+prototypical_agent,prototypical,sea animal,turtle,turtle,False,True,True,True,0.6338259441707718,7.0,0.8
+prototypical_agent,prototypical,seafood,tunny,tunny,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,tennis racket,tennis racket,False,True,False,False,,,
+prototypical_agent,prototypical,tool,tip,tip,False,True,False,False,,,
+prototypical_agent,prototypical,toy,train,train,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,tomato,tomato,False,True,True,True,0.7031746031746032,9.0,0.8095238095238095
+prototypical_agent,prototypical,vehicle,tractor,tractor,False,True,True,True,0.6496598639455782,18.0,0.7571428571428571
+prototypical_agent,prototypical,watercraft,trawler,trawler,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,tomahawk,tomahawk,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,top,top,False,True,False,False,,,
+peripheral_agent,peripheral,animal,traffic light,traffic light,False,True,False,False,,,
+peripheral_agent,peripheral,arts and crafts supply,tape,tape,False,True,True,True,0.5561224489795918,16.0,0.6590909090909091
+peripheral_agent,peripheral,bird,thrush,thrush,False,True,False,False,,,
+peripheral_agent,peripheral,body part,tongue,tongue,False,True,True,True,0.39771030363364857,24.0,0.3235294117647059
+peripheral_agent,peripheral,breakfast food,toast,toast,False,True,True,True,0.7599999999999999,5.0,0.8857142857142857
+peripheral_agent,peripheral,candy,toffee,toffee,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,turtleneck,turtleneck,False,True,True,True,0.6397768096002446,33.0,0.7037037037037037
+peripheral_agent,peripheral,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9459459459459459
+peripheral_agent,peripheral,condiment,tartar sauce,tartar sauce,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,tiller,tiller,False,True,False,False,,,
+peripheral_agent,peripheral,container,trash,trash,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,torta,torta,False,True,False,False,,,
+peripheral_agent,peripheral,drink,tea,tea,False,True,True,True,0.7162064825930372,4.0,0.8421052631578947
+peripheral_agent,peripheral,electronic device,touchscreen,touchscreen,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,turtle,turtle,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,tape,tape,False,True,True,True,0.6151824366110082,10.0,0.71875
+peripheral_agent,peripheral,food,toilet,toilet,False,True,False,False,,,
+peripheral_agent,peripheral,footwear,toe-ring,toe-ring,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,tomato,tomato,False,True,True,True,0.23191094619666044,29.0,0.17647058823529413
+peripheral_agent,peripheral,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9736842105263158
+peripheral_agent,peripheral,game,tournament,tournament,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,toolkit,toolkit,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,tape,tape,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,hat,hat,False,False,True,False,,,
+peripheral_agent,peripheral,home appliance,toaster,toaster,False,True,True,True,0.7487684729064039,6.0,0.868421052631579
+peripheral_agent,peripheral,home decor,tray,tray,False,True,False,False,,,
+peripheral_agent,peripheral,insect,termitus,termitus,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,treasure,treasure,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,toaster,toaster,False,True,True,True,0.695578231292517,6.0,0.75
+peripheral_agent,peripheral,kitchen tool,tongs,tongs,False,True,True,True,0.5999502239920359,11.0,0.6296296296296297
+peripheral_agent,peripheral,lighting,torch,torch,False,True,True,True,0.37156931738212523,11.0,0.375
+peripheral_agent,peripheral,mammal,tiger,tiger,False,True,True,True,0.7057823129251701,15.0,0.8409090909090909
+peripheral_agent,peripheral,medical equipment,tracheotomy,tracheotomy,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,tambourine,tambourine,False,True,True,True,0.4749811035525321,16.0,0.5454545454545454
+peripheral_agent,peripheral,office supply,tray,tray,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,trapper,trapper,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,tire,tire,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,toothbrush,toothbrush,False,True,True,True,0.884588318085855,2.0,0.967741935483871
+peripheral_agent,peripheral,plant,tree,tree,False,True,True,True,0.7680272108843537,4.0,0.9361702127659575
+peripheral_agent,peripheral,protective clothing,turtleneck,turtleneck,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,trap,trap,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,tape,tape,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,telescope,telescope,False,True,True,True,0.6949308755760367,5.0,0.8857142857142857
+peripheral_agent,peripheral,sea animal,turbot,turbot,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,turtle,turtle,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,trampoline,trampoline,False,True,True,True,0.2811791383219954,53.0,0.1746031746031746
+peripheral_agent,peripheral,tool,toilet,toilet,False,True,False,False,,,
+peripheral_agent,peripheral,toy,toy car,toy car,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,tomato,tomato,False,True,True,True,0.7031746031746032,9.0,0.8095238095238095
+peripheral_agent,peripheral,vehicle,tractor,tractor,False,True,True,True,0.6496598639455782,18.0,0.7571428571428571
+peripheral_agent,peripheral,watercraft,trawler,trawler,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,torch,torch,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,trousers,trousers,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,turtle,turtle,False,True,True,True,0.692713529856387,35.0,0.807909604519774
+frequency_based_agent,frequency_based,arts and crafts supply,tape,tape,False,True,True,True,0.5561224489795918,16.0,0.6590909090909091
+frequency_based_agent,frequency_based,bird,titmus flycatcher,titmus flycatcher,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,tendon,tendon,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,tea,tea,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,toothpaste,toothpaste,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,tie,tie,False,True,True,True,0.5488721804511277,44.0,0.6018518518518519
+frequency_based_agent,frequency_based,clothing accessory,tiara,tiara,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,taco sauce,taco sauce,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,tower,tower,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,traffic light,traffic light,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,tart,tart,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,tavern,tavern,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,telecommunication,telecommunication,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,teats,teats,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,tailor,tailor,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,taco,taco,False,True,True,True,0.802247191011236,26.0,0.9149659863945578
+frequency_based_agent,frequency_based,footwear,tie-strap heels,tie-strap heels,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,tomato,tomato,False,True,True,True,0.23191094619666044,29.0,0.17647058823529413
+frequency_based_agent,frequency_based,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9736842105263158
+frequency_based_agent,frequency_based,game,tacos,tacos,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,trellis,trellis,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,transistor,transistor,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,tinted sunglasses,tinted sunglasses,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,thermos,thermos,False,True,False,False,,,
+frequency_based_agent,frequency_based,home decor,tapestry,tapestry,False,True,True,True,0.5719274376417234,18.0,0.6222222222222222
+frequency_based_agent,frequency_based,insect,terrace fly,terrace fly,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,talisman,talisman,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,toaster,toaster,False,True,True,True,0.695578231292517,6.0,0.75
+frequency_based_agent,frequency_based,kitchen tool,toaster,toaster,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,torch,torch,False,True,True,True,0.37156931738212523,11.0,0.375
+frequency_based_agent,frequency_based,mammal,turtle,turtle,False,True,False,False,,,
+frequency_based_agent,frequency_based,medical equipment,traumatology,traumatology,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,trumpet,trumpet,False,True,True,True,0.8232112121957217,4.0,0.9090909090909091
+frequency_based_agent,frequency_based,office supply,tape,tape,False,True,True,True,0.5127844241144733,12.0,0.56
+frequency_based_agent,frequency_based,outerwear,trench coat,trench coat,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,tire,tire,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,toothbrush,toothbrush,False,True,True,True,0.884588318085855,2.0,0.967741935483871
+frequency_based_agent,frequency_based,plant,tea,tea,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,thermal wear,thermal wear,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,thimble,thimble,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,teachers guide,teachers guide,False,True,False,False,,,
+frequency_based_agent,frequency_based,scientific equipment,thermal imaging camera,thermal imaging camera,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,turtle,turtle,False,True,True,True,0.6338259441707718,7.0,0.8
+frequency_based_agent,frequency_based,seafood,turtle,turtle,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,tennis racket,tennis racket,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,tape measure,tape measure,False,True,True,True,0.7706122448979592,11.0,0.9065420560747663
+frequency_based_agent,frequency_based,toy,toy,toy,False,True,True,True,0.8172235927337967,3.0,0.9411764705882353
+frequency_based_agent,frequency_based,vegetable,tomato,tomato,False,True,True,True,0.7031746031746032,9.0,0.8095238095238095
+frequency_based_agent,frequency_based,vehicle,truck,truck,False,True,True,True,0.9307130259511212,2.0,0.9857142857142858
+frequency_based_agent,frequency_based,watercraft,trawler,trawler,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,tomahawk,tomahawk,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,trainer shoes,trainer shoes,False,True,False,False,,,
+neutral_agent,neutral,animal,tortoise,tortoise,False,True,False,False,,,
+neutral_agent,neutral,arts and crafts supply,template,template,False,True,False,False,,,
+neutral_agent,neutral,bird,turkey,turkey,False,True,True,True,0.5160018552875695,13.0,0.5555555555555556
+neutral_agent,neutral,body part,tendon,tendon,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,toast,toast,False,True,True,True,0.7599999999999999,5.0,0.8857142857142857
+neutral_agent,neutral,candy,taffy,taffy,False,True,True,True,0.4152823920265781,9.0,0.5
+neutral_agent,neutral,clothing,tie,tie,False,True,True,True,0.5488721804511277,44.0,0.6018518518518519
+neutral_agent,neutral,clothing accessory,t-shirt,t-shirt,False,True,False,False,,,
+neutral_agent,neutral,condiment,tamarin,tamarin,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,tractor,tractor,False,True,False,False,,,
+neutral_agent,neutral,container,tornado,tornado,False,True,False,False,,,
+neutral_agent,neutral,dessert,torte,torte,False,True,False,False,,,
+neutral_agent,neutral,drink,tavern,tavern,False,True,False,False,,,
+neutral_agent,neutral,electronic device,tablet,tablet,False,True,True,True,0.8272864701436129,5.0,0.9459459459459459
+neutral_agent,neutral,farm animal,turtle,turtle,False,True,False,False,,,
+neutral_agent,neutral,fastener,tacheon,tacheon,False,True,False,False,,,
+neutral_agent,neutral,food,taco,taco,False,True,True,True,0.802247191011236,26.0,0.9149659863945578
+neutral_agent,neutral,footwear,tennis shoe,tennis shoe,False,True,False,False,,,
+neutral_agent,neutral,fruit,tomato,tomato,False,True,True,True,0.23191094619666044,29.0,0.17647058823529413
+neutral_agent,neutral,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9736842105263158
+neutral_agent,neutral,game,tic-tac-toe,tic-tac-toe,False,True,False,False,,,
+neutral_agent,neutral,garden tool,treehouse,treehouse,False,True,False,False,,,
+neutral_agent,neutral,hardware,transistor,transistor,False,True,False,False,,,
+neutral_agent,neutral,headwear,top hat,top hat,False,True,True,True,0.5247414034106792,7.0,0.6842105263157895
+neutral_agent,neutral,home appliance,toaster,toaster,False,True,True,True,0.7487684729064039,6.0,0.868421052631579
+neutral_agent,neutral,home decor,tile,tile,False,True,False,False,,,
+neutral_agent,neutral,insect,termitaphobia,termitaphobia,False,True,False,False,,,
+neutral_agent,neutral,jewelry,tulip ring,tulip ring,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,toaster,toaster,False,True,True,True,0.695578231292517,6.0,0.75
+neutral_agent,neutral,kitchen tool,tapers,tapers,False,True,False,False,,,
+neutral_agent,neutral,lighting,torch,torch,False,True,True,True,0.37156931738212523,11.0,0.375
+neutral_agent,neutral,mammal,teacher,teacher,False,True,False,False,,,
+neutral_agent,neutral,medical equipment,thermoscope,thermoscope,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,trombone,trombone,False,True,True,True,0.6073210236475542,10.0,0.7272727272727273
+neutral_agent,neutral,office supply,tape,tape,False,True,True,True,0.5127844241144733,12.0,0.56
+neutral_agent,neutral,outerwear,taffeta,taffeta,False,True,False,False,,,
+neutral_agent,neutral,part of car,trailer,trailer,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,toothbrush,toothbrush,False,True,True,True,0.884588318085855,2.0,0.967741935483871
+neutral_agent,neutral,plant,tree,tree,False,True,True,True,0.7680272108843537,4.0,0.9361702127659575
+neutral_agent,neutral,protective clothing,tent,tent,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,a,a,False,False,False,False,,,
+neutral_agent,neutral,school supply,turtle shell,turtle shell,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,thermoscope,thermoscope,False,True,False,False,,,
+neutral_agent,neutral,sea animal,turtle,turtle,False,True,True,True,0.6338259441707718,7.0,0.8
+neutral_agent,neutral,seafood,turtle,turtle,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,tennis racket,tennis racket,False,True,False,False,,,
+neutral_agent,neutral,tool,tape measure,tape measure,False,True,True,True,0.7706122448979592,11.0,0.9065420560747663
+neutral_agent,neutral,toy,train,train,False,True,False,False,,,
+neutral_agent,neutral,vegetable,tomatillo,tomatillo,False,True,False,False,,,
+neutral_agent,neutral,vehicle,trailer,trailer,False,True,False,False,,,
+neutral_agent,neutral,watercraft,trawlers,trawlers,False,True,False,False,,,
+neutral_agent,neutral,weapon,tomahawk,tomahawk,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,turtleneck,turtleneck,False,True,False,False,,,

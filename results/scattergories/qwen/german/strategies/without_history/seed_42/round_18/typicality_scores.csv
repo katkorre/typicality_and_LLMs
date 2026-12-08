@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
+prototypical_agent,prototypical,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+prototypical_agent,prototypical,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+prototypical_agent,prototypical,fruit,reife,reife,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,rohr,rohr,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,recorder,recorder,False,True,False,False,,,
+prototypical_agent,prototypical,profession,rechtsanwalt,rechtsanwalt,False,True,False,False,,,
+prototypical_agent,prototypical,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
+prototypical_agent,prototypical,tool,räumer,räumer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+prototypical_agent,prototypical,vehicle,rad,rad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
+peripheral_agent,peripheral,bird,racke,racke,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,riemen,riemen,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,rinde,rinde,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,radschrank,radschrank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,recorder,recorder,False,True,False,False,,,
+peripheral_agent,peripheral,profession,rezeptionist,rezeptionist,False,True,False,False,,,
+peripheral_agent,peripheral,sport,rennrad,rennrad,False,True,False,False,,,
+peripheral_agent,peripheral,tool,reißeisen,reißeisen,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+peripheral_agent,peripheral,vehicle,r,r,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,raubvogel,raubvogel,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+frequency_based_agent,frequency_based,clothing,regenmantel,regenmantel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,rhabarber,rhabarber,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,ratte,ratte,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ragtime,ragtime,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,ratgeber,ratgeber,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,radfahren,radfahren,False,True,True,True,0.9,6.0,0.9438775510204082
+frequency_based_agent,frequency_based,tool,rechenzeug,rechenzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+frequency_based_agent,frequency_based,vehicle,rad,rad,False,True,False,False,,,
+neutral_agent,neutral,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
+neutral_agent,neutral,bird,ralle,ralle,False,True,False,False,,,
+neutral_agent,neutral,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+neutral_agent,neutral,fruit,rhabarber,rhabarber,False,True,False,False,,,
+neutral_agent,neutral,furniture,röhricht,röhricht,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ragtime,ragtime,False,True,False,False,,,
+neutral_agent,neutral,profession,arzt,arzt,False,False,True,False,,,
+neutral_agent,neutral,sport,rudern,rudern,False,True,True,True,0.8416666666666667,14.0,0.8673469387755102
+neutral_agent,neutral,tool,rakel,rakel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+neutral_agent,neutral,vehicle,rad,rad,False,True,False,False,,,

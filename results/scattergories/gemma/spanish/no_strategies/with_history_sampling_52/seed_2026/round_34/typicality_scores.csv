@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,llama,llama,False,True,False,False,,,
+agent_0,,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
 agent_0,,body part,laringe,laringe,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
-agent_0,,clothing,lonqueras,lonqueras,False,True,False,False,,,
-agent_0,,furniture,letrero,letrero,False,True,False,False,,,
+agent_0,,clothing,leotardo,leotardo,False,True,True,True,0.36000000000000004,63.0,0.375
+agent_0,,furniture,lamparilla,lamparilla,False,True,False,False,,,
 agent_0,,intelligence,lectura,lectura,False,True,True,True,0.7200000000000001,32.0,0.69
-agent_1,,animal,llama,llama,False,True,False,False,,,
+agent_1,,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
 agent_1,,body part,laringe,laringe,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
 agent_1,,clothing,lonqueras,lonqueras,False,True,False,False,,,
-agent_1,,furniture,letra,letra,False,True,False,False,,,
-agent_1,,intelligence,lectura,lectura,False,True,True,True,0.7200000000000001,32.0,0.69
+agent_1,,furniture,lamparilla,lamparilla,False,True,False,False,,,
+agent_1,,intelligence,lenguaje,lenguaje,False,True,False,False,,,
 agent_2,,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
 agent_2,,body part,laringe,laringe,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
-agent_2,,clothing,lencería,lencería,False,True,False,False,,,
-agent_2,,furniture,letrero,letrero,False,True,False,False,,,
+agent_2,,clothing,lechazo,lechazo,False,True,False,False,,,
+agent_2,,furniture,lamparilla,lamparilla,False,True,False,False,,,
 agent_2,,intelligence,lectura,lectura,False,True,True,True,0.7200000000000001,32.0,0.69
 agent_3,,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
 agent_3,,body part,laringe,laringe,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
-agent_3,,clothing,lencería,lencería,False,True,False,False,,,
-agent_3,,furniture,letrero,letrero,False,True,False,False,,,
+agent_3,,clothing,leotardo,leotardo,False,True,True,True,0.36000000000000004,63.0,0.375
+agent_3,,furniture,lamparilla,lamparilla,False,True,False,False,,,
 agent_3,,intelligence,lenguaje,lenguaje,False,True,False,False,,,

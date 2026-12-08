@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+prototypical_agent,prototypical,body part,sobaco,sobaco,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,sombrero,sombrero,False,True,True,True,0.2933333333333333,71.0,0.295
+prototypical_agent,prototypical,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+prototypical_agent,prototypical,intelligence,solucion,solucion,False,True,False,False,,,
+peripheral_agent,peripheral,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+peripheral_agent,peripheral,body part,soporte,soporte,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,sombrero de paja,sombrero de paja,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+peripheral_agent,peripheral,intelligence,serpiente,serpiente,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
+frequency_based_agent,frequency_based,body part,seno,seno,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,sombrero,sombrero,False,True,True,True,0.2933333333333333,71.0,0.295
+frequency_based_agent,frequency_based,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+frequency_based_agent,frequency_based,intelligence,sabio,sabio,False,True,True,True,0.82,16.0,0.84
+neutral_agent,neutral,animal,salamanquesa,salamanquesa,False,True,False,False,,,
+neutral_agent,neutral,body part,sacro,sacro,False,True,False,False,,,
+neutral_agent,neutral,clothing,sombrero,sombrero,False,True,True,True,0.2933333333333333,71.0,0.295
+neutral_agent,neutral,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+neutral_agent,neutral,intelligence,solucionador,solucionador,False,True,False,False,,,

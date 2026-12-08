@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocinero,cocinero,False,True,False,False,,,
+prototypical_agent,prototypical,body part,coxis,coxis,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+prototypical_agent,prototypical,furniture,café,café,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,creatividad,creatividad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,carnero,carnero,False,True,False,False,,,
+peripheral_agent,peripheral,body part,cristaloides,cristaloides,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,calcetines,calcetines,False,True,True,True,0.6533333333333333,25.0,0.76
+peripheral_agent,peripheral,furniture,cistón,cistón,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,cibernético,cibernético,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cotorra,cotorra,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,coxis,coxis,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+frequency_based_agent,frequency_based,furniture,cofre,cofre,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,colectiva,colectiva,False,True,False,False,,,
+neutral_agent,neutral,animal,cocina,cocina,False,True,False,False,,,
+neutral_agent,neutral,body part,cocodrilo,cocodrilo,False,True,False,False,,,
+neutral_agent,neutral,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+neutral_agent,neutral,furniture,cofre,cofre,False,True,False,False,,,
+neutral_agent,neutral,intelligence,colectiva,colectiva,False,True,False,False,,,

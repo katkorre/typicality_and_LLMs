@@ -1,17 +1,19 @@
 agent,category,output
 prototypical_agent,animal,Xenopus
-prototypical_agent,bird,Huhn
-prototypical_agent,clothing,Hemd
+prototypical_agent,bird,Xenospiza
+prototypical_agent,clothing,Xenonkleidung
 prototypical_agent,fruit,Xylobaum
-prototypical_agent,furniture,Xylotisch
+prototypical_agent,furniture,Xylotrompeter
 prototypical_agent,musical instrument,Xylophon
 prototypical_agent,profession,Xylophonist
 prototypical_agent,sport,Xyris
 prototypical_agent,tool,Xylofon
 prototypical_agent,vegetable,Xyris
-prototypical_agent,vehicle,"Xylophon ist keine Antwort auf die Frage.
-Xylophon ist nicht ein Fahrzeug.
-Xylophon ist keine Antwort auf die"
+prototypical_agent,vehicle,"Xylophon ist kein gutes Beispiel. 
+
+Xylophon ist nicht ein Fahrzeug. Ein guter Kandidat ist: 
+
+"
 peripheral_agent,animal,Xenopus
 peripheral_agent,bird,Xenurus
 peripheral_agent,clothing,Xyloschuh
@@ -27,21 +29,23 @@ frequency_based_agent,animal,Xenopus
 frequency_based_agent,bird,Xenius
 frequency_based_agent,clothing,Xyloschuh
 frequency_based_agent,fruit,Xyloba
-frequency_based_agent,furniture,Xylholztisch
+frequency_based_agent,furniture,Xylophon
 frequency_based_agent,musical instrument,Xylophon
-frequency_based_agent,profession,Xenien
+frequency_based_agent,profession,Xylophonist
 frequency_based_agent,sport,Xylophonball
 frequency_based_agent,tool,Xylophon
 frequency_based_agent,vegetable,Xyris
-frequency_based_agent,vehicle,Xylophonkabine
+frequency_based_agent,vehicle,Taxi
 neutral_agent,animal,Xenopus
-neutral_agent,bird,Xenopus
-neutral_agent,clothing,Xyloski
-neutral_agent,fruit,Xylose
-neutral_agent,furniture,Xylophon
+neutral_agent,bird,Xenops
+neutral_agent,clothing,Xyloschuh
+neutral_agent,fruit,Xyloba
+neutral_agent,furniture,Xylholstuhl
 neutral_agent,musical instrument,Xylophon
 neutral_agent,profession,Xylophonist
-neutral_agent,sport,Xyrischien
+neutral_agent,sport,Xylophonballspiel
 neutral_agent,tool,Xylophon
 neutral_agent,vegetable,Xyris
-neutral_agent,vehicle,Xylophonkarussell
+neutral_agent,vehicle,"Xylofon ist kein Beispiel für ein Fahrzeug.
+Xylophonkarren ist kein Beispiel für ein Fahrzeug.
+Xylophon"

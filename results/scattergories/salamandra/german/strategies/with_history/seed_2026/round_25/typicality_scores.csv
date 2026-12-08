@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,indisch-elefant,indisch-elefant,False,True,False,False,,,
+prototypical_agent,prototypical,bird,irritation,irritation,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,illusion,illusion,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,ich,ich,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,interner schalter,interner schalter,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+prototypical_agent,prototypical,sport,indigo-tiger,indigo-tiger,False,True,False,False,,,
+prototypical_agent,prototypical,tool,impfstab,impfstab,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+prototypical_agent,prototypical,vehicle,industrie-lkw,industrie-lkw,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ichthyophis genus,ichthyophis genus,False,True,False,False,,,
+peripheral_agent,peripheral,bird,igel,igel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,impelmentatorin,impelmentatorin,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ichigo,ichigo,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,igel,igel,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,instrument,instrument,False,True,False,False,,,
+peripheral_agent,peripheral,profession,installateur,installateur,False,True,True,True,0.7333333333333334,55.0,0.7020725388601037
+peripheral_agent,peripheral,sport,indigo-tiger,indigo-tiger,False,True,False,False,,,
+peripheral_agent,peripheral,tool,impulsfeder,impulsfeder,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,ich,ich,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,industrie-lkw,industrie-lkw,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,indigo-frosch,indigo-frosch,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,imitator,imitator,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,ich,ich,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,industrie-design,industrie-design,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,instrument,instrument,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,industrie,industrie,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,industrie-ski,industrie-ski,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,indizor,indizor,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+frequency_based_agent,frequency_based,vehicle,industrie-lkw,industrie-lkw,False,True,False,False,,,
+neutral_agent,neutral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+neutral_agent,neutral,bird,immer,immer,False,True,False,False,,,
+neutral_agent,neutral,clothing,impelmentation,impelmentation,False,True,False,False,,,
+neutral_agent,neutral,fruit,ich,ich,False,True,False,False,,,
+neutral_agent,neutral,furniture,industrie-design,industrie-design,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ich,ich,False,True,False,False,,,
+neutral_agent,neutral,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+neutral_agent,neutral,sport,individum,individum,False,True,False,False,,,
+neutral_agent,neutral,tool,industrieisen,industrieisen,False,True,False,False,,,
+neutral_agent,neutral,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+neutral_agent,neutral,vehicle,indikator,indikator,False,True,False,False,,,

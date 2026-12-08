@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,zausel,zausel,False,True,False,False,,,
+prototypical_agent,prototypical,bird,zahnflosser,zahnflosser,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,zepter,zepter,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,zucchini,zucchini,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,zaun,zaun,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,zupftrommel,zupftrommel,False,True,False,False,,,
+prototypical_agent,prototypical,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+prototypical_agent,prototypical,sport,zeitsport,zeitsport,False,True,False,False,,,
+prototypical_agent,prototypical,tool,zangen,zangen,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
+prototypical_agent,prototypical,vehicle,zaun,zaun,False,True,False,False,,,
+peripheral_agent,peripheral,animal,zaquum,zaquum,False,True,False,False,,,
+peripheral_agent,peripheral,bird,zieheule,zieheule,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,zepter,zepter,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,zitrusfrucht,zitrusfrucht,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,zaun,zaun,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,zithern,zithern,False,True,False,False,,,
+peripheral_agent,peripheral,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+peripheral_agent,peripheral,sport,zelt,zelt,False,True,False,False,,,
+peripheral_agent,peripheral,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+peripheral_agent,peripheral,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
+peripheral_agent,peripheral,vehicle,zündkerze,zündkerze,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,zebulon,zebulon,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,zaunvogel,zaunvogel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,zepter,zepter,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,zitronensaft,zitronensaft,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,zaun,zaun,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,zithern,zithern,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,zahnärztin,zahnärztin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,zeus,zeus,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,zaun,zaun,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
+frequency_based_agent,frequency_based,vehicle,zahnriemen,zahnriemen,False,True,False,False,,,
+neutral_agent,neutral,animal,zausel,zausel,False,True,False,False,,,
+neutral_agent,neutral,bird,zaquum,zaquum,False,True,False,False,,,
+neutral_agent,neutral,clothing,zepter,zepter,False,True,False,False,,,
+neutral_agent,neutral,fruit,zucchini,zucchini,False,True,False,False,,,
+neutral_agent,neutral,furniture,zaun,zaun,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,zupfinstrument,zupfinstrument,False,True,False,False,,,
+neutral_agent,neutral,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+neutral_agent,neutral,sport,zahlenspieleshow,zahlenspieleshow,False,True,False,False,,,
+neutral_agent,neutral,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+neutral_agent,neutral,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
+neutral_agent,neutral,vehicle,zylinder,zylinder,False,True,False,False,,,

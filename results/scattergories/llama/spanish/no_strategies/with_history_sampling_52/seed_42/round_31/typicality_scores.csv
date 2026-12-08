@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,unguicéravo,unguicéravo,False,True,False,False,,,
-agent_0,,body part,ubicación,ubicación,False,True,False,False,,,
-agent_0,,clothing,umbrella,umbrella,False,True,False,False,,,
+agent_0,,animal,uakari,uakari,False,True,False,False,,,
+agent_0,,body part,uñas,uñas,False,True,False,False,,,
+agent_0,,clothing,uñeta,uñeta,False,True,False,False,,,
 agent_0,,furniture,unidad,unidad,False,True,False,False,,,
-agent_0,,intelligence,universo,universo,False,True,False,False,,,
+agent_0,,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
 agent_1,,animal,uakari,uakari,False,True,False,False,,,
-agent_1,,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
-agent_1,,clothing,uñas,uñas,False,True,False,False,,,
+agent_1,,body part,umbilical,umbilical,False,True,False,False,,,
+agent_1,,clothing,unto,unto,False,True,False,False,,,
 agent_1,,furniture,unidad,unidad,False,True,False,False,,,
-agent_1,,intelligence,umbilical,umbilical,False,True,False,False,,,
-agent_2,,animal,ursus,ursus,False,True,False,False,,,
+agent_1,,intelligence,uso,uso,False,True,False,False,,,
+agent_2,,animal,uakari,uakari,False,True,False,False,,,
 agent_2,,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
-agent_2,,clothing,uñas de gato,uñas de gato,False,True,False,False,,,
+agent_2,,clothing,ultracorto,ultracorto,False,True,False,False,,,
 agent_2,,furniture,unidad,unidad,False,True,False,False,,,
-agent_2,,intelligence,ultracerebral,ultracerebral,False,True,False,False,,,
-agent_3,,animal,urogallo,urogallo,False,True,False,False,,,
-agent_3,,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
-agent_3,,clothing,uñas,uñas,False,True,False,False,,,
-agent_3,,furniture,unidad,unidad,False,True,False,False,,,
-agent_3,,intelligence,universo,universo,False,True,False,False,,,
+agent_2,,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
+agent_3,,animal,uakari,uakari,False,True,False,False,,,
+agent_3,,body part,uñas,uñas,False,True,False,False,,,
+agent_3,,clothing,uzbeki,uzbeki,False,True,False,False,,,
+agent_3,,furniture,sofá,sofá,False,False,True,False,,,
+agent_3,,intelligence,universitario,universitario,False,True,False,False,,,

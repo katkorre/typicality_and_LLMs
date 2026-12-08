@@ -1,45 +1,51 @@
 agent,category,output
-agent_0,animal,Kasuar
-agent_0,bird,"Kuckuck ist bereits verwendet worden, also füge ich: Kauz."
-agent_0,clothing,"Krawattenband ist nicht zulässig, da krawatte bereits verwendet wurde. Krawattenband ist keine gültige Antwort"
+agent_0,animal,Kormoran
+agent_0,bird,Kranich
+agent_0,clothing,"Krawattenband ist bereits verwendet, deshalb ist das Wort ungültig. Kleid ist ebenfalls bereits verwendet. 
+
+Kappe, klam"
 agent_0,fruit,Kirsche
-agent_0,furniture,Kleiderkasten
+agent_0,furniture,Kleiderschrank
 agent_0,musical instrument,Konga
 agent_0,profession,Kellner
 agent_0,sport,Kugelspiel
-agent_0,tool,Kanonenrohr
-agent_0,vegetable,Kartoffeln
-agent_0,vehicle,Kanonenboot
+agent_0,tool,Kanonenbohrer
+agent_0,vegetable,"Kartoffeln ist bereits verwendet, also wähle ich ein anderes Wort: Koriander"
+agent_0,vehicle,Kanu
 agent_1,animal,Känguru
-agent_1,bird,Kranke
+agent_1,bird,Kranich
 agent_1,clothing,Kopfhaube
-agent_1,fruit,Kirsche
-agent_1,furniture,Klapprad
+agent_1,fruit,Kastanie
+agent_1,furniture,"Klapptisch ist bereits verwendet, daher füge ich ein neues Wort hinzu: Kiste ist bereits verwendet, daher füge"
 agent_1,musical instrument,Kontrabass
 agent_1,profession,Kapitän
 agent_1,sport,Kickboxen
-agent_1,tool,Klemme
+agent_1,tool,Kraftdreher
 agent_1,vegetable,Kürbissen
 agent_1,vehicle,Kutsche
-agent_2,animal,Kakadu
-agent_2,bird,Kranke
-agent_2,clothing,Kragenhemd
-agent_2,fruit,Kirschwasser
-agent_2,furniture,Kissenkasten
-agent_2,musical instrument,Kastagnetten
+agent_2,animal,Kudu
+agent_2,bird,Kurzschnabel
+agent_2,clothing,Kostüm
+agent_2,fruit,Kompotte
+agent_2,furniture,Küchenzeile
+agent_2,musical instrument,Klavier
 agent_2,profession,Konsulent
-agent_2,sport,Kickboxen
-agent_2,tool,Keilhammer
-agent_2,vegetable,Kürbiss ist bereits verwendet.
+agent_2,sport,Kugelschießen
+agent_2,tool,Kabelzug
+agent_2,vegetable,Kürbitz
 agent_2,vehicle,Kutsche
-agent_3,animal,Kondor
-agent_3,bird,Kauz
-agent_3,clothing,Kragenhalter
-agent_3,fruit,Kirschwasser
-agent_3,furniture,Kochstuhl
-agent_3,musical instrument,Kantele
-agent_3,profession,Kartograf
-agent_3,sport,Klettern ist bereits verwendet worden. Ein anderes Wort ist: Kickboxen.
-agent_3,tool,Kugelhahn
-agent_3,vegetable,Kürbisblatt
-agent_3,vehicle,Kreuzer
+agent_3,animal,Kormoran
+agent_3,bird,"Kranich ist bereits verwendet, also kann ich nicht mehr Kranich sagen.
+
+Ich habe noch ein anderes Wort: Kuckuck ist auch"
+agent_3,clothing,Kopfhaube
+agent_3,fruit,Kugelfrucht
+agent_3,furniture,Kleiderschrank
+agent_3,musical instrument,Kastagnetten
+agent_3,profession,Krankenschwester
+agent_3,sport,Kampfsport
+agent_3,tool,Kugelschreiber
+agent_3,vegetable,"Kürbis ist bereits genannt, kohlrabi ist auch bereits genannt, Kartoffel, kartoffeln und kohl sind auch"
+agent_3,vehicle,"Kart
+
+Das Wort ""Kart"" ist ein Beispiel für ein Fahrzeug und beginnt mit dem Buchstaben ""k""."

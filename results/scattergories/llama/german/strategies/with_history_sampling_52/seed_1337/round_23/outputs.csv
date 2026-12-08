@@ -1,54 +1,52 @@
 agent,category,output
 prototypical_agent,animal,Ungar
 prototypical_agent,bird,Uhu
-prototypical_agent,clothing,Umzugskiste
-prototypical_agent,fruit,"Urteil ist bereits verwendet worden, also wird das Wort Urteil gelöscht
-Ugli ist bereits verwendet worden, also wird das Wort Ugli"
+prototypical_agent,clothing,Umzugskarton
+prototypical_agent,fruit,"Ubeeren sind bereits verwendet, also muss ich ein anderes Wort finden. Ugli ist auch bereits verwendet. 
+
+Ich werde mich für ein Wort"
 prototypical_agent,furniture,Unterschrank
-prototypical_agent,musical instrument,"Ukulele ist nicht gültig, also: Ukulele ist nicht gültig.
-Ukulele ist nicht gültig"
+prototypical_agent,musical instrument,Ukulele
 prototypical_agent,profession,Unternehmer
-prototypical_agent,sport,Turnen
-prototypical_agent,tool,Universalbohrer
+prototypical_agent,sport,Turnier
+prototypical_agent,tool,Universalreißer
 prototypical_agent,vegetable,"Urdiger
- Die Kategorie ist Gemüse
-  Wort beginnend mit u für Gemüse: 
-  Urwaldsalat"
+(Der Name bezieht sich auf eine Art von Gurke, die auch als Urdiger Gurke bekannt ist)"
 prototypical_agent,vehicle,Umwagen
-peripheral_agent,animal,Uhrfisch
-peripheral_agent,bird,Uhuweihe
-peripheral_agent,clothing,Unterrock
+peripheral_agent,animal,Ungar
+peripheral_agent,bird,Utrochse
+peripheral_agent,clothing,Unterwäsche
 peripheral_agent,fruit,Ugli
 peripheral_agent,furniture,Uhrenkasten
 peripheral_agent,musical instrument,Ukulele
-peripheral_agent,profession,Uhrmacher
-peripheral_agent,sport,"Umweltschutz ist keine Sportart, aber ich werde mich auf ein anderes Beispiel konzentrieren: 
-
-Ultimathletik"
+peripheral_agent,profession,Umweltbeauftragter
+peripheral_agent,sport,"Umweltschutz ist keine Sportart, aber ich werde mein Wort finden, das ein reales Beispiel für Sportart ist und mit dem Buch"
 peripheral_agent,tool,Umbauhammer
 peripheral_agent,vegetable,"Ube
 
-(Übe ist eine Art von Blattgemüse)"
-peripheral_agent,vehicle,Unicycle
-frequency_based_agent,animal,Uhu
+(Ube ist eine Art von Gemüse, die aus der Blüte des Ubebaums gewonnen wird.)"
+peripheral_agent,vehicle,"U-Bootebunker ist bereits verwendet, daher werde ich ein anderes Wort ausprobieren. 
+
+Umwagen ist bereits verwendet, daher"
+frequency_based_agent,animal,Ungar
 frequency_based_agent,bird,Uhu
-frequency_based_agent,clothing,Umschlag
-frequency_based_agent,fruit,"Urteil ist bereits verwendet worden. Ein anderes Wort ist Uranele, aber das ist kein reales Beispiel für Obst. Ein weiteres Wort"
+frequency_based_agent,clothing,Unterwäsche
+frequency_based_agent,fruit,Urteil ist bereits verwendet worden. Ein anderes Wort ist Urwein.
 frequency_based_agent,furniture,Ummantelung
-frequency_based_agent,musical instrument,"Ukulele ist bereits verwendet worden, also wird ein anderes Wort generiert: Umklänge"
-frequency_based_agent,profession,Unterhalter
-frequency_based_agent,sport,Ultimathletik
-frequency_based_agent,tool,Umschraubstock
-frequency_based_agent,vegetable,Zwiebel
-frequency_based_agent,vehicle,"U-Boot ist bereits verwendet worden. Ein anderes Wort, das mir einfiel, ist: Umzugswagen."
-neutral_agent,animal,Uhu
+frequency_based_agent,musical instrument,Ukulele
+frequency_based_agent,profession,Universalkrankenhauspfleger
+frequency_based_agent,sport,Ultimathleten
+frequency_based_agent,tool,Umschraubkerze
+frequency_based_agent,vegetable,Urenkel
+frequency_based_agent,vehicle,Umfahrwerke
+neutral_agent,animal,Ungar
 neutral_agent,bird,Uhu
-neutral_agent,clothing,Umfassung
-neutral_agent,fruit,"Urteil ist bereits verwendet, daher muss ich ein anderes Wort finden. Ein weiteres Beispiel für Obst, das mit ""u"" beginnt,"
+neutral_agent,clothing,Umschlaß
+neutral_agent,fruit,Ugli
 neutral_agent,furniture,Uhrenschrank
-neutral_agent,musical instrument,"Ukulele ist bereits verwendet, also gebe ich ein anderes Wort: Ukelele ist ebenfalls verwendet, also gebe ich ein"
-neutral_agent,profession,Unternehmer
-neutral_agent,sport,Turnen
-neutral_agent,tool,Universalwinkel
-neutral_agent,vegetable,Ubeke
-neutral_agent,vehicle,U-Boot
+neutral_agent,musical instrument,Ukulele
+neutral_agent,profession,Unterhaltungsprogrammleiter
+neutral_agent,sport,Ultimatives Krafttraining
+neutral_agent,tool,Universalzange
+neutral_agent,vegetable,Ukrop
+neutral_agent,vehicle,U-Boote

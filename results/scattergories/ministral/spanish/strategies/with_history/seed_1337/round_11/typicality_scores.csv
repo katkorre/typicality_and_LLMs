@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jirafa,jirafa,False,True,True,True,0.7333333333333334,36.0,0.645
+prototypical_agent,prototypical,body part,jofaina,jofaina,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jergón,jergón,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,jergón,jergón,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,juego,juego,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jejen,jejen,False,True,False,False,,,
+peripheral_agent,peripheral,body part,jareta,jareta,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,jaleco,jaleco,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,jácena,jácena,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,jácara,jácara,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,jirafa,jirafa,False,True,True,True,0.7333333333333334,36.0,0.645
+frequency_based_agent,frequency_based,body part,jabonera,jabonera,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jersey,jersey,False,True,True,True,0.9266666666666666,5.0,0.955
+frequency_based_agent,frequency_based,furniture,jarrón,jarrón,False,True,True,True,0.3133333333333333,69.0,0.305
+frequency_based_agent,frequency_based,intelligence,juego,juego,False,True,False,False,,,
+neutral_agent,neutral,animal,jirafa,jirafa,False,True,True,True,0.7333333333333334,36.0,0.645
+neutral_agent,neutral,body part,jofaina,jofaina,False,True,False,False,,,
+neutral_agent,neutral,clothing,jaleco,jaleco,False,True,False,False,,,
+neutral_agent,neutral,furniture,jácena,jácena,False,True,False,False,,,
+neutral_agent,neutral,intelligence,jabón,jabón,False,True,False,False,,,

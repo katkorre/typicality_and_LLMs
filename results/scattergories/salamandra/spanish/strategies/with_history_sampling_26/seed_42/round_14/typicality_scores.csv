@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,falda,falda,False,True,False,False,,,
+prototypical_agent,prototypical,body part,falda,falda,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,faja,faja,False,True,True,True,0.26666666666666666,74.0,0.265
+prototypical_agent,prototypical,furniture,fotógrafo,fotógrafo,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,funcionario,funcionario,False,True,False,False,,,
+peripheral_agent,peripheral,animal,falda,falda,False,True,False,False,,,
+peripheral_agent,peripheral,body part,fibra nerviosa,fibra nerviosa,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
+peripheral_agent,peripheral,furniture,fotógrafo,fotógrafo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,facilidad,facilidad,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,flor,flor,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,fibra muscular,fibra muscular,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
+frequency_based_agent,frequency_based,furniture,farola,farola,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,facilidad,facilidad,False,True,False,False,,,
+neutral_agent,neutral,animal,ferocidad,ferocidad,False,True,False,False,,,
+neutral_agent,neutral,body part,faringe,faringe,False,True,True,True,0.34,89.0,0.1111111111111111
+neutral_agent,neutral,clothing,faja,faja,False,True,True,True,0.26666666666666666,74.0,0.265
+neutral_agent,neutral,furniture,fotógrafo,fotógrafo,False,True,False,False,,,
+neutral_agent,neutral,intelligence,facilidad,facilidad,False,True,False,False,,,

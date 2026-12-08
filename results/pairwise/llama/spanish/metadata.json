@@ -1,0 +1,38 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "spanish",
+    "limit": null,
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "choices": "AB",
+    "seed": 42,
+    "model": "llama",
+    "seeded": true,
+    "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "Está participando en un experimento de psicología.\n\n¿Cuál es un ejemplo más típico de la categoría «{category}»: «{a}» o «{b}»?\nResponda SOLO con una letra: A o B.\nA = «{a}»\nB = «{b}»",
+    "category_names": {
+      "animal": "animal",
+      "body part": "parte del cuerpo",
+      "clothing": "ropa",
+      "furniture": "mueble",
+      "intelligence": "inteligencia"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-02T17:01:24+00:00",
+      "overwrite": false
+    }
+  ]
+}

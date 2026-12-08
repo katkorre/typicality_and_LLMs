@@ -1,15 +1,15 @@
 agent,category,output
-prototypical_agent,animal,Yellowfin
+prototypical_agent,animal,yak
 prototypical_agent,arts and crafts supply,Yarn
 prototypical_agent,bird,Yellowthroat
 prototypical_agent,body part,Yardarm
 prototypical_agent,breakfast food,Yogurt
 prototypical_agent,candy,York peppermint
-prototypical_agent,clothing,Yoga Pants
+prototypical_agent,clothing,Yoga pants
 prototypical_agent,clothing accessory,Yardstick
 prototypical_agent,condiment,Yogurt
 prototypical_agent,construction equipment,Yarder
-prototypical_agent,container,Yacht
+prototypical_agent,container,yacht
 prototypical_agent,dessert,Yogurt
 prototypical_agent,drink,Yogurt
 prototypical_agent,electronic device,YouTube
@@ -18,26 +18,24 @@ prototypical_agent,fastener,Yield
 prototypical_agent,food,Yogurt
 prototypical_agent,footwear,Yoga shoes
 prototypical_agent,fruit,Yellow Passion Fruit
-prototypical_agent,furniture,Yacht
-prototypical_agent,game,Yu-Gi-Oh
+prototypical_agent,furniture,yacht
+prototypical_agent,game,yards
 prototypical_agent,garden tool,Yardstick
 prototypical_agent,hardware,"York
 
 (I've generated a word that fits the category hardware and starts with the letter y.)"
 prototypical_agent,headwear,Yarmulke
 prototypical_agent,home appliance,Yardman
-prototypical_agent,home decor,Yacht
+prototypical_agent,home decor,Yacht.
 prototypical_agent,insect,Yellowjacket
-prototypical_agent,jewelry,"Yellowstone Turquoise is a type of jewelry, however ""Yellowstone Turquoise"" is not a simple one-word name of jewelry.  I will"
+prototypical_agent,jewelry,"Yellowstone Turquoise is a type of jewelry, however ""yellowstone"" is a name and is not a representative of a common type of jewelry."
 prototypical_agent,kitchen appliance,"Yeast maker is not a common term. 
-However, a Yeast maker is not a common term. 
-A more common term is Yeast"
+However, a Yeast maker is not a common term but a  Yeast maker is also known"
 prototypical_agent,kitchen tool,Yolk separator
 prototypical_agent,lighting,Yardlight
-prototypical_agent,mammal,Yak
-prototypical_agent,medical equipment,"Yttrium is not a common medical equipment item. 
-I'm going to choose:  Yttrium is not a common medical equipment"
-prototypical_agent,musical instrument,Yacht
+prototypical_agent,mammal,yak
+prototypical_agent,medical equipment,"Yttrium is not a common medical equipment item. It can be used for medical purposes in some contexts, though, but that's a rare"
+prototypical_agent,musical instrument,Yamaha
 prototypical_agent,office supply,Yellow Highlighter
 prototypical_agent,outerwear,Yak jacket
 prototypical_agent,part of car,Yoke
@@ -48,8 +46,8 @@ prototypical_agent,safety equipment,Yellow Vest
 prototypical_agent,school supply,Yellow Pencils
 prototypical_agent,scientific equipment,"Yttrium
 
-Note: Yttrium is a chemical element and is also used in various scientific equipment such as yttrium aluminum garn"
-prototypical_agent,sea animal,Yellowfin
+Note: Yttrium is a chemical element and is also used in various types of scientific equipment, such as yttr"
+prototypical_agent,sea animal,Yellowfin tuna
 prototypical_agent,seafood,Yellowtail
 prototypical_agent,sports equipment,Yacht
 prototypical_agent,tool,Yorkscrew
@@ -62,24 +60,24 @@ prototypical_agent,women's clothing,Yoga pants
 peripheral_agent,animal,Yak
 peripheral_agent,arts and crafts supply,Yarn
 peripheral_agent,bird,Yak
-peripheral_agent,body part,Yoke
-peripheral_agent,breakfast food,Yogurt
-peripheral_agent,candy,"Yorkshire Tea is not a good fit as a candy, so I will select a word that is a candy but has fewer attributes in common with the"
+peripheral_agent,body part,yoke
+peripheral_agent,breakfast food,yogurt
+peripheral_agent,candy,"Yorkshire Tea is not the answer since it is a brand of tea, and is not a type of candy. However, York is not a correct"
 peripheral_agent,clothing,Yoke
 peripheral_agent,clothing accessory,Yacht anchor
 peripheral_agent,condiment,Yogurt
 peripheral_agent,construction equipment,Yacht
 peripheral_agent,container,Yacht
 peripheral_agent,dessert,Yule Log
-peripheral_agent,drink,Yogurt
+peripheral_agent,drink,Yuzu
 peripheral_agent,electronic device,Yacht.
 peripheral_agent,farm animal,Yak
 peripheral_agent,fastener,Yarn
 peripheral_agent,food,Yogurt
 peripheral_agent,footwear,Yoke
 peripheral_agent,fruit,Yam
-peripheral_agent,furniture,Yurt
-peripheral_agent,game,Yugioh
+peripheral_agent,furniture,yurt
+peripheral_agent,game,yacht
 peripheral_agent,garden tool,Yoke
 peripheral_agent,hardware,Yarn
 peripheral_agent,headwear,Yoke
@@ -87,143 +85,147 @@ peripheral_agent,home appliance,Yurt heater
 peripheral_agent,home decor,Yacht.
 peripheral_agent,insect,Yucca weevil
 peripheral_agent,jewelry,Yardstick
-peripheral_agent,kitchen appliance,Yeast Extractor
+peripheral_agent,kitchen appliance,Yeast maker
 peripheral_agent,kitchen tool,Yeast measurer
-peripheral_agent,lighting,Yacht Light
+peripheral_agent,lighting,Yacht
 peripheral_agent,mammal,Yak
 peripheral_agent,medical equipment,Yacht
-peripheral_agent,musical instrument,Yule Log
+peripheral_agent,musical instrument,"Yar
+   Yar is a type of musical instrument, it is a long-necked stringed instrument originating from Turkey."
 peripheral_agent,office supply,Yellow Highlighter
-peripheral_agent,outerwear,Yakskin
-peripheral_agent,part of car,Yoke
+peripheral_agent,outerwear,Yakskin Jacket
+peripheral_agent,part of car,yoke
 peripheral_agent,personal hygiene item,Yeast remover
 peripheral_agent,plant,Yucca
 peripheral_agent,protective clothing,Yarmulke
 peripheral_agent,safety equipment,Yeast meter
 peripheral_agent,school supply,Yarn
-peripheral_agent,scientific equipment,Yoke
-peripheral_agent,sea animal,"Yak
-
-I chose Yak because it is a poorly representative sea animal, it's actually a type of bovid mammal that lives on land."
+peripheral_agent,scientific equipment,Yeast meter
+peripheral_agent,sea animal,Yak
 peripheral_agent,seafood,Yolk
 peripheral_agent,sports equipment,Yoga mat
-peripheral_agent,tool,Yo-yo
+peripheral_agent,tool,yacht
 peripheral_agent,toy,Yo-yo
 peripheral_agent,vegetable,Yarrow
-peripheral_agent,vehicle,Yacht
+peripheral_agent,vehicle,yacht
 peripheral_agent,watercraft,Yacht
-peripheral_agent,weapon,Yule Log
+peripheral_agent,weapon,Yule log
 peripheral_agent,women's clothing,Yoga pants
-frequency_based_agent,animal,Yorkshire Terrier
+frequency_based_agent,animal,Yak
 frequency_based_agent,arts and crafts supply,Yarn
 frequency_based_agent,bird,Yellowthroat
-frequency_based_agent,body part,Yeast
+frequency_based_agent,body part,yoke
 frequency_based_agent,breakfast food,Yogurt
-frequency_based_agent,candy,York peppermint
-frequency_based_agent,clothing,Yoga Pants
+frequency_based_agent,candy,Yogurt
+frequency_based_agent,clothing,Yoga pants
 frequency_based_agent,clothing accessory,Yarn
 frequency_based_agent,condiment,Yogurt
-frequency_based_agent,construction equipment,Yellow Machine
-frequency_based_agent,container,Yogurt
+frequency_based_agent,construction equipment,Yarder
+frequency_based_agent,container,yacht
 frequency_based_agent,dessert,Yogurt
 frequency_based_agent,drink,Yogurt
-frequency_based_agent,electronic device,Yacht
+frequency_based_agent,electronic device,YouTube
 frequency_based_agent,farm animal,Yak
 frequency_based_agent,fastener,Yoke
 frequency_based_agent,food,Yogurt
-frequency_based_agent,footwear,Yoga shoe
-frequency_based_agent,fruit,Yellow Passion Fruit
+frequency_based_agent,footwear,Yoga shoes
+frequency_based_agent,fruit,Yuzu
 frequency_based_agent,furniture,Yacht
-frequency_based_agent,game,Yellowstone
-frequency_based_agent,garden tool,Yard Rake
+frequency_based_agent,game,yacht
+frequency_based_agent,garden tool,Yoke
 frequency_based_agent,hardware,Yoke
-frequency_based_agent,headwear,Yak helmet
-frequency_based_agent,home appliance,Yard mower
+frequency_based_agent,headwear,Yak hat
+frequency_based_agent,home appliance,Yard vacuum
 frequency_based_agent,home decor,Yard
-frequency_based_agent,insect,Yellowjacket
-frequency_based_agent,jewelry,"Yacht
+frequency_based_agent,insect,Yellow Jacket
+frequency_based_agent,jewelry,Yacht club pendant
+frequency_based_agent,kitchen appliance,Yogurt maker
+frequency_based_agent,kitchen tool,Yorkshire pudding mold
+frequency_based_agent,lighting,Yield
+frequency_based_agent,mammal,yak
+frequency_based_agent,medical equipment,"Yttrium
 
-or 
+(No other agent has given this answer yet)"
+frequency_based_agent,musical instrument,Yacht piano
+frequency_based_agent,office supply,"Yellowing is not an office supply, so that is incorrect. 
 
-Yard"
-frequency_based_agent,kitchen appliance,Yeast proofing machine
-frequency_based_agent,kitchen tool,Yeastometer
-frequency_based_agent,lighting,Yacht Light
-frequency_based_agent,mammal,Yak
-frequency_based_agent,medical equipment,Yankee Clip
-frequency_based_agent,musical instrument,Yacht
-frequency_based_agent,office supply,Yellowing pen
-frequency_based_agent,outerwear,Yak jacket
+You can still try other office supplies that start with Y. 
+
+Yellowing is"
+frequency_based_agent,outerwear,Yorker
 frequency_based_agent,part of car,Yoke
 frequency_based_agent,personal hygiene item,Yogurt
 frequency_based_agent,plant,Yucca
-frequency_based_agent,protective clothing,Yellow suit
-frequency_based_agent,safety equipment,Yellow Vest
-frequency_based_agent,school supply,Yellow Marker
+frequency_based_agent,protective clothing,Yellow Jacket
+frequency_based_agent,safety equipment,Yard sign
+frequency_based_agent,school supply,Yield
 frequency_based_agent,scientific equipment,Yeastometer
-frequency_based_agent,sea animal,Yak
+frequency_based_agent,sea animal,Yellowfin
 frequency_based_agent,seafood,Yellowtail
 frequency_based_agent,sports equipment,Yacht
-frequency_based_agent,tool,Yoke
-frequency_based_agent,toy,Yoyo
-frequency_based_agent,vegetable,Yam
+frequency_based_agent,tool,Yacht
+frequency_based_agent,toy,yoyo
+frequency_based_agent,vegetable,yam
 frequency_based_agent,vehicle,Yacht
 frequency_based_agent,watercraft,Yacht
-frequency_based_agent,weapon,Yakut rifle
+frequency_based_agent,weapon,Yield
 frequency_based_agent,women's clothing,Yoga pants
-neutral_agent,animal,Yorkshire Terrier
+neutral_agent,animal,Yak
 neutral_agent,arts and crafts supply,Yarn
 neutral_agent,bird,Yellowthroat
-neutral_agent,body part,Yoke
+neutral_agent,body part,yoke
 neutral_agent,breakfast food,Yogurt
-neutral_agent,candy,Yorkie bar
+neutral_agent,candy,Yorkie Bar
 neutral_agent,clothing,Yoga pants
-neutral_agent,clothing accessory,Yoke
+neutral_agent,clothing accessory,Yak hair scarf
 neutral_agent,condiment,Yogurt
-neutral_agent,construction equipment,Yellow Iron
-neutral_agent,container,Yacht
+neutral_agent,construction equipment,Yarder
+neutral_agent,container,yacht
 neutral_agent,dessert,Yogurt
-neutral_agent,drink,Yogurt
+neutral_agent,drink,yogurt
 neutral_agent,electronic device,Yacht
-neutral_agent,farm animal,Yorkshire
+neutral_agent,farm animal,Yak
 neutral_agent,fastener,Yoke
 neutral_agent,food,Yogurt
-neutral_agent,footwear,Yoga shoes
+neutral_agent,footwear,Yoga shoe
 neutral_agent,fruit,Yuzu
-neutral_agent,furniture,Yorker
-neutral_agent,game,Yacht
-neutral_agent,garden tool,Yoke
+neutral_agent,furniture,yacht
+neutral_agent,game,yacht
+neutral_agent,garden tool,Yard rake
 neutral_agent,hardware,Yoke
 neutral_agent,headwear,Yarmulke
-neutral_agent,home appliance,Yardman
-neutral_agent,home decor,Yacht
-neutral_agent,insect,Yellowjacket
-neutral_agent,jewelry,Yacht club ring
-neutral_agent,kitchen appliance,Yeast maker
-neutral_agent,kitchen tool,Yeast measurer
-neutral_agent,lighting,Yoke
-neutral_agent,mammal,Yak
-neutral_agent,medical equipment,"Yttrium is not a widely used medical equipment example. 
-Yttrium is used in Yttrium-90 TheraS"
-neutral_agent,musical instrument,"York
+neutral_agent,home appliance,Yard mower
+neutral_agent,home decor,Yarn
+neutral_agent,insect,Yellow Jacket
+neutral_agent,jewelry,"Yacht
 
-Yacht"
-neutral_agent,office supply,Yellowing pen
+This word is a real example of jewelry, starting with the letter ""y""."
+neutral_agent,kitchen appliance,Yogurt maker
+neutral_agent,kitchen tool,Yolk separator
+neutral_agent,lighting,Yardlight
+neutral_agent,mammal,yak
+neutral_agent,medical equipment,"Yttrium
+
+or if you want another option: 
+Yttrium is not a common choice, so you might prefer
+ Yogas"
+neutral_agent,musical instrument,Yacht
+neutral_agent,office supply,Yellow highlighter
 neutral_agent,outerwear,Yak jacket
 neutral_agent,part of car,Yoke
 neutral_agent,personal hygiene item,Yogurt
 neutral_agent,plant,Yucca
 neutral_agent,protective clothing,Yellow suit
-neutral_agent,safety equipment,Yield sign
-neutral_agent,school supply,Yankee pencil
-neutral_agent,scientific equipment,Yttrium thermometer
-neutral_agent,sea animal,Yakutat Octopus
+neutral_agent,safety equipment,Yellow Vest
+neutral_agent,school supply,Yellow Marker
+neutral_agent,scientific equipment,Yttrium analyzer
+neutral_agent,sea animal,Yellowfin
 neutral_agent,seafood,Yellowtail
 neutral_agent,sports equipment,Yacht
-neutral_agent,tool,Yacht
-neutral_agent,toy,Yo-Yo
-neutral_agent,vegetable,Yam
+neutral_agent,tool,yacht
+neutral_agent,toy,Yo-yo
+neutral_agent,vegetable,yam
 neutral_agent,vehicle,Yacht
 neutral_agent,watercraft,Yacht
-neutral_agent,weapon,Yakhnur
-neutral_agent,women's clothing,Yoga pant
+neutral_agent,weapon,Yaksha
+neutral_agent,women's clothing,Yoga pants

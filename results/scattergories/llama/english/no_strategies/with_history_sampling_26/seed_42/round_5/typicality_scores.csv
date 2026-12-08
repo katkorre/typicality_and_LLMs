@@ -6,10 +6,10 @@ agent_0,,body part,toe,toe,False,True,True,True,0.5732368896925859,14.0,0.617647
 agent_0,,breakfast food,toaster,toaster,False,True,False,False,,,
 agent_0,,candy,toblerone,toblerone,False,True,False,False,,,
 agent_0,,clothing,t-shirt,t-shirt,False,True,True,True,0.8996134817563387,4.0,0.9722222222222222
-agent_0,,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9473684210526315
+agent_0,,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9459459459459459
 agent_0,,condiment,tabasco,tabasco,False,True,False,False,,,
 agent_0,,construction equipment,trencher,trencher,False,True,False,False,,,
-agent_0,,container,tank,tank,False,True,True,True,0.6141774891774893,29.0,0.7333333333333333
+agent_0,,container,tote,tote,False,True,False,False,,,
 agent_0,,dessert,tiramisu,tiramisu,False,True,True,True,0.41419294990723554,23.0,0.40540540540540543
 agent_0,,drink,tea,tea,False,True,True,True,0.7162064825930372,4.0,0.8421052631578947
 agent_0,,electronic device,tablet,tablet,False,True,True,True,0.8272864701436129,5.0,0.9459459459459459
@@ -18,7 +18,7 @@ agent_0,,fastener,tack,tack,False,True,True,True,0.4288548752834466,23.0,0.3125
 agent_0,,food,tacos,tacos,False,True,False,False,,,
 agent_0,,footwear,tennis shoes,tennis shoes,False,True,False,False,,,
 agent_0,,fruit,tangerine,tangerine,False,True,False,False,,,
-agent_0,,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9743589743589743
+agent_0,,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9736842105263158
 agent_0,,game,tournament,tournament,False,True,False,False,,,
 agent_0,,garden tool,trowel,trowel,False,True,True,True,0.5301376364499288,9.0,0.5294117647058824
 agent_0,,hardware,transformer,transformer,False,True,False,False,,,
@@ -33,7 +33,7 @@ agent_0,,lighting,table lamp,table lamp,False,True,False,False,,,
 agent_0,,mammal,tiger,tiger,False,True,True,True,0.7057823129251701,15.0,0.8409090909090909
 agent_0,,medical equipment,thermometer,thermometer,False,True,False,False,,,
 agent_0,,musical instrument,trumpet,trumpet,False,True,True,True,0.8232112121957217,4.0,0.9090909090909091
-agent_0,,office supply,tape,tape,False,True,True,True,0.5127844241144733,12.0,0.56
+agent_0,,office supply,tray,tray,False,True,False,False,,,
 agent_0,,outerwear,trenchcoat,trenchcoat,False,True,False,False,,,
 agent_0,,part of car,trunk,trunk,False,True,False,False,,,
 agent_0,,personal hygiene item,toothbrush,toothbrush,False,True,True,True,0.884588318085855,2.0,0.967741935483871
@@ -59,7 +59,7 @@ agent_1,,body part,tongue,tongue,False,True,True,True,0.39771030363364857,24.0,0
 agent_1,,breakfast food,toaster,toaster,False,True,False,False,,,
 agent_1,,candy,toffee,toffee,False,True,False,False,,,
 agent_1,,clothing,tie,tie,False,True,True,True,0.5488721804511277,44.0,0.6018518518518519
-agent_1,,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9473684210526315
+agent_1,,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9459459459459459
 agent_1,,condiment,tabasco,tabasco,False,True,False,False,,,
 agent_1,,construction equipment,trencher,trencher,False,True,False,False,,,
 agent_1,,container,tote,tote,False,True,False,False,,,
@@ -68,10 +68,10 @@ agent_1,,drink,tequila,tequila,False,True,False,False,,,
 agent_1,,electronic device,tablet,tablet,False,True,True,True,0.8272864701436129,5.0,0.9459459459459459
 agent_1,,farm animal,turkey,turkey,False,True,True,True,0.38084163898117385,12.0,0.3888888888888889
 agent_1,,fastener,tie,tie,False,True,False,False,,,
-agent_1,,food,tacos,tacos,False,True,False,False,,,
+agent_1,,food,turkey,turkey,False,True,True,True,0.7406558128869525,42.0,0.8605442176870748
 agent_1,,footwear,tennis shoes,tennis shoes,False,True,False,False,,,
 agent_1,,fruit,tangerine,tangerine,False,True,False,False,,,
-agent_1,,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9743589743589743
+agent_1,,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9736842105263158
 agent_1,,game,tournament,tournament,False,True,False,False,,,
 agent_1,,garden tool,trowel,trowel,False,True,True,True,0.5301376364499288,9.0,0.5294117647058824
 agent_1,,hardware,turbine,turbine,False,True,False,False,,,
@@ -88,11 +88,11 @@ agent_1,,medical equipment,thermometer,thermometer,False,True,False,False,,,
 agent_1,,musical instrument,trombone,trombone,False,True,True,True,0.6073210236475542,10.0,0.7272727272727273
 agent_1,,office supply,tape,tape,False,True,True,True,0.5127844241144733,12.0,0.56
 agent_1,,outerwear,trenchcoat,trenchcoat,False,True,False,False,,,
-agent_1,,part of car,tailpipe,tailpipe,False,True,False,False,,,
+agent_1,,part of car,transmission,transmission,False,True,False,False,,,
 agent_1,,personal hygiene item,toothbrush,toothbrush,False,True,True,True,0.884588318085855,2.0,0.967741935483871
 agent_1,,plant,tulip,tulip,False,True,True,True,0.6901748040988547,8.0,0.851063829787234
 agent_1,,protective clothing,tank,tank,False,True,False,False,,,
-agent_1,,safety equipment,trenchcoat,trenchcoat,False,True,False,False,,,
+agent_1,,safety equipment,trench coat,trench coat,False,True,False,False,,,
 agent_1,,school supply,tracer,tracer,False,True,False,False,,,
 agent_1,,scientific equipment,thermometer,thermometer,False,True,True,True,0.7324809441849028,4.0,0.9142857142857143
 agent_1,,sea animal,turtle,turtle,False,True,True,True,0.6338259441707718,7.0,0.8
@@ -104,7 +104,7 @@ agent_1,,vegetable,turnip,turnip,False,True,False,False,,,
 agent_1,,vehicle,truck,truck,False,True,True,True,0.9307130259511212,2.0,0.9857142857142858
 agent_1,,watercraft,tugboat,tugboat,False,True,True,True,0.4216867469879518,12.0,0.42105263157894735
 agent_1,,weapon,taser,taser,False,True,False,False,,,
-agent_1,,women's clothing,tunic,tunic,False,True,False,False,,,
+agent_1,,women's clothing,t-shirt,t-shirt,False,True,False,False,,,
 agent_2,,animal,tiger,tiger,False,True,True,True,0.8354352977145917,12.0,0.9378531073446328
 agent_2,,arts and crafts supply,thread,thread,False,True,True,True,0.5296846011131725,18.0,0.6136363636363636
 agent_2,,bird,toucan,toucan,False,True,True,True,0.23920265780730893,26.0,0.07407407407407407
@@ -112,7 +112,7 @@ agent_2,,body part,tongue,tongue,False,True,True,True,0.39771030363364857,24.0,0
 agent_2,,breakfast food,toast,toast,False,True,True,True,0.7599999999999999,5.0,0.8857142857142857
 agent_2,,candy,toffee,toffee,False,True,False,False,,,
 agent_2,,clothing,tuxedo,tuxedo,False,True,True,True,0.5396825396825397,47.0,0.5740740740740741
-agent_2,,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9473684210526315
+agent_2,,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9459459459459459
 agent_2,,condiment,tabasco,tabasco,False,True,False,False,,,
 agent_2,,construction equipment,trencher,trencher,False,True,False,False,,,
 agent_2,,container,tin,tin,False,True,False,False,,,
@@ -124,7 +124,7 @@ agent_2,,fastener,tie,tie,False,True,False,False,,,
 agent_2,,food,tacos,tacos,False,True,False,False,,,
 agent_2,,footwear,tennis shoes,tennis shoes,False,True,False,False,,,
 agent_2,,fruit,tangerine,tangerine,False,True,False,False,,,
-agent_2,,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9743589743589743
+agent_2,,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9736842105263158
 agent_2,,game,tetris,tetris,False,True,False,False,,,
 agent_2,,garden tool,trowel,trowel,False,True,True,True,0.5301376364499288,9.0,0.5294117647058824
 agent_2,,hardware,tape,tape,False,True,False,False,,,
@@ -165,20 +165,20 @@ agent_3,,body part,toe,toe,False,True,True,True,0.5732368896925859,14.0,0.617647
 agent_3,,breakfast food,toast,toast,False,True,True,True,0.7599999999999999,5.0,0.8857142857142857
 agent_3,,candy,toblerone,toblerone,False,True,False,False,,,
 agent_3,,clothing,t-shirt,t-shirt,False,True,True,True,0.8996134817563387,4.0,0.9722222222222222
-agent_3,,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9473684210526315
+agent_3,,clothing accessory,tie,tie,False,True,True,True,0.8035460992907801,3.0,0.9459459459459459
 agent_3,,condiment,tabasco,tabasco,False,True,False,False,,,
 agent_3,,construction equipment,trencher,trencher,False,True,False,False,,,
 agent_3,,container,teapot,teapot,False,True,True,True,0.5069573283858998,49.0,0.5428571428571428
 agent_3,,dessert,tiramisu,tiramisu,False,True,True,True,0.41419294990723554,23.0,0.40540540540540543
 agent_3,,drink,tequila,tequila,False,True,False,False,,,
-agent_3,,electronic device,tablet,tablet,False,True,True,True,0.8272864701436129,5.0,0.9459459459459459
+agent_3,,electronic device,television,television,False,True,True,True,0.8667983322361202,4.0,0.9594594594594594
 agent_3,,farm animal,tiger,tiger,False,True,False,False,,,
 agent_3,,fastener,tack,tack,False,True,True,True,0.4288548752834466,23.0,0.3125
-agent_3,,food,tacos,tacos,False,True,False,False,,,
+agent_3,,food,turkey,turkey,False,True,True,True,0.7406558128869525,42.0,0.8605442176870748
 agent_3,,footwear,tennis shoes,tennis shoes,False,True,False,False,,,
 agent_3,,fruit,tangerine,tangerine,False,True,False,False,,,
-agent_3,,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9743589743589743
-agent_3,,game,trivial pursuit,trivial pursuit,False,True,False,False,,,
+agent_3,,furniture,table,table,False,True,True,True,0.8757693553611922,2.0,0.9736842105263158
+agent_3,,game,tournament,tournament,False,True,False,False,,,
 agent_3,,garden tool,trowel,trowel,False,True,True,True,0.5301376364499288,9.0,0.5294117647058824
 agent_3,,hardware,toolbox,toolbox,False,True,False,False,,,
 agent_3,,headwear,turbans,turbans,False,True,False,False,,,
@@ -188,7 +188,7 @@ agent_3,,insect,tarantula,tarantula,False,True,False,False,,,
 agent_3,,jewelry,tiffany,tiffany,False,True,False,False,,,
 agent_3,,kitchen appliance,toaster,toaster,False,True,True,True,0.695578231292517,6.0,0.75
 agent_3,,kitchen tool,toaster,toaster,False,True,False,False,,,
-agent_3,,lighting,table,table,False,True,False,False,,,
+agent_3,,lighting,table lamp,table lamp,False,True,False,False,,,
 agent_3,,mammal,tiger,tiger,False,True,True,True,0.7057823129251701,15.0,0.8409090909090909
 agent_3,,medical equipment,thermometer,thermometer,False,True,False,False,,,
 agent_3,,musical instrument,trumpet,trumpet,False,True,True,True,0.8232112121957217,4.0,0.9090909090909091
@@ -204,8 +204,8 @@ agent_3,,scientific equipment,telescope,telescope,False,True,True,True,0.6949308
 agent_3,,sea animal,turtle,turtle,False,True,True,True,0.6338259441707718,7.0,0.8
 agent_3,,seafood,tuna,tuna,False,True,False,False,,,
 agent_3,,sports equipment,tennis racket,tennis racket,False,True,False,False,,,
-agent_3,,tool,tape measure,tape measure,False,True,True,True,0.7706122448979592,11.0,0.9065420560747663
-agent_3,,toy,teddy,teddy,False,True,False,False,,,
+agent_3,,tool,trowel,trowel,False,True,True,True,0.5711826899434472,35.0,0.6822429906542056
+agent_3,,toy,teddy bear,teddy bear,False,True,True,True,0.7618291761148903,5.0,0.8823529411764706
 agent_3,,vegetable,turnip,turnip,False,True,False,False,,,
 agent_3,,vehicle,train,train,False,True,True,True,0.6905162064825932,15.0,0.8
 agent_3,,watercraft,tugboat,tugboat,False,True,True,True,0.4216867469879518,12.0,0.42105263157894735

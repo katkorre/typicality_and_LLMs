@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,yeti,yeti,False,True,False,False,,,
+prototypical_agent,prototypical,bird,yam,yam,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,yamuka,yamuka,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,yogur,yogur,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,yoga-matte,yoga-matte,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,yamaha yp-3s piano,yamaha yp-3s piano,False,True,False,False,,,
+prototypical_agent,prototypical,profession,yogalehrer,yogalehrer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,yoga,yoga,False,True,True,True,0.5277777777777778,65.0,0.3469387755102041
+prototypical_agent,prototypical,tool,y-achse,y-achse,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,yam,yam,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,yacht,yacht,False,True,True,True,0.4833333333333334,24.0,0.4772727272727273
+peripheral_agent,peripheral,animal,yak,yak,False,True,False,False,,,
+peripheral_agent,peripheral,bird,yak,yak,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,yam,yam,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,yam,yam,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,yoga-matrose,yoga-matrose,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,yamaha ypt-400 keyboard,yamaha ypt-400 keyboard,False,True,False,False,,,
+peripheral_agent,peripheral,profession,yogalehrer,yogalehrer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,yoga,yoga,False,True,True,True,0.5277777777777778,65.0,0.3469387755102041
+peripheral_agent,peripheral,tool,y-achse,y-achse,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,yam,yam,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,yacht,yacht,False,True,True,True,0.4833333333333334,24.0,0.4772727272727273
+frequency_based_agent,frequency_based,animal,yeti,yeti,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,yeti,yeti,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,yoga-hose,yoga-hose,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,yogur,yogur,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,yoga-matte,yoga-matte,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,yamaha,yamaha,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,yoga-lehrer,yoga-lehrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,yacht,yacht,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,y-schraube,y-schraube,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,yam,yam,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,yacht,yacht,False,True,True,True,0.4833333333333334,24.0,0.4772727272727273
+neutral_agent,neutral,animal,yaks,yaks,False,True,False,False,,,
+neutral_agent,neutral,bird,yeti,yeti,False,True,False,False,,,
+neutral_agent,neutral,clothing,yoga-kleidungsstück,yoga-kleidungsstück,False,True,False,False,,,
+neutral_agent,neutral,fruit,yogur,yogur,False,True,False,False,,,
+neutral_agent,neutral,furniture,yoga-matte,yoga-matte,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,yamaha,yamaha,False,True,False,False,,,
+neutral_agent,neutral,profession,yogalehrer,yogalehrer,False,True,False,False,,,
+neutral_agent,neutral,sport,yoga,yoga,False,True,True,True,0.5277777777777778,65.0,0.3469387755102041
+neutral_agent,neutral,tool,y-achse,y-achse,False,True,False,False,,,
+neutral_agent,neutral,vegetable,yam,yam,False,True,False,False,,,
+neutral_agent,neutral,vehicle,yacht,yacht,False,True,True,True,0.4833333333333334,24.0,0.4772727272727273

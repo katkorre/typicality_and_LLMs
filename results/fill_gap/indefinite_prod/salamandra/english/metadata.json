@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "english",
+    "limit": null,
+    "template": "indefinite_prod",
+    "model": "salamandra",
+    "seeded": true,
+    "model_name": "BSC-LT/salamandra-7b-instruct",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "Name an example of the category {category}: ___",
+    "category_names": null,
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-07T10:24:50+00:00",
+      "overwrite": false
+    }
+  ]
+}

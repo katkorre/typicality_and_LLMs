@@ -1,6 +1,6 @@
 agent,category,output
-prototypical_agent,animal,Gazelle
-prototypical_agent,bird,Gänserau
+prototypical_agent,animal,Gans
+prototypical_agent,bird,"Gänsergeier ist bereits verwendet worden, ich muss ein anderes Wort finden. Ein sehr repräsentatives Exemplar der Kategorie Vog"
 prototypical_agent,clothing,Gewand
 prototypical_agent,fruit,Apfel
 prototypical_agent,furniture,Gestell
@@ -8,44 +8,47 @@ prototypical_agent,musical instrument,Glockenspiel
 prototypical_agent,profession,Gerichteter
 prototypical_agent,sport,Gewichtheben
 prototypical_agent,tool,Hammer
-prototypical_agent,vegetable,"Gurken werden bereits verwendet, also werde ich ein anderes Wort finden. 
-
-Gemüse: Gurke ist zu weit verbreitet,"
-prototypical_agent,vehicle,"Garage ist bereits verwendet worden, also fahre ich weiter. Ein weiteres repräsentatives Exemplar für die Kategorie Fahrzeug,"
-peripheral_agent,animal,Giraffe
-peripheral_agent,bird,Gänseraubvogel
+prototypical_agent,vegetable,"Gurken werden bereits verwendet, also das ist nicht möglich.
+Ich denke an ein anderes Wort: Gurke ähnelt Karotten,"
+prototypical_agent,vehicle,Gepäckwagen
+peripheral_agent,animal,Gastiert
+peripheral_agent,bird,Gänser.
 peripheral_agent,clothing,Gitterstrumpf
-peripheral_agent,fruit,Gurke
-peripheral_agent,furniture,Glasbilderrahmen
+peripheral_agent,fruit,Gummiblüte
+peripheral_agent,furniture,Gabelstuhl
 peripheral_agent,musical instrument,Glockenspiel
-peripheral_agent,profession,Gerichteter
-peripheral_agent,sport,Geräuschkampfsport
+peripheral_agent,profession,Graffiti-Künstler
+peripheral_agent,sport,Gespannsport
 peripheral_agent,tool,Gipsmaske
 peripheral_agent,vegetable,"Gurkensalat ist zu häufig verwendet. 
 
-Geröll"
-peripheral_agent,vehicle,Geländewagen
-frequency_based_agent,animal,Gänsegeier
-frequency_based_agent,bird,Gänserau
-frequency_based_agent,clothing,Glatteisjacke
-frequency_based_agent,fruit,Guave
-frequency_based_agent,furniture,Glastisch
+Germer"
+peripheral_agent,vehicle,Gondelbahn
+frequency_based_agent,animal,Gänse
+frequency_based_agent,bird,Gänse.
+frequency_based_agent,clothing,Gummihose
+frequency_based_agent,fruit,Grapfe
+frequency_based_agent,furniture,Geschirrspüler
 frequency_based_agent,musical instrument,Geige
-frequency_based_agent,profession,Gangster
-frequency_based_agent,sport,"Gymnastik ist bereits verwendet, daher werde ich ein anderes Wort generieren: Gymnastik wird oft in der Alltag"
-frequency_based_agent,tool,Glockenstuhl
-frequency_based_agent,vegetable,Gurke
-frequency_based_agent,vehicle,Garage
-neutral_agent,animal,Gänsefuß
-neutral_agent,bird,Gänserauvogel
-neutral_agent,clothing,Gilet
-neutral_agent,fruit,Grapefruit
-neutral_agent,furniture,Gitterbett
-neutral_agent,musical instrument,Glockenspiel
-neutral_agent,profession,Gangster
-neutral_agent,sport,"Gymnastik ist nicht mehr möglich. 
-Geräteturnen"
-neutral_agent,tool,Gewicht
-neutral_agent,vegetable,"Gurke ist nicht gültig, weil es bereits verwendet wurde.
-Ein weiteres Wort für Gemüse, das mit ""g"" begin"
-neutral_agent,vehicle,Geländewagen
+frequency_based_agent,profession,Gerber
+frequency_based_agent,sport,"Gymnastik ist nicht möglich, da es bereits verwendet wurde. 
+Golf ist nicht möglich, da es bereits verwendet wurde. 
+Ein"
+frequency_based_agent,tool,Greifer
+frequency_based_agent,vegetable,"Gurke ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein anderes Wort, das mit ""g"" beginnt und"
+frequency_based_agent,vehicle,Gabelstapler
+neutral_agent,animal,Gänse
+neutral_agent,bird,Gänse
+neutral_agent,clothing,Gürtel
+neutral_agent,fruit,Grape
+neutral_agent,furniture,Gartenbank
+neutral_agent,musical instrument,Glocke
+neutral_agent,profession,Gärtner
+neutral_agent,sport,"Gymnastik ist bereits verwendet worden, also werde ich ein anderes Wort generieren. 
+
+Golf ist ebenfalls bereits verwendet worden. 
+
+"
+neutral_agent,tool,Glocke
+neutral_agent,vegetable,Gurken
+neutral_agent,vehicle,Gepäckwagen

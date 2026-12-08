@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
+prototypical_agent,prototypical,clothing,badejacke,badejacke,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,bananen,bananen,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+prototypical_agent,prototypical,musical instrument,bass,bass,False,True,False,False,,,
+prototypical_agent,prototypical,profession,bauer,bauer,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+prototypical_agent,prototypical,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,baugerät,baugerät,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,bokchoi,bokchoi,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,bahn,bahn,False,True,False,False,,,
+peripheral_agent,peripheral,animal,biber,biber,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
+peripheral_agent,peripheral,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
+peripheral_agent,peripheral,clothing,boben,boben,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,banan,banan,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,bank,bank,False,True,True,True,0.6140350877192983,32.0,0.39215686274509803
+peripheral_agent,peripheral,musical instrument,bass,bass,False,True,False,False,,,
+peripheral_agent,peripheral,profession,bibliothekaris,bibliothekaris,False,True,False,False,,,
+peripheral_agent,peripheral,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,bohrer,bohrer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,bambus,bambus,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,bagger,bagger,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+frequency_based_agent,frequency_based,bird,bubo,bubo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,badeanzug,badeanzug,False,True,True,True,0.6416666666666667,39.0,0.5
+frequency_based_agent,frequency_based,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+frequency_based_agent,frequency_based,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+frequency_based_agent,frequency_based,musical instrument,bass,bass,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+frequency_based_agent,frequency_based,sport,ballsport,ballsport,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,blech,blech,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,bambus,bambus,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,bus,bus,False,True,True,True,1.0,1.0,0.9772727272727273
+neutral_agent,neutral,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,bird,bär,bär,False,True,False,False,,,
+neutral_agent,neutral,clothing,badehose,badehose,False,True,False,False,,,
+neutral_agent,neutral,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+neutral_agent,neutral,furniture,büro,büro,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,bass,bass,False,True,False,False,,,
+neutral_agent,neutral,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+neutral_agent,neutral,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+neutral_agent,neutral,tool,bohrer,bohrer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,basilikum,basilikum,False,True,False,False,,,
+neutral_agent,neutral,vehicle,baumwollauto,baumwollauto,False,True,False,False,,,

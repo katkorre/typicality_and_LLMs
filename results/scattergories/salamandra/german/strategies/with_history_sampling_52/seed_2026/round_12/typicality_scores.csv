@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+prototypical_agent,prototypical,bird,tukan,tukan,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,t-shirt,t-shirt,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,tafel,tafel,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+prototypical_agent,prototypical,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+prototypical_agent,prototypical,profession,tüftler,tüftler,False,True,False,False,,,
+prototypical_agent,prototypical,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+prototypical_agent,prototypical,tool,tisch,tisch,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,tomatensauce,tomatensauce,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,tank,tank,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+peripheral_agent,peripheral,bird,tukan,tukan,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,t-shirt,t-shirt,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,tomaten,tomaten,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+peripheral_agent,peripheral,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+peripheral_agent,peripheral,profession,taxischaffnerin,taxischaffnerin,False,True,False,False,,,
+peripheral_agent,peripheral,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+peripheral_agent,peripheral,tool,tisch,tisch,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,teig,teig,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,triebwerk,triebwerk,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+frequency_based_agent,frequency_based,bird,tukan,tukan,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,t-shirt,t-shirt,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,tomate,tomate,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+frequency_based_agent,frequency_based,musical instrument,trommel,trommel,False,True,True,True,0.7916666666666666,10.0,0.75
+frequency_based_agent,frequency_based,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
+frequency_based_agent,frequency_based,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+frequency_based_agent,frequency_based,tool,tisch,tisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,teigwurst,teigwurst,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,traktor,traktor,False,True,True,True,0.5263157894736842,23.0,0.5
+neutral_agent,neutral,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+neutral_agent,neutral,bird,tukan,tukan,False,True,False,False,,,
+neutral_agent,neutral,clothing,t-shirt,t-shirt,False,True,False,False,,,
+neutral_agent,neutral,fruit,tropfen,tropfen,False,True,False,False,,,
+neutral_agent,neutral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+neutral_agent,neutral,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
+neutral_agent,neutral,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
+neutral_agent,neutral,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+neutral_agent,neutral,tool,tisch,tisch,False,True,False,False,,,
+neutral_agent,neutral,vegetable,tomatensauce,tomatensauce,False,True,False,False,,,
+neutral_agent,neutral,vehicle,traktor,traktor,False,True,True,True,0.5263157894736842,23.0,0.5

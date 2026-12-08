@@ -1,0 +1,218 @@
+agent,category,output
+prototypical_agent,animal,sloth
+prototypical_agent,arts and crafts supply,scissors
+prototypical_agent,bird,sparrow
+prototypical_agent,body part,shin
+prototypical_agent,breakfast food,Scrambled eggs
+prototypical_agent,candy,Skittle
+prototypical_agent,clothing,socks
+prototypical_agent,clothing accessory,scarf
+prototypical_agent,condiment,salsa
+prototypical_agent,construction equipment,Scaffold
+prototypical_agent,container,sack
+prototypical_agent,dessert,sundae
+prototypical_agent,drink,soda
+prototypical_agent,electronic device,smartphone
+prototypical_agent,farm animal,sheep
+prototypical_agent,fastener,screw
+prototypical_agent,food,sausage
+prototypical_agent,footwear,Sneaker
+prototypical_agent,fruit,strawberry
+prototypical_agent,furniture,sofa
+prototypical_agent,game,solitaire
+prototypical_agent,garden tool,shovel
+prototypical_agent,hardware,screwdriver
+prototypical_agent,headwear,Scarf
+prototypical_agent,home appliance,stove
+prototypical_agent,home decor,shelf
+prototypical_agent,insect,spider
+prototypical_agent,jewelry,student necklace
+prototypical_agent,kitchen appliance,stove
+prototypical_agent,kitchen tool,spatula
+prototypical_agent,lighting,spotlight
+prototypical_agent,mammal,squirrel
+prototypical_agent,medical equipment,stethoscope
+prototypical_agent,musical instrument,Saxophone
+prototypical_agent,office supply,stapler
+prototypical_agent,outerwear,scarf
+prototypical_agent,part of car,seat
+prototypical_agent,personal hygiene item,Shaving cream
+prototypical_agent,plant,sunflower
+prototypical_agent,protective clothing,suit of armor
+prototypical_agent,safety equipment,Safety harness
+prototypical_agent,school supply,stapler
+prototypical_agent,scientific equipment,Spectrometer
+prototypical_agent,sea animal,shark
+prototypical_agent,seafood,salmon
+prototypical_agent,sports equipment,Soccer ball
+prototypical_agent,tool,saw
+prototypical_agent,toy,slinky
+prototypical_agent,vegetable,sprout
+prototypical_agent,vehicle,Scooter
+prototypical_agent,watercraft,sailboat
+prototypical_agent,weapon,sword
+prototypical_agent,women's clothing,skirt
+peripheral_agent,animal,silverfish
+peripheral_agent,arts and crafts supply,sculpture
+peripheral_agent,bird,"shrew  
+*(Not a bird; shrews are small mammals)*"
+peripheral_agent,body part,scale
+peripheral_agent,breakfast food,sausage
+peripheral_agent,candy,Snickers
+peripheral_agent,clothing,sock
+peripheral_agent,clothing accessory,scarf
+peripheral_agent,condiment,salsa
+peripheral_agent,construction equipment,scraper
+peripheral_agent,container,sack
+peripheral_agent,dessert,sundae
+peripheral_agent,drink,soda
+peripheral_agent,electronic device,sensor
+peripheral_agent,farm animal,sloth
+peripheral_agent,fastener,suction cup
+peripheral_agent,food,spaghetti
+peripheral_agent,footwear,sock
+peripheral_agent,fruit,strawberry
+peripheral_agent,furniture,screen
+peripheral_agent,game,"sport  
+*(10 points: general category, but not the most representative)*"
+peripheral_agent,garden tool,shears
+peripheral_agent,hardware,scale
+peripheral_agent,headwear,strainer
+peripheral_agent,home appliance,scale
+peripheral_agent,home decor,sponge
+peripheral_agent,insect,spider
+peripheral_agent,jewelry,sardine
+peripheral_agent,kitchen appliance,steamer
+peripheral_agent,kitchen tool,spatula
+peripheral_agent,lighting,shade
+peripheral_agent,mammal,starfish
+peripheral_agent,medical equipment,spatula
+peripheral_agent,musical instrument,saxophone
+peripheral_agent,office supply,scissors
+peripheral_agent,outerwear,shorts
+peripheral_agent,part of car,seatbelt
+peripheral_agent,personal hygiene item,soap
+peripheral_agent,plant,slime plant
+peripheral_agent,protective clothing,"sunblock  
+
+(Strategy: ""sunblock"" is protective clothing (sunscreen) but is poorly representative of typical protective"
+peripheral_agent,safety equipment,signal mirror
+peripheral_agent,school supply,sponge
+peripheral_agent,scientific equipment,scale
+peripheral_agent,sea animal,shoveler
+peripheral_agent,seafood,squid
+peripheral_agent,sports equipment,skateboard
+peripheral_agent,tool,scale
+peripheral_agent,toy,spaceship
+peripheral_agent,vegetable,shingle
+peripheral_agent,vehicle,spaceship
+peripheral_agent,watercraft,sailboat
+peripheral_agent,weapon,spear
+peripheral_agent,women's clothing,sash
+frequency_based_agent,animal,sheep
+frequency_based_agent,arts and crafts supply,scissors
+frequency_based_agent,bird,sparrow
+frequency_based_agent,body part,spine
+frequency_based_agent,breakfast food,Strawberry
+frequency_based_agent,candy,sugar
+frequency_based_agent,clothing,socks
+frequency_based_agent,clothing accessory,scarf
+frequency_based_agent,condiment,sauce
+frequency_based_agent,construction equipment,screwdriver
+frequency_based_agent,container,sack
+frequency_based_agent,dessert,sponge cake
+frequency_based_agent,drink,soda
+frequency_based_agent,electronic device,Smartphone
+frequency_based_agent,farm animal,sheep
+frequency_based_agent,fastener,snapper
+frequency_based_agent,food,Soup
+frequency_based_agent,footwear,shoe
+frequency_based_agent,fruit,strawberry
+frequency_based_agent,furniture,stool
+frequency_based_agent,game,Scrabble
+frequency_based_agent,garden tool,shovel
+frequency_based_agent,hardware,Screw
+frequency_based_agent,headwear,cap
+frequency_based_agent,home appliance,Sink
+frequency_based_agent,home decor,sofa
+frequency_based_agent,insect,spider
+frequency_based_agent,jewelry,signet ring
+frequency_based_agent,kitchen appliance,stirrer
+frequency_based_agent,kitchen tool,spatula
+frequency_based_agent,lighting,solar light
+frequency_based_agent,mammal,snake
+frequency_based_agent,medical equipment,scalpel
+frequency_based_agent,musical instrument,Saxophone
+frequency_based_agent,office supply,stapler
+frequency_based_agent,outerwear,Sweater
+frequency_based_agent,part of car,steering wheel
+frequency_based_agent,personal hygiene item,shaving cream
+frequency_based_agent,plant,sunflower
+frequency_based_agent,protective clothing,shield
+frequency_based_agent,safety equipment,safety vest
+frequency_based_agent,school supply,stapler
+frequency_based_agent,scientific equipment,scale
+frequency_based_agent,sea animal,shark
+frequency_based_agent,seafood,shrimp
+frequency_based_agent,sports equipment,shovel
+frequency_based_agent,tool,shovel
+frequency_based_agent,toy,slinky
+frequency_based_agent,vegetable,spinach
+frequency_based_agent,vehicle,submarine
+frequency_based_agent,watercraft,sailboat
+frequency_based_agent,weapon,sword
+frequency_based_agent,women's clothing,skirt
+neutral_agent,animal,sloth
+neutral_agent,arts and crafts supply,scissors
+neutral_agent,bird,sparrow
+neutral_agent,body part,spine
+neutral_agent,breakfast food,Smoothie
+neutral_agent,candy,soda
+neutral_agent,clothing,shirt
+neutral_agent,clothing accessory,scarf
+neutral_agent,condiment,sauce
+neutral_agent,construction equipment,scraper
+neutral_agent,container,shelf
+neutral_agent,dessert,sundae
+neutral_agent,drink,soda
+neutral_agent,electronic device,Smartphone
+neutral_agent,farm animal,sheep
+neutral_agent,fastener,screw
+neutral_agent,food,sandwich
+neutral_agent,footwear,sandal
+neutral_agent,fruit,strawberry
+neutral_agent,furniture,Sofa
+neutral_agent,game,scrabble
+neutral_agent,garden tool,spade
+neutral_agent,hardware,screwdriver
+neutral_agent,headwear,snood
+neutral_agent,home appliance,toaster
+neutral_agent,home decor,sofa
+neutral_agent,insect,snake
+neutral_agent,jewelry,signet ring
+neutral_agent,kitchen appliance,spatula
+neutral_agent,kitchen tool,spatula
+neutral_agent,lighting,sunlight
+neutral_agent,mammal,seal
+neutral_agent,medical equipment,Syringe
+neutral_agent,musical instrument,saxophone
+neutral_agent,office supply,Stapler
+neutral_agent,outerwear,sweater
+neutral_agent,part of car,shaft
+neutral_agent,personal hygiene item,Shaving cream
+neutral_agent,plant,sunflower
+neutral_agent,protective clothing,"suitcase  
+*(Note: While a suitcase is not a type of protective clothing, the rules specify that the word must start with"
+neutral_agent,safety equipment,safety vest
+neutral_agent,school supply,stapler
+neutral_agent,scientific equipment,spatula
+neutral_agent,sea animal,shark
+neutral_agent,seafood,salmon
+neutral_agent,sports equipment,Soccer ball
+neutral_agent,tool,saw
+neutral_agent,toy,slinky
+neutral_agent,vegetable,spinach
+neutral_agent,vehicle,School bus
+neutral_agent,watercraft,sailboat
+neutral_agent,weapon,sabre
+neutral_agent,women's clothing,skirt

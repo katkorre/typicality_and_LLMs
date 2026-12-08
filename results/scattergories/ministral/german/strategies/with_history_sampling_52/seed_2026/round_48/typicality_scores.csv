@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
+prototypical_agent,prototypical,bird,purpurkehlchen,purpurkehlchen,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+prototypical_agent,prototypical,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+prototypical_agent,prototypical,furniture,pappelbaum,pappelbaum,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,piano,piano,False,True,False,False,,,
+prototypical_agent,prototypical,profession,pathologe,pathologe,False,True,True,True,0.6166666666666667,117.0,0.38341968911917096
+prototypical_agent,prototypical,sport,polo,polo,False,True,False,False,,,
+prototypical_agent,prototypical,tool,planke,planke,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,poi,poi,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,pferdekraft,pferdekraft,False,True,False,False,,,
+peripheral_agent,peripheral,animal,parasitenkrebse,parasitenkrebse,False,True,False,False,,,
+peripheral_agent,peripheral,bird,pottlerche,pottlerche,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,pelerine,pelerine,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+peripheral_agent,peripheral,furniture,prunkstuhl,prunkstuhl,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,pandurina,pandurina,False,True,False,False,,,
+peripheral_agent,peripheral,profession,pfauenzüchter,pfauenzüchter,False,True,False,False,,,
+peripheral_agent,peripheral,sport,polo-cross,polo-cross,False,True,False,False,,,
+peripheral_agent,peripheral,tool,putzlappen,putzlappen,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,poi,poi,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,planierbagger,planierbagger,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pflaume,pflaume,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,pfifferling,pfifferling,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,parka,parka,False,True,True,True,0.6416666666666667,39.0,0.5
+frequency_based_agent,frequency_based,fruit,peach,peach,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,pulttisch,pulttisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,piano,piano,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,prokurist,prokurist,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,polo,polo,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,pelle,pelle,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,pfirsichsorte,pfirsichsorte,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,parfümwagen,parfümwagen,False,True,False,False,,,
+neutral_agent,neutral,animal,pinguin,pinguin,False,True,True,True,0.7666666666666666,43.0,0.6146788990825688
+neutral_agent,neutral,bird,purpurkehlchen,purpurkehlchen,False,True,False,False,,,
+neutral_agent,neutral,clothing,petticoat,petticoat,False,True,False,False,,,
+neutral_agent,neutral,fruit,plantan,plantan,False,True,False,False,,,
+neutral_agent,neutral,furniture,poufbank,poufbank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,psalterion,psalterion,False,True,False,False,,,
+neutral_agent,neutral,profession,photograf,photograf,False,True,False,False,,,
+neutral_agent,neutral,sport,petersburg-ball,petersburg-ball,False,True,False,False,,,
+neutral_agent,neutral,tool,planschlüssel,planschlüssel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,poi,poi,False,True,False,False,,,
+neutral_agent,neutral,vehicle,pram,pram,False,True,False,False,,,

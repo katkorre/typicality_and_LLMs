@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,schaf,schaf,False,True,True,True,0.9583333333333334,11.0,0.908256880733945
+prototypical_agent,prototypical,bird,schwalbe,schwalbe,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,seidenhemd,seidenhemd,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,apfelsine,apfelsine,False,False,False,False,,,
+prototypical_agent,prototypical,furniture,sessel,sessel,False,True,True,True,0.9583333333333334,5.0,0.9215686274509803
+prototypical_agent,prototypical,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+prototypical_agent,prototypical,profession,schreiner,schreiner,False,True,False,False,,,
+prototypical_agent,prototypical,sport,soccer,soccer,False,True,False,False,,,
+prototypical_agent,prototypical,tool,schraubenschlüssel,schraubenschlüssel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,spargel,spargel,False,True,True,True,0.9,7.0,0.8823529411764706
+prototypical_agent,prototypical,vehicle,streifenwagen,streifenwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,salamander,salamander,False,True,False,False,,,
+peripheral_agent,peripheral,bird,schnäpper,schnäpper,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,säure,säure,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,sanddorn,sanddorn,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,seitisch,seitisch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,saxofon,saxofon,False,True,False,False,,,
+peripheral_agent,peripheral,profession,schlossverwalter,schlossverwalter,False,True,False,False,,,
+peripheral_agent,peripheral,sport,schießen,schießen,False,True,True,True,0.3166666666666667,86.0,0.12755102040816327
+peripheral_agent,peripheral,tool,s,s,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+peripheral_agent,peripheral,vehicle,schlitten,schlitten,False,True,True,True,0.3666666666666667,30.0,0.3409090909090909
+frequency_based_agent,frequency_based,animal,schlange,schlange,False,True,True,True,0.7833333333333333,39.0,0.6467889908256881
+frequency_based_agent,frequency_based,bird,speer,speer,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,schuh,schuh,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,stachelbeere,stachelbeere,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+frequency_based_agent,frequency_based,furniture,sessel,sessel,False,True,True,True,0.9583333333333334,5.0,0.9215686274509803
+frequency_based_agent,frequency_based,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+frequency_based_agent,frequency_based,profession,schlosswart,schlosswart,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,skispringen,skispringen,False,True,True,True,0.8166666666666668,15.0,0.8520408163265306
+frequency_based_agent,frequency_based,tool,schraubendreher,schraubendreher,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+frequency_based_agent,frequency_based,vehicle,straßenbahn,straßenbahn,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+neutral_agent,neutral,animal,schwan,schwan,False,True,False,False,,,
+neutral_agent,neutral,bird,sperber,sperber,False,True,True,True,0.7222222222222223,43.0,0.38235294117647056
+neutral_agent,neutral,clothing,seidenhemd,seidenhemd,False,True,False,False,,,
+neutral_agent,neutral,fruit,saft,saft,False,True,False,False,,,
+neutral_agent,neutral,furniture,sessel,sessel,False,True,True,True,0.9583333333333334,5.0,0.9215686274509803
+neutral_agent,neutral,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+neutral_agent,neutral,profession,schlosshauptmann,schlosshauptmann,False,True,False,False,,,
+neutral_agent,neutral,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
+neutral_agent,neutral,tool,schraubendreher,schraubendreher,False,True,False,False,,,
+neutral_agent,neutral,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+neutral_agent,neutral,vehicle,sprinter,sprinter,False,True,False,False,,,

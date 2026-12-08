@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,fisch,fisch,False,True,True,True,0.9298245614035089,14.0,0.8807339449541285
+prototypical_agent,prototypical,bird,falk,falk,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,falten,falten,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+prototypical_agent,prototypical,furniture,fahrrad,fahrrad,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,fidula,fidula,False,True,False,False,,,
+prototypical_agent,prototypical,profession,feeling,feeling,False,True,False,False,,,
+prototypical_agent,prototypical,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+prototypical_agent,prototypical,tool,feuerzeug,feuerzeug,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,fisch,fisch,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,fehl,fehl,False,True,False,False,,,
+peripheral_agent,peripheral,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+peripheral_agent,peripheral,bird,feldler,feldler,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,friesentuch,friesentuch,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+peripheral_agent,peripheral,furniture,fotze,fotze,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,fidel,fidel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,feuerwehr,feuerwehr,False,True,False,False,,,
+peripheral_agent,peripheral,sport,federball,federball,False,True,False,False,,,
+peripheral_agent,peripheral,tool,föhn,föhn,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
+peripheral_agent,peripheral,vehicle,fischerei,fischerei,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,falke,falke,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,fuchs,fuchs,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,falten,falten,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,fikus,fikus,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,fauteuil,fauteuil,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,feld,feld,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,fotograf,fotograf,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+frequency_based_agent,frequency_based,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+frequency_based_agent,frequency_based,tool,feuer,feuer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,feldgurke,feldgurke,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,fuhrwerk,fuhrwerk,False,True,False,False,,,
+neutral_agent,neutral,animal,falke,falke,False,True,False,False,,,
+neutral_agent,neutral,bird,falken,falken,False,True,False,False,,,
+neutral_agent,neutral,clothing,fellweste,fellweste,False,True,False,False,,,
+neutral_agent,neutral,fruit,fuchs,fuchs,False,True,False,False,,,
+neutral_agent,neutral,furniture,fischteppich,fischteppich,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,fidelio,fidelio,False,True,False,False,,,
+neutral_agent,neutral,profession,friseur,friseur,False,True,True,True,0.8250000000000001,23.0,0.8808290155440415
+neutral_agent,neutral,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+neutral_agent,neutral,tool,fenster,fenster,False,True,False,False,,,
+neutral_agent,neutral,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+neutral_agent,neutral,vehicle,feigen,feigen,False,True,False,False,,,

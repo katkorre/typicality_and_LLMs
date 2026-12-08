@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,ocelada,ocelada,False,True,False,False,,,
+agent_0,,body part,olorato,olorato,False,True,False,False,,,
+agent_0,,clothing,ofreciendo,ofreciendo,False,True,False,False,,,
+agent_0,,furniture,oficina,oficina,False,True,False,False,,,
+agent_0,,intelligence,organismo inteligente,organismo inteligente,False,True,False,False,,,
+agent_1,,animal,ocelada,ocelada,False,True,False,False,,,
+agent_1,,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
+agent_1,,clothing,ofreciendo,ofreciendo,False,True,False,False,,,
+agent_1,,furniture,orbe de cristal,orbe de cristal,False,True,False,False,,,
+agent_1,,intelligence,oráculo,oráculo,False,True,False,False,,,
+agent_2,,animal,ocelada,ocelada,False,True,False,False,,,
+agent_2,,body part,ombligo,ombligo,False,True,True,True,0.6133333333333333,47.0,0.5303030303030303
+agent_2,,clothing,olao,olao,False,True,False,False,,,
+agent_2,,furniture,oficina,oficina,False,True,False,False,,,
+agent_2,,intelligence,observador,observador,False,True,False,False,,,
+agent_3,,animal,orangután,orangután,False,True,True,True,0.7533333333333333,33.0,0.675
+agent_3,,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
+agent_3,,clothing,ofreciendo,ofreciendo,False,True,False,False,,,
+agent_3,,furniture,ombligo,ombligo,False,True,False,False,,,
+agent_3,,intelligence,observador,observador,False,True,False,False,,,

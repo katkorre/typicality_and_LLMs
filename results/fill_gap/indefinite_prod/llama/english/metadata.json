@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "english",
+    "limit": null,
+    "template": "indefinite_prod",
+    "model": "llama",
+    "seeded": true,
+    "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "Name an example of the category {category}: ___",
+    "category_names": null,
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-03T02:18:30+00:00",
+      "overwrite": false
+    }
+  ]
+}

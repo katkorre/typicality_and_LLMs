@@ -1,21 +1,27 @@
 agent,category,output
-prototypical_agent,animal,Narval
-prototypical_agent,body part,Nariz
-prototypical_agent,clothing,Narvaja
-prototypical_agent,furniture,Nogalera
+prototypical_agent,animal,Nativo
+prototypical_agent,body part,Narices
+prototypical_agent,clothing,"Nariz no es una palabra válida ya que se ha usado anteriormente. 
+
+Necesidad tampoco es una palabra válida ya"
+prototypical_agent,furniture,mesa de noche
 prototypical_agent,intelligence,Necesario
-peripheral_agent,animal,Nematodo
-peripheral_agent,body part,Nalgas
-peripheral_agent,clothing,Nudoso
+peripheral_agent,animal,Nictálope
+peripheral_agent,body part,Nochele
+peripheral_agent,clothing,"Necesito que me ayudes a elegir la mejor respuesta.
+
+Palabra que empieza por n para ropa: nudo."
 peripheral_agent,furniture,Noguchi
-peripheral_agent,intelligence,Necio
-frequency_based_agent,animal,Nutria
-frequency_based_agent,body part,Nuca
-frequency_based_agent,clothing,Negligente
+peripheral_agent,intelligence,Nocturnalidad
+frequency_based_agent,animal,Ninguno
+frequency_based_agent,body part,nucha
+frequency_based_agent,clothing,"Necesito evitar usar una palabra ya utilizada, así que pensaré en algo diferente. 
+
+Nylon."
 frequency_based_agent,furniture,Noguchi
 frequency_based_agent,intelligence,Necesario
-neutral_agent,animal,Náyade
-neutral_agent,body part,Nódulo
-neutral_agent,clothing,Nudo
-neutral_agent,furniture,Nogalera
-neutral_agent,intelligence,Neurociencia
+neutral_agent,animal,Nuez de China
+neutral_agent,body part,Nabio
+neutral_agent,clothing,Negligente
+neutral_agent,furniture,Noguchi
+neutral_agent,intelligence,Necesario

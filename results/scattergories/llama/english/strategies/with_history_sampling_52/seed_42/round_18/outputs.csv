@@ -1,7 +1,7 @@
 agent,category,output
-prototypical_agent,animal,Penguin
+prototypical_agent,animal,panda
 prototypical_agent,arts and crafts supply,Paint
-prototypical_agent,bird,Parrot
+prototypical_agent,bird,parrot
 prototypical_agent,body part,Pancreas
 prototypical_agent,breakfast food,Pancakes
 prototypical_agent,candy,Peanut butter cup
@@ -9,7 +9,7 @@ prototypical_agent,clothing,Pants
 prototypical_agent,clothing accessory,Pocket
 prototypical_agent,condiment,Paprika
 prototypical_agent,construction equipment,Paver
-prototypical_agent,container,Pot
+prototypical_agent,container,portmanteau
 prototypical_agent,dessert,Pudding
 prototypical_agent,drink,Pepsi
 prototypical_agent,electronic device,Printer
@@ -20,7 +20,7 @@ prototypical_agent,footwear,Pumps
 prototypical_agent,fruit,Peach
 prototypical_agent,furniture,Pillow
 prototypical_agent,game,Puzzle
-prototypical_agent,garden tool,Pruning Shears
+prototypical_agent,garden tool,Pruning shears
 prototypical_agent,hardware,Pliers
 prototypical_agent,headwear,Poncho
 prototypical_agent,home appliance,Pillow.
@@ -28,19 +28,19 @@ prototypical_agent,home decor,Pillow
 prototypical_agent,insect,Praying Mantis
 prototypical_agent,jewelry,Pearl
 prototypical_agent,kitchen appliance,Toaster Oven
-prototypical_agent,kitchen tool,Peeler
+prototypical_agent,kitchen tool,Pot
 prototypical_agent,lighting,Pendant
 prototypical_agent,mammal,Puma
-prototypical_agent,medical equipment,Pulse Oximeter
+prototypical_agent,medical equipment,Pulse oximeter
 prototypical_agent,musical instrument,Piano
 prototypical_agent,office supply,Pencil
 prototypical_agent,outerwear,Parka
 prototypical_agent,part of car,Piston
-prototypical_agent,personal hygiene item,Pantyliner
+prototypical_agent,personal hygiene item,Toothpaste
 prototypical_agent,plant,Palm
 prototypical_agent,protective clothing,Parka
 prototypical_agent,safety equipment,Protective helmet
-prototypical_agent,school supply,Pencils
+prototypical_agent,school supply,Pencil
 prototypical_agent,scientific equipment,Pipette
 prototypical_agent,sea animal,Penguin
 prototypical_agent,seafood,Perch
@@ -61,14 +61,14 @@ peripheral_agent,candy,Peppermint
 peripheral_agent,clothing,Poncho
 peripheral_agent,clothing accessory,Pin
 peripheral_agent,condiment,Pickling spice
-peripheral_agent,construction equipment,Piano is not a construction equipment but in our case we have an example: Piano crane.
+peripheral_agent,construction equipment,Piano is not a construction equipment but in our case we have an example: piano crane.
 peripheral_agent,container,Pillowcase
 peripheral_agent,dessert,Pudding
 peripheral_agent,drink,Pickle juice
 peripheral_agent,electronic device,Punchdown tool
 peripheral_agent,farm animal,Penguin
 peripheral_agent,fastener,Pin
-peripheral_agent,food,Pudding
+peripheral_agent,food,Plankton
 peripheral_agent,footwear,Pillow
 peripheral_agent,fruit,Persimmon
 peripheral_agent,furniture,Picket fence
@@ -86,8 +86,8 @@ peripheral_agent,lighting,Photometer
 peripheral_agent,mammal,Pangolin
 peripheral_agent,medical equipment,Pulse Oximeter
 peripheral_agent,musical instrument,Piano
-peripheral_agent,office supply,Pencil Sharpener
-peripheral_agent,outerwear,Poncho
+peripheral_agent,office supply,Pencil case
+peripheral_agent,outerwear,parka
 peripheral_agent,part of car,Piston
 peripheral_agent,personal hygiene item,Pillowcase
 peripheral_agent,plant,Pampas
@@ -100,17 +100,17 @@ peripheral_agent,seafood,Plankton
 peripheral_agent,sports equipment,Paddle
 peripheral_agent,tool,Pliers
 peripheral_agent,toy,Pillow
-peripheral_agent,vegetable,Parsnip
-peripheral_agent,vehicle,Pedalboat
+peripheral_agent,vegetable,parsnip
+peripheral_agent,vehicle,Pedal bike
 peripheral_agent,watercraft,Paddleboat
-peripheral_agent,weapon,Paddle.
+peripheral_agent,weapon,Paddleball racket
 peripheral_agent,women's clothing,Perch
-frequency_based_agent,animal,Penguin
+frequency_based_agent,animal,penguin
 frequency_based_agent,arts and crafts supply,Pencils
-frequency_based_agent,bird,Parrot
+frequency_based_agent,bird,parrot
 frequency_based_agent,body part,Palm
 frequency_based_agent,breakfast food,Pancakes
-frequency_based_agent,candy,Peanut Butter Cup
+frequency_based_agent,candy,Peppermint
 frequency_based_agent,clothing,Pajamas
 frequency_based_agent,clothing accessory,Pin
 frequency_based_agent,condiment,Paprika
@@ -118,15 +118,15 @@ frequency_based_agent,construction equipment,Pump
 frequency_based_agent,container,Pocket
 frequency_based_agent,dessert,Pudding
 frequency_based_agent,drink,Pepsi
-frequency_based_agent,electronic device,Printer
-frequency_based_agent,farm animal,Pig
+frequency_based_agent,electronic device,phone
+frequency_based_agent,farm animal,pig
 frequency_based_agent,fastener,Peg
 frequency_based_agent,food,Pasta
 frequency_based_agent,footwear,Pumps
 frequency_based_agent,fruit,Pear
 frequency_based_agent,furniture,Pillow
-frequency_based_agent,game,Pinball
-frequency_based_agent,garden tool,Pruning shear
+frequency_based_agent,game,puzzle
+frequency_based_agent,garden tool,pruning shear
 frequency_based_agent,hardware,Printer
 frequency_based_agent,headwear,Poncho
 frequency_based_agent,home appliance,"Pillow
@@ -153,7 +153,7 @@ Pulley
 
 "
 frequency_based_agent,home decor,Picture frame
-frequency_based_agent,insect,Pupa
+frequency_based_agent,insect,Praying mantis
 frequency_based_agent,jewelry,Pearl
 frequency_based_agent,kitchen appliance,Toaster Oven
 frequency_based_agent,kitchen tool,Peeler
@@ -161,10 +161,10 @@ frequency_based_agent,lighting,Porch light
 frequency_based_agent,mammal,Pig
 frequency_based_agent,medical equipment,Pulse oximeter
 frequency_based_agent,musical instrument,Piano
-frequency_based_agent,office supply,Pens
-frequency_based_agent,outerwear,Parka
+frequency_based_agent,office supply,Pencil
+frequency_based_agent,outerwear,parka
 frequency_based_agent,part of car,Piston
-frequency_based_agent,personal hygiene item,Pantyliner
+frequency_based_agent,personal hygiene item,toothpaste
 frequency_based_agent,plant,Palm
 frequency_based_agent,protective clothing,Poncho
 frequency_based_agent,safety equipment,Poncho
@@ -173,7 +173,7 @@ frequency_based_agent,scientific equipment,Pulse oximeter
 frequency_based_agent,sea animal,Porpoise
 frequency_based_agent,seafood,Perch
 frequency_based_agent,sports equipment,Paddle
-frequency_based_agent,tool,Plow
+frequency_based_agent,tool,Plumber's tape
 frequency_based_agent,toy,Puzzle
 frequency_based_agent,vegetable,Pepper
 frequency_based_agent,vehicle,Porsche
@@ -194,7 +194,7 @@ neutral_agent,container,Pillowcase
 neutral_agent,dessert,Pudding
 neutral_agent,drink,Pineapple juice
 neutral_agent,electronic device,Payphone
-neutral_agent,farm animal,Pig
+neutral_agent,farm animal,pig
 neutral_agent,fastener,Peg.
 neutral_agent,food,Pineapple
 neutral_agent,footwear,Pumps
@@ -204,36 +204,32 @@ neutral_agent,game,Pac-Man
 neutral_agent,garden tool,Pruner
 neutral_agent,hardware,Printer
 neutral_agent,headwear,Poncho
-neutral_agent,home appliance,"Pillow
-
-Or
-
-Pressure cooker"
+neutral_agent,home appliance,Pillow washer
 neutral_agent,home decor,Pillow
 neutral_agent,insect,Praying Mantis
-neutral_agent,jewelry,Pearl
+neutral_agent,jewelry,pendant
 neutral_agent,kitchen appliance,Toaster Oven
 neutral_agent,kitchen tool,Peeler
 neutral_agent,lighting,Porch light
-neutral_agent,mammal,Puma
-neutral_agent,medical equipment,Pulse Oximeter
+neutral_agent,mammal,panda
+neutral_agent,medical equipment,Pulse oximeter
 neutral_agent,musical instrument,Piano
-neutral_agent,office supply,Pen
+neutral_agent,office supply,Pencil
 neutral_agent,outerwear,Parka
-neutral_agent,part of car,Pedals
-neutral_agent,personal hygiene item,Perfume
+neutral_agent,part of car,Parking brake
+neutral_agent,personal hygiene item,Pantyliner
 neutral_agent,plant,Palm
-neutral_agent,protective clothing,Parka
+neutral_agent,protective clothing,Poncho
 neutral_agent,safety equipment,Protective vest
 neutral_agent,school supply,Pencil
-neutral_agent,scientific equipment,Petri dish
+neutral_agent,scientific equipment,Pipette
 neutral_agent,sea animal,Pufferfish
 neutral_agent,seafood,Perch
 neutral_agent,sports equipment,Paddle
-neutral_agent,tool,Plumber's snake
-neutral_agent,toy,Puzzle
-neutral_agent,vegetable,Parsnip
-neutral_agent,vehicle,Porsche
-neutral_agent,watercraft,Pontoon
-neutral_agent,weapon,Pistol
-neutral_agent,women's clothing,Pants
+neutral_agent,tool,Plane
+neutral_agent,toy,Puzzles
+neutral_agent,vegetable,parsnip
+neutral_agent,vehicle,Pontoon
+neutral_agent,watercraft,Paddleboat
+neutral_agent,weapon,pistol
+neutral_agent,women's clothing,Pencil skirt

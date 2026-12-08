@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,uña,uña,False,True,False,False,,,
+prototypical_agent,prototypical,body part,uñas,uñas,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,uñas,uñas,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,utensilio,utensilio,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,u,u,False,True,False,False,,,
+peripheral_agent,peripheral,animal,urso,urso,False,True,False,False,,,
+peripheral_agent,peripheral,body part,uñas,uñas,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,unisex,unisex,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,urco,urco,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,u,u,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ufo,ufo,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,uñas,uñas,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,uterino,uterino,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,u,u,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,universidad,universidad,False,True,True,True,0.48,67.0,0.34
+neutral_agent,neutral,animal,ufo,ufo,False,True,False,False,,,
+neutral_agent,neutral,body part,uña,uña,False,True,True,True,0.6333333333333333,45.0,0.5555555555555556
+neutral_agent,neutral,clothing,unido,unido,False,True,False,False,,,
+neutral_agent,neutral,furniture,una cama,una cama,False,True,False,False,,,
+neutral_agent,neutral,intelligence,unido,unido,False,True,False,False,,,

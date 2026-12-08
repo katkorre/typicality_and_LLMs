@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,gazelle,gazelle,False,True,True,True,0.65,78.0,0.29357798165137616
-prototypical_agent,prototypical,bird,goldregenpapagei,goldregenpapagei,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,glockenhose,glockenhose,False,True,False,False,,,
+prototypical_agent,prototypical,bird,greifvogel,greifvogel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,gekleidet,gekleidet,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,grütze,grütze,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,gepäckträger,gepäckträger,False,True,False,False,,,
-prototypical_agent,prototypical,musical instrument,gambe,gambe,False,True,False,False,,,
-prototypical_agent,prototypical,profession,grafiker,grafiker,False,True,False,False,,,
-prototypical_agent,prototypical,sport,gewichtheben,gewichtheben,False,True,True,True,0.65,43.0,0.5714285714285714
-prototypical_agent,prototypical,tool,gleitblock,gleitblock,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,gepolsterte,gepolsterte,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,gitarren,gitarren,False,True,False,False,,,
+prototypical_agent,prototypical,profession,gerüstbauer,gerüstbauer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,geräteturnen,geräteturnen,False,True,True,True,0.875,9.0,0.9183673469387755
+prototypical_agent,prototypical,tool,gabe,gabe,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,gemüse,gemüse,False,True,False,False,,,
-prototypical_agent,prototypical,vehicle,gabelstapler,gabelstapler,False,True,True,True,0.34259259259259256,31.0,0.3068181818181818
+prototypical_agent,prototypical,vehicle,goggomobil,goggomobil,False,True,False,False,,,
 peripheral_agent,peripheral,animal,gnu,gnu,False,True,False,False,,,
-peripheral_agent,peripheral,bird,goldregenpdocke,goldregenpdocke,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,gamaschen,gamaschen,False,True,False,False,,,
+peripheral_agent,peripheral,bird,geier,geier,False,True,True,True,0.7368421052631579,38.0,0.45588235294117646
+peripheral_agent,peripheral,clothing,gipfelmütze,gipfelmütze,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,goji,goji,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,globus,globus,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,gayageum,gayageum,False,True,False,False,,,
 peripheral_agent,peripheral,profession,glücksspieler,glücksspieler,False,True,False,False,,,
-peripheral_agent,peripheral,sport,gewichtheben,gewichtheben,False,True,True,True,0.65,43.0,0.5714285714285714
+peripheral_agent,peripheral,sport,gangfahren,gangfahren,False,True,False,False,,,
 peripheral_agent,peripheral,tool,gitter,gitter,False,True,False,False,,,
-peripheral_agent,peripheral,vegetable,gartengurken,gartengurken,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,gabelstapler,gabelstapler,False,True,True,True,0.34259259259259256,31.0,0.3068181818181818
+peripheral_agent,peripheral,vegetable,garlic,garlic,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,goggomobil,goggomobil,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,gämse,gämse,False,True,False,False,,,
-frequency_based_agent,frequency_based,bird,goldfischvogel,goldfischvogel,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,gardine,gardine,False,True,False,False,,,
-frequency_based_agent,frequency_based,fruit,grundeis,grundeis,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,gitterbett,gitterbett,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,galah,galah,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,gekleidet,gekleidet,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,grütze,grütze,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,gepolsterte,gepolsterte,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
-frequency_based_agent,frequency_based,profession,grafiker,grafiker,False,True,False,False,,,
-frequency_based_agent,frequency_based,sport,gewichtheben,gewichtheben,False,True,True,True,0.65,43.0,0.5714285714285714
-frequency_based_agent,frequency_based,tool,güte,güte,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,gastronom,gastronom,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,geräteturnen,geräteturnen,False,True,True,True,0.875,9.0,0.9183673469387755
+frequency_based_agent,frequency_based,tool,hammer,hammer,False,False,True,False,,,
 frequency_based_agent,frequency_based,vegetable,gemüse,gemüse,False,True,False,False,,,
-frequency_based_agent,frequency_based,vehicle,gabelstapler,gabelstapler,False,True,True,True,0.34259259259259256,31.0,0.3068181818181818
+frequency_based_agent,frequency_based,vehicle,gleiswagen,gleiswagen,False,True,False,False,,,
 neutral_agent,neutral,animal,gazelle,gazelle,False,True,True,True,0.65,78.0,0.29357798165137616
-neutral_agent,neutral,bird,goldfink,goldfink,False,True,False,False,,,
-neutral_agent,neutral,clothing,gilet,gilet,False,True,False,False,,,
-neutral_agent,neutral,fruit,goldbirne,goldbirne,False,True,False,False,,,
-neutral_agent,neutral,furniture,gitterbett,gitterbett,False,True,False,False,,,
-neutral_agent,neutral,musical instrument,gambe,gambe,False,True,False,False,,,
-neutral_agent,neutral,profession,grafiker,grafiker,False,True,False,False,,,
-neutral_agent,neutral,sport,gewichtheben,gewichtheben,False,True,True,True,0.65,43.0,0.5714285714285714
-neutral_agent,neutral,tool,g sledgehammer,g sledgehammer,False,True,False,False,,,
+neutral_agent,neutral,bird,grillfalke,grillfalke,False,True,False,False,,,
+neutral_agent,neutral,clothing,jacke,jacke,False,False,True,False,,,
+neutral_agent,neutral,fruit,galiamelone,galiamelone,False,True,False,False,,,
+neutral_agent,neutral,furniture,geburtshocker,geburtshocker,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,gitarrenukulele,gitarrenukulele,False,True,False,False,,,
+neutral_agent,neutral,profession,gerüstbauer,gerüstbauer,False,True,False,False,,,
+neutral_agent,neutral,sport,geräteturnen,geräteturnen,False,True,True,True,0.875,9.0,0.9183673469387755
+neutral_agent,neutral,tool,gleitblock,gleitblock,False,True,False,False,,,
 neutral_agent,neutral,vegetable,gemüse,gemüse,False,True,False,False,,,
-neutral_agent,neutral,vehicle,gleiter,gleiter,False,True,False,False,,,
+neutral_agent,neutral,vehicle,gocar,gocar,False,True,False,False,,,

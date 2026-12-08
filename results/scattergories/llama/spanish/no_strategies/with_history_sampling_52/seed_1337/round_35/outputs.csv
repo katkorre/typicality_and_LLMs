@@ -1,26 +1,23 @@
 agent,category,output
-agent_0,animal,Foca
-agent_0,body part,Falanges
+agent_0,animal,foca
+agent_0,body part,fémur
 agent_0,clothing,Falda
-agent_0,furniture,"Fórmica no es válida porque ya ha sido usada en rondas anteriores. 
-La respuesta es: Friso"
-agent_0,intelligence,Filosofía
+agent_0,furniture,Fregadero
+agent_0,intelligence,Finesa
 agent_1,animal,Foca
-agent_1,body part,Fóvea
-agent_1,clothing,"Falda no está permitida ya que ya ha sido usada en rondas anteriores. 
+agent_1,body part,Fosa nasal
+agent_1,clothing,Funda
+agent_1,furniture,futón
+agent_1,intelligence,Fenómeno
+agent_2,animal,foca
+agent_2,body part,Faldilla
+agent_2,clothing,Fondo
+agent_2,furniture,fondo
+agent_2,intelligence,Fenomenología
+agent_3,animal,"Foca no se puede usar porque ya ha sido usada. 
 
-Funda"
-agent_1,furniture,Fórmica
-agent_1,intelligence,Fórmula
-agent_2,animal,Foca
-agent_2,body part,Fosa nasal
-agent_2,clothing,Fusible
-agent_2,furniture,Espejo
-agent_2,intelligence,Fisiocracia
-agent_3,animal,Foca
-agent_3,body part,Fémur
+Una posible palabra que cumple con las reglas es: fiera."
+agent_3,body part,Férula
 agent_3,clothing,Faja
-agent_3,furniture,"Fórmica no está permitido porque ya ha sido usado en rondas anteriores. 
-
-La respuesta es: Fogón"
-agent_3,intelligence,Ficción
+agent_3,furniture,Espejo
+agent_3,intelligence,Formación

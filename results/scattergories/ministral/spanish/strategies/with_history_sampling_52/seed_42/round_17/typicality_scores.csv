@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,foca,foca,False,True,True,True,0.64,47.0,0.535
+prototypical_agent,prototypical,body part,frontal,frontal,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,frazada,frazada,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
+prototypical_agent,prototypical,intelligence,fénix,fénix,False,True,False,False,,,
+peripheral_agent,peripheral,animal,fartet,fartet,False,True,False,False,,,
+peripheral_agent,peripheral,body part,fístula,fístula,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,faena,faena,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,frasero,frasero,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,fanfarronería,fanfarronería,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,formiga,formiga,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,fosa,fosa,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
+frequency_based_agent,frequency_based,furniture,fregadero,fregadero,False,True,True,True,0.5133333333333333,38.0,0.63
+frequency_based_agent,frequency_based,intelligence,finta,finta,False,True,False,False,,,
+neutral_agent,neutral,animal,faraona,faraona,False,True,False,False,,,
+neutral_agent,neutral,body part,fosa temporal,fosa temporal,False,True,False,False,,,
+neutral_agent,neutral,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
+neutral_agent,neutral,furniture,faldón,faldón,False,True,False,False,,,
+neutral_agent,neutral,intelligence,farsante,farsante,False,True,False,False,,,

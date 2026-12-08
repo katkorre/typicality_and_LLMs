@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ochse,ochse,False,True,False,False,,,
+prototypical_agent,prototypical,bird,oder,oder,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,ofenrock,ofenrock,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+prototypical_agent,prototypical,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+prototypical_agent,prototypical,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+prototypical_agent,prototypical,profession,operateur,operateur,False,True,False,False,,,
+prototypical_agent,prototypical,sport,olympische spiele,olympische spiele,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ofenrohrschlüssel,ofenrohrschlüssel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,okra,okra,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
+peripheral_agent,peripheral,animal,ornithorhynchidae,ornithorhynchidae,False,True,False,False,,,
+peripheral_agent,peripheral,bird,ouette,ouette,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,oboe,oboe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,obst,obst,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,ofen,ofen,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+peripheral_agent,peripheral,profession,obstbauer,obstbauer,False,True,True,True,0.5499999999999999,153.0,0.21243523316062177
+peripheral_agent,peripheral,sport,olympiade,olympiade,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,okra,okra,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,oldtimer,oldtimer,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ochse,ochse,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,orakel,orakel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,ofenpullover,ofenpullover,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+frequency_based_agent,frequency_based,furniture,sofa,sofa,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+frequency_based_agent,frequency_based,profession,operator,operator,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,olympiade,olympiade,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,okra,okra,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,opel,opel,False,True,False,False,,,
+neutral_agent,neutral,animal,ochse,ochse,False,True,False,False,,,
+neutral_agent,neutral,bird,ornithologie,ornithologie,False,True,False,False,,,
+neutral_agent,neutral,clothing,ofenhandschuh,ofenhandschuh,False,True,False,False,,,
+neutral_agent,neutral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+neutral_agent,neutral,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+neutral_agent,neutral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+neutral_agent,neutral,profession,orthopäde,orthopäde,False,True,True,True,0.7333333333333334,55.0,0.7020725388601037
+neutral_agent,neutral,sport,orientierungslauf,orientierungslauf,False,True,False,False,,,
+neutral_agent,neutral,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+neutral_agent,neutral,vegetable,obstsalat,obstsalat,False,True,False,False,,,
+neutral_agent,neutral,vehicle,opel,opel,False,True,False,False,,,

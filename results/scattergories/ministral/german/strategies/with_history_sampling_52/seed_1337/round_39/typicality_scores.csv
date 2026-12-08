@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pinguin,pinguin,False,True,True,True,0.7666666666666666,43.0,0.6146788990825688
+prototypical_agent,prototypical,bird,pfeilgans,pfeilgans,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+prototypical_agent,prototypical,fruit,paradiesapfel,paradiesapfel,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,plane,plane,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,piano,piano,False,True,False,False,,,
+prototypical_agent,prototypical,profession,pädagoge,pädagoge,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+prototypical_agent,prototypical,sport,pingpong,pingpong,False,True,False,False,,,
+prototypical_agent,prototypical,tool,presse,presse,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,pastinaken,pastinaken,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,pariser,pariser,False,True,False,False,,,
+peripheral_agent,peripheral,animal,perlboot,perlboot,False,True,False,False,,,
+peripheral_agent,peripheral,bird,pintade,pintade,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,petticoat,petticoat,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,pitaya,pitaya,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,panzerschrank,panzerschrank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,pandurina,pandurina,False,True,False,False,,,
+peripheral_agent,peripheral,profession,puddinghersteller,puddinghersteller,False,True,False,False,,,
+peripheral_agent,peripheral,sport,padel,padel,False,True,False,False,,,
+peripheral_agent,peripheral,tool,poliermaschine,poliermaschine,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,pastinakenknolle,pastinakenknolle,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,penny-farthing,penny-farthing,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
+frequency_based_agent,frequency_based,bird,pfeilschwanz,pfeilschwanz,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,parfüm,parfüm,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,perle,perle,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,prügelbank,prügelbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,pfeife,pfeife,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,praktikant,praktikant,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,pingpong,pingpong,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,planke,planke,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+frequency_based_agent,frequency_based,vehicle,pferdeschlitten,pferdeschlitten,False,True,False,False,,,
+neutral_agent,neutral,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
+neutral_agent,neutral,bird,putzmeise,putzmeise,False,True,False,False,,,
+neutral_agent,neutral,clothing,poncho,poncho,False,True,False,False,,,
+neutral_agent,neutral,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+neutral_agent,neutral,furniture,prunkbank,prunkbank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,pfeife,pfeife,False,True,False,False,,,
+neutral_agent,neutral,profession,pathologe,pathologe,False,True,True,True,0.6166666666666667,117.0,0.38341968911917096
+neutral_agent,neutral,sport,paddeln,paddeln,False,True,False,False,,,
+neutral_agent,neutral,tool,presseisen,presseisen,False,True,False,False,,,
+neutral_agent,neutral,vegetable,pastinake,pastinake,False,True,False,False,,,
+neutral_agent,neutral,vehicle,parafahrrad,parafahrrad,False,True,False,False,,,

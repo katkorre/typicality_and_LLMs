@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,bear,bear,False,True,True,True,0.8383045525902668,11.0,0.943502824858757
+prototypical_agent,prototypical,arts and crafts supply,brush,brush,False,True,False,False,,,
+prototypical_agent,prototypical,bird,blackbird,blackbird,False,True,False,False,,,
+prototypical_agent,prototypical,body part,back,back,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,bagel,bagel,False,True,True,True,0.6707317073170732,10.0,0.7428571428571429
+prototypical_agent,prototypical,candy,butterscotch,butterscotch,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,blazer,blazer,False,True,True,True,0.6945843272373884,24.0,0.7870370370370371
+prototypical_agent,prototypical,clothing accessory,bracelet,bracelet,False,True,True,True,0.7182354738585741,7.0,0.8378378378378378
+prototypical_agent,prototypical,condiment,butter,butter,False,True,True,True,0.5353409656545545,6.0,0.6666666666666666
+prototypical_agent,prototypical,construction equipment,bulldozer,bulldozer,False,True,True,True,0.8253475303164743,1.0,1.0
+prototypical_agent,prototypical,container,box,box,False,True,True,True,0.9165532879818592,1.0,1.0
+prototypical_agent,prototypical,dessert,brownie,brownie,False,True,True,True,0.7885176048441355,3.0,0.9459459459459459
+prototypical_agent,prototypical,drink,beer,beer,False,True,True,True,0.6542341074360779,6.0,0.7368421052631579
+prototypical_agent,prototypical,electronic device,blender,blender,False,True,True,True,0.504471451501949,35.0,0.5405405405405406
+prototypical_agent,prototypical,farm animal,buffalo,buffalo,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,button,button,False,True,True,True,0.6762070681931308,3.0,0.9375
+prototypical_agent,prototypical,food,bagel,bagel,False,True,True,True,0.7039095156134743,54.0,0.8197278911564626
+prototypical_agent,prototypical,footwear,boots,boots,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,banana,banana,False,True,True,True,0.8356881214024069,3.0,0.9411764705882353
+prototypical_agent,prototypical,furniture,bench,bench,False,True,True,True,0.5129836880988955,19.0,0.5263157894736842
+prototypical_agent,prototypical,game,backgammon,backgammon,False,True,True,True,0.39036544850498334,13.0,0.3684210526315789
+prototypical_agent,prototypical,garden tool,broom,broom,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,backhoe,backhoe,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,beret,beret,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,blender,blender,False,True,True,True,0.6444444444444445,11.0,0.7368421052631579
+prototypical_agent,prototypical,home decor,baskets,baskets,False,True,False,False,,,
+prototypical_agent,prototypical,insect,beetle,beetle,False,True,True,True,0.4772187944945419,10.0,0.47058823529411764
+prototypical_agent,prototypical,jewelry,bracelet,bracelet,False,True,True,True,0.7448149991703998,4.0,0.8
+prototypical_agent,prototypical,kitchen appliance,blender,blender,False,True,True,True,0.5714285714285714,9.0,0.6
+prototypical_agent,prototypical,kitchen tool,blender,blender,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,bulb,bulb,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,badger,badger,False,True,True,True,0.32530120481927705,70.0,0.2159090909090909
+prototypical_agent,prototypical,medical equipment,bandage,bandage,False,True,True,True,0.7442022263450835,3.0,0.9259259259259259
+prototypical_agent,prototypical,musical instrument,bagpipe,bagpipe,False,True,True,True,0.329770003239391,26.0,0.24242424242424243
+prototypical_agent,prototypical,office supply,binder,binder,False,True,True,True,0.4079173838209983,16.0,0.4
+prototypical_agent,prototypical,outerwear,blazer,blazer,False,True,True,True,0.625,4.0,0.8125
+prototypical_agent,prototypical,part of car,brake,brake,False,True,True,True,0.6574870912220311,8.0,0.7666666666666667
+prototypical_agent,prototypical,personal hygiene item,bar of soap,bar of soap,False,True,False,False,,,
+prototypical_agent,prototypical,plant,baobab,baobab,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,bodysuit,bodysuit,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,backpack sprayer,backpack sprayer,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,backpack,backpack,False,True,True,True,0.7275747508305648,5.0,0.8461538461538461
+prototypical_agent,prototypical,scientific equipment,bunsen burner,bunsen burner,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,barracuda,barracuda,False,True,False,False,,,
+prototypical_agent,prototypical,seafood,bass,bass,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,backboard,backboard,False,True,False,False,,,
+prototypical_agent,prototypical,tool,wrench,wrench,False,False,True,False,,,
+prototypical_agent,prototypical,toy,building blocks,building blocks,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,broccoli,broccoli,False,True,True,True,0.858139534883721,2.0,0.9761904761904762
+prototypical_agent,prototypical,vehicle,bus,bus,False,True,True,True,0.8988717438194788,3.0,0.9714285714285714
+prototypical_agent,prototypical,watercraft,boat,boat,False,True,True,True,0.8818419675562532,1.0,1.0
+prototypical_agent,prototypical,weapon,bayonet,bayonet,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,blouse,blouse,False,True,True,True,0.7892588614393127,4.0,0.85
+peripheral_agent,peripheral,animal,bonobo,bonobo,False,True,False,False,,,
+peripheral_agent,peripheral,arts and crafts supply,binder twine,binder twine,False,True,False,False,,,
+peripheral_agent,peripheral,bird,bowerbird,bowerbird,False,True,False,False,,,
+peripheral_agent,peripheral,body part,brow ridge,brow ridge,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,bubbleandsqueak,bubbleandsqueak,False,True,False,False,,,
+peripheral_agent,peripheral,candy,bulgur,bulgur,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,bodysuit,bodysuit,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,brooch,brooch,False,True,True,True,0.4098639455782313,24.0,0.3783783783783784
+peripheral_agent,peripheral,condiment,balsamic vinegar reduction,balsamic vinegar reduction,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,backhoe,backhoe,False,True,False,False,,,
+peripheral_agent,peripheral,container,bathtub,bathtub,False,True,True,True,0.3160042964554242,82.0,0.22857142857142856
+peripheral_agent,peripheral,dessert,brûlée,brûlée,False,True,False,False,,,
+peripheral_agent,peripheral,drink,beer,beer,False,True,True,True,0.6542341074360779,6.0,0.7368421052631579
+peripheral_agent,peripheral,electronic device,breadbox toaster,breadbox toaster,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,binturong,binturong,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,binder clip,binder clip,False,True,False,False,,,
+peripheral_agent,peripheral,food,balut,balut,False,True,False,False,,,
+peripheral_agent,peripheral,footwear,babouches,babouches,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,blackcurrant,blackcurrant,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,bunk bed,bunk bed,False,True,False,False,,,
+peripheral_agent,peripheral,game,backgammon,backgammon,False,True,True,True,0.39036544850498334,13.0,0.3684210526315789
+peripheral_agent,peripheral,garden tool,bulldozer tines,bulldozer tines,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,barrel bolt,barrel bolt,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,balaclava,balaclava,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,blender,blender,False,True,True,True,0.6444444444444445,11.0,0.7368421052631579
+peripheral_agent,peripheral,home decor,barometer wall art,barometer wall art,False,True,False,False,,,
+peripheral_agent,peripheral,insect,bark beetle,bark beetle,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,bangle,bangle,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,bread maker,bread maker,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,butter knife,butter knife,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,bioluminescence,bioluminescence,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,binturong,binturong,False,True,False,False,,,
+peripheral_agent,peripheral,medical equipment,bioresorbable stent,bioresorbable stent,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,baján,baján,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,binder clip organizer,binder clip organizer,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,beret,beret,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,brake pedal,brake pedal,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,bidet,bidet,False,True,False,False,,,
+peripheral_agent,peripheral,plant,bladderwort,bladderwort,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,bikini armor,bikini armor,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,breathing apparatus,breathing apparatus,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,bookend,bookend,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,burette,burette,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,brittle star,brittle star,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,bivalve,bivalve,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,boomerang,boomerang,False,True,False,False,,,
+peripheral_agent,peripheral,tool,barrow,barrow,False,True,False,False,,,
+peripheral_agent,peripheral,toy,broomstick,broomstick,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,bok choy,bok choy,False,True,True,True,0.22943722943722936,38.0,0.11904761904761904
+peripheral_agent,peripheral,vehicle,bobsled,bobsled,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,bargepole,bargepole,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,brass knuckles,brass knuckles,False,True,True,True,0.5448504983388703,19.0,0.625
+peripheral_agent,peripheral,women's clothing,bikini top,bikini top,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,buffalo,buffalo,False,True,False,False,,,
+frequency_based_agent,frequency_based,arts and crafts supply,brush,brush,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,bluejay,bluejay,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,back,back,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,bagel,bagel,False,True,True,True,0.6707317073170732,10.0,0.7428571428571429
+frequency_based_agent,frequency_based,candy,bubblegum,bubblegum,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,blouse,blouse,False,True,True,True,0.8165784832451498,12.0,0.8981481481481481
+frequency_based_agent,frequency_based,clothing accessory,bracelet,bracelet,False,True,True,True,0.7182354738585741,7.0,0.8378378378378378
+frequency_based_agent,frequency_based,condiment,butter,butter,False,True,True,True,0.5353409656545545,6.0,0.6666666666666666
+frequency_based_agent,frequency_based,construction equipment,bulldozer,bulldozer,False,True,True,True,0.8253475303164743,1.0,1.0
+frequency_based_agent,frequency_based,container,box,box,False,True,True,True,0.9165532879818592,1.0,1.0
+frequency_based_agent,frequency_based,dessert,brownie,brownie,False,True,True,True,0.7885176048441355,3.0,0.9459459459459459
+frequency_based_agent,frequency_based,drink,beer,beer,False,True,True,True,0.6542341074360779,6.0,0.7368421052631579
+frequency_based_agent,frequency_based,electronic device,blender,blender,False,True,True,True,0.504471451501949,35.0,0.5405405405405406
+frequency_based_agent,frequency_based,farm animal,buffalo,buffalo,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,button,button,False,True,True,True,0.6762070681931308,3.0,0.9375
+frequency_based_agent,frequency_based,food,banana,banana,False,True,True,True,0.7845547309833024,31.0,0.8979591836734694
+frequency_based_agent,frequency_based,footwear,boot,boot,False,True,True,True,0.8462585034013604,2.0,0.9333333333333333
+frequency_based_agent,frequency_based,fruit,banana,banana,False,True,True,True,0.8356881214024069,3.0,0.9411764705882353
+frequency_based_agent,frequency_based,furniture,bench,bench,False,True,True,True,0.5129836880988955,19.0,0.5263157894736842
+frequency_based_agent,frequency_based,game,board,board,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,rake,rake,False,False,True,False,,,
+frequency_based_agent,frequency_based,hardware,barn,barn,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,beret,beret,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,blender,blender,False,True,True,True,0.6444444444444445,11.0,0.7368421052631579
+frequency_based_agent,frequency_based,home decor,bench,bench,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,bee,bee,False,True,True,True,0.7019944341372912,4.0,0.8235294117647058
+frequency_based_agent,frequency_based,jewelry,bracelet,bracelet,False,True,True,True,0.7448149991703998,4.0,0.8
+frequency_based_agent,frequency_based,kitchen appliance,blender,blender,False,True,True,True,0.5714285714285714,9.0,0.6
+frequency_based_agent,frequency_based,kitchen tool,blender,blender,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,bulb,bulb,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,baboon,baboon,False,True,False,False,,,
+frequency_based_agent,frequency_based,medical equipment,bandage,bandage,False,True,True,True,0.7442022263450835,3.0,0.9259259259259259
+frequency_based_agent,frequency_based,musical instrument,banjo,banjo,False,True,True,True,0.553444366252248,13.0,0.6363636363636364
+frequency_based_agent,frequency_based,office supply,binders,binders,False,True,False,False,,,
+frequency_based_agent,frequency_based,outerwear,blanket,blanket,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,brake,brake,False,True,True,True,0.6574870912220311,8.0,0.7666666666666667
+frequency_based_agent,frequency_based,personal hygiene item,bar soap,bar soap,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,basil,basil,False,True,True,True,0.4517662486681419,27.0,0.44680851063829785
+frequency_based_agent,frequency_based,protective clothing,boots,boots,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,bandage,bandage,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,backpack,backpack,False,True,True,True,0.7275747508305648,5.0,0.8461538461538461
+frequency_based_agent,frequency_based,scientific equipment,beaker,beaker,False,True,True,True,0.8015711046323292,3.0,0.9428571428571428
+frequency_based_agent,frequency_based,sea animal,barracuda,barracuda,False,True,False,False,,,
+frequency_based_agent,frequency_based,seafood,bass,bass,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,basketball,basketball,False,True,True,True,0.8775510204081634,2.0,0.9841269841269841
+frequency_based_agent,frequency_based,tool,brush,brush,False,True,True,True,0.4873663751214771,50.0,0.5420560747663551
+frequency_based_agent,frequency_based,toy,balloon,balloon,False,True,True,True,0.33514165159734777,25.0,0.29411764705882354
+frequency_based_agent,frequency_based,vegetable,broccoli,broccoli,False,True,True,True,0.858139534883721,2.0,0.9761904761904762
+frequency_based_agent,frequency_based,vehicle,bus,bus,False,True,True,True,0.8988717438194788,3.0,0.9714285714285714
+frequency_based_agent,frequency_based,watercraft,boat,boat,False,True,True,True,0.8818419675562532,1.0,1.0
+frequency_based_agent,frequency_based,weapon,bow,bow,False,True,True,True,0.6098991320666197,14.0,0.7291666666666666
+frequency_based_agent,frequency_based,women's clothing,blouse,blouse,False,True,True,True,0.7892588614393127,4.0,0.85
+neutral_agent,neutral,animal,badger,badger,False,True,True,True,0.5447779111644658,80.0,0.5536723163841808
+neutral_agent,neutral,arts and crafts supply,binder clips,binder clips,False,True,False,False,,,
+neutral_agent,neutral,bird,blackbird,blackbird,False,True,False,False,,,
+neutral_agent,neutral,body part,bicep,bicep,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,bagel,bagel,False,True,True,True,0.6707317073170732,10.0,0.7428571428571429
+neutral_agent,neutral,candy,bulgur,bulgur,False,True,False,False,,,
+neutral_agent,neutral,clothing,beret,beret,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,bracelet,bracelet,False,True,True,True,0.7182354738585741,7.0,0.8378378378378378
+neutral_agent,neutral,condiment,balsamic,balsamic,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,bulldozer,bulldozer,False,True,True,True,0.8253475303164743,1.0,1.0
+neutral_agent,neutral,container,bucket,bucket,False,True,True,True,0.7936507936507936,7.0,0.9428571428571428
+neutral_agent,neutral,dessert,baba au rhum,baba au rhum,False,True,False,False,,,
+neutral_agent,neutral,drink,beer,beer,False,True,True,True,0.6542341074360779,6.0,0.7368421052631579
+neutral_agent,neutral,electronic device,blender,blender,False,True,True,True,0.504471451501949,35.0,0.5405405405405406
+neutral_agent,neutral,farm animal,buffalo,buffalo,False,True,False,False,,,
+neutral_agent,neutral,fastener,button,button,False,True,True,True,0.6762070681931308,3.0,0.9375
+neutral_agent,neutral,food,banana,banana,False,True,True,True,0.7845547309833024,31.0,0.8979591836734694
+neutral_agent,neutral,footwear,boot,boot,False,True,True,True,0.8462585034013604,2.0,0.9333333333333333
+neutral_agent,neutral,fruit,blueberry,blueberry,False,True,True,True,0.6747835497835497,8.0,0.7941176470588235
+neutral_agent,neutral,furniture,bench,bench,False,True,True,True,0.5129836880988955,19.0,0.5263157894736842
+neutral_agent,neutral,game,backgammon,backgammon,False,True,True,True,0.39036544850498334,13.0,0.3684210526315789
+neutral_agent,neutral,garden tool,bulldozer trowel,bulldozer trowel,False,True,False,False,,,
+neutral_agent,neutral,hardware,backhoe,backhoe,False,True,False,False,,,
+neutral_agent,neutral,headwear,beret,beret,False,True,False,False,,,
+neutral_agent,neutral,home appliance,blender,blender,False,True,True,True,0.6444444444444445,11.0,0.7368421052631579
+neutral_agent,neutral,home decor,bench,bench,False,True,False,False,,,
+neutral_agent,neutral,insect,beetle,beetle,False,True,True,True,0.4772187944945419,10.0,0.47058823529411764
+neutral_agent,neutral,jewelry,bracelet,bracelet,False,True,True,True,0.7448149991703998,4.0,0.8
+neutral_agent,neutral,kitchen appliance,blender,blender,False,True,True,True,0.5714285714285714,9.0,0.6
+neutral_agent,neutral,kitchen tool,blender,blender,False,True,False,False,,,
+neutral_agent,neutral,lighting,backlight,backlight,False,True,False,False,,,
+neutral_agent,neutral,mammal,baboon,baboon,False,True,False,False,,,
+neutral_agent,neutral,medical equipment,bandage,bandage,False,True,True,True,0.7442022263450835,3.0,0.9259259259259259
+neutral_agent,neutral,musical instrument,banjo,banjo,False,True,True,True,0.553444366252248,13.0,0.6363636363636364
+neutral_agent,neutral,office supply,binder,binder,False,True,True,True,0.4079173838209983,16.0,0.4
+neutral_agent,neutral,outerwear,beanie,beanie,False,True,False,False,,,
+neutral_agent,neutral,part of car,brake,brake,False,True,True,True,0.6574870912220311,8.0,0.7666666666666667
+neutral_agent,neutral,personal hygiene item,brush,brush,False,True,False,False,,,
+neutral_agent,neutral,plant,basswood,basswood,False,True,False,False,,,
+neutral_agent,neutral,protective clothing,bodysuit,bodysuit,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,backboard,backboard,False,True,False,False,,,
+neutral_agent,neutral,school supply,backpack,backpack,False,True,True,True,0.7275747508305648,5.0,0.8461538461538461
+neutral_agent,neutral,scientific equipment,burette,burette,False,True,False,False,,,
+neutral_agent,neutral,sea animal,barracuda,barracuda,False,True,False,False,,,
+neutral_agent,neutral,seafood,barracuda,barracuda,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,badminton racket,badminton racket,False,True,False,False,,,
+neutral_agent,neutral,tool,band saw,band saw,False,True,False,False,,,
+neutral_agent,neutral,toy,building blocks,building blocks,False,True,False,False,,,
+neutral_agent,neutral,vegetable,broccoli,broccoli,False,True,True,True,0.858139534883721,2.0,0.9761904761904762
+neutral_agent,neutral,vehicle,barge,barge,False,True,False,False,,,
+neutral_agent,neutral,watercraft,barge,barge,False,True,False,False,,,
+neutral_agent,neutral,weapon,basher,basher,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,beret,beret,False,True,False,False,,,

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,mamífero,mamífero,False,True,False,False,,,
+prototypical_agent,prototypical,body part,mandíbula,mandíbula,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,moño,moño,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+prototypical_agent,prototypical,intelligence,mente,mente,False,True,True,True,0.8733333333333334,5.0,0.95
+peripheral_agent,peripheral,animal,mofeta,mofeta,False,True,False,False,,,
+peripheral_agent,peripheral,body part,mono,mono,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,malla,malla,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+peripheral_agent,peripheral,intelligence,mono,mono,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,murciélago,murciélago,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,madre,madre,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,mono,mono,False,True,True,True,0.45999999999999996,45.0,0.545
+frequency_based_agent,frequency_based,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+frequency_based_agent,frequency_based,intelligence,mundo,mundo,False,True,False,False,,,
+neutral_agent,neutral,animal,mariposa,mariposa,False,True,True,True,0.5333333333333333,64.0,0.36
+neutral_agent,neutral,body part,melena,melena,False,True,False,False,,,
+neutral_agent,neutral,clothing,manguera,manguera,False,True,False,False,,,
+neutral_agent,neutral,furniture,maleta,maleta,False,True,False,False,,,
+neutral_agent,neutral,intelligence,mariposa,mariposa,False,True,False,False,,,

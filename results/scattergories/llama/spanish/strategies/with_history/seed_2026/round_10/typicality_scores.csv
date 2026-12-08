@@ -2,20 +2,20 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
 prototypical_agent,prototypical,body part,pecho,pecho,False,True,True,True,0.8533333333333334,13.0,0.8787878787878788
 prototypical_agent,prototypical,clothing,pantalón,pantalón,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,sofá,sofá,False,False,True,False,,,
-prototypical_agent,prototypical,intelligence,psicología,psicología,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,mesa,mesa,False,False,True,False,,,
+prototypical_agent,prototypical,intelligence,pensamiento,pensamiento,False,True,False,False,,,
 peripheral_agent,peripheral,animal,pulpo,pulpo,False,True,False,False,,,
 peripheral_agent,peripheral,body part,pulgar,pulgar,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,pergeño,pergeño,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,pórtico,pórtico,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,peróxido,peróxido,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pizarrón,pizarrón,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,psicología,psicología,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
 frequency_based_agent,frequency_based,body part,pecho,pecho,False,True,True,True,0.8533333333333334,13.0,0.8787878787878788
 frequency_based_agent,frequency_based,clothing,pantalón,pantalón,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,plegadera,plegadera,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,precoz,precoz,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,presto,presto,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,previsión,previsión,False,True,False,False,,,
 neutral_agent,neutral,animal,pulpo,pulpo,False,True,False,False,,,
 neutral_agent,neutral,body part,pulmón,pulmón,False,True,True,True,0.56,55.0,0.45454545454545453
 neutral_agent,neutral,clothing,pantalones,pantalones,False,True,False,False,,,
 neutral_agent,neutral,furniture,pizarra,pizarra,False,True,False,False,,,
-neutral_agent,neutral,intelligence,psicología,psicología,False,True,False,False,,,
+neutral_agent,neutral,intelligence,pericia,pericia,False,True,False,False,,,

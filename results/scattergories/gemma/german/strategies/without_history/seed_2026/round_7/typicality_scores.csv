@@ -13,12 +13,12 @@ prototypical_agent,prototypical,vehicle,geländewagen,geländewagen,False,True,F
 peripheral_agent,peripheral,animal,gorgonenkäfer,gorgonenkäfer,False,True,False,False,,,
 peripheral_agent,peripheral,bird,gänsefußgänger,gänsefußgänger,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,gamaschen,gamaschen,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,granadilla,granadilla,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,gitterrost,gitterrost,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,glassharmonika,glassharmonika,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,granatapfel,granatapfel,False,True,True,True,0.543859649122807,35.0,0.19047619047619047
+peripheral_agent,peripheral,furniture,gitter,gitter,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,glasskala,glasskala,False,True,False,False,,,
 peripheral_agent,peripheral,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
 peripheral_agent,peripheral,sport,golf,golf,False,True,False,False,,,
-peripheral_agent,peripheral,tool,geodreieck,geodreieck,False,True,False,False,,,
+peripheral_agent,peripheral,tool,geodreher,geodreher,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
 peripheral_agent,peripheral,vehicle,golfwagen,golfwagen,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
@@ -38,8 +38,8 @@ neutral_agent,neutral,clothing,gürtel,gürtel,False,True,False,False,,,
 neutral_agent,neutral,fruit,granatapfel,granatapfel,False,True,True,True,0.543859649122807,35.0,0.19047619047619047
 neutral_agent,neutral,furniture,garderobe,garderobe,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
-neutral_agent,neutral,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+neutral_agent,neutral,profession,geologe,geologe,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
 neutral_agent,neutral,sport,golf,golf,False,True,False,False,,,
 neutral_agent,neutral,tool,gabel,gabel,False,True,False,False,,,
 neutral_agent,neutral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
-neutral_agent,neutral,vehicle,golfwagen,golfwagen,False,True,False,False,,,
+neutral_agent,neutral,vehicle,geländewagen,geländewagen,False,True,False,False,,,

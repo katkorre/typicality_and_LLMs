@@ -1,53 +1,49 @@
 agent,category,output
 prototypical_agent,animal,Löwe
-prototypical_agent,bird,Luchs
+prototypical_agent,bird,Leieradler
 prototypical_agent,clothing,Lederhandschuhe
-prototypical_agent,fruit,Limon
+prototypical_agent,fruit,Lorbeer
 prototypical_agent,furniture,Lampe
 prototypical_agent,musical instrument,Leier
 prototypical_agent,profession,Lektorin
 prototypical_agent,sport,Leichtathletik
-prototypical_agent,tool,Leiter
-prototypical_agent,vegetable,Lettuce
-prototypical_agent,vehicle,"LKW-LKW ist nicht zulässig
-LKW ist nicht zulässig
-LKW-LKW ist nicht zul"
-peripheral_agent,animal,"Lurch ist bereits verwendet, also kann ich nicht lurch wiederholen. Ein lachs ist ein Fisch, also ein Tier."
-peripheral_agent,bird,Löffler
+prototypical_agent,tool,Leimzange
+prototypical_agent,vegetable,Lauchbollen
+prototypical_agent,vehicle,LKW
+peripheral_agent,animal,Leistikus
+peripheral_agent,bird,Lurch
 peripheral_agent,clothing,Lätzchen
-peripheral_agent,fruit,Limette
-peripheral_agent,furniture,Lattenbett
-peripheral_agent,musical instrument,Lüra
+peripheral_agent,fruit,Lorbeer
+peripheral_agent,furniture,Lampe
+peripheral_agent,musical instrument,Leier
 peripheral_agent,profession,Landvermesser
-peripheral_agent,sport,Leichtgewichtsboxen
-peripheral_agent,tool,Lampenfass
-peripheral_agent,vegetable,Löwenzahn
-peripheral_agent,vehicle,"Leichter ist nicht erlaubt, LKW ist nicht erlaubt. Ein mögliches Wort ist ""Lastwagen""."
+peripheral_agent,sport,Lacrosse
+peripheral_agent,tool,Lunte
+peripheral_agent,vegetable,Lattich
+peripheral_agent,vehicle,Lkw
 frequency_based_agent,animal,Lamm
-frequency_based_agent,bird,Lumme
-frequency_based_agent,clothing,Lacet
+frequency_based_agent,bird,Lurch
+frequency_based_agent,clothing,Lederweste
 frequency_based_agent,fruit,Litschi
-frequency_based_agent,furniture,"Lampe ist bereits verwendet, also gebe ich ein anderes Wort ein: Lehnstuhl."
-frequency_based_agent,musical instrument,Lage
-frequency_based_agent,profession,LKW-Fahrer
+frequency_based_agent,furniture,"Lampe ist nicht zulässig. Ein anderes Wort für Möbel, das mit ""l"" beginnt, ist: L"
+frequency_based_agent,musical instrument,Lauten
+frequency_based_agent,profession,"Lehrer ist nicht möglich, da es bereits verwendet wurde.
+Lektor ist nicht möglich, da es bereits verwendet wurde.
+Lohnbuchhalter"
 frequency_based_agent,sport,Leichtathletik
-frequency_based_agent,tool,Leimzange
-frequency_based_agent,vegetable,Lettuce
-frequency_based_agent,vehicle,Lkw
-neutral_agent,animal,"Luchs ist bereits verwendet, also denke ich an ein anderes Tier, das mit dem Buchstaben ""l"" beginnt... 
-
-Le"
-neutral_agent,bird,"Lachs
-
-Punktzahl: 10"
+frequency_based_agent,tool,Lampe
+frequency_based_agent,vegetable,Lattich
+frequency_based_agent,vehicle,LKW
+neutral_agent,animal,Lemming
+neutral_agent,bird,Leieradler
 neutral_agent,clothing,Lederhandschuh
 neutral_agent,fruit,Lorbeer
-neutral_agent,furniture,"Lampe ist bereits verwendet, ich werde ein anderes Wort finden. 
-
-Ladenstuhl"
-neutral_agent,musical instrument,Lautehorn
-neutral_agent,profession,Lokalpolitiker
-neutral_agent,sport,"Leichtathletik ist bereits verwendet, also werde ich ein anderes Wort generieren: Langlauf."
+neutral_agent,furniture,Lehnstuhl
+neutral_agent,musical instrument,Leier
+neutral_agent,profession,Laborant
+neutral_agent,sport,Leichtgewichtsboxen
 neutral_agent,tool,Leiter
-neutral_agent,vegetable,"Lauchbollen sind bereits verwendet, daher gebe ich ein anderes Wort ein: Langkorn."
-neutral_agent,vehicle,LKW
+neutral_agent,vegetable,Lauchbeet
+neutral_agent,vehicle,"Lkw ist bereits verwendet worden. 
+
+LKW-Lkw-LKW ist nicht ein Beispiel, aber LKW ist ein Beispiel. Daher, ist"

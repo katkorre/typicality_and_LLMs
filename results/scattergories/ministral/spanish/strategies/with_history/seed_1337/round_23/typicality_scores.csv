@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,yegua,yegua,False,True,True,True,0.8333333333333334,19.0,0.82
+prototypical_agent,prototypical,body part,yugular,yugular,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,yate,yate,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,yunque,yunque,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,yaguar,yaguar,False,True,False,False,,,
+peripheral_agent,peripheral,animal,yeti,yeti,False,True,False,False,,,
+peripheral_agent,peripheral,body part,yema,yema,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,yareta,yareta,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,yunque,yunque,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,yedra,yedra,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,yegua,yegua,False,True,True,True,0.8333333333333334,19.0,0.82
+frequency_based_agent,frequency_based,body part,yema,yema,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,yema,yema,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,yacija,yacija,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,yema,yema,False,True,False,False,,,
+neutral_agent,neutral,animal,yaca,yaca,False,True,False,False,,,
+neutral_agent,neutral,body part,yema,yema,False,True,False,False,,,
+neutral_agent,neutral,clothing,yacija,yacija,False,True,False,False,,,
+neutral_agent,neutral,furniture,yacija,yacija,False,True,False,False,,,
+neutral_agent,neutral,intelligence,yunke,yunke,False,True,False,False,,,

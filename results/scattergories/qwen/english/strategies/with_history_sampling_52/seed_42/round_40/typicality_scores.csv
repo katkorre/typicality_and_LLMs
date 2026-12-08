@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,puppy,puppy,False,True,True,True,0.9028510280516702,4.0,0.9830508474576272
+prototypical_agent,prototypical,arts and crafts supply,paint,paint,False,True,True,True,0.8600583090379009,1.0,1.0
+prototypical_agent,prototypical,bird,pigeon,pigeon,False,True,True,True,0.7536134453781512,3.0,0.9259259259259259
+prototypical_agent,prototypical,body part,popliteal,popliteal,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,puff pastry,puff pastry,False,True,False,False,,,
+prototypical_agent,prototypical,candy,pocky,pocky,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,polo,polo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,pocket watch,pocket watch,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,pomegranate,pomegranate,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,pulley,pulley,False,True,True,True,0.3267651888341544,22.0,0.25
+prototypical_agent,prototypical,container,pail,pail,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,popcorn,popcorn,False,True,False,False,,,
+prototypical_agent,prototypical,drink,pina colada,pina colada,False,True,False,False,,,
+prototypical_agent,prototypical,electronic device,pocket,pocket,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,poodle,poodle,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,popsicle stick,popsicle stick,False,True,False,False,,,
+prototypical_agent,prototypical,food,peanut,peanut,False,True,True,True,0.5475417439703154,129.0,0.564625850340136
+prototypical_agent,prototypical,footwear,pumpkin,pumpkin,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,pineapple,pineapple,False,True,True,True,0.6790123456790124,6.0,0.8529411764705882
+prototypical_agent,prototypical,furniture,pouf,pouf,False,True,False,False,,,
+prototypical_agent,prototypical,game,poker,poker,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,pickaxe,pickaxe,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,plank,plank,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,pompom,pompom,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,pump,pump,False,True,False,False,,,
+prototypical_agent,prototypical,home decor,pendant,pendant,False,True,False,False,,,
+prototypical_agent,prototypical,insect,penguin,penguin,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,pin,pin,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,potato peeler,potato peeler,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,poker,poker,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,pocket lamp,pocket lamp,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,polar bear,polar bear,False,True,True,True,0.5986394557823129,28.0,0.6931818181818182
+prototypical_agent,prototypical,medical equipment,pectus,pectus,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,piano,piano,False,True,True,True,0.8980967667966063,2.0,0.9696969696969697
+prototypical_agent,prototypical,office supply,postcard,postcard,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,pilot,pilot,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,piston,piston,False,True,False,False,,,
+prototypical_agent,prototypical,personal hygiene item,soap,soap,False,False,True,False,,,
+prototypical_agent,prototypical,plant,papyrus,papyrus,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,propane suit,propane suit,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,protective,protective,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,paperclip,paperclip,False,True,True,True,0.2857142857142857,22.0,0.19230769230769232
+prototypical_agent,prototypical,scientific equipment,polarimeter,polarimeter,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,penguin,penguin,False,True,False,False,,,
+prototypical_agent,prototypical,seafood,pufferfish,pufferfish,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,paddleball,paddleball,False,True,False,False,,,
+prototypical_agent,prototypical,tool,power saw,power saw,False,True,False,False,,,
+prototypical_agent,prototypical,toy,puzzle,puzzle,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,parsley,parsley,False,True,True,True,0.2418831168831168,35.0,0.19047619047619047
+prototypical_agent,prototypical,vehicle,pickup truck,pickup truck,False,True,False,False,,,
+prototypical_agent,prototypical,watercraft,paddle,paddle,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,plunger,plunger,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,pajamas,pajamas,False,True,False,False,,,
+peripheral_agent,peripheral,animal,poodle,poodle,False,True,True,True,0.6597093382807667,43.0,0.7627118644067796
+peripheral_agent,peripheral,arts and crafts supply,popsicle,popsicle,False,True,False,False,,,
+peripheral_agent,peripheral,bird,puffin,puffin,False,True,True,True,0.13738295318127244,27.0,0.037037037037037035
+peripheral_agent,peripheral,body part,pudendum,pudendum,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,popover,popover,False,True,False,False,,,
+peripheral_agent,peripheral,candy,popsicle,popsicle,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,puffer,puffer,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,pocketbook,pocketbook,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,paprika,paprika,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,plow,plow,False,True,False,False,,,
+peripheral_agent,peripheral,container,pipeline,pipeline,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,puff pastry,puff pastry,False,True,False,False,,,
+peripheral_agent,peripheral,drink,palate cleanser,palate cleanser,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,paracord,paracord,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,polar bear,polar bear,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,push broom,push broom,False,True,False,False,,,
+peripheral_agent,peripheral,food,parsley,parsley,False,True,True,True,0.24442335073564309,265.0,0.10204081632653061
+peripheral_agent,peripheral,footwear,pumpkin,pumpkin,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,pomegranate,pomegranate,False,True,True,True,0.35714285714285715,24.0,0.3235294117647059
+peripheral_agent,peripheral,furniture,pallbearer stand,pallbearer stand,False,True,False,False,,,
+peripheral_agent,peripheral,game,poker,poker,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,pickaxe,pickaxe,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,propane tank,propane tank,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,pin,pin,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,potato peeler,potato peeler,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,potpourri,potpourri,False,True,True,True,0.40171393232617714,29.0,0.37777777777777777
+peripheral_agent,peripheral,insect,pup,pup,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,pajamas,pajamas,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,pump,pump,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,pickle fork,pickle fork,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,propane,propane,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,polar bear,polar bear,False,True,True,True,0.5986394557823129,28.0,0.6931818181818182
+peripheral_agent,peripheral,medical equipment,proctology,proctology,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,psaltery,psaltery,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,punch,punch,False,True,True,True,0.1815126050420168,24.0,0.08
+peripheral_agent,peripheral,outerwear,pant,pant,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,paddle,paddle,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,pouf,pouf,False,True,False,False,,,
+peripheral_agent,peripheral,plant,parsnip,parsnip,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,paper suit,paper suit,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,plastic,plastic,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,paperweight,paperweight,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,polarimeter,polarimeter,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,pygmy seahorse,pygmy seahorse,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,polyp,polyp,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,puck,puck,False,True,True,True,0.4735621521335806,33.0,0.49206349206349204
+peripheral_agent,peripheral,tool,potato peeler,potato peeler,False,True,False,False,,,
+peripheral_agent,peripheral,toy,puppet,puppet,False,True,True,True,0.5167774975158602,16.0,0.5588235294117647
+peripheral_agent,peripheral,vegetable,parsley,parsley,False,True,True,True,0.2418831168831168,35.0,0.19047619047619047
+peripheral_agent,peripheral,vehicle,paddleboard,paddleboard,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,pontoon,pontoon,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,poker,poker,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,plimsolls,plimsolls,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,puppy,puppy,False,True,True,True,0.9028510280516702,4.0,0.9830508474576272
+frequency_based_agent,frequency_based,arts and crafts supply,palette,palette,False,True,True,True,0.49741824440619625,21.0,0.5454545454545454
+frequency_based_agent,frequency_based,bird,pigeon,pigeon,False,True,True,True,0.7536134453781512,3.0,0.9259259259259259
+frequency_based_agent,frequency_based,body part,pocket,pocket,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,popovers,popovers,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,pocky,pocky,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,parachute,parachute,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing accessory,pants,pants,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,pepper,pepper,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,pump,pump,False,True,True,True,0.21260372280780446,28.0,0.03571428571428571
+frequency_based_agent,frequency_based,container,pouch,pouch,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,peanut butter,peanut butter,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,pop,pop,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,pocket,pocket,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,puppy,puppy,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,paperback,paperback,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,pork,pork,False,True,False,False,,,
+frequency_based_agent,frequency_based,footwear,polo,polo,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,pineapple,pineapple,False,True,True,True,0.6790123456790124,6.0,0.8529411764705882
+frequency_based_agent,frequency_based,furniture,pouf,pouf,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,palace,palace,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,pitcher,pitcher,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,plate,plate,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,palm leaf hat,palm leaf hat,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,pc,pc,False,True,False,False,,,
+frequency_based_agent,frequency_based,home decor,pendant,pendant,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,pupa,pupa,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,pocket watch,pocket watch,False,True,True,True,0.2492118798739007,13.0,0.2
+frequency_based_agent,frequency_based,kitchen appliance,potter,potter,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,pot,pot,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,pumpkin,pumpkin,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,porcupine,porcupine,False,True,True,True,0.2874564459930313,76.0,0.14772727272727273
+frequency_based_agent,frequency_based,medical equipment,pump,pump,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,piano,piano,False,True,True,True,0.8980967667966063,2.0,0.9696969696969697
+frequency_based_agent,frequency_based,office supply,pocket,pocket,False,True,False,False,,,
+frequency_based_agent,frequency_based,outerwear,puffer,puffer,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,panel,panel,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,pump,pump,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,potato,potato,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,protector,protector,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,pad,pad,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,paper,paper,False,True,True,True,0.7768860353130016,4.0,0.8846153846153846
+frequency_based_agent,frequency_based,scientific equipment,pump,pump,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,pufferfish,pufferfish,False,True,False,False,,,
+frequency_based_agent,frequency_based,seafood,pufferfish,pufferfish,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,paddle,paddle,False,True,True,True,0.3633101592285266,44.0,0.31746031746031744
+frequency_based_agent,frequency_based,tool,pump,pump,False,True,False,False,,,
+frequency_based_agent,frequency_based,toy,puzzle,puzzle,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,parsnip,parsnip,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,plow,plow,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,paddle,paddle,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,pistol,pistol,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,parka,parka,False,True,False,False,,,
+neutral_agent,neutral,animal,puma,puma,False,True,False,False,,,
+neutral_agent,neutral,arts and crafts supply,popsicle stick,popsicle stick,False,True,False,False,,,
+neutral_agent,neutral,bird,puffin,puffin,False,True,True,True,0.13738295318127244,27.0,0.037037037037037035
+neutral_agent,neutral,body part,pelvis,pelvis,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,pear,pear,False,True,False,False,,,
+neutral_agent,neutral,candy,peppermint,peppermint,False,True,True,True,0.3226324237560192,15.0,0.125
+neutral_agent,neutral,clothing,puffer,puffer,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,pocket,pocket,False,True,False,False,,,
+neutral_agent,neutral,condiment,pimento,pimento,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,pulley,pulley,False,True,True,True,0.3267651888341544,22.0,0.25
+neutral_agent,neutral,container,pitcher,pitcher,False,True,True,True,0.6880952380952382,21.0,0.8095238095238095
+neutral_agent,neutral,dessert,pistachio,pistachio,False,True,False,False,,,
+neutral_agent,neutral,drink,punch,punch,False,True,True,True,0.30686908909905425,17.0,0.15789473684210525
+neutral_agent,neutral,electronic device,projector,projector,False,True,True,True,0.5847282733318045,23.0,0.7027027027027027
+neutral_agent,neutral,farm animal,puppy,puppy,False,True,False,False,,,
+neutral_agent,neutral,fastener,pocket,pocket,False,True,False,False,,,
+neutral_agent,neutral,food,pumpkin,pumpkin,False,True,True,True,0.37762832405689545,197.0,0.3333333333333333
+neutral_agent,neutral,footwear,pumps,pumps,False,True,False,False,,,
+neutral_agent,neutral,fruit,pomegranate,pomegranate,False,True,True,True,0.35714285714285715,24.0,0.3235294117647059
+neutral_agent,neutral,furniture,parlor,parlor,False,True,False,False,,,
+neutral_agent,neutral,game,ping pong,ping pong,False,True,False,False,,,
+neutral_agent,neutral,garden tool,pumpkin,pumpkin,False,True,False,False,,,
+neutral_agent,neutral,hardware,pawl,pawl,False,True,False,False,,,
+neutral_agent,neutral,headwear,porkpie hat,porkpie hat,False,True,False,False,,,
+neutral_agent,neutral,home appliance,pump,pump,False,True,False,False,,,
+neutral_agent,neutral,home decor,pendant light,pendant light,False,True,False,False,,,
+neutral_agent,neutral,insect,puppy,puppy,False,True,False,False,,,
+neutral_agent,neutral,jewelry,pug,pug,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,pan,pan,False,True,False,False,,,
+neutral_agent,neutral,kitchen tool,pot,pot,False,True,False,False,,,
+neutral_agent,neutral,lighting,pumpkin,pumpkin,False,True,False,False,,,
+neutral_agent,neutral,mammal,porcupine,porcupine,False,True,True,True,0.2874564459930313,76.0,0.14772727272727273
+neutral_agent,neutral,medical equipment,pacemaker,pacemaker,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,piano,piano,False,True,True,True,0.8980967667966063,2.0,0.9696969696969697
+neutral_agent,neutral,office supply,pantyhose,pantyhose,False,True,False,False,,,
+neutral_agent,neutral,outerwear,parachute,parachute,False,True,False,False,,,
+neutral_agent,neutral,part of car,parking sensor,parking sensor,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,pump,pump,False,True,False,False,,,
+neutral_agent,neutral,plant,prune,prune,False,True,False,False,,,
+neutral_agent,neutral,protective clothing,poison suit,poison suit,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,helmet,helmet,False,False,True,False,,,
+neutral_agent,neutral,school supply,pencil case,pencil case,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,polarimeter,polarimeter,False,True,False,False,,,
+neutral_agent,neutral,sea animal,puffer,puffer,False,True,False,False,,,
+neutral_agent,neutral,seafood,pacific cod,pacific cod,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,paddleball,paddleball,False,True,False,False,,,
+neutral_agent,neutral,tool,pump,pump,False,True,False,False,,,
+neutral_agent,neutral,toy,pacifier,pacifier,False,True,False,False,,,
+neutral_agent,neutral,vegetable,parsley,parsley,False,True,True,True,0.2418831168831168,35.0,0.19047619047619047
+neutral_agent,neutral,vehicle,pocket bike,pocket bike,False,True,False,False,,,
+neutral_agent,neutral,watercraft,propeller,propeller,False,True,False,False,,,
+neutral_agent,neutral,weapon,pocketknife,pocketknife,False,True,True,True,0.6818727490996397,9.0,0.8333333333333334
+neutral_agent,neutral,women's clothing,plaid,plaid,False,True,False,False,,,

@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,mantis,mantis,False,True,False,False,,,
+agent_0,,animal,morcego,morcego,False,True,False,False,,,
 agent_0,,body part,mejilla,mejilla,False,True,True,True,0.7533333333333333,25.0,0.7575757575757576
-agent_0,,clothing,manta,manta,False,True,False,False,,,
+agent_0,,clothing,mochila,mochila,False,True,False,False,,,
 agent_0,,furniture,mesa auxiliar,mesa auxiliar,False,True,False,False,,,
-agent_0,,intelligence,meta,meta,False,True,False,False,,,
-agent_1,,animal,mapache,mapache,False,True,False,False,,,
-agent_1,,body part,meninges,meninges,False,True,False,False,,,
+agent_0,,intelligence,matemática,matemática,False,True,False,False,,,
+agent_1,,animal,mofeta,mofeta,False,True,False,False,,,
+agent_1,,body part,máscara,máscara,False,True,False,False,,,
 agent_1,,clothing,manguito,manguito,False,True,False,False,,,
 agent_1,,furniture,mesa de noche,mesa de noche,False,True,False,False,,,
 agent_1,,intelligence,mentalidad,mentalidad,False,True,False,False,,,
-agent_2,,animal,mapache,mapache,False,True,False,False,,,
+agent_2,,animal,morsa,morsa,False,True,False,False,,,
 agent_2,,body part,mejilla,mejilla,False,True,True,True,0.7533333333333333,25.0,0.7575757575757576
 agent_2,,clothing,maletín,maletín,False,True,False,False,,,
-agent_2,,furniture,mesaleta,mesaleta,False,True,False,False,,,
-agent_2,,intelligence,mecanicismo,mecanicismo,False,True,False,False,,,
-agent_3,,animal,mamut,mamut,False,True,False,False,,,
-agent_3,,body part,muelleta,muelleta,False,True,False,False,,,
-agent_3,,clothing,mandil,mandil,False,True,False,False,,,
+agent_2,,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+agent_2,,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43
+agent_3,,animal,morsa,morsa,False,True,False,False,,,
+agent_3,,body part,muelas,muelas,False,True,False,False,,,
+agent_3,,clothing,mochila,mochila,False,True,False,False,,,
 agent_3,,furniture,mesaleta,mesaleta,False,True,False,False,,,
 agent_3,,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575

@@ -2,7 +2,7 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,giraffe,giraffe,False,True,True,True,0.7720779220779221,21.0,0.8870056497175142
 prototypical_agent,prototypical,arts and crafts supply,glue,glue,False,True,True,True,0.7670841063698205,6.0,0.8863636363636364
 prototypical_agent,prototypical,bird,gull,gull,False,True,False,False,,,
-prototypical_agent,prototypical,body part,gallbladder,gallbladder,False,True,False,False,,,
+prototypical_agent,prototypical,body part,gastrointestinal tract,gastrointestinal tract,False,True,False,False,,,
 prototypical_agent,prototypical,breakfast food,granola,granola,False,True,True,True,0.47504302925989667,16.0,0.5714285714285714
 prototypical_agent,prototypical,candy,gummy,gummy,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,gown,gown,False,True,False,False,,,
@@ -21,7 +21,7 @@ prototypical_agent,prototypical,fruit,grape,grape,False,True,True,True,0.7458533
 prototypical_agent,prototypical,furniture,glider,glider,False,True,False,False,,,
 prototypical_agent,prototypical,game,game boy,game boy,False,True,False,False,,,
 prototypical_agent,prototypical,garden tool,garden rake,garden rake,False,True,False,False,,,
-prototypical_agent,prototypical,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5316455696202531
+prototypical_agent,prototypical,hardware,gears,gears,False,True,False,False,,,
 prototypical_agent,prototypical,headwear,gloves,gloves,False,True,False,False,,,
 prototypical_agent,prototypical,home appliance,gymnastics,gymnastics,False,True,False,False,,,
 prototypical_agent,prototypical,home decor,garden,garden,False,True,False,False,,,
@@ -33,181 +33,181 @@ prototypical_agent,prototypical,lighting,glowstick,glowstick,False,True,False,Fa
 prototypical_agent,prototypical,mammal,giraffe,giraffe,False,True,True,True,0.6503095620270579,21.0,0.7727272727272727
 prototypical_agent,prototypical,medical equipment,gurney,gurney,False,True,True,True,0.536379769299024,11.0,0.6296296296296297
 prototypical_agent,prototypical,musical instrument,guitar,guitar,False,True,True,True,0.9392672731743301,1.0,1.0
-prototypical_agent,prototypical,office supply,glue,glue,False,True,True,True,0.24854227405247806,23.0,0.12
+prototypical_agent,prototypical,office supply,gel pen,gel pen,False,True,False,False,,,
 prototypical_agent,prototypical,outerwear,gloves,gloves,False,True,False,False,,,
 prototypical_agent,prototypical,part of car,gear,gear,False,True,False,False,,,
 prototypical_agent,prototypical,personal hygiene item,toothbrush,toothbrush,False,False,True,False,,,
-prototypical_agent,prototypical,plant,gardenia,gardenia,False,True,False,False,,,
-prototypical_agent,prototypical,protective clothing,gloves,gloves,False,True,False,False,,,
-prototypical_agent,prototypical,safety equipment,gloves,gloves,False,True,False,False,,,
+prototypical_agent,prototypical,plant,ginger,ginger,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,goggles,goggles,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,gas mask,gas mask,False,True,True,True,0.49818594104308395,11.0,0.5238095238095238
 prototypical_agent,prototypical,school supply,glue,glue,False,True,True,True,0.4377289377289377,18.0,0.34615384615384615
-prototypical_agent,prototypical,scientific equipment,gauge,gauge,False,True,True,True,0.46047384471029795,19.0,0.4857142857142857
+prototypical_agent,prototypical,scientific equipment,geiger,geiger,False,True,False,False,,,
 prototypical_agent,prototypical,sea animal,grouper,grouper,False,True,False,False,,,
 prototypical_agent,prototypical,seafood,grouper,grouper,False,True,False,False,,,
-prototypical_agent,prototypical,sports equipment,golf glove,golf glove,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.8253968253968254
 prototypical_agent,prototypical,tool,gauge,gauge,False,True,False,False,,,
-prototypical_agent,prototypical,toy,game,game,False,True,False,False,,,
-prototypical_agent,prototypical,vegetable,garlic,garlic,False,True,True,True,0.3450621627961529,29.0,0.3333333333333333
+prototypical_agent,prototypical,toy,glockenspiel,glockenspiel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,gourd,gourd,False,True,True,True,0.23696145124716547,37.0,0.14285714285714285
 prototypical_agent,prototypical,vehicle,garage,garage,False,True,False,False,,,
-prototypical_agent,prototypical,watercraft,galleon,galleon,False,True,False,False,,,
-prototypical_agent,prototypical,weapon,grenade,grenade,False,True,True,True,0.6574977817213842,11.0,0.7916666666666666
+prototypical_agent,prototypical,watercraft,gondola,gondola,False,True,True,True,0.19793459552495693,18.0,0.10526315789473684
+prototypical_agent,prototypical,weapon,glock,glock,False,True,False,False,,,
 prototypical_agent,prototypical,women's clothing,gown,gown,False,True,False,False,,,
-peripheral_agent,peripheral,animal,gibbon,gibbon,False,True,False,False,,,
+peripheral_agent,peripheral,animal,gopher,gopher,False,True,True,True,0.42774327122153216,108.0,0.3954802259887006
 peripheral_agent,peripheral,arts and crafts supply,glue,glue,False,True,True,True,0.7670841063698205,6.0,0.8863636363636364
-peripheral_agent,peripheral,bird,gull,gull,False,True,False,False,,,
-peripheral_agent,peripheral,body part,graft,graft,False,True,False,False,,,
-peripheral_agent,peripheral,breakfast food,granola,granola,False,True,True,True,0.47504302925989667,16.0,0.5714285714285714
+peripheral_agent,peripheral,bird,grouse,grouse,False,True,False,False,,,
+peripheral_agent,peripheral,body part,gallbladder,gallbladder,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,gnocchi,gnocchi,False,True,False,False,,,
 peripheral_agent,peripheral,candy,gummies,gummies,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,girdle,girdle,False,True,False,False,,,
-peripheral_agent,peripheral,clothing accessory,garter,garter,False,True,False,False,,,
-peripheral_agent,peripheral,condiment,guacamole,guacamole,False,True,False,False,,,
-peripheral_agent,peripheral,construction equipment,garbage truck,garbage truck,False,True,False,False,,,
-peripheral_agent,peripheral,container,garbage can,garbage can,False,True,False,False,,,
-peripheral_agent,peripheral,dessert,gelatin,gelatin,False,True,False,False,,,
-peripheral_agent,peripheral,drink,grits,grits,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,girdle,girdle,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,guanciale,guanciale,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,glockenspiel,glockenspiel,False,True,False,False,,,
+peripheral_agent,peripheral,container,genie bottle,genie bottle,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,gjetost,gjetost,False,True,False,False,,,
+peripheral_agent,peripheral,drink,gruel,gruel,False,True,False,False,,,
 peripheral_agent,peripheral,electronic device,game,game,False,True,False,False,,,
 peripheral_agent,peripheral,farm animal,gnu,gnu,False,True,False,False,,,
 peripheral_agent,peripheral,fastener,gasket,gasket,False,True,True,True,0.17360544217687074,32.0,0.03125
-peripheral_agent,peripheral,food,gjetost,gjetost,False,True,False,False,,,
-peripheral_agent,peripheral,footwear,golf shoe,golf shoe,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,guanabana,guanabana,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,gong,gong,False,True,False,False,,,
-peripheral_agent,peripheral,game,gameboy,gameboy,False,True,False,False,,,
+peripheral_agent,peripheral,food,grapefruit,grapefruit,False,True,True,True,0.5288888888888889,135.0,0.54421768707483
+peripheral_agent,peripheral,footwear,galoshes,galoshes,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,guava,guava,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,gondola,gondola,False,True,False,False,,,
+peripheral_agent,peripheral,game,game show,game show,False,True,False,False,,,
 peripheral_agent,peripheral,garden tool,gauge,gauge,False,True,False,False,,,
 peripheral_agent,peripheral,hardware,gasket,gasket,False,True,False,False,,,
-peripheral_agent,peripheral,headwear,gastric band,gastric band,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,garter,garter,False,True,False,False,,,
 peripheral_agent,peripheral,home appliance,garbage disposal,garbage disposal,False,True,False,False,,,
-peripheral_agent,peripheral,home decor,galvanized bucket,galvanized bucket,False,True,False,False,,,
-peripheral_agent,peripheral,insect,gnat,gnat,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,gargoyle,gargoyle,False,True,False,False,,,
+peripheral_agent,peripheral,insect,gall wasp,gall wasp,False,True,False,False,,,
 peripheral_agent,peripheral,jewelry,garter,garter,False,True,False,False,,,
 peripheral_agent,peripheral,kitchen appliance,garbage disposal,garbage disposal,False,True,False,False,,,
-peripheral_agent,peripheral,kitchen tool,garlic press,garlic press,False,True,False,False,,,
-peripheral_agent,peripheral,lighting,glowstick,glowstick,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,grater,grater,False,True,True,True,0.5678172503569329,12.0,0.5925925925925926
+peripheral_agent,peripheral,lighting,gyroscopic,gyroscopic,False,True,False,False,,,
 peripheral_agent,peripheral,mammal,giraffe,giraffe,False,True,True,True,0.6503095620270579,21.0,0.7727272727272727
 peripheral_agent,peripheral,medical equipment,gurney,gurney,False,True,True,True,0.536379769299024,11.0,0.6296296296296297
-peripheral_agent,peripheral,musical instrument,guqin,guqin,False,True,False,False,,,
-peripheral_agent,peripheral,office supply,globe pen,globe pen,False,True,False,False,,,
-peripheral_agent,peripheral,outerwear,goggles,goggles,False,True,False,False,,,
-peripheral_agent,peripheral,part of car,gearbox,gearbox,False,True,False,False,,,
-peripheral_agent,peripheral,personal hygiene item,gloves,gloves,False,True,False,False,,,
-peripheral_agent,peripheral,plant,garlic,garlic,False,True,False,False,,,
-peripheral_agent,peripheral,protective clothing,gown,gown,False,True,False,False,,,
-peripheral_agent,peripheral,safety equipment,goggles,goggles,False,True,False,False,,,
-peripheral_agent,peripheral,school supply,globe,globe,False,True,False,False,,,
-peripheral_agent,peripheral,scientific equipment,galvanometer,galvanometer,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,glockenspiel,glockenspiel,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,glue stick,glue stick,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,gymnasts jacket,gymnasts jacket,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,generator,generator,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,glove,glove,False,True,False,False,,,
+peripheral_agent,peripheral,plant,glacier lily,glacier lily,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,goggle,goggle,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,gloves,gloves,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,gym,gym,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,goniometer,goniometer,False,True,False,False,,,
 peripheral_agent,peripheral,sea animal,goby,goby,False,True,False,False,,,
-peripheral_agent,peripheral,seafood,gizzard,gizzard,False,True,False,False,,,
-peripheral_agent,peripheral,sports equipment,golf ball,golf ball,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,garfish,garfish,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,golf glove,golf glove,False,True,False,False,,,
 peripheral_agent,peripheral,tool,guitar,guitar,False,True,False,False,,,
-peripheral_agent,peripheral,toy,globe,globe,False,True,False,False,,,
+peripheral_agent,peripheral,toy,glockenspiel,glockenspiel,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,garlic,garlic,False,True,True,True,0.3450621627961529,29.0,0.3333333333333333
 peripheral_agent,peripheral,vehicle,gondola,gondola,False,True,True,True,0.17828106852497086,70.0,0.014285714285714285
 peripheral_agent,peripheral,watercraft,gondola,gondola,False,True,True,True,0.19793459552495693,18.0,0.10526315789473684
-peripheral_agent,peripheral,weapon,grappling hook,grappling hook,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,garrote,garrote,False,True,False,False,,,
 peripheral_agent,peripheral,women's clothing,girdle,girdle,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,giraffe,giraffe,False,True,True,True,0.7720779220779221,21.0,0.8870056497175142
-frequency_based_agent,frequency_based,arts and crafts supply,glue,glue,False,True,True,True,0.7670841063698205,6.0,0.8863636363636364
+frequency_based_agent,frequency_based,arts and crafts supply,glitter,glitter,False,True,False,False,,,
 frequency_based_agent,frequency_based,bird,goose,goose,False,True,True,True,0.5259961127308066,12.0,0.5925925925925926
-frequency_based_agent,frequency_based,body part,gland,gland,False,True,False,False,,,
-frequency_based_agent,frequency_based,breakfast food,grits,grits,False,True,True,True,0.39894378804153235,23.0,0.37142857142857144
-frequency_based_agent,frequency_based,candy,gummies,gummies,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,gums,gums,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,granola,granola,False,True,True,True,0.47504302925989667,16.0,0.5714285714285714
+frequency_based_agent,frequency_based,candy,gobstoppers,gobstoppers,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,gown,gown,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing accessory,gloves,gloves,False,True,False,False,,,
-frequency_based_agent,frequency_based,condiment,garam masala,garam masala,False,True,False,False,,,
-frequency_based_agent,frequency_based,construction equipment,grader,grader,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,gherkin,gherkin,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,gantry,gantry,False,True,False,False,,,
 frequency_based_agent,frequency_based,container,garbage can,garbage can,False,True,False,False,,,
-frequency_based_agent,frequency_based,dessert,gelato,gelato,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,gingerbread,gingerbread,False,True,False,False,,,
 frequency_based_agent,frequency_based,drink,gin,gin,False,True,False,False,,,
 frequency_based_agent,frequency_based,electronic device,gameboy,gameboy,False,True,False,False,,,
 frequency_based_agent,frequency_based,farm animal,goat,goat,False,True,True,True,0.6177023618436139,8.0,0.6111111111111112
-frequency_based_agent,frequency_based,fastener,grip,grip,False,True,False,False,,,
-frequency_based_agent,frequency_based,food,goulash,goulash,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,gasket,gasket,False,True,True,True,0.17360544217687074,32.0,0.03125
+frequency_based_agent,frequency_based,food,grapes,grapes,False,True,False,False,,,
 frequency_based_agent,frequency_based,footwear,gloves,gloves,False,True,False,False,,,
-frequency_based_agent,frequency_based,fruit,grape,grape,False,True,True,True,0.7458533975387908,5.0,0.8823529411764706
-frequency_based_agent,frequency_based,furniture,glider,glider,False,True,False,False,,,
-frequency_based_agent,frequency_based,game,gameboy,gameboy,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,guava,guava,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,guitar,guitar,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,game boy,game boy,False,True,False,False,,,
 frequency_based_agent,frequency_based,garden tool,gloves,gloves,False,True,False,False,,,
-frequency_based_agent,frequency_based,hardware,generator,generator,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5256410256410257
 frequency_based_agent,frequency_based,headwear,glasses,glasses,False,True,False,False,,,
-frequency_based_agent,frequency_based,home appliance,garbage disposal,garbage disposal,False,True,False,False,,,
-frequency_based_agent,frequency_based,home decor,grasscloth,grasscloth,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,guitar,guitar,False,True,False,False,,,
+frequency_based_agent,frequency_based,home decor,garden,garden,False,True,False,False,,,
 frequency_based_agent,frequency_based,insect,grasshopper,grasshopper,False,True,True,True,0.48104956268221566,9.0,0.5294117647058824
 frequency_based_agent,frequency_based,jewelry,garnet,garnet,False,True,False,False,,,
 frequency_based_agent,frequency_based,kitchen appliance,garbage disposal,garbage disposal,False,True,False,False,,,
-frequency_based_agent,frequency_based,kitchen tool,grater,grater,False,True,True,True,0.5678172503569329,12.0,0.5925925925925926
-frequency_based_agent,frequency_based,lighting,globe,globe,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,garlic press,garlic press,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,glow,glow,False,True,False,False,,,
 frequency_based_agent,frequency_based,mammal,giraffe,giraffe,False,True,True,True,0.6503095620270579,21.0,0.7727272727272727
-frequency_based_agent,frequency_based,medical equipment,gloves,gloves,False,True,False,False,,,
+frequency_based_agent,frequency_based,medical equipment,glove,glove,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,guitar,guitar,False,True,True,True,0.9392672731743301,1.0,1.0
 frequency_based_agent,frequency_based,office supply,glue,glue,False,True,True,True,0.24854227405247806,23.0,0.12
 frequency_based_agent,frequency_based,outerwear,gloves,gloves,False,True,False,False,,,
 frequency_based_agent,frequency_based,part of car,gear,gear,False,True,False,False,,,
 frequency_based_agent,frequency_based,personal hygiene item,gel,gel,False,True,False,False,,,
-frequency_based_agent,frequency_based,plant,grapevine,grapevine,False,True,True,True,0.41587301587301584,31.0,0.3617021276595745
-frequency_based_agent,frequency_based,protective clothing,gloves,gloves,False,True,False,False,,,
-frequency_based_agent,frequency_based,safety equipment,goggles,goggles,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,gardenia,gardenia,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,glove,glove,False,True,True,True,0.6406787434074753,4.0,0.8125
+frequency_based_agent,frequency_based,safety equipment,gloves,gloves,False,True,False,False,,,
 frequency_based_agent,frequency_based,school supply,glue,glue,False,True,True,True,0.4377289377289377,18.0,0.34615384615384615
-frequency_based_agent,frequency_based,scientific equipment,geiger,geiger,False,True,False,False,,,
+frequency_based_agent,frequency_based,scientific equipment,microscope,microscope,False,False,True,False,,,
 frequency_based_agent,frequency_based,sea animal,goby,goby,False,True,False,False,,,
 frequency_based_agent,frequency_based,seafood,grouper,grouper,False,True,False,False,,,
-frequency_based_agent,frequency_based,sports equipment,glove,glove,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.8253968253968254
 frequency_based_agent,frequency_based,tool,gauge,gauge,False,True,False,False,,,
 frequency_based_agent,frequency_based,toy,game,game,False,True,False,False,,,
-frequency_based_agent,frequency_based,vegetable,garlic,garlic,False,True,True,True,0.3450621627961529,29.0,0.3333333333333333
+frequency_based_agent,frequency_based,vegetable,garden bean,garden bean,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,garage,garage,False,True,False,False,,,
 frequency_based_agent,frequency_based,watercraft,gondola,gondola,False,True,True,True,0.19793459552495693,18.0,0.10526315789473684
-frequency_based_agent,frequency_based,weapon,gun,gun,False,True,True,True,0.9539218096877304,1.0,1.0
+frequency_based_agent,frequency_based,weapon,grenade,grenade,False,True,True,True,0.6574977817213842,11.0,0.7916666666666666
 frequency_based_agent,frequency_based,women's clothing,gown,gown,False,True,False,False,,,
 neutral_agent,neutral,animal,giraffe,giraffe,False,True,True,True,0.7720779220779221,21.0,0.8870056497175142
 neutral_agent,neutral,arts and crafts supply,glue,glue,False,True,True,True,0.7670841063698205,6.0,0.8863636363636364
-neutral_agent,neutral,bird,goose,goose,False,True,True,True,0.5259961127308066,12.0,0.5925925925925926
+neutral_agent,neutral,bird,gull,gull,False,True,False,False,,,
 neutral_agent,neutral,body part,gallbladder,gallbladder,False,True,False,False,,,
-neutral_agent,neutral,breakfast food,grits,grits,False,True,True,True,0.39894378804153235,23.0,0.37142857142857144
+neutral_agent,neutral,breakfast food,granola,granola,False,True,True,True,0.47504302925989667,16.0,0.5714285714285714
 neutral_agent,neutral,candy,gobstoppers,gobstoppers,False,True,False,False,,,
 neutral_agent,neutral,clothing,gown,gown,False,True,False,False,,,
 neutral_agent,neutral,clothing accessory,gloves,gloves,False,True,False,False,,,
 neutral_agent,neutral,condiment,garam masala,garam masala,False,True,False,False,,,
 neutral_agent,neutral,construction equipment,grader,grader,False,True,False,False,,,
 neutral_agent,neutral,container,garbage can,garbage can,False,True,False,False,,,
-neutral_agent,neutral,dessert,gelato,gelato,False,True,False,False,,,
-neutral_agent,neutral,drink,ginger ale,ginger ale,False,True,False,False,,,
-neutral_agent,neutral,electronic device,gameboy,gameboy,False,True,False,False,,,
+neutral_agent,neutral,dessert,gingerbread,gingerbread,False,True,False,False,,,
+neutral_agent,neutral,drink,gin,gin,False,True,False,False,,,
+neutral_agent,neutral,electronic device,game boy,game boy,False,True,False,False,,,
 neutral_agent,neutral,farm animal,goat,goat,False,True,True,True,0.6177023618436139,8.0,0.6111111111111112
-neutral_agent,neutral,fastener,gasket,gasket,False,True,True,True,0.17360544217687074,32.0,0.03125
-neutral_agent,neutral,food,goulash,goulash,False,True,False,False,,,
-neutral_agent,neutral,footwear,gloves,gloves,False,True,False,False,,,
+neutral_agent,neutral,fastener,grip,grip,False,True,False,False,,,
+neutral_agent,neutral,food,garlic,garlic,False,True,True,True,0.3778732545649839,196.0,0.336734693877551
+neutral_agent,neutral,footwear,galoshes,galoshes,False,True,False,False,,,
 neutral_agent,neutral,fruit,guava,guava,False,True,False,False,,,
 neutral_agent,neutral,furniture,glider,glider,False,True,False,False,,,
 neutral_agent,neutral,game,gameboy,gameboy,False,True,False,False,,,
-neutral_agent,neutral,garden tool,gardeners glove,gardeners glove,False,True,False,False,,,
-neutral_agent,neutral,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5316455696202531
-neutral_agent,neutral,headwear,gambler,gambler,False,True,False,False,,,
+neutral_agent,neutral,garden tool,gloves,gloves,False,True,False,False,,,
+neutral_agent,neutral,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5256410256410257
+neutral_agent,neutral,headwear,glasses,glasses,False,True,False,False,,,
 neutral_agent,neutral,home appliance,garbage disposal,garbage disposal,False,True,False,False,,,
-neutral_agent,neutral,home decor,gazebo,gazebo,False,True,False,False,,,
-neutral_agent,neutral,insect,gnat,gnat,False,True,False,False,,,
+neutral_agent,neutral,home decor,goblet,goblet,False,True,False,False,,,
+neutral_agent,neutral,insect,grasshopper,grasshopper,False,True,True,True,0.48104956268221566,9.0,0.5294117647058824
 neutral_agent,neutral,jewelry,garnet,garnet,False,True,False,False,,,
 neutral_agent,neutral,kitchen appliance,garbage disposal,garbage disposal,False,True,False,False,,,
-neutral_agent,neutral,kitchen tool,grater,grater,False,True,True,True,0.5678172503569329,12.0,0.5925925925925926
+neutral_agent,neutral,kitchen tool,garlic press,garlic press,False,True,False,False,,,
 neutral_agent,neutral,lighting,glowstick,glowstick,False,True,False,False,,,
 neutral_agent,neutral,mammal,giraffe,giraffe,False,True,True,True,0.6503095620270579,21.0,0.7727272727272727
-neutral_agent,neutral,medical equipment,gurney,gurney,False,True,True,True,0.536379769299024,11.0,0.6296296296296297
+neutral_agent,neutral,medical equipment,glucose meter,glucose meter,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,guitar,guitar,False,True,True,True,0.9392672731743301,1.0,1.0
 neutral_agent,neutral,office supply,glue,glue,False,True,True,True,0.24854227405247806,23.0,0.12
-neutral_agent,neutral,outerwear,gloves,gloves,False,True,False,False,,,
+neutral_agent,neutral,outerwear,gilet,gilet,False,True,False,False,,,
 neutral_agent,neutral,part of car,gear,gear,False,True,False,False,,,
 neutral_agent,neutral,personal hygiene item,gel,gel,False,True,False,False,,,
-neutral_agent,neutral,plant,ginger,ginger,False,True,False,False,,,
+neutral_agent,neutral,plant,ginkgo,ginkgo,False,True,False,False,,,
 neutral_agent,neutral,protective clothing,goggles,goggles,False,True,False,False,,,
-neutral_agent,neutral,safety equipment,goggles,goggles,False,True,False,False,,,
-neutral_agent,neutral,school supply,globe,globe,False,True,False,False,,,
-neutral_agent,neutral,scientific equipment,geiger,geiger,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,gas mask,gas mask,False,True,True,True,0.49818594104308395,11.0,0.5238095238095238
+neutral_agent,neutral,school supply,glue,glue,False,True,True,True,0.4377289377289377,18.0,0.34615384615384615
+neutral_agent,neutral,scientific equipment,gas chromatograph,gas chromatograph,False,True,False,False,,,
 neutral_agent,neutral,sea animal,grouper,grouper,False,True,False,False,,,
 neutral_agent,neutral,seafood,grouper,grouper,False,True,False,False,,,
-neutral_agent,neutral,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.828125
+neutral_agent,neutral,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.8253968253968254
 neutral_agent,neutral,tool,gauge,gauge,False,True,False,False,,,
-neutral_agent,neutral,toy,guitar,guitar,False,True,False,False,,,
+neutral_agent,neutral,toy,globe,globe,False,True,False,False,,,
 neutral_agent,neutral,vegetable,garlic,garlic,False,True,True,True,0.3450621627961529,29.0,0.3333333333333333
-neutral_agent,neutral,vehicle,garage truck,garage truck,False,True,False,False,,,
+neutral_agent,neutral,vehicle,garbage truck,garbage truck,False,True,True,True,0.6620787850023729,17.0,0.7714285714285715
 neutral_agent,neutral,watercraft,gondola,gondola,False,True,True,True,0.19793459552495693,18.0,0.10526315789473684
-neutral_agent,neutral,weapon,grenade,grenade,False,True,True,True,0.6574977817213842,11.0,0.7916666666666666
+neutral_agent,neutral,weapon,gun,gun,False,True,True,True,0.9539218096877304,1.0,1.0
 neutral_agent,neutral,women's clothing,gown,gown,False,True,False,False,,,

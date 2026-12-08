@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,lechuza,lechuza,False,True,True,True,0.6133333333333333,51.0,0.5
-prototypical_agent,prototypical,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+prototypical_agent,prototypical,animal,lobo,lobo,False,True,True,True,0.96,3.0,0.98
+prototypical_agent,prototypical,body part,lumbal,lumbal,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,abrigo,abrigo,False,False,True,False,,,
-prototypical_agent,prototypical,furniture,luminaria,luminaria,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,laboratorio,laboratorio,False,True,False,False,,,
-peripheral_agent,peripheral,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
+prototypical_agent,prototypical,furniture,lecho,lecho,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,aprendizaje,aprendizaje,False,False,False,False,,,
+peripheral_agent,peripheral,animal,luciernaga,luciernaga,False,True,False,False,,,
 peripheral_agent,peripheral,body part,ligamento,ligamento,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,librea,librea,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,luminaria,luminaria,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lavadero,lavadero,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,laboratorio,laboratorio,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,lagarto,lagarto,False,True,True,True,0.4666666666666666,78.0,0.23
-frequency_based_agent,frequency_based,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+frequency_based_agent,frequency_based,animal,langosta,langosta,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,lumbal,lumbal,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,largo,largo,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,lateral,lateral,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,letraera,letraera,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,listo,listo,False,True,True,True,0.8666666666666667,8.0,0.93
-neutral_agent,neutral,animal,lagarto,lagarto,False,True,True,True,0.4666666666666666,78.0,0.23
-neutral_agent,neutral,body part,lóbulo,lóbulo,False,True,False,False,,,
-neutral_agent,neutral,clothing,libreta,libreta,False,True,False,False,,,
-neutral_agent,neutral,furniture,librillo,librillo,False,True,False,False,,,
+neutral_agent,neutral,animal,luciernaga,luciernaga,False,True,False,False,,,
+neutral_agent,neutral,body part,ligamento,ligamento,False,True,False,False,,,
+neutral_agent,neutral,clothing,abrigo,abrigo,False,False,True,False,,,
+neutral_agent,neutral,furniture,lecho,lecho,False,True,False,False,,,
 neutral_agent,neutral,intelligence,laboratorio,laboratorio,False,True,False,False,,,

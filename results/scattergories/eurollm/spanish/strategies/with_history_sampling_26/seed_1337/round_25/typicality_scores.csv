@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,viuda negra,viuda negra,False,True,False,False,,,
+prototypical_agent,prototypical,body part,vello,vello,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+prototypical_agent,prototypical,furniture,viga,viga,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,vacío mental,vacío mental,False,True,False,False,,,
+peripheral_agent,peripheral,animal,viento,viento,False,True,False,False,,,
+peripheral_agent,peripheral,body part,vaso sanguíneo,vaso sanguíneo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,venda,venda,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,vidrio de seguridad,vidrio de seguridad,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,vía de conocimiento,vía de conocimiento,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,vacaloria,vacaloria,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,vaso sanguíneo,vaso sanguíneo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,vaso,vaso,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,vara,vara,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,videojuego,videojuego,False,True,False,False,,,
+neutral_agent,neutral,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+neutral_agent,neutral,body part,vello,vello,False,True,False,False,,,
+neutral_agent,neutral,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+neutral_agent,neutral,furniture,ventana,ventana,False,True,True,True,0.20000000000000004,87.0,0.135
+neutral_agent,neutral,intelligence,variabilidad cognitiva,variabilidad cognitiva,False,True,False,False,,,

@@ -1,19 +1,19 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,cerdo,cerdo,False,True,True,True,0.9133333333333334,10.0,0.9
 prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
-prototypical_agent,prototypical,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+prototypical_agent,prototypical,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
 prototypical_agent,prototypical,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
 prototypical_agent,prototypical,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
 peripheral_agent,peripheral,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
-peripheral_agent,peripheral,body part,codos,codos,False,True,False,False,,,
+peripheral_agent,peripheral,body part,cíngulo,cíngulo,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,correa,correa,False,True,True,True,0.16,86.0,0.15
 peripheral_agent,peripheral,furniture,cenicero,cenicero,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
-frequency_based_agent,frequency_based,animal,cachorro,cachorro,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
 frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
-frequency_based_agent,frequency_based,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+frequency_based_agent,frequency_based,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
 frequency_based_agent,frequency_based,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
-frequency_based_agent,frequency_based,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+frequency_based_agent,frequency_based,intelligence,conciencia,conciencia,False,True,False,False,,,
 neutral_agent,neutral,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
 neutral_agent,neutral,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
 neutral_agent,neutral,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,mammut,mammut,False,True,False,False,,,
+prototypical_agent,prototypical,bird,murmeltier,murmeltier,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,muff,muff,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,mandarine,mandarine,False,True,True,True,0.9166666666666666,10.0,0.7857142857142857
+prototypical_agent,prototypical,furniture,möbelstück,möbelstück,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,mundharmonika,mundharmonika,False,True,True,True,0.6,25.0,0.4
+prototypical_agent,prototypical,profession,maler,maler,False,True,True,True,0.8666666666666667,12.0,0.9404145077720207
+prototypical_agent,prototypical,sport,maulwurf,maulwurf,False,True,False,False,,,
+prototypical_agent,prototypical,tool,motte,motte,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,möhre,möhre,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,maschine,maschine,False,True,False,False,,,
+peripheral_agent,peripheral,animal,meerkatze,meerkatze,False,True,False,False,,,
+peripheral_agent,peripheral,bird,möwen,möwen,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,mütze,mütze,False,True,True,True,0.8416666666666667,15.0,0.8181818181818182
+peripheral_agent,peripheral,fruit,mispel,mispel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,matt,matt,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,maultrommel,maultrommel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,meistermüller,meistermüller,False,True,False,False,,,
+peripheral_agent,peripheral,sport,maulwurf,maulwurf,False,True,False,False,,,
+peripheral_agent,peripheral,tool,muller,muller,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,mangold,mangold,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,müllwagen,müllwagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,möwe,möwe,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,möwen,möwen,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,mütze,mütze,False,True,True,True,0.8416666666666667,15.0,0.8181818181818182
+frequency_based_agent,frequency_based,fruit,mandarine,mandarine,False,True,True,True,0.9166666666666666,10.0,0.7857142857142857
+frequency_based_agent,frequency_based,furniture,möhrchen,möhrchen,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,maultrommel,maultrommel,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,manager,manager,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+frequency_based_agent,frequency_based,sport,mma,mma,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,mond,mond,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,möhre,möhre,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,mobil,mobil,False,True,False,False,,,
+neutral_agent,neutral,animal,maus,maus,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+neutral_agent,neutral,bird,murmeltier,murmeltier,False,True,False,False,,,
+neutral_agent,neutral,clothing,mütze,mütze,False,True,True,True,0.8416666666666667,15.0,0.8181818181818182
+neutral_agent,neutral,fruit,mandarine,mandarine,False,True,True,True,0.9166666666666666,10.0,0.7857142857142857
+neutral_agent,neutral,furniture,möbelstück,möbelstück,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,maultrommel,maultrommel,False,True,False,False,,,
+neutral_agent,neutral,profession,maler,maler,False,True,True,True,0.8666666666666667,12.0,0.9404145077720207
+neutral_agent,neutral,sport,marchen,marchen,False,True,False,False,,,
+neutral_agent,neutral,tool,mäx,mäx,False,True,False,False,,,
+neutral_agent,neutral,vegetable,möhre,möhre,False,True,False,False,,,
+neutral_agent,neutral,vehicle,mäuschenwagen,mäuschenwagen,False,True,False,False,,,

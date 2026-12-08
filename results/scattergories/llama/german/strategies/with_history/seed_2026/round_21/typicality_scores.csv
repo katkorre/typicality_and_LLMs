@@ -1,7 +1,7 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,fuchs,fuchs,False,True,True,True,0.875,21.0,0.8165137614678899
 prototypical_agent,prototypical,bird,falken,falken,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,federhemd,federhemd,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,federkleid,federkleid,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
 prototypical_agent,prototypical,furniture,schrank,schrank,False,False,True,False,,,
 prototypical_agent,prototypical,musical instrument,flöte,flöte,False,True,True,True,0.9583333333333334,3.0,0.95
@@ -14,24 +14,24 @@ peripheral_agent,peripheral,animal,floh,floh,False,True,False,False,,,
 peripheral_agent,peripheral,bird,flamingo,flamingo,False,True,True,True,0.6416666666666667,59.0,0.14705882352941177
 peripheral_agent,peripheral,clothing,fächer,fächer,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,fenchel,fenchel,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,fensterbank,fensterbank,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,falttisch,falttisch,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,fidel,fidel,False,True,False,False,,,
 peripheral_agent,peripheral,profession,fachmann,fachmann,False,True,False,False,,,
 peripheral_agent,peripheral,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
 peripheral_agent,peripheral,tool,federhalter,federhalter,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
-peripheral_agent,peripheral,vehicle,flugzeug,flugzeug,False,True,True,True,1.0,1.0,0.9772727272727273
+peripheral_agent,peripheral,vehicle,flugboot,flugboot,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,fuchs,fuchs,False,True,True,True,0.875,21.0,0.8165137614678899
 frequency_based_agent,frequency_based,bird,falken,falken,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,futteralsak,futteralsak,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,fenchel,fenchel,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,fußbank,fußbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,furnier,furnier,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,flöte,flöte,False,True,True,True,0.9583333333333334,3.0,0.95
 frequency_based_agent,frequency_based,profession,facharbeiter,facharbeiter,False,True,False,False,,,
 frequency_based_agent,frequency_based,sport,fussball,fussball,False,True,False,False,,,
 frequency_based_agent,frequency_based,tool,federhammer,federhammer,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
-frequency_based_agent,frequency_based,vehicle,fahrrad,fahrrad,False,True,True,True,0.9,12.0,0.75
+frequency_based_agent,frequency_based,vehicle,fahrzeug,fahrzeug,False,True,False,False,,,
 neutral_agent,neutral,animal,fuchs,fuchs,False,True,True,True,0.875,21.0,0.8165137614678899
 neutral_agent,neutral,bird,falken,falken,False,True,False,False,,,
 neutral_agent,neutral,clothing,fleece,fleece,False,True,False,False,,,

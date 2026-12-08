@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,cérvix,cérvix,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+prototypical_agent,prototypical,furniture,cajonera,cajonera,False,True,True,True,0.6866666666666666,21.0,0.8
+prototypical_agent,prototypical,intelligence,creatividad,creatividad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,caracol de tierra,caracol de tierra,False,True,False,False,,,
+peripheral_agent,peripheral,body part,cigapófisis,cigapófisis,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,corbata de saco,corbata de saco,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,catalejo,catalejo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,calembur,calembur,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+frequency_based_agent,frequency_based,body part,cisma,cisma,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+frequency_based_agent,frequency_based,furniture,chaise,chaise,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,creatividad,creatividad,False,True,False,False,,,
+neutral_agent,neutral,animal,carpa,carpa,False,True,False,False,,,
+neutral_agent,neutral,body part,codos,codos,False,True,False,False,,,
+neutral_agent,neutral,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+neutral_agent,neutral,furniture,cuadro,cuadro,False,True,True,True,0.4666666666666666,43.0,0.57
+neutral_agent,neutral,intelligence,cómputo,cómputo,False,True,False,False,,,

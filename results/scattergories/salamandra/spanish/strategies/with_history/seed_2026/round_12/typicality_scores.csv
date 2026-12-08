@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,veloz,veloz,False,True,False,False,,,
+prototypical_agent,prototypical,body part,vagina,vagina,False,True,True,True,0.5266666666666667,62.0,0.37373737373737376
+prototypical_agent,prototypical,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+prototypical_agent,prototypical,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
+prototypical_agent,prototypical,intelligence,ventana,ventana,False,True,False,False,,,
+peripheral_agent,peripheral,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+peripheral_agent,peripheral,body part,vértebra,vértebra,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,vestir,vestir,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,ventana,ventana,False,True,True,True,0.20000000000000004,87.0,0.135
+peripheral_agent,peripheral,intelligence,viñetas,viñetas,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+frequency_based_agent,frequency_based,body part,válvula,válvula,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,vendaje,vendaje,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
+frequency_based_agent,frequency_based,intelligence,vaca,vaca,False,True,False,False,,,
+neutral_agent,neutral,animal,vertebrado,vertebrado,False,True,False,False,,,
+neutral_agent,neutral,body part,vértebra,vértebra,False,True,False,False,,,
+neutral_agent,neutral,clothing,vestir,vestir,False,True,False,False,,,
+neutral_agent,neutral,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
+neutral_agent,neutral,intelligence,victoria,victoria,False,True,False,False,,,
