@@ -213,14 +213,21 @@ experiment, and an experiment without results is skipped with a warning. The
 table of each experiment goes to `results/<experiment>/evaluation.csv`.
 
 The evaluations of `rating` and `pairwise` parse every raw answer again and
-count three statuses. An `exact` answer consists of a valid value. A
+count four statuses. An `exact` answer consists of a valid value. A
 `first_line` answer holds a valid value on its first line only, followed by
-other text such as an explanation, which the strict parser rejects. An
-`invalid` answer holds no valid value on its first line, so the model made a
-generation error, such as a refusal. Every model keeps its exact answers.
+other text such as an explanation, which the strict parser rejects. A
+`framed` answer holds a valid value inside a frame of its model. A frame is a
+regular expression that matches the start of the first line. An `invalid` answer
+holds no valid value in any of these forms, so the model made a generation
+error, such as a refusal. Every model keeps its exact answers.
 The models of the parameter `first_line_models` also keep their first-line
-answers. Its default lists only Llama, which follows its ratings with an
-explanation.
+answers. Its default lists Llama and EuroLLM, which follow their answers with
+an explanation. Both evaluations also keep the framed answers of the models of
+the parameter `answer_frames`. In the rating evaluation, its default lists
+only EuroLLM, which answers in Spanish `**Respuesta: 5**`. In the pairwise
+evaluation, its default lists only Salamandra, which answers in Spanish
+`La respuesta correcta es "B".`, in German `B = <member>`, and in English
+sometimes `Answer: B`.
 
 For `rating` and `fill_gap`, the evaluation reports the Pearson and Spearman
 correlations with their p-values, for every setting or template. It correlates
@@ -254,6 +261,20 @@ members with norms in all three languages. These members fall in 3
 categories, too few to estimate a category variance, so this fit uses a fixed
 intercept per category.
 The table goes to `results/mixed_effects/evaluation.csv`.
+
+The evaluation `per_category` correlates the same scores with the norms
+within every category of every model and language. A category counts when at
+least 5 of its members have a score and a norm. A category whose scores are
+all equal, as when a model gives every member the same rating, has no
+correlation. It counts among the categories but not in the statistics of the
+correlations.
+
+The correlation of every category goes to
+`results/per_category/evaluation_by_category.csv`. The table
+`results/per_category/evaluation.csv` has one row per experiment, model and
+language. It reports the number of categories, the median, quartiles, minimum
+and maximum of their correlations, and the share of categories with
+`p < 0.05`.
 
 The evaluation `neurons` writes four tables into `results/neurons`. Only the
 members with a word frequency count. The table `selection.csv` reports, per

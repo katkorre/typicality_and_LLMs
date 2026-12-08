@@ -2,6 +2,7 @@ from cinnamon.configuration import Configuration, Param
 from cinnamon.registry import RegistrationKey, register_class, register_method
 
 from configurations.base import (
+    CATEGORY_EVALUATION,
     FILL_GAP_EVALUATION,
     MIXED_EFFECTS_EVALUATION,
     NEURONS_EVALUATION,
@@ -37,10 +38,16 @@ class CorrelationConfig(EvaluationConfig):
 )
 class ParsedCorrelationConfig(CorrelationConfig):
     first_line_models: list[str] = Param(
-        ["llama"],
+        ["llama", "eurollm"],
         description="Models whose answers also count when only their first line "
         "parses, since these models follow a valid answer with an explanation. "
         "The answers of the other models count only when they parse whole.",
+    )
+    answer_frames: dict[str, list[str]] = Param(
+        {"eurollm": [r"\**Respuesta:\**\s*(\S+)"]},
+        description="Regular expressions, per model, that match the start of the "
+        "first line of an answer, with the value in their first group. EuroLLM "
+        "often answers in Spanish '**Respuesta: 5**' or '**Respuesta:** 0.8'.",
     )
 
 
@@ -59,6 +66,19 @@ class PairwiseEvaluationConfig(ParsedCorrelationConfig):
         "member of strength 1, so that a member that wins or loses every pair "
         "keeps a finite strength.",
     )
+    answer_frames: dict[str, list[str]] = Param(
+        {
+            "salamandra": [
+                r"La respuesta correcta es (\S+)",
+                r"Answer: (\S+)",
+                r"(\S+) = ",
+            ]
+        },
+        description="Regular expressions, per model, that match the start of the "
+        "first line of an answer, with the choice in their first group. "
+        "Salamandra answers in Spanish 'La respuesta correcta es \"B\".', in "
+        "German 'B = <member>', and in English sometimes 'Answer: B'.",
+    )
 
 
 @register_class(
@@ -72,15 +92,7 @@ class ScattergoriesEvaluationConfig(EvaluationConfig):
     )
 
 
-@register_class(
-    key=MIXED_EFFECTS_EVALUATION,
-    component="components.evaluation.MixedEffectsEvaluation",
-)
-class MixedEffectsConfig(EvaluationConfig):
-    dataset_path: str = Param(
-        "../data/typicalities_dataset.csv",
-        description="CSV file with the category members and their human typicality.",
-    )
+class SelectedScoresConfig(EvaluationConfig):
     evaluations: dict[str, RegistrationKey] = Param(
         {
             "rating": RATING_EVALUATION,
@@ -97,7 +109,31 @@ class MixedEffectsConfig(EvaluationConfig):
             "fill_gap": ["generic", "logprob"],
         },
         description="The setting and the score of each experiment that the "
-        "mixed models fit, as named in its evaluation.csv.",
+        "evaluation compares with the norms, as named in its evaluation.csv.",
+    )
+
+
+@register_class(
+    key=MIXED_EFFECTS_EVALUATION,
+    component="components.evaluation.MixedEffectsEvaluation",
+)
+class MixedEffectsConfig(SelectedScoresConfig):
+    dataset_path: str = Param(
+        "../data/typicalities_dataset.csv",
+        description="CSV file with the category members and their human typicality.",
+    )
+
+
+@register_class(
+    key=CATEGORY_EVALUATION,
+    component="components.evaluation.CategoryEvaluation",
+)
+class CategoryEvaluationConfig(SelectedScoresConfig):
+    min_members: int = Param(
+        5,
+        ge=3,
+        description="Fewest members with a score and a norm for a category to "
+        "have a correlation.",
     )
 
 

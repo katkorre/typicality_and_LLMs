@@ -17,7 +17,7 @@ from components.evaluation import (
     mixed_effects,
     rank_biserial,
 )
-from configurations.base import MIXED_EFFECTS_EVALUATION
+from configurations.base import CATEGORY_EVALUATION, MIXED_EFFECTS_EVALUATION
 from utility.dataset import load_members, typicality_column
 
 QUARTILES = ["low", "mid_low", "mid_high", "high"]
@@ -28,7 +28,7 @@ RATING = ("likert_7", "continuous", "likert_5", "yes_no")
 def agreement(df, setting, score=None):
     """Return the agreement of the first score, or of ``score``, of ``setting``."""
     evaluation = (
-        RatingEvaluation("unused", QUARTILES, [])
+        RatingEvaluation("unused", QUARTILES, [], {})
         if setting in RATING
         else FillGapEvaluation("unused", QUARTILES)
     )
@@ -119,7 +119,7 @@ def test_evaluation_writes_one_row_per_setting_score_model_and_language(
             directory = tmp_path / "rating" / setting / model / "english"
             directory.mkdir(parents=True)
             results(seed=len(model)).to_csv(directory / "results.csv")
-    RatingEvaluation(str(tmp_path), QUARTILES, []).run()
+    RatingEvaluation(str(tmp_path), QUARTILES, [], {}).run()
     table = pd.read_csv(tmp_path / "rating" / "evaluation.csv")
     assert table[["setting", "score", "model"]].values.tolist() == [
         ["likert_7", "rating", "gemma"],
@@ -135,21 +135,24 @@ def test_evaluation_writes_one_row_per_setting_score_model_and_language(
 def test_only_first_line_models_keep_answers_followed_by_an_explanation(tmp_path):
     """The evaluation parses the raw answers again: every model keeps its exact
     answers, a first-line model also keeps an answer followed by an explanation,
-    and the row counts the answers of each parse status."""
+    a model with frames keeps an answer inside a frame, and the row counts the
+    answers of each parse status."""
     df = results()
     df["rating"] = math.nan
     df.loc[:9, "response"] = df.loc[:9, "response"] + "\n\nThis rating is based on"
     df.loc[10, "response"] = "No puedo responder a esa pregunta."
+    df.loc[11, "response"] = "**Respuesta: " + df.loc[11, "response"] + "**"
     for model in ("gemma", "llama"):
         directory = tmp_path / "rating" / "likert_7" / model / "english"
         directory.mkdir(parents=True)
         df.to_csv(directory / "results.csv")
-    RatingEvaluation(str(tmp_path), QUARTILES, ["llama"]).run()
+    frames = {"llama": [r"\**Respuesta:\**\s*(\S+)"]}
+    RatingEvaluation(str(tmp_path), QUARTILES, ["llama"], frames).run()
     table = pd.read_csv(tmp_path / "rating" / "evaluation.csv").set_index("model")
-    counts = ["exact", "first_line", "invalid"]
-    assert table.loc["gemma", counts].tolist() == [29, 10, 1]
-    assert table.loc["llama", counts].tolist() == [29, 10, 1]
-    assert (table.loc["gemma", "n"], table.loc["llama", "n"]) == (29, 39)
+    counts = ["exact", "first_line", "framed", "invalid"]
+    assert table.loc["gemma", counts].tolist() == [28, 10, 0, 2]
+    assert table.loc["llama", counts].tolist() == [28, 10, 1, 1]
+    assert (table.loc["gemma", "n"], table.loc["llama", "n"]) == (28, 39)
 
 
 def test_too_few_scores_report_only_their_number():
@@ -230,7 +233,8 @@ def test_rank_biserial_is_one_when_every_produced_member_is_more_typical():
 
 def test_pairwise_correlates_the_strengths_and_counts_the_pairs(tmp_path):
     """Pairwise correlates the Bradley-Terry strength with the norms, ignores pairs
-    without a winner, and reports the share of pairs that A wins."""
+    without a winner, keeps a choice inside a frame of its model, and reports the
+    share of pairs that A wins."""
     from utility.dataset import load_members
 
     members = load_members(DATASET, "english", limit=2)
@@ -244,18 +248,20 @@ def test_pairwise_correlates_the_strengths_and_counts_the_pairs(tmp_path):
                 response = "A" if winner == a else "B\n\nBecause"
                 rows.append((row_a, row_b, category, a, b, winner, response))
     rows[0] = rows[0][:5] + (None, "?")
+    rows[1] = rows[1][:6] + (f"Answer: {rows[1][6][0]}",)
     directory = tmp_path / "pairwise" / "llama" / "english"
     directory.mkdir(parents=True)
     columns = ["row_a", "row_b", "category", "item_a", "item_b", "winner", "response"]
     pd.DataFrame(rows, columns=columns).to_csv(directory / "results.csv", index=False)
 
-    PairwiseEvaluation(str(tmp_path), QUARTILES, DATASET, 1.0, ["llama"]).run()
+    frames = {"llama": [r"Answer: (\S+)"]}
+    PairwiseEvaluation(str(tmp_path), QUARTILES, DATASET, 1.0, ["llama"], frames).run()
     table = pd.read_csv(tmp_path / "pairwise" / "evaluation.csv")
     assert table["score"].tolist() == ["bradley_terry", "bradley_terry_position"]
     row = table.iloc[0]
-    first_line = sum(response.startswith("B") for *_, response in rows)
+    first_line = sum(response.startswith("B\n") for *_, response in rows)
     assert row["pairs"] == len(rows)
-    assert (row["first_line"], row["invalid"]) == (first_line, 1)
+    assert (row["first_line"], row["framed"], row["invalid"]) == (first_line, 1, 1)
     assert row["n"] == members["typ_en"].notna().sum()
     assert row["spearman_r"] > 0.95
     answered = pd.DataFrame(rows[1:], columns=columns)
@@ -415,6 +421,39 @@ def test_mixed_effects_evaluation_fits_every_member_and_the_shared_ones(tmp_path
     assert shared < all_members
     assert table["category_intercepts"].tolist() == ["random", "fixed"]
     assert (table[["slope_english", "slope_german", "slope_spanish"]] > 0).all().all()
+
+
+def test_category_evaluation_correlates_within_every_category(tmp_path):
+    """The evaluation correlates the selected score with the norms within every
+    category with enough members, and a category with a single rating counts
+    among the categories but has no correlation."""
+    df = load_members(DATASET, "english")
+    human = df["typ_en"]
+    rating = np.clip(np.round(1 + 6 * human), 1, 7)
+    first = df["concept"].iloc[0]
+    rating[df["concept"] == first] = 4
+    df = df.assign(rating=rating, response=[f"{r:.0f}" for r in rating])
+    directory = tmp_path / "rating" / "likert_7" / "llama" / "english"
+    directory.mkdir(parents=True)
+    df.to_csv(directory / "results.csv")
+    Registry.from_key(CATEGORY_EVALUATION, results_dir=str(tmp_path)).run()
+    by_category = pd.read_csv(
+        tmp_path / "per_category" / "evaluation_by_category.csv"
+    ).set_index("category")
+    sizes = df.groupby("concept").size()
+    assert set(by_category.index) == set(sizes[sizes >= 5].index)
+    assert math.isnan(by_category.loc[first, "spearman_r"])
+    second = by_category.drop(first).index[0]
+    members = df[df["concept"] == second]
+    expected = spearmanr(members["rating"], members["typ_en"]).statistic
+    assert by_category.loc[second, "spearman_r"] == pytest.approx(expected)
+    row = pd.read_csv(tmp_path / "per_category" / "evaluation.csv").iloc[0]
+    correlations = by_category["spearman_r"]
+    assert row["categories"] == len(by_category)
+    assert row["median"] == pytest.approx(correlations.median())
+    assert row["significant"] == pytest.approx(
+        (by_category["spearman_p"] < 0.05).sum() / len(by_category)
+    )
 
 
 def test_a_group_variance_on_the_boundary_does_not_converge():

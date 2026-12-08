@@ -41,12 +41,14 @@ register one configuration, bound to the component of the experiment. The
 `ScattergoriesConfig` method `default` adds the condition that limits
 `num_rounds` to games with sampling. The module `evaluation` registers one
 key named `evaluation` per experiment, tagged with the experiment, one
-tagged `mixed_effects`, and `NeuronEvaluationConfig` one tagged `neurons`. `CorrelationConfig` registers the key of `fill_gap`
+tagged `mixed_effects`, one tagged `per_category`, and
+`NeuronEvaluationConfig` one tagged `neurons`. `CorrelationConfig` registers the key of `fill_gap`
 through a class method. Its subclass `ParsedCorrelationConfig` registers the
 key of `rating`, and `PairwiseEvaluationConfig` subclasses it.
-`ScattergoriesEvaluationConfig` and `MixedEffectsConfig` subclass
-`EvaluationConfig`. The field `evaluations` of `MixedEffectsConfig` holds the
-keys of the rating, pairwise and fill_gap evaluations.
+`ScattergoriesEvaluationConfig` and `SelectedScoresConfig` subclass
+`EvaluationConfig`, and `MixedEffectsConfig` and `CategoryEvaluationConfig`
+subclass `SelectedScoresConfig`. Its field `evaluations` holds the keys of the
+rating, pairwise and fill_gap evaluations.
 
 ## components.rating
 
@@ -99,10 +101,13 @@ and with the position advantage. The method `strengths` calls
 `bradley_terry`.
 
 `MixedEffectsEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
-`Registry.from_keys` on its `evaluations`, their `members` methods, and
-`mixed_effects` for every model, on all members and on the shared ones. The
-function `mixed_effects` calls the statsmodels functions `mixedlm` and `ols`,
-and the scipy function `chi2.sf`.
+`selected_scores`, and `mixed_effects` for every model, on all members and on
+the shared ones. The function `selected_scores` calls `Registry.from_keys` on
+the `evaluations` and their `members` methods. The function `mixed_effects`
+calls the statsmodels functions `mixedlm` and `ols`, and the scipy function
+`chi2.sf`. `CategoryEvaluation` subclasses `Evaluation`. Its method `evaluate`
+calls `selected_scores` and the scipy function `spearmanr` for every
+category.
 
 `NeuronEvaluation` subclasses `Evaluation` and writes four tables in `run`,
 which calls `NeuronEvaluation.tables`. The method `tables` calls

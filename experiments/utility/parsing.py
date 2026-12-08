@@ -1,7 +1,7 @@
 """Parsers that read the answer out of a model output."""
 
 import re
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from typing import Any
 
 # One to three words. A word starts with a letter or digit and may hold
@@ -40,25 +40,39 @@ def parse_number(text: str, low: float, high: float) -> float | None:
     return number if low <= number <= high else None
 
 
-#: How an answer parses: as a whole, on its first line only, or not at all.
-PARSE_STATUSES = ("exact", "first_line", "invalid")
+#: How an answer parses: as a whole, on its first line only, inside a frame of
+#: its model, or not at all.
+PARSE_STATUSES = ("exact", "first_line", "framed", "invalid")
 
 
-def parse_answer(text: str, parse: Callable[[str], Any]) -> tuple[Any, str]:
+def parse_answer(
+    text: str, parse: Callable[[str], Any], frames: Iterable[str] = ()
+) -> tuple[Any, str]:
     """Return the value that ``parse`` reads from ``text`` and its status.
 
     The status is ``exact`` when the whole text parses. It is ``first_line``
     when only the first line parses, as when a model follows its answer with
     an explanation on later lines. The strict parsers reject such an answer
-    although it holds a valid value. Otherwise the status is ``invalid`` and
-    the value is None, since the model gave no valid answer.
+    although it holds a valid value. It is ``framed`` when a regular
+    expression of ``frames`` matches the start of the first line and its first
+    group parses, as when a model writes ``The answer is "A".`` Otherwise the
+    status is ``invalid`` and the value is None, since the model gave no valid
+    answer.
     """
     value = parse(text)
     if value is not None:
         return value, "exact"
     lines = text.strip().splitlines()
-    value = parse(lines[0]) if lines else None
-    return (value, "invalid") if value is None else (value, "first_line")
+    first = lines[0] if lines else ""
+    value = parse(first) if lines else None
+    if value is not None:
+        return value, "first_line"
+    for frame in frames:
+        match = re.match(frame, first)
+        value = parse(match.group(1)) if match else None
+        if value is not None:
+            return value, "framed"
+    return None, "invalid"
 
 
 def normalize_word(token: str) -> str:
