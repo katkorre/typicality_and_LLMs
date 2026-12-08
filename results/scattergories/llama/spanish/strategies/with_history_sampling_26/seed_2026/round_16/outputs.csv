@@ -1,21 +1,24 @@
 agent,category,output
-prototypical_agent,animal,Panda
-prototypical_agent,body part,Pulmón
-prototypical_agent,clothing,Pantalón.
-prototypical_agent,furniture,Puntero
+prototypical_agent,animal,pájaro
+prototypical_agent,body part,Piel
+prototypical_agent,clothing,Pijama
+prototypical_agent,furniture,Plegadera.
 prototypical_agent,intelligence,Psicólogo
-peripheral_agent,animal,Pululador
-peripheral_agent,body part,Pulmón
-peripheral_agent,clothing,Periagua
-peripheral_agent,furniture,Pedestal
-peripheral_agent,intelligence,Precisión.
-frequency_based_agent,animal,pescado
-frequency_based_agent,body part,Pómulo
-frequency_based_agent,clothing,Pantalón
-frequency_based_agent,furniture,Portal
-frequency_based_agent,intelligence,Psicómetro
-neutral_agent,animal,Pájaro.
-neutral_agent,body part,Pulgares
-neutral_agent,clothing,Polvo
-neutral_agent,furniture,Pregón
-neutral_agent,intelligence,Política
+peripheral_agent,animal,Pollito
+peripheral_agent,body part,Pterígio
+peripheral_agent,clothing,Perián
+peripheral_agent,furniture,pestanas
+peripheral_agent,intelligence,psicoanálisis
+frequency_based_agent,animal,pájaro
+frequency_based_agent,body part,Pecho
+frequency_based_agent,clothing,"Paraguas no es una ropa.
+Pantalón ya ha sido usado.
+Polo ya ha sido usado.
+Peruana ya ha sido"
+frequency_based_agent,furniture,Piso.
+frequency_based_agent,intelligence,psicólogo
+neutral_agent,animal,puma
+neutral_agent,body part,Pecho
+neutral_agent,clothing,Pijama
+neutral_agent,furniture,Pizarrón
+neutral_agent,intelligence,psicofísica

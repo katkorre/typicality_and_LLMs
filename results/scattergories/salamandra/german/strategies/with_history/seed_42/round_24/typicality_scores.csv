@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jaguar,jaguar,False,True,False,False,,,
+prototypical_agent,prototypical,bird,jäger,jäger,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jacke,jacke,False,True,True,True,0.9500000000000001,3.0,0.974025974025974
+prototypical_agent,prototypical,fruit,jelly-frucht,jelly-frucht,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,jalousie,jalousie,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,jalaphon,jalaphon,False,True,False,False,,,
+prototypical_agent,prototypical,profession,justizjurist,justizjurist,False,True,False,False,,,
+prototypical_agent,prototypical,sport,judoka,judoka,False,True,False,False,,,
+prototypical_agent,prototypical,tool,justierschraube,justierschraube,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,jalapeno,jalapeno,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,jaguar,jaguar,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jaguar,jaguar,False,True,False,False,,,
+peripheral_agent,peripheral,bird,junge,junge,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,jackett,jackett,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,jogurt,jogurt,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,jalousie,jalousie,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,jugeon,jugeon,False,True,False,False,,,
+peripheral_agent,peripheral,profession,jurist,jurist,False,True,True,True,0.8333333333333334,19.0,0.8989637305699482
+peripheral_agent,peripheral,sport,judo,judo,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+peripheral_agent,peripheral,tool,jubiläumskiste,jubiläumskiste,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,jamie,jamie,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,jetzt,jetzt,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,jaguar,jaguar,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,jäger,jäger,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jacke,jacke,False,True,True,True,0.9500000000000001,3.0,0.974025974025974
+frequency_based_agent,frequency_based,fruit,jojoba,jojoba,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,jalousie,jalousie,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,jongleurin,jongleurin,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,journalist,journalist,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+frequency_based_agent,frequency_based,sport,judo,judo,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+frequency_based_agent,frequency_based,tool,jalousie,jalousie,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,joghurt,joghurt,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,jalousie,jalousie,False,True,False,False,,,
+neutral_agent,neutral,animal,jaguar,jaguar,False,True,False,False,,,
+neutral_agent,neutral,bird,jäger,jäger,False,True,False,False,,,
+neutral_agent,neutral,clothing,jacke,jacke,False,True,True,True,0.9500000000000001,3.0,0.974025974025974
+neutral_agent,neutral,fruit,joghurt,joghurt,False,True,False,False,,,
+neutral_agent,neutral,furniture,jalousie,jalousie,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,jukebox,jukebox,False,True,False,False,,,
+neutral_agent,neutral,profession,jurist,jurist,False,True,True,True,0.8333333333333334,19.0,0.8989637305699482
+neutral_agent,neutral,sport,judo,judo,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+neutral_agent,neutral,tool,jedermann,jedermann,False,True,False,False,,,
+neutral_agent,neutral,vegetable,jalapeno,jalapeno,False,True,False,False,,,
+neutral_agent,neutral,vehicle,jaguar,jaguar,False,True,False,False,,,

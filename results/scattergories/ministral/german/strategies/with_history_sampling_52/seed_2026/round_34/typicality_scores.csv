@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,löwin,löwin,False,True,False,False,,,
+prototypical_agent,prototypical,bird,lori,lori,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+prototypical_agent,prototypical,fruit,limette,limette,False,True,True,True,0.6166666666666667,31.0,0.2857142857142857
+prototypical_agent,prototypical,furniture,laden,laden,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,laute,laute,False,True,False,False,,,
+prototypical_agent,prototypical,profession,landespolizist,landespolizist,False,True,False,False,,,
+prototypical_agent,prototypical,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+prototypical_agent,prototypical,tool,lochsäge,lochsäge,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,lauchbohnen,lauchbohnen,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,laderaum,laderaum,False,True,False,False,,,
+peripheral_agent,peripheral,animal,lurchexperte,lurchexperte,False,True,False,False,,,
+peripheral_agent,peripheral,bird,lori,lori,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,latzmannl,latzmannl,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,litschi,litschi,False,True,True,True,0.5350877192982456,36.0,0.16666666666666666
+peripheral_agent,peripheral,furniture,labortisch,labortisch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,lautengitarre,lautengitarre,False,True,False,False,,,
+peripheral_agent,peripheral,profession,lichtdesignerin,lichtdesignerin,False,True,False,False,,,
+peripheral_agent,peripheral,sport,luge,luge,False,True,False,False,,,
+peripheral_agent,peripheral,tool,laufbrug,laufbrug,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,litschi,litschi,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,liegestuhl,liegestuhl,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,lachs,lachs,False,True,True,True,0.6578947368421052,77.0,0.30275229357798167
+frequency_based_agent,frequency_based,bird,lori,lori,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+frequency_based_agent,frequency_based,fruit,lemonade,lemonade,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,lounge,lounge,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,laute,laute,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,lebensberaterin,lebensberaterin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,lacrosse,lacrosse,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,löffelzange,löffelzange,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,lauch,lauch,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,lancia,lancia,False,True,False,False,,,
+neutral_agent,neutral,animal,loris,loris,False,True,False,False,,,
+neutral_agent,neutral,bird,lori,lori,False,True,False,False,,,
+neutral_agent,neutral,clothing,lederjacke,lederjacke,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+neutral_agent,neutral,fruit,limette,limette,False,True,True,True,0.6166666666666667,31.0,0.2857142857142857
+neutral_agent,neutral,furniture,liegengelegenheit,liegengelegenheit,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,laute,laute,False,True,False,False,,,
+neutral_agent,neutral,profession,lkw-fahrer,lkw-fahrer,False,True,False,False,,,
+neutral_agent,neutral,sport,luge,luge,False,True,False,False,,,
+neutral_agent,neutral,tool,lanze,lanze,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lauchzwiebel,lauchzwiebel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,laufmaschine,laufmaschine,False,True,False,False,,,

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+prototypical_agent,prototypical,body part,corazón,corazón,False,True,True,True,0.7266666666666667,30.0,0.6919191919191919
+prototypical_agent,prototypical,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+prototypical_agent,prototypical,furniture,cofre,cofre,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,cognición,cognición,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+peripheral_agent,peripheral,body part,clávula,clávula,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,calzoncillo,calzoncillo,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,capazo,capazo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,coeficiente,coeficiente,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cabra,cabra,False,True,True,True,0.7200000000000001,38.0,0.63
+frequency_based_agent,frequency_based,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+frequency_based_agent,frequency_based,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+frequency_based_agent,frequency_based,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+frequency_based_agent,frequency_based,intelligence,cálculo,cálculo,False,True,False,False,,,
+neutral_agent,neutral,animal,camello,camello,False,True,True,True,0.5333333333333333,64.0,0.36
+neutral_agent,neutral,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283
+neutral_agent,neutral,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+neutral_agent,neutral,furniture,cofre,cofre,False,True,False,False,,,
+neutral_agent,neutral,intelligence,coherencia,coherencia,False,True,False,False,,,

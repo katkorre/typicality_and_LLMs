@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "german",
+    "limit": null,
+    "setting": "continuous",
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "model": "qwen",
+    "seeded": true,
+    "model_name": "Qwen/Qwen3.5-9B",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForImageTextToText",
+    "tokenizer_options": {},
+    "chat_template_options": {
+      "enable_thinking": false
+    },
+    "fixed_date": null,
+    "prompt": "Sie sind Experte für kognitive Psychologie.\nBewerten Sie, wie typisch das Element „{member}“ für die Kategorie „{category}“ ist.\nAntworten Sie NUR mit einer einzigen Zahl zwischen 0 und 1, wobei 0 „überhaupt nicht typisch“ und 1 „äußerst typisch“ bedeutet.",
+    "category_names": {
+      "animal": "Tier",
+      "bird": "Vogel",
+      "clothing": "Kleidung",
+      "fruit": "Obst",
+      "furniture": "Möbel",
+      "musical instrument": "Musikinstrument",
+      "profession": "Beruf",
+      "sport": "Sportart",
+      "tool": "Werkzeug",
+      "vegetable": "Gemüse",
+      "vehicle": "Fahrzeug"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-04T21:50:29+00:00",
+      "overwrite": false
+    }
+  ]
+}

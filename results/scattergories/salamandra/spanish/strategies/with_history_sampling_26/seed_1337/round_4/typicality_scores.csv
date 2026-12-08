@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+prototypical_agent,prototypical,body part,pulmón,pulmón,False,True,True,True,0.56,55.0,0.45454545454545453
+prototypical_agent,prototypical,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+prototypical_agent,prototypical,furniture,perchero,perchero,False,True,True,True,0.47333333333333333,42.0,0.59
+prototypical_agent,prototypical,intelligence,programa,programa,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+peripheral_agent,peripheral,body part,pulmón,pulmón,False,True,True,True,0.56,55.0,0.45454545454545453
+peripheral_agent,peripheral,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+peripheral_agent,peripheral,furniture,pedestal,pedestal,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,programa,programa,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pez,pez,False,True,True,True,0.7533333333333333,33.0,0.675
+frequency_based_agent,frequency_based,body part,pez espina,pez espina,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,paraguas,paraguas,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,pared,pared,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,programa,programa,False,True,False,False,,,
+neutral_agent,neutral,animal,paloma,paloma,False,True,True,True,0.7733333333333333,27.0,0.735
+neutral_agent,neutral,body part,pez,pez,False,True,False,False,,,
+neutral_agent,neutral,clothing,punto rojo,punto rojo,False,True,False,False,,,
+neutral_agent,neutral,furniture,percha,percha,False,True,True,True,0.2933333333333333,76.0,0.25
+neutral_agent,neutral,intelligence,psicología,psicología,False,True,False,False,,,

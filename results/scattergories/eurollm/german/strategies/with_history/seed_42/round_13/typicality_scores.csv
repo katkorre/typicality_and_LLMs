@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,otter,otter,False,True,False,False,,,
+prototypical_agent,prototypical,bird,ochsenfrosch,ochsenfrosch,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,ofenpullover,ofenpullover,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+prototypical_agent,prototypical,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+prototypical_agent,prototypical,profession,offizier,offizier,False,True,True,True,0.5583333333333333,152.0,0.21761658031088082
+prototypical_agent,prototypical,sport,olympia-olympiade,olympia-olympiade,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,okra,okra,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
+peripheral_agent,peripheral,animal,orca,orca,False,True,False,False,,,
+peripheral_agent,peripheral,bird,orpheus,orpheus,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ofenpullover,ofenpullover,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+peripheral_agent,peripheral,furniture,ofen,ofen,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+peripheral_agent,peripheral,profession,operateur,operateur,False,True,False,False,,,
+peripheral_agent,peripheral,sport,obstbäume-mittelstreich,obstbäume-mittelstreich,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,obstsalat,obstsalat,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
+frequency_based_agent,frequency_based,animal,ochse,ochse,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,ochsenfrosch,ochsenfrosch,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,ofenpullover,ofenpullover,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+frequency_based_agent,frequency_based,furniture,sofa,sofa,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+frequency_based_agent,frequency_based,profession,offizier,offizier,False,True,True,True,0.5583333333333333,152.0,0.21761658031088082
+frequency_based_agent,frequency_based,sport,olympiade,olympiade,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,okra,okra,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,oldtimer,oldtimer,False,True,False,False,,,
+neutral_agent,neutral,animal,ozelot,ozelot,False,True,False,False,,,
+neutral_agent,neutral,bird,ostertaube,ostertaube,False,True,False,False,,,
+neutral_agent,neutral,clothing,ofenpullover,ofenpullover,False,True,False,False,,,
+neutral_agent,neutral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+neutral_agent,neutral,furniture,sofa,sofa,False,False,True,False,,,
+neutral_agent,neutral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+neutral_agent,neutral,profession,operator,operator,False,True,False,False,,,
+neutral_agent,neutral,sport,orientierungslauf,orientierungslauf,False,True,False,False,,,
+neutral_agent,neutral,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+neutral_agent,neutral,vegetable,okra,okra,False,True,False,False,,,
+neutral_agent,neutral,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727

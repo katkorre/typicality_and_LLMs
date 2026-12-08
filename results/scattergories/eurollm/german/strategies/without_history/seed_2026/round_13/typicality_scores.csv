@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,meeressäuger,meeressäuger,False,True,False,False,,,
+prototypical_agent,prototypical,bird,mauser,mauser,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+prototypical_agent,prototypical,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+prototypical_agent,prototypical,furniture,möbelstück,möbelstück,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+prototypical_agent,prototypical,profession,maler,maler,False,True,True,True,0.8666666666666667,12.0,0.9404145077720207
+prototypical_agent,prototypical,sport,marathonlauf,marathonlauf,False,True,True,True,0.7999999999999999,17.0,0.826530612244898
+prototypical_agent,prototypical,tool,messer,messer,False,True,True,True,0.7647058823529411,14.0,0.7450980392156863
+prototypical_agent,prototypical,vegetable,möhre,möhre,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+peripheral_agent,peripheral,animal,maus,maus,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+peripheral_agent,peripheral,bird,maus,maus,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+peripheral_agent,peripheral,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+peripheral_agent,peripheral,furniture,mantelschrank,mantelschrank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,maracas,maracas,False,True,False,False,,,
+peripheral_agent,peripheral,profession,marktfahrer,marktfahrer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,mini-moto,mini-moto,False,True,False,False,,,
+peripheral_agent,peripheral,tool,magnetschraubendreher,magnetschraubendreher,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,mangold,mangold,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+frequency_based_agent,frequency_based,animal,meeressäugetier,meeressäugetier,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,meise,meise,False,True,True,True,0.975,1.0,1.0
+frequency_based_agent,frequency_based,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+frequency_based_agent,frequency_based,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+frequency_based_agent,frequency_based,furniture,schrank,schrank,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+frequency_based_agent,frequency_based,profession,mediziner,mediziner,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,marathon,marathon,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,messer,messer,False,True,True,True,0.7647058823529411,14.0,0.7450980392156863
+frequency_based_agent,frequency_based,vegetable,möhre,möhre,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,moped,moped,False,True,True,True,0.7833333333333333,15.0,0.6704545454545454
+neutral_agent,neutral,animal,maus,maus,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+neutral_agent,neutral,bird,mauserling,mauserling,False,True,False,False,,,
+neutral_agent,neutral,clothing,mantel,mantel,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+neutral_agent,neutral,fruit,mango,mango,False,True,True,True,0.7583333333333333,28.0,0.35714285714285715
+neutral_agent,neutral,furniture,matratze,matratze,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,mandoline,mandoline,False,True,True,True,0.5583333333333333,28.0,0.3125
+neutral_agent,neutral,profession,maler,maler,False,True,True,True,0.8666666666666667,12.0,0.9404145077720207
+neutral_agent,neutral,sport,malerienboxen,malerienboxen,False,True,False,False,,,
+neutral_agent,neutral,tool,meisel,meisel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,möhre,möhre,False,True,False,False,,,
+neutral_agent,neutral,vehicle,motorschiff,motorschiff,False,True,False,False,,,

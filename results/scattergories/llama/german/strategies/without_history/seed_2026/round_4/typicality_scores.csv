@@ -1,7 +1,7 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,dachs,dachs,False,True,True,True,0.6916666666666668,63.0,0.43119266055045874
 prototypical_agent,prototypical,bird,dohle,dohle,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,hemd,hemd,False,False,True,False,,,
+prototypical_agent,prototypical,clothing,dress,dress,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
 prototypical_agent,prototypical,furniture,dreieckssofa,dreieckssofa,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,drehleier,drehleier,False,True,False,False,,,
@@ -12,12 +12,12 @@ prototypical_agent,prototypical,vegetable,dill,dill,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,dampflok,dampflok,False,True,False,False,,,
 peripheral_agent,peripheral,animal,delfin,delfin,False,True,False,False,,,
 peripheral_agent,peripheral,bird,drossel,drossel,False,True,True,True,0.8611111111111112,15.0,0.7941176470588235
-peripheral_agent,peripheral,clothing,dornenmantel,dornenmantel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,diadem,diadem,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
 peripheral_agent,peripheral,furniture,dachbrett,dachbrett,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,drehleier,drehleier,False,True,False,False,,,
 peripheral_agent,peripheral,profession,diplomat,diplomat,False,True,False,False,,,
-peripheral_agent,peripheral,sport,dart,dart,False,True,True,True,0.28125,91.0,0.08163265306122448
+peripheral_agent,peripheral,sport,dreikampf,dreikampf,False,True,False,False,,,
 peripheral_agent,peripheral,tool,dynamo,dynamo,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,dill,dill,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,draisine,draisine,False,True,True,True,0.2333333333333334,41.0,0.09090909090909091
@@ -28,7 +28,7 @@ frequency_based_agent,frequency_based,fruit,dattel,dattel,False,True,True,True,0
 frequency_based_agent,frequency_based,furniture,dachsofa,dachsofa,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,drehleier,drehleier,False,True,False,False,,,
 frequency_based_agent,frequency_based,profession,diplomat,diplomat,False,True,False,False,,,
-frequency_based_agent,frequency_based,sport,dartschuetzen,dartschuetzen,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,darts,darts,False,True,False,False,,,
 frequency_based_agent,frequency_based,tool,drehschraube,drehschraube,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,dill,dill,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,diesel,diesel,False,True,False,False,,,

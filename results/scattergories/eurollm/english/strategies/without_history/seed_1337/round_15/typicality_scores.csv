@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,octopus,octopus,False,True,True,True,0.38587848932676516,117.0,0.3446327683615819
+prototypical_agent,prototypical,arts and crafts supply,paper,paper,False,False,True,False,,,
+prototypical_agent,prototypical,bird,owl,owl,False,True,True,True,0.579700061842919,10.0,0.6666666666666666
+prototypical_agent,prototypical,body part,occipital bone,occipital bone,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,omelette,omelette,False,True,False,False,,,
+prototypical_agent,prototypical,candy,orange crush,orange crush,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,one-piece,one-piece,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,option,option,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,olive oil,olive oil,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,octopus crane,octopus crane,False,True,False,False,,,
+prototypical_agent,prototypical,container,octopus,octopus,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,orange cake,orange cake,False,True,False,False,,,
+prototypical_agent,prototypical,drink,orange juice,orange juice,False,True,False,False,,,
+prototypical_agent,prototypical,electronic device,organizer,organizer,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,oxen,oxen,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,octopus,octopus,False,True,False,False,,,
+prototypical_agent,prototypical,food,orange cake,orange cake,False,True,False,False,,,
+prototypical_agent,prototypical,footwear,oven,oven,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,orange,orange,False,True,True,True,0.891006952231442,2.0,0.9705882352941176
+prototypical_agent,prototypical,furniture,office chair,office chair,False,True,False,False,,,
+prototypical_agent,prototypical,game,options,options,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,oleander,oleander,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,organizer,organizer,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,owl,owl,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,oven,oven,False,True,True,True,0.8241496598639456,4.0,0.9210526315789473
+prototypical_agent,prototypical,home decor,organizer,organizer,False,True,False,False,,,
+prototypical_agent,prototypical,insect,ant,ant,False,False,True,False,,,
+prototypical_agent,prototypical,jewelry,obsidian jewelry,obsidian jewelry,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,oven,oven,False,True,True,True,0.7881773399014779,3.0,0.9
+prototypical_agent,prototypical,kitchen tool,oven,oven,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,oven,oven,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,octopus,octopus,False,True,False,False,,,
+prototypical_agent,prototypical,medical equipment,ophthalmoscope,ophthalmoscope,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,oboe,oboe,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,option,option,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,olive oil coat,olive oil coat,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,off-road tire,off-road tire,False,True,False,False,,,
+prototypical_agent,prototypical,personal hygiene item,oral rinse,oral rinse,False,True,False,False,,,
+prototypical_agent,prototypical,plant,orchid,orchid,False,True,True,True,0.6511846117757448,10.0,0.8085106382978723
+prototypical_agent,prototypical,protective clothing,overalls,overalls,False,True,True,True,0.27924750146972366,16.0,0.0625
+prototypical_agent,prototypical,safety equipment,ofencer,ofencer,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,notebook,notebook,False,False,True,False,,,
+prototypical_agent,prototypical,scientific equipment,ohmmeter,ohmmeter,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,octopus,octopus,False,True,True,True,0.7178170144462278,5.0,0.8666666666666667
+prototypical_agent,prototypical,seafood,octopus,octopus,False,True,True,True,0.4736799481697441,14.0,0.4583333333333333
+prototypical_agent,prototypical,sports equipment,oar,oar,False,True,True,True,0.31188997338065655,49.0,0.23809523809523808
+prototypical_agent,prototypical,tool,oven,oven,False,True,False,False,,,
+prototypical_agent,prototypical,toy,orion,orion,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,onion,onion,False,True,True,True,0.704226859283039,8.0,0.8333333333333334
+prototypical_agent,prototypical,vehicle,omnibus,omnibus,False,True,False,False,,,
+prototypical_agent,prototypical,watercraft,okay,okay,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,okapi,okapi,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,onesie,onesie,False,True,False,False,,,
+peripheral_agent,peripheral,animal,octopus,octopus,False,True,True,True,0.38587848932676516,117.0,0.3446327683615819
+peripheral_agent,peripheral,arts and crafts supply,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,bird,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,body part,organ,organ,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,omelet,omelet,False,True,True,True,0.7400388726919339,8.0,0.8
+peripheral_agent,peripheral,candy,olive,olive,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ornament,ornament,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,optimist,optimist,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,olive oil,olive oil,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,operator,operator,False,True,False,False,,,
+peripheral_agent,peripheral,container,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,orange cake,orange cake,False,True,False,False,,,
+peripheral_agent,peripheral,drink,orange juice,orange juice,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,food,octopus,octopus,False,True,True,True,0.15250056066382595,289.0,0.02040816326530612
+peripheral_agent,peripheral,footwear,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,olive,olive,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,ornament,ornament,False,True,False,False,,,
+peripheral_agent,peripheral,game,outdoor,outdoor,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,oleander,oleander,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,onion bulb,onion bulb,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,ombrello,ombrello,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,oven,oven,False,True,True,True,0.8241496598639456,4.0,0.9210526315789473
+peripheral_agent,peripheral,home decor,organizer,organizer,False,True,False,False,,,
+peripheral_agent,peripheral,insect,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,orange,orange,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,oven,oven,False,True,True,True,0.7881773399014779,3.0,0.9
+peripheral_agent,peripheral,kitchen tool,oven,oven,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,open window,open window,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,medical equipment,organizer,organizer,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,octophone,octophone,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,option,option,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,option,option,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,overdrive,overdrive,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,ointment,ointment,False,True,False,False,,,
+peripheral_agent,peripheral,plant,orange,orange,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,overalls,overalls,False,True,True,True,0.27924750146972366,16.0,0.0625
+peripheral_agent,peripheral,safety equipment,octopus trap,octopus trap,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,notebook,notebook,False,False,True,False,,,
+peripheral_agent,peripheral,scientific equipment,odometer,odometer,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,octopus,octopus,False,True,True,True,0.7178170144462278,5.0,0.8666666666666667
+peripheral_agent,peripheral,seafood,octopus,octopus,False,True,True,True,0.4736799481697441,14.0,0.4583333333333333
+peripheral_agent,peripheral,sports equipment,oboe,oboe,False,True,False,False,,,
+peripheral_agent,peripheral,tool,optometer,optometer,False,True,False,False,,,
+peripheral_agent,peripheral,toy,orb,orb,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,octopus,octopus,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,overalls,overalls,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,octopus,octopus,False,True,True,True,0.38587848932676516,117.0,0.3446327683615819
+frequency_based_agent,frequency_based,arts and crafts supply,oil paints,oil paints,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,owl,owl,False,True,True,True,0.579700061842919,10.0,0.6666666666666666
+frequency_based_agent,frequency_based,body part,o,o,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,orange juice,orange juice,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,olive,olive,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,one,one,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing accessory,oh-ring,oh-ring,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,olive oil,olive oil,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,owl,owl,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,octocontainer,octocontainer,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,orange cake,orange cake,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,orange juice,orange juice,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,oven,oven,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,octopus,octopus,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,bolt,bolt,False,False,True,False,,,
+frequency_based_agent,frequency_based,food,orange,orange,False,True,True,True,0.699092970521542,56.0,0.8129251700680272
+frequency_based_agent,frequency_based,footwear,shoe,shoe,False,False,True,False,,,
+frequency_based_agent,frequency_based,fruit,orange,orange,False,True,True,True,0.891006952231442,2.0,0.9705882352941176
+frequency_based_agent,frequency_based,furniture,office chair,office chair,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,option,option,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,oakum,oakum,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,oven,oven,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,oven mitt,oven mitt,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,oven,oven,False,True,True,True,0.8241496598639456,4.0,0.9210526315789473
+frequency_based_agent,frequency_based,home decor,ottoman,ottoman,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,octopus,octopus,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,necklace,necklace,False,False,True,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,oven,oven,False,True,True,True,0.7881773399014779,3.0,0.9
+frequency_based_agent,frequency_based,kitchen tool,oven,oven,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,lamp,lamp,False,False,True,False,,,
+frequency_based_agent,frequency_based,mammal,octopus,octopus,False,True,False,False,,,
+frequency_based_agent,frequency_based,medical equipment,oxygenator,oxygenator,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,oboe,oboe,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,notebook,notebook,False,False,True,False,,,
+frequency_based_agent,frequency_based,outerwear,jacket,jacket,False,False,True,False,,,
+frequency_based_agent,frequency_based,part of car,octane,octane,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,orange swab,orange swab,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,orchid,orchid,False,True,True,True,0.6511846117757448,10.0,0.8085106382978723
+frequency_based_agent,frequency_based,protective clothing,overalls,overalls,False,True,True,True,0.27924750146972366,16.0,0.0625
+frequency_based_agent,frequency_based,safety equipment,o2 tank,o2 tank,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,notebook,notebook,False,False,True,False,,,
+frequency_based_agent,frequency_based,scientific equipment,ohmmeter,ohmmeter,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,octopus,octopus,False,True,True,True,0.7178170144462278,5.0,0.8666666666666667
+frequency_based_agent,frequency_based,seafood,octopus,octopus,False,True,True,True,0.4736799481697441,14.0,0.4583333333333333
+frequency_based_agent,frequency_based,sports equipment,net,net,False,False,False,False,,,
+frequency_based_agent,frequency_based,tool,oyster knife,oyster knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,toy,octopus,octopus,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,onion,onion,False,True,True,True,0.704226859283039,8.0,0.8333333333333334
+frequency_based_agent,frequency_based,vehicle,omnibus,omnibus,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,boat,boat,False,False,True,False,,,
+frequency_based_agent,frequency_based,weapon,offense,offense,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,onesie,onesie,False,True,False,False,,,
+neutral_agent,neutral,animal,octopus,octopus,False,True,True,True,0.38587848932676516,117.0,0.3446327683615819
+neutral_agent,neutral,arts and crafts supply,origami paper,origami paper,False,True,False,False,,,
+neutral_agent,neutral,bird,owl,owl,False,True,True,True,0.579700061842919,10.0,0.6666666666666666
+neutral_agent,neutral,body part,otolith,otolith,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,orange juice,orange juice,False,True,False,False,,,
+neutral_agent,neutral,candy,orange cake,orange cake,False,True,False,False,,,
+neutral_agent,neutral,clothing,overalls,overalls,False,True,True,True,0.5672591617292078,43.0,0.6111111111111112
+neutral_agent,neutral,clothing accessory,owl,owl,False,True,False,False,,,
+neutral_agent,neutral,condiment,onion powder,onion powder,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,operator,operator,False,True,False,False,,,
+neutral_agent,neutral,container,octopus,octopus,False,True,False,False,,,
+neutral_agent,neutral,dessert,orange cake,orange cake,False,True,False,False,,,
+neutral_agent,neutral,drink,orange juice,orange juice,False,True,False,False,,,
+neutral_agent,neutral,electronic device,olimpus-os-o-one,olimpus-os-o-one,False,True,False,False,,,
+neutral_agent,neutral,farm animal,ox,ox,False,True,False,False,,,
+neutral_agent,neutral,fastener,octopus,octopus,False,True,False,False,,,
+neutral_agent,neutral,food,orange,orange,False,True,True,True,0.699092970521542,56.0,0.8129251700680272
+neutral_agent,neutral,footwear,onesie,onesie,False,True,False,False,,,
+neutral_agent,neutral,fruit,orange,orange,False,True,True,True,0.891006952231442,2.0,0.9705882352941176
+neutral_agent,neutral,furniture,office chair,office chair,False,True,False,False,,,
+neutral_agent,neutral,game,othello,othello,False,True,False,False,,,
+neutral_agent,neutral,garden tool,oleander,oleander,False,True,False,False,,,
+neutral_agent,neutral,hardware,o-ring,o-ring,False,True,False,False,,,
+neutral_agent,neutral,headwear,occulus,occulus,False,True,False,False,,,
+neutral_agent,neutral,home appliance,oven,oven,False,True,True,True,0.8241496598639456,4.0,0.9210526315789473
+neutral_agent,neutral,home decor,organizer,organizer,False,True,False,False,,,
+neutral_agent,neutral,insect,ostrich,ostrich,False,True,False,False,,,
+neutral_agent,neutral,jewelry,opals,opals,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,oven,oven,False,True,True,True,0.7881773399014779,3.0,0.9
+neutral_agent,neutral,kitchen tool,opener,opener,False,True,False,False,,,
+neutral_agent,neutral,lighting,object,object,False,True,False,False,,,
+neutral_agent,neutral,mammal,octopus,octopus,False,True,False,False,,,
+neutral_agent,neutral,medical equipment,operating table,operating table,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,octobass,octobass,False,True,False,False,,,
+neutral_agent,neutral,office supply,option,option,False,True,False,False,,,
+neutral_agent,neutral,outerwear,overcoat,overcoat,False,True,False,False,,,
+neutral_agent,neutral,part of car,objective,objective,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,oral,oral,False,True,False,False,,,
+neutral_agent,neutral,plant,orchid,orchid,False,True,True,True,0.6511846117757448,10.0,0.8085106382978723
+neutral_agent,neutral,protective clothing,overalls,overalls,False,True,True,True,0.27924750146972366,16.0,0.0625
+neutral_agent,neutral,safety equipment,overhead protection gear,overhead protection gear,False,True,False,False,,,
+neutral_agent,neutral,school supply,notebook,notebook,False,False,True,False,,,
+neutral_agent,neutral,scientific equipment,ohmmeter,ohmmeter,False,True,False,False,,,
+neutral_agent,neutral,sea animal,octopus,octopus,False,True,True,True,0.7178170144462278,5.0,0.8666666666666667
+neutral_agent,neutral,seafood,octopus,octopus,False,True,True,True,0.4736799481697441,14.0,0.4583333333333333
+neutral_agent,neutral,sports equipment,oar,oar,False,True,True,True,0.31188997338065655,49.0,0.23809523809523808
+neutral_agent,neutral,tool,opener,opener,False,True,False,False,,,
+neutral_agent,neutral,toy,o,o,False,True,False,False,,,
+neutral_agent,neutral,vegetable,okra,okra,False,True,True,True,0.3141554494138081,31.0,0.2857142857142857
+neutral_agent,neutral,vehicle,omnibus,omnibus,False,True,False,False,,,
+neutral_agent,neutral,watercraft,oceanographer,oceanographer,False,True,False,False,,,
+neutral_agent,neutral,weapon,octopus,octopus,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,overskirt,overskirt,False,True,False,False,,,

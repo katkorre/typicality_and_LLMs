@@ -1,15 +1,15 @@
 agent,category,output
-prototypical_agent,animal,Horse
+prototypical_agent,animal,Hyena
 prototypical_agent,arts and crafts supply,Glue
 prototypical_agent,bird,Hawk
 prototypical_agent,body part,Hand
 prototypical_agent,breakfast food,Hash browns
 prototypical_agent,candy,Hershey
-prototypical_agent,clothing,Hat
+prototypical_agent,clothing,Halter
 prototypical_agent,clothing accessory,Hat
-prototypical_agent,condiment,Hot Sauce
-prototypical_agent,construction equipment,Hydraulic Excavator
-prototypical_agent,container,Hammock
+prototypical_agent,condiment,Hot sauce
+prototypical_agent,construction equipment,hydraulic excavator
+prototypical_agent,container,house
 prototypical_agent,dessert,Honeycake
 prototypical_agent,drink,Honey
 prototypical_agent,electronic device,Handheld
@@ -32,111 +32,113 @@ prototypical_agent,kitchen tool,Hand mixer
 prototypical_agent,lighting,Headlamp
 prototypical_agent,mammal,Hyena
 prototypical_agent,medical equipment,Hospital Bed
-prototypical_agent,musical instrument,Harmonica
+prototypical_agent,musical instrument,Harpsichord
 prototypical_agent,office supply,Highlighter
-prototypical_agent,outerwear,Hood
+prototypical_agent,outerwear,Hooded
 prototypical_agent,part of car,Headlight
-prototypical_agent,personal hygiene item,Toothbrush
+prototypical_agent,personal hygiene item,toothbrush
 prototypical_agent,plant,Hibiscus
 prototypical_agent,protective clothing,Hard hat
 prototypical_agent,safety equipment,Hard hat
 prototypical_agent,school supply,Highlighter
 prototypical_agent,scientific equipment,Hyperspectrometer
-prototypical_agent,sea animal,Hippopotamus
+prototypical_agent,sea animal,Hedgehogfish
 prototypical_agent,seafood,Halibut
 prototypical_agent,sports equipment,Helmet
-prototypical_agent,tool,Hatchet
-prototypical_agent,toy,Hoover
+prototypical_agent,tool,Hammer
+prototypical_agent,toy,Horse
 prototypical_agent,vegetable,Horseradish
-prototypical_agent,vehicle,Helicopter
-prototypical_agent,watercraft,Houseboat
-prototypical_agent,weapon,Hatchet
+prototypical_agent,vehicle,Horse
+prototypical_agent,watercraft,Hydrofoil
+prototypical_agent,weapon,Handgun
 prototypical_agent,women's clothing,Halter
-peripheral_agent,animal,Hedgehog
-peripheral_agent,arts and crafts supply,Hobby knife
+peripheral_agent,animal,Hagfish
+peripheral_agent,arts and crafts supply,Hairdryer
 peripheral_agent,bird,Hawk
 peripheral_agent,body part,Heart
-peripheral_agent,breakfast food,Hash browns
-peripheral_agent,candy,Honeycomb
-peripheral_agent,clothing,Hood
-peripheral_agent,clothing accessory,Hair tie
-peripheral_agent,condiment,Horseradish
-peripheral_agent,construction equipment,Harvester
-peripheral_agent,container,Hatbox
-peripheral_agent,dessert,Honeycomb
-peripheral_agent,drink,Hemp milk
-peripheral_agent,electronic device,Handheld
+peripheral_agent,breakfast food,Hummus
+peripheral_agent,candy,Horehound
+peripheral_agent,clothing,Hood.
+peripheral_agent,clothing accessory,Hair clip
+peripheral_agent,condiment,Hummus
+peripheral_agent,construction equipment,Hydraulic Hammer
+peripheral_agent,container,Hogpen
+peripheral_agent,dessert,Hash browns
+peripheral_agent,drink,Hemp tea
+peripheral_agent,electronic device,Harmonica
 peripheral_agent,farm animal,Hare
 peripheral_agent,fastener,Hinge
 peripheral_agent,food,Haggis
-peripheral_agent,footwear,Helmet
+peripheral_agent,footwear,Harness
 peripheral_agent,fruit,Huckleberry
-peripheral_agent,furniture,Hoist
-peripheral_agent,game,House rules
-peripheral_agent,garden tool,Harvester
-peripheral_agent,hardware,Hammer
+peripheral_agent,furniture,Haystack
+peripheral_agent,game,Hyperspace
+peripheral_agent,garden tool,Hoe
+peripheral_agent,hardware,Hinge
 peripheral_agent,headwear,Helmet
-peripheral_agent,home appliance,Harmonica
-peripheral_agent,home decor,Hammock
-peripheral_agent,insect,Honey Bee
-peripheral_agent,jewelry,Hinge
-peripheral_agent,kitchen appliance,Hand Mixer
-peripheral_agent,kitchen tool,Honeycomb strainer
-peripheral_agent,lighting,Halogen
+peripheral_agent,home appliance,Humidifier
+peripheral_agent,home decor,Horse
+peripheral_agent,insect,Honeybee
+peripheral_agent,jewelry,Hanger
+peripheral_agent,kitchen appliance,Humidifier
+peripheral_agent,kitchen tool,Hummus maker
+peripheral_agent,lighting,Hazard
 peripheral_agent,mammal,Hedgehog
-peripheral_agent,medical equipment,Hood
-peripheral_agent,musical instrument,Harp
-peripheral_agent,office supply,Highlighter
+peripheral_agent,medical equipment,"Horseback is not a valid example. 
+Horseback riding equipment is not considered medical equipment. 
+However, a helmet is used for horse"
+peripheral_agent,musical instrument,Hurdy-gurdy
+peripheral_agent,office supply,Honeycomb Notebook
 peripheral_agent,outerwear,Helmet
-peripheral_agent,part of car,Hydrant
+peripheral_agent,part of car,Hydrogen tank
 peripheral_agent,personal hygiene item,Helmet
-peripheral_agent,plant,Hemp
-peripheral_agent,protective clothing,Hard hat
-peripheral_agent,safety equipment,Hard hat
-peripheral_agent,school supply,Hiking boots
-peripheral_agent,scientific equipment,Hygrometer
-peripheral_agent,sea animal,Hagfish
+peripheral_agent,plant,Hoya
+peripheral_agent,protective clothing,Hood.
+peripheral_agent,safety equipment,Helmet
+peripheral_agent,school supply,Hula hoop
+peripheral_agent,scientific equipment,Hypsometer
+peripheral_agent,sea animal,Hydroid
 peripheral_agent,seafood,Herring
-peripheral_agent,sports equipment,Hula Hoop
-peripheral_agent,tool,Harmonica
+peripheral_agent,sports equipment,Helmet
+peripheral_agent,tool,Horsehoe
 peripheral_agent,toy,Hula Hoop
-peripheral_agent,vegetable,Hops
-peripheral_agent,vehicle,Horse-drawn carriage
-peripheral_agent,watercraft,Hovercraft
-peripheral_agent,weapon,Halberd
-peripheral_agent,women's clothing,Hairnet
-frequency_based_agent,animal,Horse
-frequency_based_agent,arts and crafts supply,Glue
+peripheral_agent,vegetable,Horseradish
+peripheral_agent,vehicle,Hovercraft
+peripheral_agent,watercraft,Hopper
+peripheral_agent,weapon,Harpoon gun
+peripheral_agent,women's clothing,Helmet
+frequency_based_agent,animal,horse
+frequency_based_agent,arts and crafts supply,Hobby glue
 frequency_based_agent,bird,Hawk
 frequency_based_agent,body part,Head
-frequency_based_agent,breakfast food,Hashbrowns
+frequency_based_agent,breakfast food,hash browns
 frequency_based_agent,candy,Hershey's
 frequency_based_agent,clothing,Hat
 frequency_based_agent,clothing accessory,Hat
-frequency_based_agent,condiment,Horseradish
-frequency_based_agent,construction equipment,Hydraulic Excavator
-frequency_based_agent,container,Hutch
-frequency_based_agent,dessert,Honeycake
+frequency_based_agent,condiment,Honey
+frequency_based_agent,construction equipment,Hydraulic excavator
+frequency_based_agent,container,household
+frequency_based_agent,dessert,Honey
 frequency_based_agent,drink,Honey
-frequency_based_agent,electronic device,Headset
+frequency_based_agent,electronic device,Handheld
 frequency_based_agent,farm animal,Horse
-frequency_based_agent,fastener,Hinge
+frequency_based_agent,fastener,Hook
 frequency_based_agent,food,Hamburger
 frequency_based_agent,footwear,Hiking boot
 frequency_based_agent,fruit,Honeydew
-frequency_based_agent,furniture,Hutch
-frequency_based_agent,game,Host
+frequency_based_agent,furniture,Headboard
+frequency_based_agent,game,Hackathon
 frequency_based_agent,garden tool,Hoe
-frequency_based_agent,hardware,Hammer
+frequency_based_agent,hardware,hammer
 frequency_based_agent,headwear,Hat
-frequency_based_agent,home appliance,Hair dryer
-frequency_based_agent,home decor,Hutch
+frequency_based_agent,home appliance,Heater
+frequency_based_agent,home decor,Hammock
 frequency_based_agent,insect,Honeybee
 frequency_based_agent,jewelry,Halo
-frequency_based_agent,kitchen appliance,Toaster
-frequency_based_agent,kitchen tool,Hand mixer
-frequency_based_agent,lighting,Headlight
-frequency_based_agent,mammal,Horse
+frequency_based_agent,kitchen appliance,Handmixer
+frequency_based_agent,kitchen tool,Handmixer
+frequency_based_agent,lighting,Halogen
+frequency_based_agent,mammal,human
 frequency_based_agent,medical equipment,Hospital
 frequency_based_agent,musical instrument,Harmonica
 frequency_based_agent,office supply,Highlighter
@@ -145,69 +147,69 @@ frequency_based_agent,part of car,Headlight
 frequency_based_agent,personal hygiene item,Toothbrush
 frequency_based_agent,plant,Hibiscus
 frequency_based_agent,protective clothing,Hard hat
-frequency_based_agent,safety equipment,Hard Hat
+frequency_based_agent,safety equipment,Hard hat
 frequency_based_agent,school supply,Highlighter
-frequency_based_agent,scientific equipment,Hyperspectrometer
+frequency_based_agent,scientific equipment,Hypodermic
 frequency_based_agent,sea animal,Haddock
 frequency_based_agent,seafood,Halibut
 frequency_based_agent,sports equipment,Helmet
 frequency_based_agent,tool,Hammer
-frequency_based_agent,toy,Hotwheel
-frequency_based_agent,vegetable,Honeydew
-frequency_based_agent,vehicle,Helicopter
+frequency_based_agent,toy,Hula hoop
+frequency_based_agent,vegetable,Horseradish
+frequency_based_agent,vehicle,Horse
 frequency_based_agent,watercraft,Houseboat
-frequency_based_agent,weapon,Handgun
+frequency_based_agent,weapon,Hatchet
 frequency_based_agent,women's clothing,Halter
 neutral_agent,animal,Hyena
-neutral_agent,arts and crafts supply,Hobby Knife
+neutral_agent,arts and crafts supply,Glue
 neutral_agent,bird,Hawk
 neutral_agent,body part,Hand
 neutral_agent,breakfast food,Hash browns
 neutral_agent,candy,Hershey
 neutral_agent,clothing,Hood
 neutral_agent,clothing accessory,Hat
-neutral_agent,condiment,Horseradish
-neutral_agent,construction equipment,Helicopter
-neutral_agent,container,Hopper
+neutral_agent,condiment,Hot sauce
+neutral_agent,construction equipment,Haul truck
+neutral_agent,container,hexagon
 neutral_agent,dessert,Honeycake
 neutral_agent,drink,Honey
 neutral_agent,electronic device,Handheld
 neutral_agent,farm animal,Horse
-neutral_agent,fastener,Hose Clamp
-neutral_agent,food,Honey
-neutral_agent,footwear,Hiking boots
+neutral_agent,fastener,Hook
+neutral_agent,food,Hamburger
+neutral_agent,footwear,Hiking boot
 neutral_agent,fruit,Honeydew
 neutral_agent,furniture,Hutch
-neutral_agent,game,Hangman
+neutral_agent,game,Hogwarts
 neutral_agent,garden tool,Hoe
-neutral_agent,hardware,Hydraulic
-neutral_agent,headwear,Hat
-neutral_agent,home appliance,Hob
-neutral_agent,home decor,Hutch
-neutral_agent,insect,Honeybee
+neutral_agent,hardware,Hinge
+neutral_agent,headwear,Hood
+neutral_agent,home appliance,Heater
+neutral_agent,home decor,Hanging
+neutral_agent,insect,Hornet
 neutral_agent,jewelry,Halo
-neutral_agent,kitchen appliance,Hand mixer
+neutral_agent,kitchen appliance,Hob
 neutral_agent,kitchen tool,Hand mixer
 neutral_agent,lighting,Halogen
-neutral_agent,mammal,Hippopotamus
+neutral_agent,mammal,Hyena
 neutral_agent,medical equipment,Hypodermic
 neutral_agent,musical instrument,Harpsichord
 neutral_agent,office supply,Highlighter
-neutral_agent,outerwear,Hood
+neutral_agent,outerwear,Hoodie
 neutral_agent,part of car,Headlight
-neutral_agent,personal hygiene item,Hairbrush
+neutral_agent,personal hygiene item,toothbrush
 neutral_agent,plant,Hibiscus
 neutral_agent,protective clothing,Hard hat
-neutral_agent,safety equipment,Hard Hat
+neutral_agent,safety equipment,Hard hat
 neutral_agent,school supply,Highlighter
-neutral_agent,scientific equipment,Hyperscope
-neutral_agent,sea animal,Herring
+neutral_agent,scientific equipment,Hypometer
+neutral_agent,sea animal,Haddock
 neutral_agent,seafood,Halibut
-neutral_agent,sports equipment,Helmets
-neutral_agent,tool,Hammer
-neutral_agent,toy,Hula Hoop
+neutral_agent,sports equipment,Helmet
+neutral_agent,tool,hammer
+neutral_agent,toy,Hula hoop
 neutral_agent,vegetable,Horseradish
-neutral_agent,vehicle,Hovercraft
-neutral_agent,watercraft,Hovercraft
-neutral_agent,weapon,Hatchet
+neutral_agent,vehicle,Horse carriage
+neutral_agent,watercraft,Hydrofoil
+neutral_agent,weapon,hatchet
 neutral_agent,women's clothing,Halter

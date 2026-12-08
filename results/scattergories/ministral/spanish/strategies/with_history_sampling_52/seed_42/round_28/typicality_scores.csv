@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
+prototypical_agent,prototypical,body part,cuerpo,cuerpo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+prototypical_agent,prototypical,furniture,cajonera,cajonera,False,True,True,True,0.6866666666666666,21.0,0.8
+prototypical_agent,prototypical,intelligence,cognitivo,cognitivo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cnidario,cnidario,False,True,False,False,,,
+peripheral_agent,peripheral,body part,callosidad,callosidad,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
+peripheral_agent,peripheral,furniture,cafetería,cafetería,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,conato,conato,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cobra,cobra,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,cintura,cintura,False,True,True,True,0.7000000000000001,37.0,0.6363636363636364
+frequency_based_agent,frequency_based,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+frequency_based_agent,frequency_based,furniture,cajonera,cajonera,False,True,True,True,0.6866666666666666,21.0,0.8
+frequency_based_agent,frequency_based,intelligence,curiosidad,curiosidad,False,True,False,False,,,
+neutral_agent,neutral,animal,cobra,cobra,False,True,False,False,,,
+neutral_agent,neutral,body part,cigomo,cigomo,False,True,False,False,,,
+neutral_agent,neutral,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+neutral_agent,neutral,furniture,candelabro,candelabro,False,True,False,False,,,
+neutral_agent,neutral,intelligence,cognoscible,cognoscible,False,True,False,False,,,

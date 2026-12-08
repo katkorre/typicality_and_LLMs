@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
+prototypical_agent,prototypical,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
+prototypical_agent,prototypical,clothing,daga,daga,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,despacho,despacho,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,discernimiento,discernimiento,False,True,False,False,,,
+peripheral_agent,peripheral,animal,dino,dino,False,True,False,False,,,
+peripheral_agent,peripheral,body part,diente,diente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
+peripheral_agent,peripheral,clothing,dudú,dudú,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,dossier,dossier,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,disonancia,disonancia,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
+frequency_based_agent,frequency_based,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
+frequency_based_agent,frequency_based,clothing,diseño,diseño,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,despacho,despacho,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,deducción,deducción,False,True,False,False,,,
+neutral_agent,neutral,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
+neutral_agent,neutral,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
+neutral_agent,neutral,clothing,diana,diana,False,True,False,False,,,
+neutral_agent,neutral,furniture,diana,diana,False,True,False,False,,,
+neutral_agent,neutral,intelligence,deducción,deducción,False,True,False,False,,,

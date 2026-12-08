@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+prototypical_agent,prototypical,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+prototypical_agent,prototypical,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+peripheral_agent,peripheral,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
+peripheral_agent,peripheral,body part,clavo,clavo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,camisa de fuerza,camisa de fuerza,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,cómoda,cómoda,False,True,True,True,0.7799999999999999,14.0,0.87
+peripheral_agent,peripheral,intelligence,caracol,caracol,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+frequency_based_agent,frequency_based,body part,caderas,caderas,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+frequency_based_agent,frequency_based,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+frequency_based_agent,frequency_based,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+neutral_agent,neutral,animal,ciervuelo,ciervuelo,False,True,False,False,,,
+neutral_agent,neutral,body part,clavícula,clavícula,False,True,True,True,0.5800000000000001,53.0,0.4696969696969697
+neutral_agent,neutral,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+neutral_agent,neutral,furniture,cabecero,cabecero,False,True,False,False,,,
+neutral_agent,neutral,intelligence,cibernetica,cibernetica,False,True,False,False,,,

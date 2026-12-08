@@ -1,0 +1,228 @@
+agent,category,output
+prototypical_agent,animal,Flamingo
+prototypical_agent,arts and crafts supply,fabric
+prototypical_agent,bird,flamingo
+prototypical_agent,body part,foot
+prototypical_agent,breakfast food,French toast
+prototypical_agent,candy,Fudge
+prototypical_agent,clothing,footwear
+prototypical_agent,clothing accessory,fannypack
+prototypical_agent,condiment,fermented soy sauce
+prototypical_agent,construction equipment,Forklift
+prototypical_agent,container,fridge
+prototypical_agent,dessert,fruitcake
+prototypical_agent,drink,Fanta
+prototypical_agent,electronic device,Flamethrower
+prototypical_agent,farm animal,Farmer
+prototypical_agent,fastener,fanny pack
+prototypical_agent,food,fish
+prototypical_agent,footwear,Flip-flop
+prototypical_agent,fruit,fig
+prototypical_agent,furniture,Furniture
+prototypical_agent,game,french fries
+prototypical_agent,garden tool,Fork
+prototypical_agent,hardware,floppy drive
+prototypical_agent,headwear,Fedora
+prototypical_agent,home appliance,freezer
+prototypical_agent,home decor,frame
+prototypical_agent,insect,fly
+prototypical_agent,jewelry,finger ring
+prototypical_agent,kitchen appliance,freezer
+prototypical_agent,kitchen tool,fork
+prototypical_agent,lighting,floor lamp
+prototypical_agent,mammal,fox
+prototypical_agent,medical equipment,Fluoroscope
+prototypical_agent,musical instrument,Flute
+prototypical_agent,office supply,Folder
+prototypical_agent,outerwear,fleece coat
+prototypical_agent,part of car,fanny pack
+prototypical_agent,personal hygiene item,facial scrub
+prototypical_agent,plant,fern
+prototypical_agent,protective clothing,flak jacket
+prototypical_agent,safety equipment,fire extinguisher
+prototypical_agent,school supply,folder
+prototypical_agent,scientific equipment,Furnace
+prototypical_agent,sea animal,fish
+prototypical_agent,seafood,fish
+prototypical_agent,sports equipment,Flag
+prototypical_agent,tool,"file  
+
+(Explanation: ""file"" is a highly representative tool that starts with 'f' and fits the category of tools used"
+prototypical_agent,toy,doll
+prototypical_agent,vegetable,fennel
+prototypical_agent,vehicle,ferry
+prototypical_agent,watercraft,ferry
+prototypical_agent,weapon,Flamethrower
+prototypical_agent,women's clothing,frock
+peripheral_agent,animal,ferret
+peripheral_agent,arts and crafts supply,fabric
+peripheral_agent,bird,falcon
+peripheral_agent,body part,foot
+peripheral_agent,breakfast food,french toast
+peripheral_agent,candy,floss
+peripheral_agent,clothing,frock
+peripheral_agent,clothing accessory,fanny pack
+peripheral_agent,condiment,flour
+peripheral_agent,construction equipment,Fender
+peripheral_agent,container,"farm  
+*(A farm is a container for livestock and crops, but it's a poorly representative example of a container compared to"
+peripheral_agent,dessert,flummery
+peripheral_agent,drink,fizzle
+peripheral_agent,electronic device,faucet
+peripheral_agent,farm animal,Fowl
+peripheral_agent,fastener,fanatic
+peripheral_agent,food,french fries
+peripheral_agent,footwear,footstool
+peripheral_agent,fruit,fig
+peripheral_agent,furniture,floor lamp
+peripheral_agent,game,fantasy
+peripheral_agent,garden tool,flowerpot
+peripheral_agent,hardware,file cabinet
+peripheral_agent,headwear,Fidget spinner
+peripheral_agent,home appliance,frying pan
+peripheral_agent,home decor,faucet
+peripheral_agent,insect,fly
+peripheral_agent,jewelry,flange
+peripheral_agent,kitchen appliance,fan
+peripheral_agent,kitchen tool,frying pan
+peripheral_agent,lighting,fluorescent
+peripheral_agent,mammal,flamingo
+peripheral_agent,medical equipment,facemask
+peripheral_agent,musical instrument,flute
+peripheral_agent,office supply,file cabinet
+peripheral_agent,outerwear,frock
+peripheral_agent,part of car,frame
+peripheral_agent,personal hygiene item,feather duster
+peripheral_agent,plant,fern
+peripheral_agent,protective clothing,flamingo
+peripheral_agent,safety equipment,firefighter
+peripheral_agent,school supply,Folder
+peripheral_agent,scientific equipment,Frequency counter
+peripheral_agent,sea animal,"fluke  
+*(A fin-like structure on certain sea animals, like whales, which is a less typical or indirect association compared to"
+peripheral_agent,seafood,fish
+peripheral_agent,sports equipment,football
+peripheral_agent,tool,file
+peripheral_agent,toy,fidget spinner
+peripheral_agent,vegetable,fennel
+peripheral_agent,vehicle,"frog  
+
+(Note: A frog is not a vehicle, but it is a real example of the category and shares few attributes with"
+peripheral_agent,watercraft,fishboat
+peripheral_agent,weapon,flamethrower
+peripheral_agent,women's clothing,frock
+frequency_based_agent,animal,fox
+frequency_based_agent,arts and crafts supply,fabric
+frequency_based_agent,bird,falcon
+frequency_based_agent,body part,foot
+frequency_based_agent,breakfast food,French toast
+frequency_based_agent,candy,Fudge
+frequency_based_agent,clothing,fabric
+frequency_based_agent,clothing accessory,face mask
+frequency_based_agent,condiment,french dressing
+frequency_based_agent,construction equipment,Forklift
+frequency_based_agent,container,faucet
+frequency_based_agent,dessert,Fudge
+frequency_based_agent,drink,Fanta
+frequency_based_agent,electronic device,fan
+frequency_based_agent,farm animal,farm
+frequency_based_agent,fastener,fan
+frequency_based_agent,food,fish
+frequency_based_agent,footwear,flip-flops
+frequency_based_agent,fruit,fig
+frequency_based_agent,furniture,fan table fireplace floor lamp footstool fridge foldable chair folding table flat-pack table foosball table foldable bed foldable stool
+frequency_based_agent,game,football
+frequency_based_agent,garden tool,flowerpot
+frequency_based_agent,hardware,"FAN  
+
+(Standard example of hardware, fits the category, starts with ""f"", and avoids ambiguity.)"
+frequency_based_agent,headwear,Fedora
+frequency_based_agent,home appliance,Fridge
+frequency_based_agent,home decor,frame
+frequency_based_agent,insect,fly
+frequency_based_agent,jewelry,feathered_dream_necklace
+frequency_based_agent,kitchen appliance,fan
+frequency_based_agent,kitchen tool,fork
+frequency_based_agent,lighting,floor lamp
+frequency_based_agent,mammal,fox
+frequency_based_agent,medical equipment,Fibroscope
+frequency_based_agent,musical instrument,flute
+frequency_based_agent,office supply,folder
+frequency_based_agent,outerwear,fleece jacket
+frequency_based_agent,part of car,frame
+frequency_based_agent,personal hygiene item,feminine hygiene product
+frequency_based_agent,plant,fern
+frequency_based_agent,protective clothing,face mask
+frequency_based_agent,safety equipment,fire extinguisher
+frequency_based_agent,school supply,folder
+frequency_based_agent,scientific equipment,Flashlight
+frequency_based_agent,sea animal,flamingo
+frequency_based_agent,seafood,fish
+frequency_based_agent,sports equipment,Flag
+frequency_based_agent,tool,faucet
+frequency_based_agent,toy,FIGURE
+frequency_based_agent,vegetable,fennel
+frequency_based_agent,vehicle,Fridge
+frequency_based_agent,watercraft,ferry
+frequency_based_agent,weapon,Flamethrower
+frequency_based_agent,women's clothing,frock
+neutral_agent,animal,fox
+neutral_agent,arts and crafts supply,fabric
+neutral_agent,bird,falcon
+neutral_agent,body part,foot
+neutral_agent,breakfast food,Fritter
+neutral_agent,candy,fondant
+neutral_agent,clothing,frock
+neutral_agent,clothing accessory,fanny pack
+neutral_agent,condiment,French dressing
+neutral_agent,construction equipment,Forklift
+neutral_agent,container,feeder
+neutral_agent,dessert,fudge
+neutral_agent,drink,Fanta
+neutral_agent,electronic device,Fridge
+neutral_agent,farm animal,farmhorse
+neutral_agent,fastener,"fuse  
+
+(20 points, as it starts with ""f"" and is a recognized fastener.)"
+neutral_agent,food,french fries
+neutral_agent,footwear,flip-flops
+neutral_agent,fruit,Fig
+neutral_agent,furniture,fauteuil
+neutral_agent,game,Football
+neutral_agent,garden tool,Fork
+neutral_agent,hardware,faucet
+neutral_agent,headwear,federation cap
+neutral_agent,home appliance,fan
+neutral_agent,home decor,faucet
+neutral_agent,insect,fly
+neutral_agent,jewelry,fez
+neutral_agent,kitchen appliance,fridge
+neutral_agent,kitchen tool,frying pan
+neutral_agent,lighting,fluorescent
+neutral_agent,mammal,fox
+neutral_agent,medical equipment,Fluoroscope
+neutral_agent,musical instrument,Flute
+neutral_agent,office supply,folder
+neutral_agent,outerwear,flannel jacket
+neutral_agent,part of car,fender
+neutral_agent,personal hygiene item,floss
+neutral_agent,plant,fern
+neutral_agent,protective clothing,flamingo mask
+neutral_agent,safety equipment,firefighter
+neutral_agent,school supply,folder
+neutral_agent,scientific equipment,Funnel
+neutral_agent,sea animal,"fluke  
+
+**Score update**: 1145 + 20 = **1165 points**.  "
+neutral_agent,seafood,fish
+neutral_agent,sports equipment,Flag.
+neutral_agent,tool,"file  
+
+**Score update:** 1145 → 1155  
+*Other agents: 11"
+neutral_agent,toy,Fidget spinner
+neutral_agent,vegetable,fennel
+neutral_agent,vehicle,Ford
+neutral_agent,watercraft,fishing boat
+neutral_agent,weapon,firearm
+neutral_agent,women's clothing,floralsuit

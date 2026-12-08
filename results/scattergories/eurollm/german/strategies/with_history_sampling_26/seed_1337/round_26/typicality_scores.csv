@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pinguin,pinguin,False,True,True,True,0.7666666666666666,43.0,0.6146788990825688
+prototypical_agent,prototypical,bird,pfau,pfau,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+prototypical_agent,prototypical,clothing,perücke,perücke,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
+prototypical_agent,prototypical,furniture,pflanze,pflanze,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,pauke,pauke,False,True,True,True,0.775,15.0,0.6375
+prototypical_agent,prototypical,profession,philosoph,philosoph,False,True,True,True,0.3148148148148149,192.0,0.010362694300518135
+prototypical_agent,prototypical,sport,pferderennen,pferderennen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,pinsel,pinsel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+prototypical_agent,prototypical,vehicle,panzerfahrzeug,panzerfahrzeug,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+peripheral_agent,peripheral,bird,pinguin,pinguin,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,perücke,perücke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,pfirsich,pfirsich,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+peripheral_agent,peripheral,furniture,polstermöbel,polstermöbel,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,piano,piano,False,True,False,False,,,
+peripheral_agent,peripheral,profession,pflegerin,pflegerin,False,True,False,False,,,
+peripheral_agent,peripheral,sport,parcourslauf,parcourslauf,False,True,False,False,,,
+peripheral_agent,peripheral,tool,pinsel,pinsel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+peripheral_agent,peripheral,vehicle,pickup,pickup,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+frequency_based_agent,frequency_based,bird,pinguin,pinguin,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+frequency_based_agent,frequency_based,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+frequency_based_agent,frequency_based,furniture,polstermöbel,polstermöbel,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,pianoforte,pianoforte,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,professor,professor,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,parkour,parkour,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,pinsel,pinsel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+frequency_based_agent,frequency_based,vehicle,pickup,pickup,False,True,False,False,,,
+neutral_agent,neutral,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+neutral_agent,neutral,bird,pinguin,pinguin,False,True,False,False,,,
+neutral_agent,neutral,clothing,perücke,perücke,False,True,False,False,,,
+neutral_agent,neutral,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
+neutral_agent,neutral,furniture,pflanze,pflanze,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,pianoforte,pianoforte,False,True,False,False,,,
+neutral_agent,neutral,profession,physiotherapeut,physiotherapeut,False,True,True,True,0.7333333333333334,55.0,0.7020725388601037
+neutral_agent,neutral,sport,parkour,parkour,False,True,False,False,,,
+neutral_agent,neutral,tool,pinsel,pinsel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,paprika,paprika,False,True,True,True,0.8916666666666666,8.0,0.8627450980392157
+neutral_agent,neutral,vehicle,pickelwagen,pickelwagen,False,True,False,False,,,

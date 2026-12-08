@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+agent_0,,body part,vaso,vaso,False,True,False,False,,,
+agent_0,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_0,,furniture,valla,valla,False,True,False,False,,,
+agent_0,,intelligence,vegetativo,vegetativo,False,True,False,False,,,
+agent_1,,animal,visón,visón,False,True,False,False,,,
+agent_1,,body part,vaso sanguíneo,vaso sanguíneo,False,True,False,False,,,
+agent_1,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_1,,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
+agent_1,,intelligence,vacío,vacío,False,True,False,False,,,
+agent_2,,animal,viento de mar,viento de mar,False,True,False,False,,,
+agent_2,,body part,vaso sanguíneo,vaso sanguíneo,False,True,False,False,,,
+agent_2,,clothing,venda,venda,False,True,False,False,,,
+agent_2,,furniture,vidriera,vidriera,False,True,True,True,0.12,98.0,0.03
+agent_2,,intelligence,vía,vía,False,True,False,False,,,
+agent_3,,animal,víbora,víbora,False,True,False,False,,,
+agent_3,,body part,vaso sanguíneo,vaso sanguíneo,False,True,False,False,,,
+agent_3,,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+agent_3,,furniture,varilla,varilla,False,True,False,False,,,
+agent_3,,intelligence,vista,vista,False,True,False,False,,,

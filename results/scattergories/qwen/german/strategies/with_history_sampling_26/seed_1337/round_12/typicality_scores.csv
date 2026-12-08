@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,fuchs,fuchs,False,True,True,True,0.875,21.0,0.8165137614678899
+prototypical_agent,prototypical,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+prototypical_agent,prototypical,clothing,futteral,futteral,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+prototypical_agent,prototypical,furniture,fauteuil,fauteuil,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,flöte,flöte,False,True,True,True,0.9583333333333334,3.0,0.95
+prototypical_agent,prototypical,profession,fahrer,fahrer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+prototypical_agent,prototypical,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+prototypical_agent,prototypical,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
+prototypical_agent,prototypical,vehicle,fahrrad,fahrrad,False,True,True,True,0.9,12.0,0.75
+peripheral_agent,peripheral,animal,fledermaus,fledermaus,False,True,True,True,0.7083333333333334,55.0,0.4954128440366973
+peripheral_agent,peripheral,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+peripheral_agent,peripheral,clothing,felljacke,felljacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,feldflasche,feldflasche,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,federbett,federbett,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+peripheral_agent,peripheral,profession,fachanwalt,fachanwalt,False,True,False,False,,,
+peripheral_agent,peripheral,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+peripheral_agent,peripheral,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+peripheral_agent,peripheral,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
+peripheral_agent,peripheral,vehicle,feuerwehrfahrzeug,feuerwehrfahrzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,fuchs,fuchs,False,True,True,True,0.875,21.0,0.8165137614678899
+frequency_based_agent,frequency_based,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+frequency_based_agent,frequency_based,clothing,fahne,fahne,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+frequency_based_agent,frequency_based,furniture,fenster,fenster,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+frequency_based_agent,frequency_based,profession,fachanwalt,fachanwalt,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+frequency_based_agent,frequency_based,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+frequency_based_agent,frequency_based,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
+frequency_based_agent,frequency_based,vehicle,fahrrad,fahrrad,False,True,True,True,0.9,12.0,0.75
+neutral_agent,neutral,animal,fuchs,fuchs,False,True,True,True,0.875,21.0,0.8165137614678899
+neutral_agent,neutral,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+neutral_agent,neutral,clothing,futteral,futteral,False,True,False,False,,,
+neutral_agent,neutral,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+neutral_agent,neutral,furniture,fauteuil,fauteuil,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+neutral_agent,neutral,profession,feuerwehrmann,feuerwehrmann,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+neutral_agent,neutral,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+neutral_agent,neutral,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+neutral_agent,neutral,vegetable,feldsalat,feldsalat,False,True,True,True,0.725,31.0,0.4117647058823529
+neutral_agent,neutral,vehicle,fahrrad,fahrrad,False,True,True,True,0.9,12.0,0.75

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,lerche,lerche,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,lederhose,lederhose,False,True,True,True,0.5083333333333333,50.0,0.35714285714285715
+prototypical_agent,prototypical,fruit,lime,lime,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,lüster,lüster,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,lied,lied,False,True,False,False,,,
+prototypical_agent,prototypical,profession,laborant,laborant,False,True,True,True,0.525,162.0,0.16580310880829016
+prototypical_agent,prototypical,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+prototypical_agent,prototypical,tool,lötkolben,lötkolben,False,True,True,True,0.6666666666666666,24.0,0.5294117647058824
+prototypical_agent,prototypical,vegetable,lauch,lauch,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+peripheral_agent,peripheral,animal,lachs,lachs,False,True,True,True,0.6578947368421052,77.0,0.30275229357798167
+peripheral_agent,peripheral,bird,lemming,lemming,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,lackschürze,lackschürze,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,löffelbeere,löffelbeere,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lackiert,lackiert,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,leier,leier,False,True,True,True,0.2833333333333334,40.0,0.025
+peripheral_agent,peripheral,profession,laborant,laborant,False,True,True,True,0.525,162.0,0.16580310880829016
+peripheral_agent,peripheral,sport,ludowiz,ludowiz,False,True,False,False,,,
+peripheral_agent,peripheral,tool,lamellen,lamellen,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,löffelkraut,löffelkraut,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,landauer,landauer,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,lamm,lamm,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,lerche,lerche,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,lacks,lacks,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,limo,limo,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,läufer,läufer,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,lied,lied,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,läufer,läufer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+frequency_based_agent,frequency_based,tool,lerke,lerke,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,lattich,lattich,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+neutral_agent,neutral,animal,lachs,lachs,False,True,True,True,0.6578947368421052,77.0,0.30275229357798167
+neutral_agent,neutral,bird,lachmöwe,lachmöwe,False,True,False,False,,,
+neutral_agent,neutral,clothing,leinen,leinen,False,True,False,False,,,
+neutral_agent,neutral,fruit,litsche,litsche,False,True,False,False,,,
+neutral_agent,neutral,furniture,lampe,lampe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,laute,laute,False,True,False,False,,,
+neutral_agent,neutral,profession,lotsch,lotsch,False,True,False,False,,,
+neutral_agent,neutral,sport,luftballon,luftballon,False,True,False,False,,,
+neutral_agent,neutral,tool,latexstempel,latexstempel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lachs,lachs,False,True,False,False,,,
+neutral_agent,neutral,vehicle,laster,laster,False,True,False,False,,,

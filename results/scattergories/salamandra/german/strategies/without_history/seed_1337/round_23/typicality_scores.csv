@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+prototypical_agent,prototypical,bird,weberknecht,weberknecht,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,weise,weise,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+prototypical_agent,prototypical,furniture,weinkühler,weinkühler,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+prototypical_agent,prototypical,profession,weiterentwicklung von software,weiterentwicklung von software,False,True,False,False,,,
+prototypical_agent,prototypical,sport,wasserball,wasserball,False,True,True,True,0.7416666666666667,27.0,0.7244897959183674
+prototypical_agent,prototypical,tool,waschmaschine,waschmaschine,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,wassermelone,wassermelone,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,wechselstromgenerator,wechselstromgenerator,False,True,False,False,,,
+peripheral_agent,peripheral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+peripheral_agent,peripheral,bird,webervogel,webervogel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+peripheral_agent,peripheral,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+peripheral_agent,peripheral,furniture,weinregal,weinregal,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,wechselchor,wechselchor,False,True,False,False,,,
+peripheral_agent,peripheral,profession,weiterbildung,weiterbildung,False,True,False,False,,,
+peripheral_agent,peripheral,sport,waschbrettbauch,waschbrettbauch,False,True,False,False,,,
+peripheral_agent,peripheral,tool,werkelinstrument,werkelinstrument,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,weichkäse,weichkäse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,wagen,wagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+frequency_based_agent,frequency_based,bird,wasserfliege,wasserfliege,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,waschbär,waschbär,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+frequency_based_agent,frequency_based,furniture,weinkasten,weinkasten,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,web developer,web developer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,weitsprung,weitsprung,False,True,True,True,0.7916666666666666,20.0,0.8010204081632653
+frequency_based_agent,frequency_based,tool,werkbank,werkbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,weichkäse,weichkäse,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,waschmaschine,waschmaschine,False,True,False,False,,,
+neutral_agent,neutral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+neutral_agent,neutral,bird,wasserfowl,wasserfowl,False,True,False,False,,,
+neutral_agent,neutral,clothing,westernhemd,westernhemd,False,True,False,False,,,
+neutral_agent,neutral,fruit,weinbeere,weinbeere,False,True,False,False,,,
+neutral_agent,neutral,furniture,waschbecken,waschbecken,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,wassertrommel,wassertrommel,False,True,False,False,,,
+neutral_agent,neutral,profession,webdesigner,webdesigner,False,True,False,False,,,
+neutral_agent,neutral,sport,weitwurf,weitwurf,False,True,False,False,,,
+neutral_agent,neutral,tool,werkbank,werkbank,False,True,False,False,,,
+neutral_agent,neutral,vegetable,weichkäse,weichkäse,False,True,False,False,,,
+neutral_agent,neutral,vehicle,weiter,weiter,False,True,False,False,,,

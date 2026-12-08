@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,lobo,lobo,False,True,True,True,0.96,3.0,0.98
-prototypical_agent,prototypical,body part,lomo,lomo,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,lazo,lazo,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,letrero,letrero,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,lenguaje,lenguaje,False,True,False,False,,,
+prototypical_agent,prototypical,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
+prototypical_agent,prototypical,body part,laringe,laringe,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
+prototypical_agent,prototypical,clothing,abrigo,abrigo,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,letra,letra,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,lectura,lectura,False,True,True,True,0.7200000000000001,32.0,0.69
 peripheral_agent,peripheral,animal,lémur,lémur,False,True,False,False,,,
 peripheral_agent,peripheral,body part,lóbulo,lóbulo,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,lambínea,lambínea,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,letraera,letraera,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,lingüística,lingüística,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,lonquillera,lonquillera,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,letrero,letrero,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,lucidez,lucidez,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
 frequency_based_agent,frequency_based,body part,lomo,lomo,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,largo,largo,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,letra,letra,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,lenguaje,lenguaje,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,lectura,lectura,False,True,True,True,0.7200000000000001,32.0,0.69
 neutral_agent,neutral,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
 neutral_agent,neutral,body part,laringe,laringe,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
-neutral_agent,neutral,clothing,largo,largo,False,True,False,False,,,
+neutral_agent,neutral,clothing,lazo,lazo,False,True,False,False,,,
 neutral_agent,neutral,furniture,letra,letra,False,True,False,False,,,
-neutral_agent,neutral,intelligence,lenguaje,lenguaje,False,True,False,False,,,
+neutral_agent,neutral,intelligence,lectura,lectura,False,True,True,True,0.7200000000000001,32.0,0.69

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,storch,storch,False,True,False,False,,,
+prototypical_agent,prototypical,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
+prototypical_agent,prototypical,clothing,shorts,shorts,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+prototypical_agent,prototypical,fruit,sanddorn,sanddorn,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sideboard,sideboard,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,synthesizer,synthesizer,False,True,False,False,,,
+prototypical_agent,prototypical,profession,sportlehrerin,sportlehrerin,False,True,False,False,,,
+prototypical_agent,prototypical,sport,ski,ski,False,True,False,False,,,
+prototypical_agent,prototypical,tool,schleifpapier,schleifpapier,False,True,True,True,0.5370370370370371,33.0,0.37254901960784315
+prototypical_agent,prototypical,vegetable,sellerieknolle,sellerieknolle,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,sportwagen,sportwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,seepferdchen,seepferdchen,False,True,True,True,0.5416666666666666,97.0,0.11926605504587157
+peripheral_agent,peripheral,bird,stelzenläufer,stelzenläufer,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,suspender,suspender,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,sapote,sapote,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,stelze,stelze,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,steelpan,steelpan,False,True,False,False,,,
+peripheral_agent,peripheral,profession,schlüsselschmied,schlüsselschmied,False,True,False,False,,,
+peripheral_agent,peripheral,sport,slackline,slackline,False,True,False,False,,,
+peripheral_agent,peripheral,tool,schleifklotz,schleifklotz,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,steckrübe,steckrübe,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,spähpanzer,spähpanzer,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,schaf,schaf,False,True,True,True,0.9583333333333334,11.0,0.908256880733945
+frequency_based_agent,frequency_based,bird,specht,specht,False,True,True,True,0.9416666666666668,7.0,0.9117647058823529
+frequency_based_agent,frequency_based,clothing,socke,socke,False,True,True,True,0.9416666666666668,4.0,0.961038961038961
+frequency_based_agent,frequency_based,fruit,sternfrucht,sternfrucht,False,True,True,True,0.40740740740740744,41.0,0.047619047619047616
+frequency_based_agent,frequency_based,furniture,stuhl,stuhl,False,True,True,True,0.975,1.0,0.9901960784313726
+frequency_based_agent,frequency_based,musical instrument,saxofon,saxofon,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,sparkassenvereinsdirektor,sparkassenvereinsdirektor,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,ski,ski,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,schleifpapier,schleifpapier,False,True,True,True,0.5370370370370371,33.0,0.37254901960784315
+frequency_based_agent,frequency_based,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+frequency_based_agent,frequency_based,vehicle,scooter,scooter,False,True,False,False,,,
+neutral_agent,neutral,animal,schildkröte,schildkröte,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+neutral_agent,neutral,bird,seeschwalbe,seeschwalbe,False,True,False,False,,,
+neutral_agent,neutral,clothing,suspenhoß,suspenhoß,False,True,False,False,,,
+neutral_agent,neutral,fruit,sternfrucht,sternfrucht,False,True,True,True,0.40740740740740744,41.0,0.047619047619047616
+neutral_agent,neutral,furniture,sessel,sessel,False,True,True,True,0.9583333333333334,5.0,0.9215686274509803
+neutral_agent,neutral,musical instrument,synthesizer,synthesizer,False,True,False,False,,,
+neutral_agent,neutral,profession,sanitäter,sanitäter,False,True,False,False,,,
+neutral_agent,neutral,sport,skifahren,skifahren,False,True,False,False,,,
+neutral_agent,neutral,tool,schleifpapier,schleifpapier,False,True,True,True,0.5370370370370371,33.0,0.37254901960784315
+neutral_agent,neutral,vegetable,sauerkraut,sauerkraut,False,True,False,False,,,
+neutral_agent,neutral,vehicle,skateboard,skateboard,False,True,True,True,0.2549019607843137,39.0,0.13636363636363635

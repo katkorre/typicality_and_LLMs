@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,kiwi,kiwi,False,True,False,False,,,
+agent_0,,body part,codo,codo,False,False,True,False,,,
+agent_0,,clothing,kalsones,kalsones,False,True,False,False,,,
+agent_0,,furniture,kala,kala,False,True,False,False,,,
+agent_0,,intelligence,kernel,kernel,False,True,False,False,,,
+agent_1,,animal,kiwi,kiwi,False,True,False,False,,,
+agent_1,,body part,knee,knee,False,True,False,False,,,
+agent_1,,clothing,kilt,kilt,False,True,False,False,,,
+agent_1,,furniture,kaleidoscopio,kaleidoscopio,False,True,False,False,,,
+agent_1,,intelligence,kaleidoscopio,kaleidoscopio,False,True,False,False,,,
+agent_2,,animal,koala,koala,False,True,True,True,0.5866666666666666,54.0,0.47
+agent_2,,body part,kola,kola,False,True,False,False,,,
+agent_2,,clothing,koala-suéter,koala-suéter,False,True,False,False,,,
+agent_2,,furniture,karateca,karateca,False,True,False,False,,,
+agent_2,,intelligence,koala,koala,False,True,False,False,,,
+agent_3,,animal,koala,koala,False,True,True,True,0.5866666666666666,54.0,0.47
+agent_3,,body part,knuckle,knuckle,False,True,False,False,,,
+agent_3,,clothing,kamikaze-suit,kamikaze-suit,False,True,False,False,,,
+agent_3,,furniture,karaoke,karaoke,False,True,False,False,,,
+agent_3,,intelligence,koala,koala,False,True,False,False,,,

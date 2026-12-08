@@ -1,18 +1,18 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+agent_0,,animal,chimpancé,chimpancé,False,True,False,False,,,
 agent_0,,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283
 agent_0,,clothing,cordón,cordón,False,True,False,False,,,
-agent_0,,furniture,cofre,cofre,False,True,False,False,,,
-agent_0,,intelligence,cerebrina,cerebrina,False,True,False,False,,,
-agent_1,,animal,cachalote,cachalote,False,True,False,False,,,
-agent_1,,body part,columna,columna,False,True,False,False,,,
-agent_1,,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
-agent_1,,furniture,cofre,cofre,False,True,False,False,,,
-agent_1,,intelligence,conciencia,conciencia,False,True,False,False,,,
+agent_0,,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+agent_0,,intelligence,cerebración,cerebración,False,True,False,False,,,
+agent_1,,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+agent_1,,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283
+agent_1,,clothing,calcetines,calcetines,False,True,True,True,0.6533333333333333,25.0,0.76
+agent_1,,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+agent_1,,intelligence,computadora,computadora,False,True,False,False,,,
 agent_2,,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
-agent_2,,body part,columna,columna,False,True,False,False,,,
-agent_2,,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
-agent_2,,furniture,cajón,cajón,False,True,True,True,0.7933333333333333,12.0,0.89
+agent_2,,body part,culata,culata,False,True,False,False,,,
+agent_2,,clothing,calcetín,calcetín,False,True,False,False,,,
+agent_2,,furniture,conjunto,conjunto,False,True,False,False,,,
 agent_2,,intelligence,creatividad,creatividad,False,True,False,False,,,
 agent_3,,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
 agent_3,,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283

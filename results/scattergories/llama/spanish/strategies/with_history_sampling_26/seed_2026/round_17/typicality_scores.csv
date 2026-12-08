@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
+prototypical_agent,prototypical,animal,leoncillo,leoncillo,False,False,False,False,,,
 prototypical_agent,prototypical,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
-prototypical_agent,prototypical,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+prototypical_agent,prototypical,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
 prototypical_agent,prototypical,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
 prototypical_agent,prototypical,intelligence,cognición,cognición,False,True,False,False,,,
-peripheral_agent,peripheral,animal,camaleón,camaleón,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ciervo,ciervo,False,True,True,True,0.6533333333333333,45.0,0.555
 peripheral_agent,peripheral,body part,cartílago,cartílago,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,casaca,casaca,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,cenicera,cenicera,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,conciencia,conciencia,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,cuna,cuna,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,conducta,conducta,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
-frequency_based_agent,frequency_based,body part,codos,codos,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
-frequency_based_agent,frequency_based,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+frequency_based_agent,frequency_based,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+frequency_based_agent,frequency_based,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+frequency_based_agent,frequency_based,furniture,cajeta,cajeta,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,cognición,cognición,False,True,False,False,,,
-neutral_agent,neutral,animal,cisne,cisne,False,True,False,False,,,
+neutral_agent,neutral,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
 neutral_agent,neutral,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
-neutral_agent,neutral,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
-neutral_agent,neutral,furniture,cristalera,cristalera,False,True,False,False,,,
+neutral_agent,neutral,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
+neutral_agent,neutral,furniture,sofá,sofá,False,False,True,False,,,
 neutral_agent,neutral,intelligence,cognición,cognición,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,elf,elf,False,True,False,False,,,
+prototypical_agent,prototypical,bird,elster,elster,False,True,True,True,0.9473684210526315,5.0,0.9338235294117647
+prototypical_agent,prototypical,clothing,erkältungsbad,erkältungsbad,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+prototypical_agent,prototypical,furniture,eiche,eiche,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+prototypical_agent,prototypical,profession,elektriker,elektriker,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
+prototypical_agent,prototypical,sport,einzelsportler,einzelsportler,False,True,False,False,,,
+prototypical_agent,prototypical,tool,eisenwerkzeug,eisenwerkzeug,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,einjährige pflanze,einjährige pflanze,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,einzelstück,einzelstück,False,True,False,False,,,
+peripheral_agent,peripheral,animal,elf,elf,False,True,False,False,,,
+peripheral_agent,peripheral,bird,eule,eule,False,True,True,True,0.7833333333333333,24.0,0.6617647058823529
+peripheral_agent,peripheral,clothing,erstlingsschuh,erstlingsschuh,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+peripheral_agent,peripheral,furniture,einfachhaus,einfachhaus,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+peripheral_agent,peripheral,profession,elektroniker,elektroniker,False,True,False,False,,,
+peripheral_agent,peripheral,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
+peripheral_agent,peripheral,tool,einzelstück,einzelstück,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,erdapfel,erdapfel,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,eisberg,eisberg,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,echidna,echidna,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,eichelhäher,eichelhäher,False,True,True,True,0.7719298245614036,28.0,0.6029411764705882
+frequency_based_agent,frequency_based,clothing,einzelstück,einzelstück,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+frequency_based_agent,frequency_based,furniture,eckbank,eckbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+frequency_based_agent,frequency_based,profession,ernährungsberaterin,ernährungsberaterin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
+frequency_based_agent,frequency_based,tool,eisen,eisen,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,edelweiß,edelweiß,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,elektroauto,elektroauto,False,True,False,False,,,
+neutral_agent,neutral,animal,elch,elch,False,True,True,True,0.775,41.0,0.6330275229357798
+neutral_agent,neutral,bird,eule,eule,False,True,True,True,0.7833333333333333,24.0,0.6617647058823529
+neutral_agent,neutral,clothing,erwachsenen-tellerrock,erwachsenen-tellerrock,False,True,False,False,,,
+neutral_agent,neutral,fruit,erdbeere,erdbeere,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+neutral_agent,neutral,furniture,esszimmertisch,esszimmertisch,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
+neutral_agent,neutral,profession,ernährung,ernährung,False,True,False,False,,,
+neutral_agent,neutral,sport,erwachsene,erwachsene,False,True,False,False,,,
+neutral_agent,neutral,tool,eisen,eisen,False,True,False,False,,,
+neutral_agent,neutral,vegetable,erdapfel,erdapfel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,eishockey-stiefel,eishockey-stiefel,False,True,False,False,,,

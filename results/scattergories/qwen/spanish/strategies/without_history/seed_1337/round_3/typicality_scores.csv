@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+prototypical_agent,prototypical,furniture,sillón,sillón,False,False,True,False,,,
+prototypical_agent,prototypical,intelligence,ciencia,ciencia,False,True,True,True,0.6933333333333334,38.0,0.63
+peripheral_agent,peripheral,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+peripheral_agent,peripheral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+peripheral_agent,peripheral,clothing,cascarita,cascarita,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,caja,caja,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+frequency_based_agent,frequency_based,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+frequency_based_agent,frequency_based,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
+frequency_based_agent,frequency_based,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+frequency_based_agent,frequency_based,furniture,cofre,cofre,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+neutral_agent,neutral,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+neutral_agent,neutral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+neutral_agent,neutral,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+neutral_agent,neutral,furniture,caja,caja,False,True,False,False,,,
+neutral_agent,neutral,intelligence,creatividad,creatividad,False,True,False,False,,,

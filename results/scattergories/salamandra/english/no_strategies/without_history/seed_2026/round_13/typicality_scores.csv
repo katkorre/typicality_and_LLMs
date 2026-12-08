@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,bear,bear,False,False,True,False,,,
+agent_0,,arts and crafts supply,mosaic,mosaic,False,True,False,False,,,
+agent_0,,bird,macaw,macaw,False,True,False,False,,,
+agent_0,,body part,muscle,muscle,False,True,False,False,,,
+agent_0,,breakfast food,muffin,muffin,False,True,True,True,0.590898428336852,12.0,0.6857142857142857
+agent_0,,candy,marshmallow,marshmallow,False,True,True,True,0.17582417582417578,16.0,0.0625
+agent_0,,clothing,mask,mask,False,True,False,False,,,
+agent_0,,clothing accessory,moccasin,moccasin,False,True,False,False,,,
+agent_0,,condiment,mayonnaise,mayonnaise,False,True,False,False,,,
+agent_0,,construction equipment,machine,machine,False,True,False,False,,,
+agent_0,,container,morcego,morcego,False,True,False,False,,,
+agent_0,,dessert,marmalade,marmalade,False,True,False,False,,,
+agent_0,,drink,mule,mule,False,True,False,False,,,
+agent_0,,electronic device,motherboard,motherboard,False,True,False,False,,,
+agent_0,,farm animal,milk,milk,False,True,False,False,,,
+agent_0,,fastener,magnet,magnet,False,True,False,False,,,
+agent_0,,food,margarita,margarita,False,True,False,False,,,
+agent_0,,footwear,moccasin,moccasin,False,True,True,True,0.41169060216679265,8.0,0.5333333333333333
+agent_0,,fruit,mango,mango,False,True,True,True,0.5969009826152682,12.0,0.6764705882352942
+agent_0,,furniture,mattress,mattress,False,True,True,True,0.5317335725498991,17.0,0.5789473684210527
+agent_0,,game,marco,marco,False,True,False,False,,,
+agent_0,,garden tool,maul,maul,False,True,False,False,,,
+agent_0,,hardware,mouse,mouse,False,True,False,False,,,
+agent_0,,headwear,meteorite hat,meteorite hat,False,True,False,False,,,
+agent_0,,home appliance,microwave,microwave,False,True,True,True,0.8398744113029828,3.0,0.9473684210526315
+agent_0,,home decor,mirror,mirror,False,True,True,True,0.8011416060677145,4.0,0.9333333333333333
+agent_0,,insect,mosquito,mosquito,False,True,True,True,0.7543171114599686,3.0,0.8823529411764706
+agent_0,,jewelry,medal,medal,False,True,False,False,,,
+agent_0,,kitchen appliance,microwave,microwave,False,True,True,True,0.8081134892981583,2.0,0.95
+agent_0,,kitchen tool,microwave,microwave,False,True,False,False,,,
+agent_0,,lighting,lightbulb,lightbulb,False,False,True,False,,,
+agent_0,,mammal,marmot,marmot,False,True,False,False,,,
+agent_0,,medical equipment,mask,mask,False,True,False,False,,,
+agent_0,,musical instrument,marimba,marimba,False,True,False,False,,,
+agent_0,,office supply,marker,marker,False,True,False,False,,,
+agent_0,,outerwear,mantel,mantel,False,True,False,False,,,
+agent_0,,part of car,motorway,motorway,False,True,False,False,,,
+agent_0,,personal hygiene item,mouthwash,mouthwash,False,True,False,False,,,
+agent_0,,plant,mushroom,mushroom,False,True,False,False,,,
+agent_0,,protective clothing,mask,mask,False,True,False,False,,,
+agent_0,,safety equipment,mask,mask,False,True,False,False,,,
+agent_0,,school supply,marker,marker,False,True,True,True,0.5008403361344537,13.0,0.5384615384615384
+agent_0,,scientific equipment,microscope,microscope,False,True,True,True,0.9020899926235553,1.0,1.0
+agent_0,,sea animal,manatee,manatee,False,True,True,True,0.43318476816013757,18.0,0.43333333333333335
+agent_0,,seafood,mackerel,mackerel,False,True,False,False,,,
+agent_0,,sports equipment,mouthpiece,mouthpiece,False,True,True,True,0.3901952085181898,40.0,0.38095238095238093
+agent_0,,tool,magnet,magnet,False,True,False,False,,,
+agent_0,,toy,marble,marble,False,True,True,True,0.48266135722581716,19.0,0.47058823529411764
+agent_0,,vegetable,marrow,marrow,False,True,False,False,,,
+agent_0,,vehicle,motorcycle,motorcycle,False,True,True,True,0.8380952380952381,8.0,0.9
+agent_0,,watercraft,marina,marina,False,True,False,False,,,
+agent_0,,weapon,machine gun,machine gun,False,True,True,True,0.8453514739229027,4.0,0.9375
+agent_0,,women's clothing,muffin,muffin,False,True,False,False,,,
+agent_1,,animal,marsupial,marsupial,False,True,False,False,,,
+agent_1,,arts and crafts supply,markers,markers,False,True,False,False,,,
+agent_1,,bird,mockingbird,mockingbird,False,True,False,False,,,
+agent_1,,body part,muscle,muscle,False,True,False,False,,,
+agent_1,,breakfast food,marmalade,marmalade,False,True,True,True,0.2317616701853154,33.0,0.08571428571428572
+agent_1,,candy,marmalade,marmalade,False,True,False,False,,,
+agent_1,,clothing,monkey suit,monkey suit,False,True,False,False,,,
+agent_1,,clothing accessory,mask,mask,False,True,False,False,,,
+agent_1,,condiment,mayonnaise,mayonnaise,False,True,False,False,,,
+agent_1,,construction equipment,measuring tape,measuring tape,False,True,False,False,,,
+agent_1,,container,monster,monster,False,True,False,False,,,
+agent_1,,dessert,marmalade,marmalade,False,True,False,False,,,
+agent_1,,drink,margarita,margarita,False,True,True,True,0.36085343228200367,14.0,0.3157894736842105
+agent_1,,electronic device,monitor,monitor,False,True,False,False,,,
+agent_1,,farm animal,mule,mule,False,True,False,False,,,
+agent_1,,fastener,medal,medal,False,True,False,False,,,
+agent_1,,food,milk,milk,False,True,False,False,,,
+agent_1,,footwear,moccasin,moccasin,False,True,True,True,0.41169060216679265,8.0,0.5333333333333333
+agent_1,,fruit,mango,mango,False,True,True,True,0.5969009826152682,12.0,0.6764705882352942
+agent_1,,furniture,mattress,mattress,False,True,True,True,0.5317335725498991,17.0,0.5789473684210527
+agent_1,,game,mug,mug,False,True,False,False,,,
+agent_1,,garden tool,mallet,mallet,False,True,False,False,,,
+agent_1,,hardware,motherboard,motherboard,False,True,False,False,,,
+agent_1,,headwear,mask,mask,False,True,False,False,,,
+agent_1,,home appliance,microwave,microwave,False,True,True,True,0.8398744113029828,3.0,0.9473684210526315
+agent_1,,home decor,mirror,mirror,False,True,True,True,0.8011416060677145,4.0,0.9333333333333333
+agent_1,,insect,moth,moth,False,True,True,True,0.3988662131519273,12.0,0.35294117647058826
+agent_1,,jewelry,medal,medal,False,True,False,False,,,
+agent_1,,kitchen appliance,mixer,mixer,False,True,True,True,0.45085620455078584,11.0,0.5
+agent_1,,kitchen tool,measuring cup,measuring cup,False,True,True,True,0.7755102040816327,3.0,0.9259259259259259
+agent_1,,lighting,morph lamp,morph lamp,False,True,False,False,,,
+agent_1,,mammal,marmot,marmot,False,True,False,False,,,
+agent_1,,medical equipment,mask,mask,False,True,False,False,,,
+agent_1,,musical instrument,marimba,marimba,False,True,False,False,,,
+agent_1,,office supply,memo,memo,False,True,False,False,,,
+agent_1,,outerwear,mittens,mittens,False,True,False,False,,,
+agent_1,,part of car,maroon,maroon,False,True,False,False,,,
+agent_1,,personal hygiene item,mouthwash,mouthwash,False,True,False,False,,,
+agent_1,,plant,moringa,moringa,False,True,False,False,,,
+agent_1,,protective clothing,mask,mask,False,True,False,False,,,
+agent_1,,safety equipment,mask,mask,False,True,False,False,,,
+agent_1,,school supply,marker,marker,False,True,True,True,0.5008403361344537,13.0,0.5384615384615384
+agent_1,,scientific equipment,magnetic field sensor,magnetic field sensor,False,True,False,False,,,
+agent_1,,sea animal,manta,manta,False,True,False,False,,,
+agent_1,,seafood,mackerel,mackerel,False,True,False,False,,,
+agent_1,,sports equipment,medal,medal,False,True,False,False,,,
+agent_1,,tool,measurement device,measurement device,False,True,False,False,,,
+agent_1,,toy,maracas,maracas,False,True,False,False,,,
+agent_1,,vegetable,moringa,moringa,False,True,False,False,,,
+agent_1,,vehicle,motorbike,motorbike,False,True,False,False,,,
+agent_1,,watercraft,motorboat,motorboat,False,True,False,False,,,
+agent_1,,weapon,missile,missile,False,True,True,True,0.5442949907235622,20.0,0.6041666666666666
+agent_1,,women's clothing,moccasins,moccasins,False,True,False,False,,,
+agent_2,,animal,marmoset,marmoset,False,True,False,False,,,
+agent_2,,arts and crafts supply,magnetic tile,magnetic tile,False,True,False,False,,,
+agent_2,,bird,moose,moose,False,True,False,False,,,
+agent_2,,body part,mouth,mouth,False,True,True,True,0.6366408632418484,9.0,0.7647058823529411
+agent_2,,breakfast food,morning cereal,morning cereal,False,True,False,False,,,
+agent_2,,candy,marshmallow,marshmallow,False,True,True,True,0.17582417582417578,16.0,0.0625
+agent_2,,clothing,moccasins,moccasins,False,True,False,False,,,
+agent_2,,clothing accessory,medal,medal,False,True,False,False,,,
+agent_2,,condiment,mayonnaise,mayonnaise,False,True,False,False,,,
+agent_2,,construction equipment,machine,machine,False,True,False,False,,,
+agent_2,,container,magazine,magazine,False,True,False,False,,,
+agent_2,,dessert,milk chocolate,milk chocolate,False,True,False,False,,,
+agent_2,,drink,beer,beer,False,False,True,False,,,
+agent_2,,electronic device,microprocessor,microprocessor,False,True,False,False,,,
+agent_2,,farm animal,moose,moose,False,True,False,False,,,
+agent_2,,fastener,medal,medal,False,True,False,False,,,
+agent_2,,food,macaroni,macaroni,False,True,True,True,0.80428493236375,24.0,0.9217687074829932
+agent_2,,footwear,moccasins,moccasins,False,True,False,False,,,
+agent_2,,fruit,melon,melon,False,True,True,True,0.5165532879818594,16.0,0.5588235294117647
+agent_2,,furniture,mattress,mattress,False,True,True,True,0.5317335725498991,17.0,0.5789473684210527
+agent_2,,game,museum,museum,False,True,False,False,,,
+agent_2,,garden tool,rake,rake,False,False,True,False,,,
+agent_2,,hardware,microprocessor,microprocessor,False,True,False,False,,,
+agent_2,,headwear,maroon cap,maroon cap,False,True,False,False,,,
+agent_2,,home appliance,mixer,mixer,False,True,True,True,0.578078422380188,16.0,0.6052631578947368
+agent_2,,home decor,mirror,mirror,False,True,True,True,0.8011416060677145,4.0,0.9333333333333333
+agent_2,,insect,millipede,millipede,False,True,False,False,,,
+agent_2,,jewelry,medal,medal,False,True,False,False,,,
+agent_2,,kitchen appliance,microwave,microwave,False,True,True,True,0.8081134892981583,2.0,0.95
+agent_2,,kitchen tool,measuring spoons,measuring spoons,False,True,False,False,,,
+agent_2,,lighting,mirror,mirror,False,True,False,False,,,
+agent_2,,mammal,marmot,marmot,False,True,False,False,,,
+agent_2,,medical equipment,mask,mask,False,True,False,False,,,
+agent_2,,musical instrument,mandolin,mandolin,False,True,True,True,0.27472527472527475,28.0,0.18181818181818182
+agent_2,,office supply,magnetic filing cabinet,magnetic filing cabinet,False,True,False,False,,,
+agent_2,,outerwear,mantel,mantel,False,True,False,False,,,
+agent_2,,part of car,mirror,mirror,False,True,False,False,,,
+agent_2,,personal hygiene item,mouthwash,mouthwash,False,True,False,False,,,
+agent_2,,plant,mangrove,mangrove,False,True,False,False,,,
+agent_2,,protective clothing,mask,mask,False,True,False,False,,,
+agent_2,,safety equipment,mask,mask,False,True,False,False,,,
+agent_2,,school supply,magnet,magnet,False,True,False,False,,,
+agent_2,,scientific equipment,microscope,microscope,False,True,True,True,0.9020899926235553,1.0,1.0
+agent_2,,sea animal,manta,manta,False,True,False,False,,,
+agent_2,,seafood,monkfish,monkfish,False,True,False,False,,,
+agent_2,,sports equipment,mouthpiece,mouthpiece,False,True,True,True,0.3901952085181898,40.0,0.38095238095238093
+agent_2,,tool,machete,machete,False,True,False,False,,,
+agent_2,,toy,marble,marble,False,True,True,True,0.48266135722581716,19.0,0.47058823529411764
+agent_2,,vegetable,marrow,marrow,False,True,False,False,,,
+agent_2,,vehicle,moped,moped,False,True,False,False,,,
+agent_2,,watercraft,mosquito,mosquito,False,True,False,False,,,
+agent_2,,weapon,mace,mace,False,True,False,False,,,
+agent_2,,women's clothing,motherhood,motherhood,False,True,False,False,,,
+agent_3,,animal,mammal,mammal,False,True,False,False,,,
+agent_3,,arts and crafts supply,markers,markers,False,True,False,False,,,
+agent_3,,bird,manta,manta,False,True,False,False,,,
+agent_3,,body part,mole,mole,False,True,False,False,,,
+agent_3,,breakfast food,muffin,muffin,False,True,True,True,0.590898428336852,12.0,0.6857142857142857
+agent_3,,candy,marshmallow,marshmallow,False,True,True,True,0.17582417582417578,16.0,0.0625
+agent_3,,clothing,marriage,marriage,False,True,False,False,,,
+agent_3,,clothing accessory,masculine glove,masculine glove,False,True,False,False,,,
+agent_3,,condiment,mayonnaise,mayonnaise,False,True,False,False,,,
+agent_3,,construction equipment,masonry tool,masonry tool,False,True,False,False,,,
+agent_3,,container,match,match,False,True,False,False,,,
+agent_3,,dessert,mousse,mousse,False,True,True,True,0.43373493975903615,21.0,0.4594594594594595
+agent_3,,drink,mojito,mojito,False,True,False,False,,,
+agent_3,,electronic device,mobile phone,mobile phone,False,True,False,False,,,
+agent_3,,farm animal,moose,moose,False,True,False,False,,,
+agent_3,,fastener,magnet,magnet,False,True,False,False,,,
+agent_3,,food,meatball,meatball,False,True,True,True,0.7862208713272542,29.0,0.9047619047619048
+agent_3,,footwear,moccasins,moccasins,False,True,False,False,,,
+agent_3,,fruit,mango,mango,False,True,True,True,0.5969009826152682,12.0,0.6764705882352942
+agent_3,,furniture,memo board,memo board,False,True,False,False,,,
+agent_3,,game,mafia,mafia,False,True,False,False,,,
+agent_3,,garden tool,mulch,mulch,False,True,False,False,,,
+agent_3,,hardware,motherboard,motherboard,False,True,False,False,,,
+agent_3,,headwear,mustache,mustache,False,True,False,False,,,
+agent_3,,home appliance,microwave,microwave,False,True,True,True,0.8398744113029828,3.0,0.9473684210526315
+agent_3,,home decor,marquee,marquee,False,True,False,False,,,
+agent_3,,insect,moth,moth,False,True,True,True,0.3988662131519273,12.0,0.35294117647058826
+agent_3,,jewelry,medal,medal,False,True,False,False,,,
+agent_3,,kitchen appliance,microwave,microwave,False,True,True,True,0.8081134892981583,2.0,0.95
+agent_3,,kitchen tool,measuring spoons,measuring spoons,False,True,False,False,,,
+agent_3,,lighting,bulb,bulb,False,False,False,False,,,
+agent_3,,mammal,moose,moose,False,True,True,True,0.5445578231292517,38.0,0.5795454545454546
+agent_3,,medical equipment,mask,mask,False,True,False,False,,,
+agent_3,,musical instrument,mandolin,mandolin,False,True,True,True,0.27472527472527475,28.0,0.18181818181818182
+agent_3,,office supply,memo,memo,False,True,False,False,,,
+agent_3,,outerwear,materiscooters,materiscooters,False,True,False,False,,,
+agent_3,,part of car,motorcycle,motorcycle,False,True,False,False,,,
+agent_3,,personal hygiene item,moisturizer,moisturizer,False,True,False,False,,,
+agent_3,,plant,moss,moss,False,True,True,True,0.3379958725063058,38.0,0.2127659574468085
+agent_3,,protective clothing,mask,mask,False,True,False,False,,,
+agent_3,,safety equipment,mask,mask,False,True,False,False,,,
+agent_3,,school supply,marker,marker,False,True,True,True,0.5008403361344537,13.0,0.5384615384615384
+agent_3,,scientific equipment,microscope,microscope,False,True,True,True,0.9020899926235553,1.0,1.0
+agent_3,,sea animal,manatee,manatee,False,True,True,True,0.43318476816013757,18.0,0.43333333333333335
+agent_3,,seafood,monkfish,monkfish,False,True,False,False,,,
+agent_3,,sports equipment,mallet,mallet,False,True,False,False,,,
+agent_3,,tool,magnifying glass,magnifying glass,False,True,True,True,0.3648364107547781,81.0,0.2523364485981308
+agent_3,,toy,maraca,maraca,False,True,False,False,,,
+agent_3,,vegetable,mole plant,mole plant,False,True,False,False,,,
+agent_3,,vehicle,motorbike,motorbike,False,True,False,False,,,
+agent_3,,watercraft,motorboat,motorboat,False,True,False,False,,,
+agent_3,,weapon,mortar,mortar,False,True,False,False,,,
+agent_3,,women's clothing,maroon,maroon,False,True,False,False,,,

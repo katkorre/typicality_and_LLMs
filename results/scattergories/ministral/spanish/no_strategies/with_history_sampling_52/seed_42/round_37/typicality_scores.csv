@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,visón,visón,False,True,False,False,,,
+agent_0,,body part,vulva,vulva,False,True,False,False,,,
+agent_0,,clothing,venderos,venderos,False,True,False,False,,,
+agent_0,,furniture,viga,viga,False,True,False,False,,,
+agent_0,,intelligence,volatilidad,volatilidad,False,True,False,False,,,
+agent_1,,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+agent_1,,body part,vulva,vulva,False,True,False,False,,,
+agent_1,,clothing,vorillo,vorillo,False,True,False,False,,,
+agent_1,,furniture,viga,viga,False,True,False,False,,,
+agent_1,,intelligence,ventaja,ventaja,False,True,False,False,,,
+agent_2,,animal,vison,vison,False,True,False,False,,,
+agent_2,,body part,vena,vena,False,True,True,True,0.41333333333333333,77.0,0.2222222222222222
+agent_2,,clothing,vaquero,vaquero,False,True,False,False,,,
+agent_2,,furniture,viga,viga,False,True,False,False,,,
+agent_2,,intelligence,visión,visión,False,True,False,False,,,
+agent_3,,animal,vison,vison,False,True,False,False,,,
+agent_3,,body part,vénula,vénula,False,True,False,False,,,
+agent_3,,clothing,viento,viento,False,True,False,False,,,
+agent_3,,furniture,viga,viga,False,True,False,False,,,
+agent_3,,intelligence,valía,valía,False,True,False,False,,,

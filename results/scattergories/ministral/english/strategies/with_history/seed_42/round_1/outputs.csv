@@ -1,0 +1,224 @@
+agent,category,output
+prototypical_agent,animal,Umbrella bird
+prototypical_agent,arts and crafts supply,underlay
+prototypical_agent,bird,urial
+prototypical_agent,body part,ulna
+prototypical_agent,breakfast food,waffles
+prototypical_agent,candy,"umbrella
+(Note: *umbrella* is not a candy. My valid response is **none**—no widely recognized candy starts with """
+prototypical_agent,clothing,underwear
+prototypical_agent,clothing accessory,umbrella hat
+prototypical_agent,condiment,umami
+prototypical_agent,construction equipment,underwater concrete placer
+prototypical_agent,container,urn
+prototypical_agent,dessert,Upside-down cake
+prototypical_agent,drink,Umbria (red wine from Italy)
+prototypical_agent,electronic device,uninterruptible power supply
+prototypical_agent,farm animal,udder
+prototypical_agent,fastener,underwriter
+prototypical_agent,food,umeboshi
+prototypical_agent,footwear,upers
+prototypical_agent,fruit,grapefruit
+prototypical_agent,furniture,upholstered chair
+prototypical_agent,game,Uno
+prototypical_agent,garden tool,"hoe
+(Note: *hoe* starts with ""h"", not ""u""—this was an error in the example; a valid answer for """
+prototypical_agent,hardware,unibit
+prototypical_agent,headwear,Ushanka
+prototypical_agent,home appliance,underfloor heating
+prototypical_agent,home decor,upholstery
+prototypical_agent,insect,umbrella bug
+prototypical_agent,jewelry,ultrasonic ring
+prototypical_agent,kitchen appliance,under counter fridge
+prototypical_agent,kitchen tool,utensil
+prototypical_agent,lighting,up-light
+prototypical_agent,mammal,umbat
+prototypical_agent,medical equipment,ultrasound
+prototypical_agent,musical instrument,ukulele
+prototypical_agent,office supply,USB drive
+prototypical_agent,outerwear,Uggs
+prototypical_agent,part of car,undercarriage
+prototypical_agent,personal hygiene item,Underarm deodorant
+prototypical_agent,plant,umbrella plant
+prototypical_agent,protective clothing,undershirt
+prototypical_agent,safety equipment,undervest
+prototypical_agent,school supply,unsharpener
+prototypical_agent,scientific equipment,ultramicroscope
+prototypical_agent,sea animal,urchin
+prototypical_agent,seafood,unagi
+prototypical_agent,sports equipment,umpire's mask
+prototypical_agent,tool,undercut saw
+prototypical_agent,toy,Unicorn
+prototypical_agent,vegetable,umbrella thistle
+prototypical_agent,vehicle,utility
+prototypical_agent,watercraft,canoe
+prototypical_agent,weapon,Uzi
+prototypical_agent,women's clothing,undershirt
+peripheral_agent,animal,urchin
+peripheral_agent,arts and crafts supply,ultramarine
+peripheral_agent,bird,urchin
+peripheral_agent,body part,ulna
+peripheral_agent,breakfast food,Udon soup
+peripheral_agent,candy,unmelted caramel
+peripheral_agent,clothing,underwear
+peripheral_agent,clothing accessory,undergarment clip
+peripheral_agent,condiment,Umeboshi (pickled plum)
+peripheral_agent,construction equipment,underground pipe layer
+peripheral_agent,container,urn
+peripheral_agent,dessert,umeboshi
+peripheral_agent,drink,unjeju
+peripheral_agent,electronic device,ultraviolet sterilizer
+peripheral_agent,farm animal,udder
+peripheral_agent,fastener,undergrommet
+peripheral_agent,food,unagi
+peripheral_agent,footwear,ugglies
+peripheral_agent,fruit,unripe
+peripheral_agent,furniture,upholstered
+peripheral_agent,game,Uno
+peripheral_agent,garden tool,weeder
+peripheral_agent,hardware,undercutting tool
+peripheral_agent,headwear,umbrella hat
+peripheral_agent,home appliance,underfloor heating
+peripheral_agent,home decor,underfloor heating
+peripheral_agent,insect,unicorn beetle
+peripheral_agent,jewelry,urnament
+peripheral_agent,kitchen appliance,under-counter ice maker
+peripheral_agent,kitchen tool,unpeeler
+peripheral_agent,lighting,underglow
+peripheral_agent,mammal,utaka
+peripheral_agent,medical equipment,ultrasound transducer probe cover
+peripheral_agent,musical instrument,ukelele
+peripheral_agent,office supply,underpad
+peripheral_agent,outerwear,ulster
+peripheral_agent,part of car,undercarriage
+peripheral_agent,personal hygiene item,underarm deodorant
+peripheral_agent,plant,uvalha
+peripheral_agent,protective clothing,underwear
+peripheral_agent,safety equipment,ulnar splint
+peripheral_agent,school supply,underline tape
+peripheral_agent,scientific equipment,ultramicrotome
+peripheral_agent,sea animal,urchin
+peripheral_agent,seafood,unagi
+peripheral_agent,sports equipment,ulnar support
+peripheral_agent,tool,unholster
+peripheral_agent,toy,umbrella toy
+peripheral_agent,vegetable,warpignon
+peripheral_agent,vehicle,unicycle
+peripheral_agent,watercraft,undership
+peripheral_agent,weapon,Urumi
+peripheral_agent,women's clothing,underwear vest
+frequency_based_agent,animal,urchin
+frequency_based_agent,arts and crafts supply,urethane
+frequency_based_agent,bird,urchin
+frequency_based_agent,body part,ulna
+frequency_based_agent,breakfast food,"upping (as in ""upping the energy with a breakfast smoothie"")"
+frequency_based_agent,candy,umami
+frequency_based_agent,clothing,underwear
+frequency_based_agent,clothing accessory,umbrella
+frequency_based_agent,condiment,umami
+frequency_based_agent,construction equipment,utility vehicle
+frequency_based_agent,container,urn
+frequency_based_agent,dessert,umbrella cake
+frequency_based_agent,drink,umbrella drink
+frequency_based_agent,electronic device,upconverter
+frequency_based_agent,farm animal,urchin
+frequency_based_agent,fastener,button
+frequency_based_agent,food,udon
+frequency_based_agent,footwear,"unguent
+*(Note: ""Unguent"" is not valid footwear—mistake corrected below.)*
+
+**Correction:**
+underfoot
+"
+frequency_based_agent,fruit,umpqua
+frequency_based_agent,furniture,upholstered
+frequency_based_agent,game,unicorn
+frequency_based_agent,garden tool,umbrella
+frequency_based_agent,hardware,undercarriage
+frequency_based_agent,headwear,unicorn horn headband
+frequency_based_agent,home appliance,underwear dryer
+frequency_based_agent,home decor,upholstery
+frequency_based_agent,insect,umbrella bug
+frequency_based_agent,jewelry,uring
+frequency_based_agent,kitchen appliance,undercounter fridge
+frequency_based_agent,kitchen tool,utensil
+frequency_based_agent,lighting,underlighting
+frequency_based_agent,mammal,"umbrella
+(Not a mammal—this was a mistake. Correct answer follows.)
+
+urchin
+(Still not a mammal—retry"
+frequency_based_agent,medical equipment,ultrasound
+frequency_based_agent,musical instrument,ukulele
+frequency_based_agent,office supply,underlined
+frequency_based_agent,outerwear,Umbrella
+frequency_based_agent,part of car,underbody
+frequency_based_agent,personal hygiene item,Underwear
+frequency_based_agent,plant,umbrella plant
+frequency_based_agent,protective clothing,umbrella
+frequency_based_agent,safety equipment,underwear
+frequency_based_agent,school supply,underline
+frequency_based_agent,scientific equipment,ultrasonic scanner
+frequency_based_agent,sea animal,urchin
+frequency_based_agent,seafood,unagi
+frequency_based_agent,sports equipment,umbrella
+frequency_based_agent,tool,utility
+frequency_based_agent,toy,umbrella
+frequency_based_agent,vegetable,utraditional
+frequency_based_agent,vehicle,utahraptor
+frequency_based_agent,watercraft,canoe
+frequency_based_agent,weapon,Uzi
+frequency_based_agent,women's clothing,undershirt
+neutral_agent,animal,urial
+neutral_agent,arts and crafts supply,upholstery glue
+neutral_agent,bird,urchin
+neutral_agent,body part,ulna
+neutral_agent,breakfast food,waffle
+neutral_agent,candy,umbrella
+neutral_agent,clothing,undershirt
+neutral_agent,clothing accessory,undergarment hook
+neutral_agent,condiment,umeboshi
+neutral_agent,construction equipment,utility vehicle
+neutral_agent,container,urn
+neutral_agent,dessert,uncle sam pie
+neutral_agent,drink,uddersuds
+neutral_agent,electronic device,ultrasound
+neutral_agent,farm animal,udder
+neutral_agent,fastener,upholstery tacks
+neutral_agent,food,unagi
+neutral_agent,footwear,Uggs
+neutral_agent,fruit,umquat
+neutral_agent,furniture,upholstered
+neutral_agent,game,Uno
+neutral_agent,garden tool,uphill plow
+neutral_agent,hardware,upholstery stapler
+neutral_agent,headwear,ulster
+neutral_agent,home appliance,underfloor heater
+neutral_agent,home decor,umbrella
+neutral_agent,insect,ulcerine
+neutral_agent,jewelry,urushi
+neutral_agent,kitchen appliance,under-counter refrigerator
+neutral_agent,kitchen tool,utensil
+neutral_agent,lighting,up
+neutral_agent,mammal,urial
+neutral_agent,medical equipment,ultrasound machine
+neutral_agent,musical instrument,ukulele
+neutral_agent,office supply,unboxing tape
+neutral_agent,outerwear,ulster
+neutral_agent,part of car,undercarriage
+neutral_agent,personal hygiene item,underarm deodorant
+neutral_agent,plant,umbrella plant
+neutral_agent,protective clothing,Underwear
+neutral_agent,safety equipment,undervest
+neutral_agent,school supply,underline
+neutral_agent,scientific equipment,ultramicrotome
+neutral_agent,sea animal,urchin
+neutral_agent,seafood,unagi
+neutral_agent,sports equipment,umpire's mask
+neutral_agent,tool,unicorn wrench
+neutral_agent,toy,unicorn figurine
+neutral_agent,vegetable,ucumber
+neutral_agent,vehicle,utopia
+neutral_agent,watercraft,ulm
+neutral_agent,weapon,Urumi
+neutral_agent,women's clothing,undergarment

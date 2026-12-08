@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-agent_0,,animal,cisne,cisne,False,True,False,False,,,
+agent_0,,animal,cangrejillo,cangrejillo,False,True,False,False,,,
 agent_0,,body part,clavícula,clavícula,False,True,True,True,0.5800000000000001,53.0,0.4696969696969697
 agent_0,,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
 agent_0,,furniture,consola,consola,False,True,True,True,0.4066666666666667,53.0,0.465
 agent_0,,intelligence,cognitivo,cognitivo,False,True,False,False,,,
-agent_1,,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
+agent_1,,animal,canguilu,canguilu,False,True,False,False,,,
 agent_1,,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
 agent_1,,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
 agent_1,,furniture,camilla,camilla,False,True,False,False,,,
-agent_1,,intelligence,cerebral,cerebral,False,True,False,False,,,
-agent_2,,animal,cerdo,cerdo,False,True,True,True,0.9133333333333334,10.0,0.9
-agent_2,,body part,codos,codos,False,True,False,False,,,
+agent_1,,intelligence,cognitiva,cognitiva,False,True,False,False,,,
+agent_2,,animal,comadreja,comadreja,False,True,False,False,,,
+agent_2,,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
 agent_2,,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
 agent_2,,furniture,cocina,cocina,False,True,True,True,0.56,34.0,0.67
-agent_2,,intelligence,crítica,crítica,False,True,False,False,,,
-agent_3,,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
-agent_3,,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+agent_2,,intelligence,creatividad,creatividad,False,True,False,False,,,
+agent_3,,animal,ciervo,ciervo,False,True,True,True,0.6533333333333333,45.0,0.555
+agent_3,,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
 agent_3,,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
-agent_3,,furniture,cajonera,cajonera,False,True,True,True,0.6866666666666666,21.0,0.8
+agent_3,,furniture,escritorio,escritorio,False,False,False,False,,,
 agent_3,,intelligence,creatividad,creatividad,False,True,False,False,,,

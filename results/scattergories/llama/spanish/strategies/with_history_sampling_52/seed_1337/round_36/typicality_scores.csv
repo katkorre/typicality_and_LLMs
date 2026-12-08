@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,búfalo,búfalo,False,True,False,False,,,
-prototypical_agent,prototypical,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
-prototypical_agent,prototypical,clothing,bolsillos,bolsillos,False,True,False,False,,,
+prototypical_agent,prototypical,animal,leonardo,leonardo,False,False,False,False,,,
+prototypical_agent,prototypical,body part,boca,boca,False,True,True,True,0.9733333333333333,4.0,0.9696969696969697
+prototypical_agent,prototypical,clothing,bolsa,bolsa,False,True,True,True,0.06666666666666665,96.0,0.05
 prototypical_agent,prototypical,furniture,biblioteca,biblioteca,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,brillante,brillante,False,True,False,False,,,
-peripheral_agent,peripheral,animal,batis,batis,False,True,False,False,,,
+peripheral_agent,peripheral,animal,bacteria,bacteria,False,True,False,False,,,
 peripheral_agent,peripheral,body part,bocio,bocio,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,bata,bata,False,True,True,True,0.39999999999999997,59.0,0.42
-peripheral_agent,peripheral,furniture,balcón,balcón,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,biotecnología,biotecnología,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,buey,buey,False,True,True,True,0.5666666666666668,56.0,0.45
-frequency_based_agent,frequency_based,body part,barbilla,barbilla,False,True,True,True,0.6733333333333333,40.0,0.6060606060606061
-frequency_based_agent,frequency_based,clothing,bata,bata,False,True,True,True,0.39999999999999997,59.0,0.42
+peripheral_agent,peripheral,clothing,bermuda,bermuda,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,báculo,báculo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,buceo,buceo,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,borrego,borrego,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,boca,boca,False,True,True,True,0.9733333333333333,4.0,0.9696969696969697
+frequency_based_agent,frequency_based,clothing,bufanda,bufanda,False,True,True,True,0.5266666666666667,37.0,0.635
 frequency_based_agent,frequency_based,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
-frequency_based_agent,frequency_based,intelligence,brillante,brillante,False,True,False,False,,,
-neutral_agent,neutral,animal,búho,búho,False,True,True,True,0.48666666666666664,72.0,0.27
-neutral_agent,neutral,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,intelligence,bueno,bueno,False,True,False,False,,,
+neutral_agent,neutral,animal,ballena,ballena,False,True,True,True,0.6666666666666666,43.0,0.575
+neutral_agent,neutral,body part,barbilla,barbilla,False,True,True,True,0.6733333333333333,40.0,0.6060606060606061
 neutral_agent,neutral,clothing,bufanda,bufanda,False,True,True,True,0.5266666666666667,37.0,0.635
-neutral_agent,neutral,furniture,banco,banco,False,True,True,True,0.6533333333333333,25.0,0.755
-neutral_agent,neutral,intelligence,bilogo,bilogo,False,True,False,False,,,
+neutral_agent,neutral,furniture,balcón,balcón,False,True,False,False,,,
+neutral_agent,neutral,intelligence,branquicefalia,branquicefalia,False,True,False,False,,,

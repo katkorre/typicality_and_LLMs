@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ballena,ballena,False,True,True,True,0.6666666666666666,43.0,0.575
+prototypical_agent,prototypical,body part,bucle,bucle,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,bufanda,bufanda,False,True,True,True,0.5266666666666667,37.0,0.635
+prototypical_agent,prototypical,furniture,bandeja,bandeja,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,buho,buho,False,True,False,False,,,
+peripheral_agent,peripheral,animal,buitre,buitre,False,True,True,True,0.43333333333333335,84.0,0.165
+peripheral_agent,peripheral,body part,bucle,bucle,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,banderín,banderín,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,barco,barco,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,botánico,botánico,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,buitre,buitre,False,True,True,True,0.43333333333333335,84.0,0.165
+frequency_based_agent,frequency_based,body part,búfalo,búfalo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,botín,botín,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,balcón,balcón,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,bucle,bucle,False,True,False,False,,,
+neutral_agent,neutral,animal,buey,buey,False,True,True,True,0.5666666666666668,56.0,0.45
+neutral_agent,neutral,body part,bigote,bigote,False,True,True,True,0.45333333333333337,72.0,0.2777777777777778
+neutral_agent,neutral,clothing,bolso,bolso,False,True,True,True,0.26,76.0,0.25
+neutral_agent,neutral,furniture,barco,barco,False,True,False,False,,,
+neutral_agent,neutral,intelligence,brontófilo,brontófilo,False,True,False,False,,,

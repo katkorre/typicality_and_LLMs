@@ -1,75 +1,80 @@
 agent,category,output
 prototypical_agent,animal,Lion
-prototypical_agent,arts and crafts supply,Liner
+prototypical_agent,arts and crafts supply,lacquer
 prototypical_agent,bird,Lapwing
-prototypical_agent,body part,Limb
-prototypical_agent,breakfast food,Lobster
+prototypical_agent,body part,larynx
+prototypical_agent,breakfast food,Lobster roll
 prototypical_agent,candy,Lifesavers
-prototypical_agent,clothing,Lace
+prototypical_agent,clothing,Lingerie
 prototypical_agent,clothing accessory,Lace
 prototypical_agent,condiment,Lemonade
 prototypical_agent,construction equipment,Lift
-prototypical_agent,container,"Lunchbox is already used, so I will choose another word. 
-
-Luggage"
-prototypical_agent,dessert,Lollipop
-prototypical_agent,drink,Lemoncello
+prototypical_agent,container,Lunchbag
+prototypical_agent,dessert,Lemon meringue pie
+prototypical_agent,drink,Lemon-Lime Soda
 prototypical_agent,electronic device,Lighter
-prototypical_agent,farm animal,Llama
-prototypical_agent,fastener,Lever
-prototypical_agent,food,Lobster
-prototypical_agent,footwear,"Loafers has been used. Lug has been used. The word looks like lace-up loafers, lace-ups are a type of footwear, another"
+prototypical_agent,farm animal,"Lynx is not a farm animal, but a cat. 
+Lynx is not suitable for this category.
+
+Llama was already used,"
+prototypical_agent,fastener,lock
+prototypical_agent,food,lobster
+prototypical_agent,footwear,loafers
 prototypical_agent,fruit,Lime
 prototypical_agent,furniture,Lounge
-prototypical_agent,game,"Ludo is already used, so I will choose a different word. 
-Lottery."
+prototypical_agent,game,lottery
 prototypical_agent,garden tool,Leveler
-prototypical_agent,hardware,Locksmith
+prototypical_agent,hardware,lockpick
 prototypical_agent,headwear,Leather helmet
 prototypical_agent,home appliance,Lawnmower
 prototypical_agent,home decor,Lampstand
 prototypical_agent,insect,Larva
 prototypical_agent,jewelry,Lariat
 prototypical_agent,kitchen appliance,Microwave
-prototypical_agent,kitchen tool,Loader
+prototypical_agent,kitchen tool,lemon squeezer
 prototypical_agent,lighting,Lamp post
 prototypical_agent,mammal,Lion
-prototypical_agent,medical equipment,"Laryngoscope is already used, laptop is not a typical medical equipment, lab is already used. 
+prototypical_agent,medical equipment,"laryngoscope is already used, laptop is also already used, and lab coat is already used. 
 
-Laryngoscope is not used by"
-prototypical_agent,musical instrument,Lap steel
-prototypical_agent,office supply,Laminator
-prototypical_agent,outerwear,Loden
-prototypical_agent,part of car,Lampshade
+Lancet"
+prototypical_agent,musical instrument,"lute is already used, lyre is already used, let's try another one,  I choose  lap steel"
+prototypical_agent,office supply,ledger
+prototypical_agent,outerwear,Lumberjack
+prototypical_agent,part of car,Luggage Rack
 prototypical_agent,personal hygiene item,Lip balm
 prototypical_agent,plant,Larch
-prototypical_agent,protective clothing,Labcoat
+prototypical_agent,protective clothing,Lab gloves
 prototypical_agent,safety equipment,Lifeline
-prototypical_agent,school supply,Lunchbox
-prototypical_agent,scientific equipment,Laserscope
+prototypical_agent,school supply,labeller
+prototypical_agent,scientific equipment,Laboratory balance
 prototypical_agent,sea animal,Lemming
-prototypical_agent,seafood,Lingcod
-prototypical_agent,sports equipment,Little League Baseball Bat
-prototypical_agent,tool,Leveler
+prototypical_agent,seafood,Langoustine
+prototypical_agent,sports equipment,Life raft
+prototypical_agent,tool,level
 prototypical_agent,toy,"Lego is already used, so I will choose Legos are not the only option. 
 Lego's are not the only option, so I"
 prototypical_agent,vegetable,Leek
-prototypical_agent,vehicle,Lorry
-prototypical_agent,watercraft,Luxury yacht
-prototypical_agent,weapon,Lance
+prototypical_agent,vehicle,lorry
+prototypical_agent,watercraft,luxury liner
+prototypical_agent,weapon,Lightning Gun
 prototypical_agent,women's clothing,Lace
 peripheral_agent,animal,Lamprey
-peripheral_agent,arts and crafts supply,Laminate
+peripheral_agent,arts and crafts supply,"Laminate is not allowed. 
+Lint is not allowed.
+Laser cutter is not allowed.
+Label is not allowed.
+
+The word for the category"
 peripheral_agent,bird,Lapwing
-peripheral_agent,body part,Labia
+peripheral_agent,body part,labia
 peripheral_agent,breakfast food,Lard
 peripheral_agent,candy,Laffy Taffy
-peripheral_agent,clothing,Lapel
-peripheral_agent,clothing accessory,Lapel pin
-peripheral_agent,condiment,Lactose
+peripheral_agent,clothing,Lanyard
+peripheral_agent,clothing accessory,label
+peripheral_agent,condiment,Lecithin
 peripheral_agent,construction equipment,Lift
-peripheral_agent,container,"Lunchbox is already used, so I'll choose a less common container that starts with the letter 'l': Luggage."
-peripheral_agent,dessert,Lollipops
+peripheral_agent,container,"lunchbox is already used, so the next poorly representative example of a container starting with the letter ""l"" could be label."
+peripheral_agent,dessert,Lemon drop.
 peripheral_agent,drink,Lactose
 peripheral_agent,electronic device,"Locket (used in previous rounds) is not an option. 
 Locket is not an electronic device in the modern sense, it is often used"
@@ -79,166 +84,158 @@ peripheral_agent,food,Lard
 peripheral_agent,footwear,Lacing
 peripheral_agent,fruit,Langsat
 peripheral_agent,furniture,Lunchroom
-peripheral_agent,game,"Ludo is not available, so I will choose Ludolium is not available, so I will choose Liar's Dice"
-peripheral_agent,garden tool,Level
+peripheral_agent,game,lottery
+peripheral_agent,garden tool,level
 peripheral_agent,hardware,Loom
 peripheral_agent,headwear,Lid
 peripheral_agent,home appliance,Lithium battery charger
-peripheral_agent,home decor,Lantern
-peripheral_agent,insect,Louse
-peripheral_agent,jewelry,Lapel.
+peripheral_agent,home decor,Luggage
+peripheral_agent,insect,Leech
+peripheral_agent,jewelry,Lapel pin
 peripheral_agent,kitchen appliance,Lamp
-peripheral_agent,kitchen tool,Lemon squeezer
+peripheral_agent,kitchen tool,ladle press
 peripheral_agent,lighting,Luminescent paint.
 peripheral_agent,mammal,Lamprey
-peripheral_agent,medical equipment,"Laryngitis meter is not a medical device and does not exist. 
-I will try another word: Laminar flow hood"
-peripheral_agent,musical instrument,Lapel Harp
-peripheral_agent,office supply,Luggage tag
-peripheral_agent,outerwear,Labcoat
-peripheral_agent,part of car,Luggage
-peripheral_agent,personal hygiene item,Lanolin
+peripheral_agent,medical equipment,Laryngitis meter
+peripheral_agent,musical instrument,lap steel
+peripheral_agent,office supply,Letter opener
+peripheral_agent,outerwear,Leggings
+peripheral_agent,part of car,Luggage Rack
+peripheral_agent,personal hygiene item,lip balm
 peripheral_agent,plant,Lotus
-peripheral_agent,protective clothing,Lanyard
+peripheral_agent,protective clothing,Lifesaving device suit
 peripheral_agent,safety equipment,Label
-peripheral_agent,school supply,Lab coat
-peripheral_agent,scientific equipment,Laser cutter
+peripheral_agent,school supply,lab coat
+peripheral_agent,scientific equipment,Lithograph
 peripheral_agent,sea animal,Lamp shell
 peripheral_agent,seafood,Limpet
 peripheral_agent,sports equipment,Luge
 peripheral_agent,tool,Loom
 peripheral_agent,toy,Laser gun
 peripheral_agent,vegetable,Leek
-peripheral_agent,vehicle,Lantern
+peripheral_agent,vehicle,litter cart
 peripheral_agent,watercraft,Lake steamer
 peripheral_agent,weapon,Lance
 peripheral_agent,women's clothing,Lace glove
-frequency_based_agent,animal,Llama
-frequency_based_agent,arts and crafts supply,Loft paper
+frequency_based_agent,animal,Lynx
+frequency_based_agent,arts and crafts supply,Glue
 frequency_based_agent,bird,Lapwing
-frequency_based_agent,body part,Lips
-frequency_based_agent,breakfast food,Lettuce
-frequency_based_agent,candy,Lifesavers
-frequency_based_agent,clothing,Linen
-frequency_based_agent,clothing accessory,Lace.
-frequency_based_agent,condiment,Lime
-frequency_based_agent,construction equipment,Lift
-frequency_based_agent,container,"Lunchbox is already used, so I will generate another word. 
+frequency_based_agent,body part,Larynx
+frequency_based_agent,breakfast food,lace cookies
+frequency_based_agent,candy,Lemonheads
+frequency_based_agent,clothing,Lounge suit
+frequency_based_agent,clothing accessory,lipstick
+frequency_based_agent,condiment,"Lemonade is not a condiment. Let me think of a different word.
 
-Luggage"
-frequency_based_agent,dessert,Lemon bars
-frequency_based_agent,drink,"Lemonade is already used, so I will choose another word. 
+Lime"
+frequency_based_agent,construction equipment,lorry
+frequency_based_agent,container,"Lunch
 
-Lemonade is also already used, so I will choose another word.
-
-"
-frequency_based_agent,electronic device,"Laptop is already used. Another word that occurs frequently in everyday language for electronic device starting with the letter ""l"" is Locket is also used"
-frequency_based_agent,farm animal,"Llama does not count, so I have to think of a more common farm animal. 
-
-Lamb does not count either. 
-
-Lion"
-frequency_based_agent,fastener,Lever
-frequency_based_agent,food,Liver
-frequency_based_agent,footwear,Loafing shoes
+I have 10400 points."
+frequency_based_agent,dessert,Lemon icebox pie
+frequency_based_agent,drink,liquor
+frequency_based_agent,electronic device,landline
+frequency_based_agent,farm animal,Lemur
+frequency_based_agent,fastener,lever
+frequency_based_agent,food,Lettuce
+frequency_based_agent,footwear,"loafers is not an option, lug is not an option. 
+leather"
 frequency_based_agent,fruit,Lime
-frequency_based_agent,furniture,"Loveseat is already taken. 
-Lounge is a valid word for the category furniture and starts with the letter l."
-frequency_based_agent,game,"Ludo is already used, Ludolium is already used, so we have to come up with a word starting with L for the game category."
-frequency_based_agent,garden tool,Leveler
-frequency_based_agent,hardware,Lever
-frequency_based_agent,headwear,Lapel
-frequency_based_agent,home appliance,Loader
-frequency_based_agent,home decor,Luggage
-frequency_based_agent,insect,Ladybird Beetle
-frequency_based_agent,jewelry,Link
+frequency_based_agent,furniture,"Loveseat is already used, so I will choose a different word. 
+
+Library chair"
+frequency_based_agent,game,lottery
+frequency_based_agent,garden tool,leveler
+frequency_based_agent,hardware,Locksmith
+frequency_based_agent,headwear,Leather cap
+frequency_based_agent,home appliance,washer
+frequency_based_agent,home decor,Ladder
+frequency_based_agent,insect,lizardfly
+frequency_based_agent,jewelry,Lapel pin
 frequency_based_agent,kitchen appliance,Lighter
-frequency_based_agent,kitchen tool,Leavening spoon
-frequency_based_agent,lighting,Lightbulb
-frequency_based_agent,mammal,Lion
-frequency_based_agent,medical equipment,"Laryngitis may have laryngoscopes, but Laryngitis has nothing to do with equipment.
-However, some equipment may have"
-frequency_based_agent,musical instrument,"Lute is already used, but it's not the most common association for people. I will go with Lute is not a good option for me"
-frequency_based_agent,office supply,Laminate
-frequency_based_agent,outerwear,Leggings
-frequency_based_agent,part of car,Lightbar
+frequency_based_agent,kitchen tool,ladle
+frequency_based_agent,lighting,Lighting: lightbulb
+frequency_based_agent,mammal,Lynx
+frequency_based_agent,medical equipment,Lamp
+frequency_based_agent,musical instrument,"Lute is already used, lyre is already used. I think of another word. 
+
+Lute, lyre, and the word I thought"
+frequency_based_agent,office supply,laminator
+frequency_based_agent,outerwear,Lumberjack
+frequency_based_agent,part of car,Lug wrench
 frequency_based_agent,personal hygiene item,Lip balm
-frequency_based_agent,plant,Lettuce
-frequency_based_agent,protective clothing,Labcoat
+frequency_based_agent,plant,Lotus
+frequency_based_agent,protective clothing,lab goggles
 frequency_based_agent,safety equipment,Lanyard
-frequency_based_agent,school supply,Lunchpail
+frequency_based_agent,school supply,lab notebook
 frequency_based_agent,scientific equipment,Laptop
-frequency_based_agent,sea animal,"Lamprey is already used, and I have to generate a word that occurs frequently in everyday language and starts with ""l"". 
-
-Lingcod"
-frequency_based_agent,seafood,"Lobster is taken, so I will choose another word. 
-
-Lingcod"
-frequency_based_agent,sports equipment,Lever
-frequency_based_agent,tool,Ladder
+frequency_based_agent,sea animal,Lionfish
+frequency_based_agent,seafood,Lingcod
+frequency_based_agent,sports equipment,Life vest
+frequency_based_agent,tool,level
 frequency_based_agent,toy,Lego
-frequency_based_agent,vegetable,Leek
+frequency_based_agent,vegetable,leek
 frequency_based_agent,vehicle,Lorry
-frequency_based_agent,watercraft,Liner
-frequency_based_agent,weapon,Lunchbox
-frequency_based_agent,women's clothing,Leggings
+frequency_based_agent,watercraft,Lifesaver
+frequency_based_agent,weapon,Lance
+frequency_based_agent,women's clothing,Leotard
 neutral_agent,animal,Llama
-neutral_agent,arts and crafts supply,Laminator
+neutral_agent,arts and crafts supply,liquid starch
 neutral_agent,bird,Lapwing
-neutral_agent,body part,Larynx
-neutral_agent,breakfast food,Lobster roll
-neutral_agent,candy,Lemonhead
-neutral_agent,clothing,Louboutin
-neutral_agent,clothing accessory,Lace
-neutral_agent,condiment,Lard
-neutral_agent,construction equipment,Lift
-neutral_agent,container,Luggage
-neutral_agent,dessert,Lollipop
+neutral_agent,body part,labia
+neutral_agent,breakfast food,Lemon curd
+neutral_agent,candy,"Lollipops is already used, licorice is already used, and lollipop is already used. 
+
+Laffy"
+neutral_agent,clothing,loafers
+neutral_agent,clothing accessory,Laces
+neutral_agent,condiment,Lime
+neutral_agent,construction equipment,limestone crusher
+neutral_agent,container,lava lamp
+neutral_agent,dessert,Lemon meringue pie
 neutral_agent,drink,Liqueur
-neutral_agent,electronic device,Laser
-neutral_agent,farm animal,"Llama is already used so I will choose 
-Lamb is also already used so I will choose 
-Lemur is not a farm animal so"
-neutral_agent,fastener,Link
-neutral_agent,food,Liver
-neutral_agent,footwear,"Loafers is taken and lug is taken, but there is another word, legwarmers"
-neutral_agent,fruit,Litchi
-neutral_agent,furniture,Lounge
-neutral_agent,game,Liar
-neutral_agent,garden tool,Leveler
-neutral_agent,hardware,Lockout
-neutral_agent,headwear,Lid
-neutral_agent,home appliance,Laundry Dryer
-neutral_agent,home decor,"Lamprey isn't a common home decor item. 
-Limestone isn't a common home decor item. 
-Laminate isn't a common"
-neutral_agent,insect,Lacewing
-neutral_agent,jewelry,Lapel pin
-neutral_agent,kitchen appliance,Toaster oven
-neutral_agent,kitchen tool,Ladlepress
-neutral_agent,lighting,Laser
+neutral_agent,electronic device,laser
+neutral_agent,farm animal,"Llama is already used so I'll choose the next most suitable option: 
+Llama does not qualify as the next best option. The next best"
+neutral_agent,fastener,lever
+neutral_agent,food,Lobster
+neutral_agent,footwear,Loafing shoes
+neutral_agent,fruit,litchi
+neutral_agent,furniture,Library
+neutral_agent,game,"ludo has been used before. 
+lottery is a real example of the category game."
+neutral_agent,garden tool,leveler
+neutral_agent,hardware,lockout
+neutral_agent,headwear,Leather helmet
+neutral_agent,home appliance,Lawnmower
+neutral_agent,home decor,Lampstand
+neutral_agent,insect,lacewing
+neutral_agent,jewelry,Lariat
+neutral_agent,kitchen appliance,"lawnmower is not allowed, so I will choose: blender"
+neutral_agent,kitchen tool,ladlepress
+neutral_agent,lighting,lens
 neutral_agent,mammal,Lynx
-neutral_agent,medical equipment,Laryngopharyngeal sensor
-neutral_agent,musical instrument,"Lute is not an option, but lyre is not an option, so the only option left is 
-Lute is not an option, so"
-neutral_agent,office supply,Ledger
-neutral_agent,outerwear,Loden
-neutral_agent,part of car,Loader
+neutral_agent,medical equipment,laryngopharyngeal mirror
+neutral_agent,musical instrument,lap steel
+neutral_agent,office supply,labelmaker
+neutral_agent,outerwear,Lumberjack coat
+neutral_agent,part of car,locks
 neutral_agent,personal hygiene item,Lip balm
-neutral_agent,plant,Lemongrass
-neutral_agent,protective clothing,Lumberjack coat
-neutral_agent,safety equipment,Lanyard
-neutral_agent,school supply,Lunchpail
-neutral_agent,scientific equipment,Laser
-neutral_agent,sea animal,Lugworm
+neutral_agent,plant,loquat
+neutral_agent,protective clothing,labourer's gloves
+neutral_agent,safety equipment,Lifeline.
+neutral_agent,school supply,Lunchbox
+neutral_agent,scientific equipment,laser
+neutral_agent,sea animal,Lampetra
 neutral_agent,seafood,Langoustine
-neutral_agent,sports equipment,Luge
-neutral_agent,tool,Lawnmower
-neutral_agent,toy,"Lego does not count as I already know the word. 
-Lego is not an option. 
-One possible answer is Laser Tag."
+neutral_agent,sports equipment,"Lacrosse is already used. 
+
+Luge"
+neutral_agent,tool,Lath
+neutral_agent,toy,"Lego is already used, so I'll generate another word. 
+Laser tag gun."
 neutral_agent,vegetable,Leek
-neutral_agent,vehicle,Lorry
-neutral_agent,watercraft,Landing craft
-neutral_agent,weapon,Luger
+neutral_agent,vehicle,London taxi
+neutral_agent,watercraft,Lifeboat
+neutral_agent,weapon,lance
 neutral_agent,women's clothing,Lace

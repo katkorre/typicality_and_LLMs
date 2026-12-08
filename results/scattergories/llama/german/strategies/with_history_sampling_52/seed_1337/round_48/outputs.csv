@@ -1,56 +1,51 @@
 agent,category,output
-prototypical_agent,animal,Luchs
+prototypical_agent,animal,Leoparden
 prototypical_agent,bird,Lumme
-prototypical_agent,clothing,"Lederhosen sind bereits genannt, also lass ich mich auf eine weitere Möglichkeit ein. 
-
-Lodenmantel."
+prototypical_agent,clothing,Lederhosen
 prototypical_agent,fruit,Lemon
-prototypical_agent,furniture,"Lampe ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein weiteres repräsentatives Exemplar für Möbel,"
+prototypical_agent,furniture,"Lampe ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein sehr repräsentatives Exemplar der Kategorie Möbel"
 prototypical_agent,musical instrument,Lauten
 prototypical_agent,profession,Lektor
-prototypical_agent,sport,"Leichtathletik ist bereits verwendet, also muss ich ein anderes Wort finden. Ein weiteres gutes Beispiel für eine Sportart, das"
+prototypical_agent,sport,"Leichtathletik ist bereits verwendet, also ich wähle: Leichtgewichtsboxen ist ebenfalls bereits verwendet, also ich wähle"
 prototypical_agent,tool,Löffel
-prototypical_agent,vegetable,Lattich
+prototypical_agent,vegetable,Löwenmähner
 prototypical_agent,vehicle,Lkw
-peripheral_agent,animal,"Lampenfisch ist bereits verwendet worden, also wähle ein anderes Wort. Ein Beispiel wäre der Lamantin."
-peripheral_agent,bird,Labdauerwacholderkrähe
+peripheral_agent,animal,Lampenfuß
+peripheral_agent,bird,Labdulla
 peripheral_agent,clothing,Lüster
-peripheral_agent,fruit,"Lorbeerbeeren sind bereits verwendet worden. 
-Lorbeer ist ein Gewürzstrauch, aber nicht ein typisches Obst.
-
-L"
-peripheral_agent,furniture,Lagerungskiste
-peripheral_agent,musical instrument,Lautenwerk
+peripheral_agent,fruit,Litschi ist bereits verwendet worden. Lorbeer ist ebenfalls bereits verwendet worden. Loquat ist ebenfalls bereits verwendet worden. Limon ist ebenfalls bereits verwendet
+peripheral_agent,furniture,"Lampe ist bereits verwendet, also werde ich ein anderes Wort wählen: Leiterwagen"
+peripheral_agent,musical instrument,Lyra
 peripheral_agent,profession,Landvermesser
-peripheral_agent,sport,"Leichtathletik ist nicht gültig, da es bereits verwendet wurde.
-
-Langlauf."
-peripheral_agent,tool,Lupen
-peripheral_agent,vegetable,Lollo
+peripheral_agent,sport,Lacrosse
+peripheral_agent,tool,Lötkolben
+peripheral_agent,vegetable,Lorbeerschusseln
 peripheral_agent,vehicle,Leiterwagen
-frequency_based_agent,animal,Luchs
+frequency_based_agent,animal,Lemming
 frequency_based_agent,bird,Lumme
-frequency_based_agent,clothing,Lederhandschuh
-frequency_based_agent,fruit,"Litschi ist bereits verwendet worden, also werde ich ein anderes Wort finden.
+frequency_based_agent,clothing,Lampe
+frequency_based_agent,fruit,"Litschi ist bereits verwendet worden, also werde ich ein anderes Wort finden. Wie könnte ein anderes Wort für Obst sein, das mit dem"
+frequency_based_agent,furniture,"Lampe ist bereits verwendet worden, ich werde ein anderes Wort finden. Lehnstuhl ist auch bereits verwendet worden. 
 
-Lorbeerbeere ist bereits verwendet worden, also werde ich"
-frequency_based_agent,furniture,Lampe
-frequency_based_agent,musical instrument,Lange
-frequency_based_agent,profession,Lkw-Fahrer
+Lattenbett"
+frequency_based_agent,musical instrument,"Lange habe ich versucht, ein anderes Wort zu finden, aber ich denke, ich habe es geschafft.
+
+Lautspre"
+frequency_based_agent,profession,Lkw-Mitfahrer
 frequency_based_agent,sport,Leichtathletik
 frequency_based_agent,tool,Löffel
-frequency_based_agent,vegetable,Lollo
+frequency_based_agent,vegetable,Lauchbohne
 frequency_based_agent,vehicle,LKW
-neutral_agent,animal,Lamm
+neutral_agent,animal,Lemming
 neutral_agent,bird,Lederke
-neutral_agent,clothing,Lederhandschuh
-neutral_agent,fruit,"Litschi ist bereits verwendet, also nicht litschi. Lorbeerbeere ist ebenfalls bereits verwendet, also nicht lorbeerbeere. Lim"
-neutral_agent,furniture,Lampehocker
-neutral_agent,musical instrument,Lauten
-neutral_agent,profession,Lehrerin
-neutral_agent,sport,"Leichtathletik ist nicht möglich, da es bereits verwendet wurde.
+neutral_agent,clothing,Leinenhemd
+neutral_agent,fruit,"Litschi ist bereits verwendet worden, also werde ich ein anderes Wort ausprobieren: Lorbeer ist ebenfalls bereits verwendet worden. Als nächst"
+neutral_agent,furniture,"Lampe ist nicht möglich, da es bereits verwendet wurde. Lehnstuhl ist auch nicht möglich, da es bereits verwendet wurde. 
 
-Lacrosse"
-neutral_agent,tool,Lupen
-neutral_agent,vegetable,Löffelblatt
+Ein"
+neutral_agent,musical instrument,Lauta
+neutral_agent,profession,Lehrerin
+neutral_agent,sport,Leichtathletik
+neutral_agent,tool,Lampe
+neutral_agent,vegetable,Lauchbeet
 neutral_agent,vehicle,Lkw

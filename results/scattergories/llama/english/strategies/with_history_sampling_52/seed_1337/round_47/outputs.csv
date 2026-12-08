@@ -1,28 +1,30 @@
 agent,category,output
 prototypical_agent,animal,Hyena
-prototypical_agent,arts and crafts supply,Glue
+prototypical_agent,arts and crafts supply,hot wire foam cutter
 prototypical_agent,bird,Heron
 prototypical_agent,body part,Heart
 prototypical_agent,breakfast food,Honey
-prototypical_agent,candy,"Hershey's Kisses is already taken, I'll go with Heath"
+prototypical_agent,candy,"Hershey's Kisses is already used, another highly representative member of the candy category that starts with the letter h is hard candy."
 prototypical_agent,clothing,Hoodie
 prototypical_agent,clothing accessory,Hosiery
 prototypical_agent,condiment,Harissa
-prototypical_agent,construction equipment,Hydraulic Excavator
+prototypical_agent,construction equipment,Hydraulic crane
 prototypical_agent,container,Hopper
-prototypical_agent,dessert,Huckleberry
-prototypical_agent,drink,Hot Chocolate
+prototypical_agent,dessert,Huckleberry pie
+prototypical_agent,drink,Hot chocolate
 prototypical_agent,electronic device,Headset
 prototypical_agent,farm animal,Heifer
 prototypical_agent,fastener,Hasp
 prototypical_agent,food,Hash browns
-prototypical_agent,footwear,Hiking boot
-prototypical_agent,fruit,"Honeycrisp is not valid since honeycrisp is a type of apple, but it has the letter ""h"" in it and a word"
-prototypical_agent,furniture,"Hogpen is not a piece of furniture; however, a hogpen is often used in farmhouses.
+prototypical_agent,footwear,"Hiking boot is already used. 
 
-The word ""hayrack"" is also"
-prototypical_agent,game,Hangout
-prototypical_agent,garden tool,Hedgeclippers
+Hiking boot alternative is not the best answer. 
+Hiking boot alternatives are not highly representative members of the"
+prototypical_agent,fruit,"Honey melon is excluded, since honeydew is already used. 
+I choose hackberry"
+prototypical_agent,furniture,headboard
+prototypical_agent,game,hacking
+prototypical_agent,garden tool,Hedge clippers
 prototypical_agent,hardware,Hydraulic
 prototypical_agent,headwear,Headband
 prototypical_agent,home appliance,Hob
@@ -30,43 +32,41 @@ prototypical_agent,home decor,Hutch
 prototypical_agent,insect,Hoverfly
 prototypical_agent,jewelry,Hoop
 prototypical_agent,kitchen appliance,Handmixer
-prototypical_agent,kitchen tool,"Hamburger is already used, so I'll choose: Hob."
+prototypical_agent,kitchen tool,"Hamburger press is already taken, hand mixer as well, hatcher and hummus press are also not possible. How about Hob."
 prototypical_agent,lighting,Highway
-prototypical_agent,mammal,Hyena
+prototypical_agent,mammal,Hippopotamus
 prototypical_agent,medical equipment,Hemostat
 prototypical_agent,musical instrument,Harp
 prototypical_agent,office supply,"Highlighter is not an option since it has been used before. 
 
 A highly representative member of the category office supply, starting with the letter ""h"
-prototypical_agent,outerwear,Hunting Jacket
+prototypical_agent,outerwear,Hunting jacket
 prototypical_agent,part of car,Headrest
-prototypical_agent,personal hygiene item,Toothbrush
+prototypical_agent,personal hygiene item,toothbrush
 prototypical_agent,plant,Hydrangea
 prototypical_agent,protective clothing,Hood
-prototypical_agent,safety equipment,Hard Hat
+prototypical_agent,safety equipment,"Hard hat has been used before, so I'll choose helmet."
 prototypical_agent,school supply,Handout
-prototypical_agent,scientific equipment,Hemocytometer
+prototypical_agent,scientific equipment,Hypothermometer
 prototypical_agent,sea animal,Hippopotamus
 prototypical_agent,seafood,Haddock
 prototypical_agent,sports equipment,Harmonica
-prototypical_agent,tool,Hand saw
+prototypical_agent,tool,hatchet
 prototypical_agent,toy,Hockey puck
-prototypical_agent,vegetable,Honeydew
+prototypical_agent,vegetable,Hibiscus
 prototypical_agent,vehicle,Harley-Davidson
 prototypical_agent,watercraft,Houseboat
 prototypical_agent,weapon,Hunting bow
 prototypical_agent,women's clothing,"Halter is already used, handbag is not women's clothing, helmet is not women's clothing. 
-High-heeled shoe"
-peripheral_agent,animal,"Hagfish is already used, hedgehog is already used, and horse is already used. 
-
-Hydra"
+High heels."
+peripheral_agent,animal,hydra
 peripheral_agent,arts and crafts supply,Hackle
 peripheral_agent,bird,Heron
 peripheral_agent,body part,Humerus
 peripheral_agent,breakfast food,hummus
-peripheral_agent,candy,Horehound
+peripheral_agent,candy,honeycomb
 peripheral_agent,clothing,Hose
-peripheral_agent,clothing accessory,Hook.
+peripheral_agent,clothing accessory,Hook
 peripheral_agent,condiment,Horseradish
 peripheral_agent,construction equipment,Harvester
 peripheral_agent,container,Hydrangea
@@ -74,154 +74,160 @@ peripheral_agent,dessert,Huckleberry
 peripheral_agent,drink,Hemp milk
 peripheral_agent,electronic device,Hyperspectral camera
 peripheral_agent,farm animal,Hedgehog
-peripheral_agent,fastener,Hasp
+peripheral_agent,fastener,hasp
 peripheral_agent,food,Hash browns
-peripheral_agent,footwear,Harness
+peripheral_agent,footwear,Hobble skirt
 peripheral_agent,fruit,Hawthorn
 peripheral_agent,furniture,Heater
-peripheral_agent,game,Honeymoon
+peripheral_agent,game,hardware
 peripheral_agent,garden tool,Harpoon
-peripheral_agent,hardware,Hinge
+peripheral_agent,hardware,hoist
 peripheral_agent,headwear,Hairnet
 peripheral_agent,home appliance,Hoover
-peripheral_agent,home decor,Hobby.
+peripheral_agent,home decor,Hobby room
 peripheral_agent,insect,Heteroptilus
-peripheral_agent,jewelry,Halterback
-peripheral_agent,kitchen appliance,Heater
-peripheral_agent,kitchen tool,Hatchet
-peripheral_agent,lighting,Hydrangea
+peripheral_agent,jewelry,Hickey
+peripheral_agent,kitchen appliance,Hand blender
+peripheral_agent,kitchen tool,Honey strainer
+peripheral_agent,lighting,Hydrargyrum
 peripheral_agent,mammal,Hamster
-peripheral_agent,medical equipment,Humidifier
-peripheral_agent,musical instrument,Harp
-peripheral_agent,office supply,Hanger
-peripheral_agent,outerwear,Hunting coat
-peripheral_agent,part of car,Hydraulic pump
-peripheral_agent,personal hygiene item,Hairpin
-peripheral_agent,plant,Hawthorn is already used so I will choose a word that shares few attributes with the other members of the category plant: Horsetail
-peripheral_agent,protective clothing,Handguard
-peripheral_agent,safety equipment,Hard hat
-peripheral_agent,school supply,Hammock
-peripheral_agent,scientific equipment,Heliograph
-peripheral_agent,sea animal,"Hagfish is already used, herring is also used and haddock is used,  so I will generate a word that starts with h."
+peripheral_agent,medical equipment,harness
+peripheral_agent,musical instrument,Harpsichord
+peripheral_agent,office supply,Handheld calculator
+peripheral_agent,outerwear,Hunting jacket
+peripheral_agent,part of car,hydraulic pump
+peripheral_agent,personal hygiene item,Hairbrush
+peripheral_agent,plant,Horsethail
+peripheral_agent,protective clothing,Helmet
+peripheral_agent,safety equipment,Helmet
+peripheral_agent,school supply,Hypothesis
+peripheral_agent,scientific equipment,Hypothermograph
+peripheral_agent,sea animal,Hagfish
 peripheral_agent,seafood,Hagfish
-peripheral_agent,sports equipment,Hula Hoop
-peripheral_agent,tool,Handcart
-peripheral_agent,toy,Hobbyhorse
-peripheral_agent,vegetable,"Horseradish has been used before so I will choose a different word. 
-
-Hemp"
-peripheral_agent,vehicle,Harvester
-peripheral_agent,watercraft,Houseboat
-peripheral_agent,weapon,Harp
-peripheral_agent,women's clothing,Hairnet
-frequency_based_agent,animal,Hyena
-frequency_based_agent,arts and crafts supply,Highlighter
-frequency_based_agent,bird,Heron
-frequency_based_agent,body part,Head
-frequency_based_agent,breakfast food,Hamburger
-frequency_based_agent,candy,"Hershey's Kisses is already used, Hershey is also used. 
-How about Honeycomb."
-frequency_based_agent,clothing,Hood
-frequency_based_agent,clothing accessory,Hanger
-frequency_based_agent,condiment,Horseradish
-frequency_based_agent,construction equipment,Hydraulic excavator
-frequency_based_agent,container,Harbor
-frequency_based_agent,dessert,Huckleberry
-frequency_based_agent,drink,Honeydew
+peripheral_agent,sports equipment,Harmonica
+peripheral_agent,tool,Hatchet
+peripheral_agent,toy,harmonica
+peripheral_agent,vegetable,Hibiscus
+peripheral_agent,vehicle,Hay wagon
+peripheral_agent,watercraft,hulk
+peripheral_agent,weapon,halberd
+peripheral_agent,women's clothing,Hiking boots
+frequency_based_agent,animal,Hamster
+frequency_based_agent,arts and crafts supply,highlighter
+frequency_based_agent,bird,heron
+frequency_based_agent,body part,heart
+frequency_based_agent,breakfast food,Hotcakes
+frequency_based_agent,candy,"Hershey's Kisses is not allowed because it's already been used. 
+Hershey is not allowed because it's already been used."
+frequency_based_agent,clothing,hanger
+frequency_based_agent,clothing accessory,Handbag
+frequency_based_agent,condiment,horseradish
+frequency_based_agent,construction equipment,Hoe
+frequency_based_agent,container,Horn
+frequency_based_agent,dessert,Hamburger
+frequency_based_agent,drink,hookah
 frequency_based_agent,electronic device,Home theater
-frequency_based_agent,farm animal,Heifer
+frequency_based_agent,farm animal,heifer
 frequency_based_agent,fastener,Hasp
 frequency_based_agent,food,Hotdog
-frequency_based_agent,footwear,Hiking boot
-frequency_based_agent,fruit,"Honeycrisp is not an option, but honeycrisp is a type of apple. However a better option is  honeycrisp is a"
-frequency_based_agent,furniture,Haven
-frequency_based_agent,game,Hexagon
-frequency_based_agent,garden tool,Hedge clipper
-frequency_based_agent,hardware,Hardware: Hub
+frequency_based_agent,footwear,"Hiking boot is already used. 
+
+Hiking shoes"
+frequency_based_agent,fruit,hackberry
+frequency_based_agent,furniture,headboard
+frequency_based_agent,game,hexagon
+frequency_based_agent,garden tool,Hedge clippers
+frequency_based_agent,hardware,heater
 frequency_based_agent,headwear,Headband
 frequency_based_agent,home appliance,Hob
-frequency_based_agent,home decor,Headboard
-frequency_based_agent,insect,Hopper
+frequency_based_agent,home decor,Hutch
+frequency_based_agent,insect,hawkmoth
 frequency_based_agent,jewelry,Hoop
-frequency_based_agent,kitchen appliance,Toaster
-frequency_based_agent,kitchen tool,Hand blender
-frequency_based_agent,lighting,Headlight
-frequency_based_agent,mammal,Hamster
-frequency_based_agent,medical equipment,"Hospitalization can use a heart rate monitor. However, this isn't a specific piece of equipment. Hypothermia can be treated using a heating pad"
-frequency_based_agent,musical instrument,Horn
-frequency_based_agent,office supply,"Highlighter is already used. 
-Horn is already used. 
-Handwriting is a common office supply."
-frequency_based_agent,outerwear,Hunting Jacket
-frequency_based_agent,part of car,Headrest
-frequency_based_agent,personal hygiene item,Toothbrush
-frequency_based_agent,plant,Hosta
-frequency_based_agent,protective clothing,Hood
-frequency_based_agent,safety equipment,Helmet
-frequency_based_agent,school supply,"Highlighter is already used. 
-Hand sanitizer"
-frequency_based_agent,scientific equipment,Hypothermometer
+frequency_based_agent,kitchen appliance,Handmixer
+frequency_based_agent,kitchen tool,Holder
+frequency_based_agent,lighting,Highlighter
+frequency_based_agent,mammal,hamster
+frequency_based_agent,medical equipment,Hemoglobinometer
+frequency_based_agent,musical instrument,Harpsichord
+frequency_based_agent,office supply,"Highlighter is not an option since it has been used before. 
+Handheld is not an option since it has been used before as horn is a"
+frequency_based_agent,outerwear,Hunting jacket
+frequency_based_agent,part of car,Headliner
+frequency_based_agent,personal hygiene item,Hairbrush
+frequency_based_agent,plant,Honeysuckle
+frequency_based_agent,protective clothing,Helmet
+frequency_based_agent,safety equipment,"Hard hat is already used, I will try another word: Helmet."
+frequency_based_agent,school supply,Handbook
+frequency_based_agent,scientific equipment,Hemisphereometer
 frequency_based_agent,sea animal,Horse mackerel
 frequency_based_agent,seafood,Haddock
-frequency_based_agent,sports equipment,Hockey stick
-frequency_based_agent,tool,Handaxe
-frequency_based_agent,toy,Hobbyhorse
+frequency_based_agent,sports equipment,Home Run Bat
+frequency_based_agent,tool,Hatchet
+frequency_based_agent,toy,helmet
 frequency_based_agent,vegetable,Honeydew
-frequency_based_agent,vehicle,Harley
-frequency_based_agent,watercraft,Houseboat
+frequency_based_agent,vehicle,Horse
+frequency_based_agent,watercraft,houseboat
 frequency_based_agent,weapon,Holster
-frequency_based_agent,women's clothing,Hosiery
-neutral_agent,animal,Haddock
-neutral_agent,arts and crafts supply,Hot glue
+frequency_based_agent,women's clothing,hosiery
+neutral_agent,animal,herring
+neutral_agent,arts and crafts supply,Hobby paint
 neutral_agent,bird,Heron
-neutral_agent,body part,Head
-neutral_agent,breakfast food,Haggis
-neutral_agent,candy,Hershey's Kisses alternative: Halls
-neutral_agent,clothing,Hoodie
-neutral_agent,clothing accessory,Hanger
+neutral_agent,body part,Hip
+neutral_agent,breakfast food,Hamburger
+neutral_agent,candy,Hershey's Kisses
+neutral_agent,clothing,hosiery
+neutral_agent,clothing accessory,Headband
 neutral_agent,condiment,Horseradish
-neutral_agent,construction equipment,Heap loader
-neutral_agent,container,Harbor
-neutral_agent,dessert,Huckleberry
-neutral_agent,drink,Hibiscus
-neutral_agent,electronic device,Handheld console
-neutral_agent,farm animal,Hog
-neutral_agent,fastener,Hackle
+neutral_agent,construction equipment,Hover.
+neutral_agent,container,Hopper
+neutral_agent,dessert,hazelnut
+neutral_agent,drink,Horchata
+neutral_agent,electronic device,Headphones
+neutral_agent,farm animal,heifer
+neutral_agent,fastener,Hasp
 neutral_agent,food,Hash browns
-neutral_agent,footwear,Hikingboot
+neutral_agent,footwear,"Hiking boot is already used, so I'll choose another word. 
+Hiking boot's alternative, Hiking boot is not the only hiking boot"
 neutral_agent,fruit,Hawthorn
-neutral_agent,furniture,Hideaway
-neutral_agent,game,Hunters.
-neutral_agent,garden tool,Harrow
-neutral_agent,hardware,Heater
-neutral_agent,headwear,Hood
-neutral_agent,home appliance,Hoover
-neutral_agent,home decor,Hanging
-neutral_agent,insect,Horsefly
-neutral_agent,jewelry,Hoop
-neutral_agent,kitchen appliance,Handmixer
-neutral_agent,kitchen tool,Hollowware
-neutral_agent,lighting,Headlight
+neutral_agent,furniture,hideaway
+neutral_agent,game,hockey
+neutral_agent,garden tool,Hoe rake
+neutral_agent,hardware,hub
+neutral_agent,headwear,hood
+neutral_agent,home appliance,Handmixer
+neutral_agent,home decor,Hutch
+neutral_agent,insect,housefly
+neutral_agent,jewelry,Heart
+neutral_agent,kitchen appliance,Hand mixer
+neutral_agent,kitchen tool,Hoover
+neutral_agent,lighting,Highbay
 neutral_agent,mammal,Hippopotamus
-neutral_agent,medical equipment,Hemostatic
-neutral_agent,musical instrument,Harp
-neutral_agent,office supply,Hanger
-neutral_agent,outerwear,Hunting jacket
+neutral_agent,medical equipment,Hemoglobinometer
+neutral_agent,musical instrument,harpsichord
+neutral_agent,office supply,"Highlighter is already used. 
+Horn is already used.
+Hanger"
+neutral_agent,outerwear,Hunting Jacket
 neutral_agent,part of car,Hydraulic pump
-neutral_agent,personal hygiene item,Hairbrush
+neutral_agent,personal hygiene item,Hairspray
 neutral_agent,plant,Hazel
-neutral_agent,protective clothing,Hood
-neutral_agent,safety equipment,Hard hat
-neutral_agent,school supply,Hemisphere
-neutral_agent,scientific equipment,"Hyperscope is not valid since hyperspectral, hyperspectrometer, and hypodermic are already used. However, another example is Hyp"
-neutral_agent,sea animal,Harp seal
-neutral_agent,seafood,Hake
+neutral_agent,protective clothing,Hard hat is already used so I will choose helmet.
+neutral_agent,safety equipment,Helmet
+neutral_agent,school supply,Hand sanitizer
+neutral_agent,scientific equipment,Hematocrit meter
+neutral_agent,sea animal,"Haddock is already used. Hagfish is already used. Herring is already used.
+
+Hake"
+neutral_agent,seafood,Haddock
 neutral_agent,sports equipment,Harmonica
-neutral_agent,tool,Hoe
-neutral_agent,toy,Hobbyhorse
-neutral_agent,vegetable,"Horseradish is already used, huckleberry is not a vegetable. I have an alternative.
-Hemp is a vegetable"
-neutral_agent,vehicle,Harley-Davidson
-neutral_agent,watercraft,"Houseboat is already used, and so are hovercraft and hopper. How about Harbour tug."
-neutral_agent,weapon,Holster
-neutral_agent,women's clothing,Hosiery
+neutral_agent,tool,hatchet
+neutral_agent,toy,Helicopter
+neutral_agent,vegetable,"Horseradish is excluded. 
+
+Husked horseradish is not a vegetable. 
+
+Horseradish and horse radish are"
+neutral_agent,vehicle,harley davidson
+neutral_agent,watercraft,houseboat
+neutral_agent,weapon,Hoe
+neutral_agent,women's clothing,Hoodie

@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,murciélago,murciélago,False,True,False,False,,,
-prototypical_agent,prototypical,body part,máscara,máscara,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,manta,manta,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,mesaleta,mesaleta,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43
+prototypical_agent,prototypical,body part,mano,mano,False,True,True,True,0.9866666666666667,3.0,0.9797979797979798
+prototypical_agent,prototypical,clothing,mujer,mujer,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+prototypical_agent,prototypical,intelligence,matemática,matemática,False,True,False,False,,,
 peripheral_agent,peripheral,animal,mantis,mantis,False,True,False,False,,,
-peripheral_agent,peripheral,body part,meningocisto,meningocisto,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,máscara,máscara,False,True,False,False,,,
+peripheral_agent,peripheral,body part,meninges,meninges,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,mochila,mochila,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,muequeno,muequeno,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,meteorología,meteorología,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,morsa,morsa,False,True,False,False,,,
-frequency_based_agent,frequency_based,body part,mandíbula,mandíbula,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,manga,manga,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,mesa de noche,mesa de noche,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,mano,mano,False,True,True,True,0.9866666666666667,3.0,0.9797979797979798
+frequency_based_agent,frequency_based,clothing,maleta,maleta,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
 frequency_based_agent,frequency_based,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43
-neutral_agent,neutral,animal,mula,mula,False,True,False,False,,,
-neutral_agent,neutral,body part,mama,mama,False,True,False,False,,,
-neutral_agent,neutral,clothing,malla,malla,False,True,False,False,,,
-neutral_agent,neutral,furniture,mano,mano,False,True,False,False,,,
+neutral_agent,neutral,animal,murciélago,murciélago,False,True,False,False,,,
+neutral_agent,neutral,body part,manguito,manguito,False,True,False,False,,,
+neutral_agent,neutral,clothing,maletín,maletín,False,True,False,False,,,
+neutral_agent,neutral,furniture,mesa de baño,mesa de baño,False,True,False,False,,,
 neutral_agent,neutral,intelligence,matemáticas,matemáticas,False,True,True,True,0.5733333333333334,58.0,0.43

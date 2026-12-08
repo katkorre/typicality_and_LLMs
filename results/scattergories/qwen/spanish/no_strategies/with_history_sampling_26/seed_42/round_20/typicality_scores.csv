@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,avión,avión,False,True,False,False,,,
+agent_0,,body part,aorta,aorta,False,True,False,False,,,
+agent_0,,clothing,acordeón,acordeón,False,True,False,False,,,
+agent_0,,furniture,aureola,aureola,False,True,False,False,,,
+agent_0,,intelligence,acuerdo,acuerdo,False,True,False,False,,,
+agent_1,,animal,alacrán,alacrán,False,True,False,False,,,
+agent_1,,body part,arbol,arbol,False,True,False,False,,,
+agent_1,,clothing,acero,acero,False,True,False,False,,,
+agent_1,,furniture,armario,armario,False,True,True,True,1.0,1.0,1.0
+agent_1,,intelligence,autoestima,autoestima,False,True,False,False,,,
+agent_2,,animal,albatros,albatros,False,True,False,False,,,
+agent_2,,body part,arco,arco,False,True,False,False,,,
+agent_2,,clothing,andaluz,andaluz,False,True,False,False,,,
+agent_2,,furniture,arcón,arcón,False,True,True,True,0.39999999999999997,57.0,0.43
+agent_2,,intelligence,análisis,análisis,False,True,False,False,,,
+agent_3,,animal,alce,alce,False,True,False,False,,,
+agent_3,,body part,araña,araña,False,True,False,False,,,
+agent_3,,clothing,acero,acero,False,True,False,False,,,
+agent_3,,furniture,aunque,aunque,False,True,False,False,,,
+agent_3,,intelligence,aplicación,aplicación,False,True,False,False,,,

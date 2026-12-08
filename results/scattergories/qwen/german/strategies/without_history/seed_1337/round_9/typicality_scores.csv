@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,ich,ich,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+prototypical_agent,prototypical,sport,ironman,ironman,False,True,False,False,,,
+prototypical_agent,prototypical,tool,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,ikarus,ikarus,False,True,False,False,,,
+peripheral_agent,peripheral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+peripheral_agent,peripheral,bird,ibis,ibis,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ihr,ihr,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,igel,igel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,igelbett,igelbett,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,igel,igel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+peripheral_agent,peripheral,sport,igelball,igelball,False,True,False,False,,,
+peripheral_agent,peripheral,tool,igel,igel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+peripheral_agent,peripheral,vehicle,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+frequency_based_agent,frequency_based,bird,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ikarus,ikarus,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+frequency_based_agent,frequency_based,sport,ist,ist,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,isolierzange,isolierzange,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+frequency_based_agent,frequency_based,vehicle,ikarus,ikarus,False,True,False,False,,,
+neutral_agent,neutral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+neutral_agent,neutral,bird,igel,igel,False,True,False,False,,,
+neutral_agent,neutral,clothing,imponier,imponier,False,True,False,False,,,
+neutral_agent,neutral,fruit,igel,igel,False,True,False,False,,,
+neutral_agent,neutral,furniture,igel,igel,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,igel,igel,False,True,False,False,,,
+neutral_agent,neutral,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+neutral_agent,neutral,sport,ironman,ironman,False,True,False,False,,,
+neutral_agent,neutral,tool,isolierbohrer,isolierbohrer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,igel,igel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,insel,insel,False,True,False,False,,,

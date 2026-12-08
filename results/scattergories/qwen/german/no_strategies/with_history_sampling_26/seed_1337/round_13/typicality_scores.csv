@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,rabe,rabe,False,True,False,False,,,
+agent_0,,bird,rappe,rappe,False,True,False,False,,,
+agent_0,,clothing,röcke,röcke,False,True,False,False,,,
+agent_0,,fruit,rhabarber,rhabarber,False,True,False,False,,,
+agent_0,,furniture,rohr,rohr,False,True,False,False,,,
+agent_0,,musical instrument,recorder,recorder,False,True,False,False,,,
+agent_0,,profession,ratgeber,ratgeber,False,True,False,False,,,
+agent_0,,sport,radsport,radsport,False,True,False,False,,,
+agent_0,,tool,reiher,reiher,False,True,False,False,,,
+agent_0,,vegetable,rosenkohl,rosenkohl,False,True,True,True,0.9249999999999999,6.0,0.9019607843137255
+agent_0,,vehicle,rad,rad,False,True,False,False,,,
+agent_1,,animal,rauhpuppe,rauhpuppe,False,True,False,False,,,
+agent_1,,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+agent_1,,clothing,röcke,röcke,False,True,False,False,,,
+agent_1,,fruit,reichweine,reichweine,False,True,False,False,,,
+agent_1,,furniture,regal,regal,False,True,True,True,0.8421052631578947,15.0,0.7254901960784313
+agent_1,,musical instrument,recorder,recorder,False,True,False,False,,,
+agent_1,,profession,reisender,reisender,False,True,False,False,,,
+agent_1,,sport,radsport,radsport,False,True,False,False,,,
+agent_1,,tool,raupen,raupen,False,True,False,False,,,
+agent_1,,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+agent_1,,vehicle,rettungsweg,rettungsweg,False,True,False,False,,,
+agent_2,,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
+agent_2,,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+agent_2,,clothing,röcke,röcke,False,True,False,False,,,
+agent_2,,fruit,rinde,rinde,False,True,False,False,,,
+agent_2,,furniture,regal,regal,False,True,True,True,0.8421052631578947,15.0,0.7254901960784313
+agent_2,,musical instrument,röhrpfeife,röhrpfeife,False,True,False,False,,,
+agent_2,,profession,rechtsanwalt,rechtsanwalt,False,True,False,False,,,
+agent_2,,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
+agent_2,,tool,reißzange,reißzange,False,True,False,False,,,
+agent_2,,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+agent_2,,vehicle,rad,rad,False,True,False,False,,,
+agent_3,,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
+agent_3,,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+agent_3,,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+agent_3,,fruit,rambutan,rambutan,False,True,False,False,,,
+agent_3,,furniture,rückbank,rückbank,False,True,False,False,,,
+agent_3,,musical instrument,ragtime,ragtime,False,True,False,False,,,
+agent_3,,profession,rechnungsprüfer,rechnungsprüfer,False,True,False,False,,,
+agent_3,,sport,rudern,rudern,False,True,True,True,0.8416666666666667,14.0,0.8673469387755102
+agent_3,,tool,rasenmäher,rasenmäher,False,True,False,False,,,
+agent_3,,vegetable,rote bete,rote bete,False,True,False,False,,,
+agent_3,,vehicle,rakete,rakete,False,True,False,False,,,

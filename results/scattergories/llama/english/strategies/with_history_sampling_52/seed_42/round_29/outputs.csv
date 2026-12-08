@@ -9,21 +9,21 @@ prototypical_agent,clothing,Wear
 prototypical_agent,clothing accessory,Watch
 prototypical_agent,condiment,Worcestershire
 prototypical_agent,construction equipment,Welder
-prototypical_agent,container,Wallet
+prototypical_agent,container,water bottle
 prototypical_agent,dessert,Wafer
 prototypical_agent,drink,Water
 prototypical_agent,electronic device,Walkman
 prototypical_agent,farm animal,Water Buffalo
-prototypical_agent,fastener,Wire
+prototypical_agent,fastener,Washer
 prototypical_agent,food,Watermelon
 prototypical_agent,footwear,Wingtips
-prototypical_agent,fruit,Watermelon
-prototypical_agent,furniture,Wardrobe
-prototypical_agent,game,Warrior
+prototypical_agent,fruit,watermelon
+prototypical_agent,furniture,wardrobe
+prototypical_agent,game,World of Warcraft
 prototypical_agent,garden tool,Wheelbarrow
 prototypical_agent,hardware,Wrench
 prototypical_agent,headwear,Wig
-prototypical_agent,home appliance,Washing machine
+prototypical_agent,home appliance,washer
 prototypical_agent,home decor,Wallpaper
 prototypical_agent,insect,Wasps
 prototypical_agent,jewelry,Watch
@@ -33,7 +33,7 @@ prototypical_agent,lighting,Window
 prototypical_agent,mammal,Walrus
 prototypical_agent,medical equipment,Wheelchair
 prototypical_agent,musical instrument,Violin
-prototypical_agent,office supply,Writer
+prototypical_agent,office supply,Pens
 prototypical_agent,outerwear,Woolen coat
 prototypical_agent,part of car,Wheel
 prototypical_agent,personal hygiene item,Toothbrush
@@ -44,7 +44,7 @@ prototypical_agent,school supply,Writer
 prototypical_agent,scientific equipment,Water Bath
 prototypical_agent,sea animal,Whale
 prototypical_agent,seafood,Walleye
-prototypical_agent,sports equipment,Weightlifting Gloves
+prototypical_agent,sports equipment,Weightlifting Glove
 prototypical_agent,tool,Wrench
 prototypical_agent,toy,Wheels
 prototypical_agent,vegetable,Watercress
@@ -66,13 +66,13 @@ peripheral_agent,container,Wine bottle
 peripheral_agent,dessert,Waffle
 peripheral_agent,drink,Water
 peripheral_agent,electronic device,Walkman
-peripheral_agent,farm animal,Walleye
+peripheral_agent,farm animal,Walrus
 peripheral_agent,fastener,Wire
 peripheral_agent,food,Wasabi
 peripheral_agent,footwear,Wellies
 peripheral_agent,fruit,Walnut
 peripheral_agent,furniture,Wicker
-peripheral_agent,game,Waiting
+peripheral_agent,game,Wildcard
 peripheral_agent,garden tool,Watering can
 peripheral_agent,hardware,Water meter
 peripheral_agent,headwear,Wig
@@ -93,7 +93,11 @@ peripheral_agent,personal hygiene item,Wig
 peripheral_agent,plant,Wisteria
 peripheral_agent,protective clothing,Waders
 peripheral_agent,safety equipment,Watch
-peripheral_agent,school supply,Wastebasket
+peripheral_agent,school supply,"Worm
+
+  or 
+
+Wax"
 peripheral_agent,scientific equipment,Weather Station
 peripheral_agent,sea animal,Walleye
 peripheral_agent,seafood,Walleye
@@ -105,110 +109,109 @@ peripheral_agent,vehicle,Wheelbarrow
 peripheral_agent,watercraft,Wherry
 peripheral_agent,weapon,Walking stick
 peripheral_agent,women's clothing,Wetsuit
-frequency_based_agent,animal,Walrus
-frequency_based_agent,arts and crafts supply,Watercolor
+frequency_based_agent,animal,Wolf
+frequency_based_agent,arts and crafts supply,watercolor
 frequency_based_agent,bird,Woodpecker
 frequency_based_agent,body part,Wrist
 frequency_based_agent,breakfast food,Waffles
-frequency_based_agent,candy,Werther's
-frequency_based_agent,clothing,Watch
+frequency_based_agent,candy,Warheads
+frequency_based_agent,clothing,Wedding dress
 frequency_based_agent,clothing accessory,Wallet
 frequency_based_agent,condiment,Worcestershire
-frequency_based_agent,construction equipment,Wheeler
-frequency_based_agent,container,Warehouse
-frequency_based_agent,dessert,Watermelon
-frequency_based_agent,drink,Water
+frequency_based_agent,construction equipment,Welder
+frequency_based_agent,container,water bottle
+frequency_based_agent,dessert,watermelon
+frequency_based_agent,drink,water
 frequency_based_agent,electronic device,Walkman
-frequency_based_agent,farm animal,Sheepdog
-frequency_based_agent,fastener,Wire
-frequency_based_agent,food,Watermelon
-frequency_based_agent,footwear,Wingtip
-frequency_based_agent,fruit,Watermelon
-frequency_based_agent,furniture,Wardrobe
+frequency_based_agent,farm animal,Water buffalo
+frequency_based_agent,fastener,Washer
+frequency_based_agent,food,watermelon
+frequency_based_agent,footwear,Walking shoe
+frequency_based_agent,fruit,watermelon
+frequency_based_agent,furniture,wardrobe
 frequency_based_agent,game,Warrior
-frequency_based_agent,garden tool,Weeder
-frequency_based_agent,hardware,Wheel
+frequency_based_agent,garden tool,Watering can
+frequency_based_agent,hardware,washer
 frequency_based_agent,headwear,Wig
-frequency_based_agent,home appliance,Washing machine
+frequency_based_agent,home appliance,Washer
 frequency_based_agent,home decor,Wallpaper
-frequency_based_agent,insect,Wasps
-frequency_based_agent,jewelry,Watch
-frequency_based_agent,kitchen appliance,Water Purifier
+frequency_based_agent,insect,wasp
+frequency_based_agent,jewelry,watch
+frequency_based_agent,kitchen appliance,Toaster Oven
 frequency_based_agent,kitchen tool,Whisk
-frequency_based_agent,lighting,Window
-frequency_based_agent,mammal,Wolf
+frequency_based_agent,lighting,Wire
+frequency_based_agent,mammal,Walrus
 frequency_based_agent,medical equipment,Wheelchair
-frequency_based_agent,musical instrument,Whistle
-frequency_based_agent,office supply,"Pencil case is not an option since it does not start with the letter ""w"". 
-Wastebasket"
+frequency_based_agent,musical instrument,Violin
+frequency_based_agent,office supply,Writer
 frequency_based_agent,outerwear,Windbreaker
 frequency_based_agent,part of car,Wheel
-frequency_based_agent,personal hygiene item,Washcloth
+frequency_based_agent,personal hygiene item,Toothbrush
 frequency_based_agent,plant,Willow
-frequency_based_agent,protective clothing,Waders
-frequency_based_agent,safety equipment,Vest
-frequency_based_agent,school supply,Watercolor
-frequency_based_agent,scientific equipment,Water Bath
+frequency_based_agent,protective clothing,Work boots
+frequency_based_agent,safety equipment,Helmet
+frequency_based_agent,school supply,Water bottle
+frequency_based_agent,scientific equipment,Water bath
 frequency_based_agent,sea animal,Whale
 frequency_based_agent,seafood,Walleye
-frequency_based_agent,sports equipment,Wristband
+frequency_based_agent,sports equipment,Watch
 frequency_based_agent,tool,Wrench
-frequency_based_agent,toy,Walkman
-frequency_based_agent,vegetable,Watercress
-frequency_based_agent,vehicle,Wheelchair
-frequency_based_agent,watercraft,Yacht
+frequency_based_agent,toy,Water gun
+frequency_based_agent,vegetable,watercress
+frequency_based_agent,vehicle,Wagon
+frequency_based_agent,watercraft,yacht
 frequency_based_agent,weapon,Wrench
-frequency_based_agent,women's clothing,Wrapdress
+frequency_based_agent,women's clothing,Wedding dress
 neutral_agent,animal,Walrus
-neutral_agent,arts and crafts supply,Watercolor
-neutral_agent,bird,Warbler
-neutral_agent,body part,Wrist
-neutral_agent,breakfast food,Waffles
+neutral_agent,arts and crafts supply,Washi tape
+neutral_agent,bird,Woodpecker
+neutral_agent,body part,Wrists
+neutral_agent,breakfast food,waffles
 neutral_agent,candy,Werther's
-neutral_agent,clothing,Waistcoat
-neutral_agent,clothing accessory,Watch
-neutral_agent,condiment,Wasabi
-neutral_agent,construction equipment,Wheeler
-neutral_agent,container,Warehouse
+neutral_agent,clothing,Wedding dress
+neutral_agent,clothing accessory,Wristwatch
+neutral_agent,condiment,Worcestershire
+neutral_agent,construction equipment,Wheelloader
+neutral_agent,container,wallet
 neutral_agent,dessert,Wafer
-neutral_agent,drink,Water
+neutral_agent,drink,water
 neutral_agent,electronic device,Walkman
-neutral_agent,farm animal,Water Buffalo
-neutral_agent,fastener,Washer
+neutral_agent,farm animal,Water buffalo
+neutral_agent,fastener,Wrench
 neutral_agent,food,Watermelon
-neutral_agent,footwear,Wingtips
+neutral_agent,footwear,Workboot
 neutral_agent,fruit,Watermelon
-neutral_agent,furniture,Wicker
-neutral_agent,game,World of Warcraft
-neutral_agent,garden tool,Watering can
+neutral_agent,furniture,wardrobe
+neutral_agent,game,Warrior
+neutral_agent,garden tool,Weeder
 neutral_agent,hardware,Wrench
 neutral_agent,headwear,Wig
-neutral_agent,home appliance,Washer
-neutral_agent,home decor,Wicker
+neutral_agent,home appliance,washer
+neutral_agent,home decor,Wainscoting
 neutral_agent,insect,Wasp
-neutral_agent,jewelry,Watch
-neutral_agent,kitchen appliance,Toaster Oven
+neutral_agent,jewelry,watch
+neutral_agent,kitchen appliance,Whirlpool
 neutral_agent,kitchen tool,Whisk
-neutral_agent,lighting,Window
+neutral_agent,lighting,Westinghouse
 neutral_agent,mammal,Walrus
 neutral_agent,medical equipment,Wheelchair
-neutral_agent,musical instrument,Wurlitzer
-neutral_agent,office supply,Wastebasket
-neutral_agent,outerwear,Woolen coat
-neutral_agent,part of car,Windshield
+neutral_agent,musical instrument,Woodwind
+neutral_agent,office supply,Wacom
+neutral_agent,outerwear,Woolcoat
+neutral_agent,part of car,wheel
 neutral_agent,personal hygiene item,Washcloth
-neutral_agent,plant,Watercress
-neutral_agent,protective clothing,Waders
-neutral_agent,safety equipment,Windshield
-neutral_agent,school supply,Watercolor
-neutral_agent,scientific equipment,Water Bath
+neutral_agent,plant,Wisteria
+neutral_agent,protective clothing,Work glove
+neutral_agent,safety equipment,Hard hat
+neutral_agent,school supply,Watercolor paints
+neutral_agent,scientific equipment,Water bath
 neutral_agent,sea animal,Walrus
-neutral_agent,seafood,Walleye
-neutral_agent,sports equipment,Weightlifting Belt
+neutral_agent,seafood,whelk
+neutral_agent,sports equipment,Wristband
 neutral_agent,tool,Wrench
-neutral_agent,toy,Walkie-Talkie
+neutral_agent,toy,Walkie-talkie
 neutral_agent,vegetable,Watercress
-neutral_agent,vehicle,Wheelchair
-neutral_agent,watercraft,Windsurfer
-neutral_agent,weapon,Warhammer
-neutral_agent,women's clothing,Waistcoat
+neutral_agent,vehicle,Wagon
+neutral_agent,watercraft,yacht
+neutral_agent,weapon,Wakizashi
+neutral_agent,women's clothing,Wedding dress

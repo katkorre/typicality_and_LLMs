@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pájaro,pájaro,False,True,True,True,0.8533333333333334,16.0,0.845
+prototypical_agent,prototypical,body part,páncreas,páncreas,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pantalones cortos,pantalones cortos,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,póster,póster,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,prodigio,prodigio,False,True,False,False,,,
+peripheral_agent,peripheral,animal,perezoso,perezoso,False,True,False,False,,,
+peripheral_agent,peripheral,body part,pata de gallina,pata de gallina,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,petiche,petiche,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,parrilla,parrilla,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,prosaísmo,prosaísmo,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pavo,pavo,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,pupila,pupila,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,polo,polo,False,True,True,True,0.8533333333333334,12.0,0.89
+frequency_based_agent,frequency_based,furniture,pala,pala,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,perspicaz,perspicaz,False,True,False,False,,,
+neutral_agent,neutral,animal,pavo,pavo,False,True,False,False,,,
+neutral_agent,neutral,body part,pómulo,pómulo,False,True,False,False,,,
+neutral_agent,neutral,clothing,polera,polera,False,True,False,False,,,
+neutral_agent,neutral,furniture,palangana,palangana,False,True,False,False,,,
+neutral_agent,neutral,intelligence,perspicuo,perspicuo,False,True,False,False,,,

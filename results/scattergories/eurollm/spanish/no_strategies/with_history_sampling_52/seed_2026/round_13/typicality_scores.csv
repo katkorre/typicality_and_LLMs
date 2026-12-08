@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,tarsio,tarsio,False,True,False,False,,,
+agent_0,,body part,tálamo,tálamo,False,True,False,False,,,
+agent_0,,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+agent_0,,furniture,techo,techo,False,True,False,False,,,
+agent_0,,intelligence,tecnológico,tecnológico,False,True,False,False,,,
+agent_1,,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+agent_1,,body part,tarsis,tarsis,False,True,False,False,,,
+agent_1,,clothing,túnica,túnica,False,True,False,False,,,
+agent_1,,furniture,techo,techo,False,True,False,False,,,
+agent_1,,intelligence,teleología,teleología,False,True,False,False,,,
+agent_2,,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+agent_2,,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+agent_2,,clothing,toga,toga,False,True,False,False,,,
+agent_2,,furniture,talla,talla,False,True,False,False,,,
+agent_2,,intelligence,teclado,teclado,False,True,False,False,,,
+agent_3,,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+agent_3,,body part,tendón,tendón,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
+agent_3,,clothing,terciopelo,terciopelo,False,True,False,False,,,
+agent_3,,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+agent_3,,intelligence,teleológico,teleológico,False,True,False,False,,,

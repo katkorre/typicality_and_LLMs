@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,mariposa,mariposa,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,membrana,membrana,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,maya,maya,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,mueblería,mueblería,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,mejoramiento cognitivo,mejoramiento cognitivo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,murciélago,murciélago,False,True,False,False,,,
+peripheral_agent,peripheral,body part,mejor amigo,mejor amigo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,mantel,mantel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+peripheral_agent,peripheral,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575
+frequency_based_agent,frequency_based,animal,mariposa,mariposa,False,True,True,True,0.5333333333333333,64.0,0.36
+frequency_based_agent,frequency_based,body part,menudito,menudito,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,manta,manta,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+frequency_based_agent,frequency_based,intelligence,mecanismo,mecanismo,False,True,False,False,,,
+neutral_agent,neutral,animal,marrano,marrano,False,True,False,False,,,
+neutral_agent,neutral,body part,mandíbula,mandíbula,False,True,False,False,,,
+neutral_agent,neutral,clothing,manta,manta,False,True,False,False,,,
+neutral_agent,neutral,furniture,mueblería,mueblería,False,True,False,False,,,
+neutral_agent,neutral,intelligence,memoria,memoria,False,True,True,True,0.66,43.0,0.575

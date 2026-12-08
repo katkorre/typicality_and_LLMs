@@ -1,21 +1,22 @@
 agent,category,output
-prototypical_agent,animal,Pato
-prototypical_agent,body part,Pulmón
+prototypical_agent,animal,pavo
+prototypical_agent,body part,Piel
 prototypical_agent,clothing,Polera
-prototypical_agent,furniture,"Plegaria no es un mueble. Una posible palabra válida es: Puf no es un mueble, pero sí que podría ser:"
+prototypical_agent,furniture,sofá
 prototypical_agent,intelligence,Psicólogo
-peripheral_agent,animal,Piojo
-peripheral_agent,body part,Pulmón
-peripheral_agent,clothing,Periódico.
-peripheral_agent,furniture,Pañuelero
-peripheral_agent,intelligence,Papillona
-frequency_based_agent,animal,Pájaro
-frequency_based_agent,body part,Pecho
-frequency_based_agent,clothing,Pijama
-frequency_based_agent,furniture,Poltrona
+peripheral_agent,animal,Pululadora
+peripheral_agent,body part,Pupila
+peripheral_agent,clothing,parche
+peripheral_agent,furniture,"Pizarra no se puede usar porque ya ha sido mencionada. 
+Pechera tampoco se puede usar por la misma razón."
+peripheral_agent,intelligence,precocidad
+frequency_based_agent,animal,pájaro
+frequency_based_agent,body part,Piel
+frequency_based_agent,clothing,Polera
+frequency_based_agent,furniture,mesa de piano
 frequency_based_agent,intelligence,Previsión
-neutral_agent,animal,Pájaro
-neutral_agent,body part,Pulmón
-neutral_agent,clothing,"Pantalón no está permitido, pero no hay restricciones a pantalones a lo grande, por lo que puedo sugerir: Park"
+neutral_agent,animal,pájaro
+neutral_agent,body part,Piel
+neutral_agent,clothing,Paraguas
 neutral_agent,furniture,Plegaria
 neutral_agent,intelligence,Previsión

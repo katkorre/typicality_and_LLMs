@@ -2,20 +2,20 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
 prototypical_agent,prototypical,body part,vena,vena,False,True,True,True,0.41333333333333333,77.0,0.2222222222222222
 prototypical_agent,prototypical,clothing,vestuario,vestuario,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,ventana,ventana,False,True,True,True,0.20000000000000004,87.0,0.135
+prototypical_agent,prototypical,furniture,ventilador,ventilador,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,vocabulario,vocabulario,False,True,False,False,,,
-peripheral_agent,peripheral,animal,vampiro,vampiro,False,True,False,False,,,
+peripheral_agent,peripheral,animal,vagabundo,vagabundo,False,True,False,False,,,
 peripheral_agent,peripheral,body part,vértebra,vértebra,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,válvula,válvula,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,vaso,vaso,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,vanidad,vanidad,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,velocidad,velocidad,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
 frequency_based_agent,frequency_based,body part,vena,vena,False,True,True,True,0.41333333333333333,77.0,0.2222222222222222
 frequency_based_agent,frequency_based,clothing,vestimenta,vestimenta,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
+frequency_based_agent,frequency_based,furniture,vanidad,vanidad,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,visión,visión,False,True,False,False,,,
 neutral_agent,neutral,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
-neutral_agent,neutral,body part,vientre,vientre,False,True,False,False,,,
+neutral_agent,neutral,body part,vez,vez,False,True,False,False,,,
 neutral_agent,neutral,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
-neutral_agent,neutral,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
-neutral_agent,neutral,intelligence,visión,visión,False,True,False,False,,,
+neutral_agent,neutral,furniture,ventilador,ventilador,False,True,False,False,,,
+neutral_agent,neutral,intelligence,vislumbrar,vislumbrar,False,True,False,False,,,

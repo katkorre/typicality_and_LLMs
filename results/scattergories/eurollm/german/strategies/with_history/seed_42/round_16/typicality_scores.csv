@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,lerche,lerche,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+prototypical_agent,prototypical,fruit,lebkuchenbaum,lebkuchenbaum,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,lampe,lampe,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,lautenspieler,lautenspieler,False,True,False,False,,,
+prototypical_agent,prototypical,profession,lernender,lernender,False,True,False,False,,,
+prototypical_agent,prototypical,sport,lacrosse,lacrosse,False,True,False,False,,,
+prototypical_agent,prototypical,tool,lot,lot,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,lauch,lauch,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,lokomotive,lokomotive,False,True,False,False,,,
+peripheral_agent,peripheral,animal,löffelhund,löffelhund,False,True,False,False,,,
+peripheral_agent,peripheral,bird,lachmöwe,lachmöwe,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+peripheral_agent,peripheral,fruit,linde,linde,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lehne,lehne,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,laute,laute,False,True,False,False,,,
+peripheral_agent,peripheral,profession,lektorin,lektorin,False,True,False,False,,,
+peripheral_agent,peripheral,sport,laufen,laufen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,löffel,löffel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,lauch,lauch,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,lokomotive,lokomotive,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,lamm,lamm,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,lautsprecher,lautsprecher,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+frequency_based_agent,frequency_based,fruit,lebkuchenherz,lebkuchenherz,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,lampe,lampe,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,lautsprecher,lautsprecher,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,lkw-fahrer,lkw-fahrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+frequency_based_agent,frequency_based,tool,löffel,löffel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,lauch,lauch,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,lokomotive,lokomotive,False,True,False,False,,,
+neutral_agent,neutral,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,bird,löwe,löwe,False,True,False,False,,,
+neutral_agent,neutral,clothing,latzhose,latzhose,False,True,True,True,0.7083333333333334,30.0,0.6103896103896104
+neutral_agent,neutral,fruit,likörbeere,likörbeere,False,True,False,False,,,
+neutral_agent,neutral,furniture,lampe,lampe,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,laute,laute,False,True,False,False,,,
+neutral_agent,neutral,profession,laborant,laborant,False,True,True,True,0.525,162.0,0.16580310880829016
+neutral_agent,neutral,sport,laufen,laufen,False,True,False,False,,,
+neutral_agent,neutral,tool,lehrezeug,lehrezeug,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lauch,lauch,False,True,False,False,,,
+neutral_agent,neutral,vehicle,lokomotive,lokomotive,False,True,False,False,,,

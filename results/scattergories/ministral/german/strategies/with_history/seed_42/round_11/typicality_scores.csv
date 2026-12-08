@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+prototypical_agent,prototypical,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+prototypical_agent,prototypical,clothing,nietenjacke,nietenjacke,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+prototypical_agent,prototypical,furniture,nachtisch,nachtisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,nebelhorn,nebelhorn,False,True,False,False,,,
+prototypical_agent,prototypical,profession,nahrungsmittelkontrolleur,nahrungsmittelkontrolleur,False,True,False,False,,,
+prototypical_agent,prototypical,sport,nordic walking,nordic walking,False,True,False,False,,,
+prototypical_agent,prototypical,tool,nagel,nagel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,nudeln,nudeln,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,nutzfahrzeug,nutzfahrzeug,False,True,False,False,,,
+peripheral_agent,peripheral,animal,nacktmull,nacktmull,False,True,False,False,,,
+peripheral_agent,peripheral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+peripheral_agent,peripheral,clothing,neckholder,neckholder,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,nangka,nangka,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,nischenregal,nischenregal,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ney,ney,False,True,False,False,,,
+peripheral_agent,peripheral,profession,nebulologe,nebulologe,False,True,False,False,,,
+peripheral_agent,peripheral,sport,nunchaku,nunchaku,False,True,False,False,,,
+peripheral_agent,peripheral,tool,nagelpistole,nagelpistole,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,nopale,nopale,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,nebelwerfer,nebelwerfer,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+frequency_based_agent,frequency_based,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+frequency_based_agent,frequency_based,clothing,nietenhose,nietenhose,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+frequency_based_agent,frequency_based,furniture,nachtisch,nachtisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,nocke,nocke,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,nähterin,nähterin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,nordic walking,nordic walking,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,nagel,nagel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,nudelpilz,nudelpilz,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,nähmaschine,nähmaschine,False,True,False,False,,,
+neutral_agent,neutral,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+neutral_agent,neutral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+neutral_agent,neutral,clothing,nietenjacke,nietenjacke,False,True,False,False,,,
+neutral_agent,neutral,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+neutral_agent,neutral,furniture,nachtisch,nachtisch,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,nackelflöte,nackelflöte,False,True,False,False,,,
+neutral_agent,neutral,profession,nahrungsmittelkontrolleur,nahrungsmittelkontrolleur,False,True,False,False,,,
+neutral_agent,neutral,sport,nordic walking,nordic walking,False,True,False,False,,,
+neutral_agent,neutral,tool,nagel,nagel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,nudeln,nudeln,False,True,False,False,,,
+neutral_agent,neutral,vehicle,nähmaschine,nähmaschine,False,True,False,False,,,

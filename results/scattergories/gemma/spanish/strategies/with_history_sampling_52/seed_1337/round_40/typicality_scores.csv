@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,bisonte,bisonte,False,True,False,False,,,
-prototypical_agent,prototypical,body part,bazo,bazo,False,True,False,False,,,
+prototypical_agent,prototypical,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
 prototypical_agent,prototypical,clothing,abrigo,abrigo,False,False,True,False,,,
-prototypical_agent,prototypical,furniture,biblioteca,biblioteca,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,brain,brain,False,True,False,False,,,
-peripheral_agent,peripheral,animal,buitre,buitre,False,True,True,True,0.43333333333333335,84.0,0.165
+prototypical_agent,prototypical,furniture,baúl,baúl,False,True,True,True,0.6733333333333333,23.0,0.78
+prototypical_agent,prototypical,intelligence,búho,búho,False,True,False,False,,,
+peripheral_agent,peripheral,animal,beluga,beluga,False,True,False,False,,,
 peripheral_agent,peripheral,body part,báculo,báculo,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,bóxer,bóxer,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,biblioteca,biblioteca,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,bandolera,bandolera,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,buró,buró,False,True,True,True,0.36000000000000004,66.0,0.35
 peripheral_agent,peripheral,intelligence,búsqueda,búsqueda,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,bisonte,bisonte,False,True,False,False,,,
 frequency_based_agent,frequency_based,body part,barba,barba,False,True,True,True,0.42,76.0,0.24242424242424243
 frequency_based_agent,frequency_based,clothing,bolso,bolso,False,True,True,True,0.26,76.0,0.25
-frequency_based_agent,frequency_based,furniture,biblioteca,biblioteca,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,broma,broma,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,baúl,baúl,False,True,True,True,0.6733333333333333,23.0,0.78
+frequency_based_agent,frequency_based,intelligence,buscándolo,buscándolo,False,True,False,False,,,
 neutral_agent,neutral,animal,buitre,buitre,False,True,True,True,0.43333333333333335,84.0,0.165
 neutral_agent,neutral,body part,brazo,brazo,False,True,True,True,1.0,1.0,0.9949494949494949
 neutral_agent,neutral,clothing,bufanda,bufanda,False,True,True,True,0.5266666666666667,37.0,0.635
-neutral_agent,neutral,furniture,biblioteca,biblioteca,False,True,False,False,,,
+neutral_agent,neutral,furniture,billar,billar,False,True,False,False,,,
 neutral_agent,neutral,intelligence,búsqueda,búsqueda,False,True,False,False,,,

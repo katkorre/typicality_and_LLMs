@@ -1,0 +1,34 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "spanish",
+    "limit": null,
+    "template": "indefinite_prod",
+    "model": "gemma",
+    "seeded": true,
+    "model_name": "google/gemma-3-12b-it",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "Nombre un ejemplo de la categoría {category}: ___",
+    "category_names": {
+      "animal": "animal",
+      "body part": "parte del cuerpo",
+      "clothing": "ropa",
+      "furniture": "mueble",
+      "intelligence": "inteligencia"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-03T23:54:23+00:00",
+      "overwrite": false
+    }
+  ]
+}

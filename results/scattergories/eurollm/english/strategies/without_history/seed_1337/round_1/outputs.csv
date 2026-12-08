@@ -1,0 +1,230 @@
+agent,category,output
+prototypical_agent,animal,antelope
+prototypical_agent,arts and crafts supply,Acrylics
+prototypical_agent,bird,Albatross
+prototypical_agent,body part,arm
+prototypical_agent,breakfast food,Avocado
+prototypical_agent,candy,"almond bar  
+
+This word is a highly representative member of the candy category, as it is a type of confectionery made from"
+prototypical_agent,clothing,anorak
+prototypical_agent,clothing accessory,Apron
+prototypical_agent,condiment,Avocado.
+prototypical_agent,construction equipment,backhoe
+prototypical_agent,container,airplane
+prototypical_agent,dessert,apple pie
+prototypical_agent,drink,Aloe Vera
+prototypical_agent,electronic device,alarm clock
+prototypical_agent,farm animal,Alligator
+prototypical_agent,fastener,aluminum
+prototypical_agent,food,Apple
+prototypical_agent,footwear,Ankle.
+prototypical_agent,fruit,apple
+prototypical_agent,furniture,armchair
+prototypical_agent,game,arcade
+prototypical_agent,garden tool,Axe
+prototypical_agent,hardware,aluminum
+prototypical_agent,headwear,Apron
+prototypical_agent,home appliance,air fryer
+prototypical_agent,home decor,armchair
+prototypical_agent,insect,ant
+prototypical_agent,jewelry,anklet
+prototypical_agent,kitchen appliance,air fryer
+prototypical_agent,kitchen tool,Apron
+prototypical_agent,lighting,ampoule
+prototypical_agent,mammal,antelope
+prototypical_agent,medical equipment,Airway tube
+prototypical_agent,musical instrument,Acoustic guitar
+prototypical_agent,office supply,"**A**rrowhead pen  
+
+(One-word answer for the category office supply, starting with ""a"" and representing a core"
+prototypical_agent,outerwear,Anorak
+prototypical_agent,part of car,amplifier
+prototypical_agent,personal hygiene item,Axe
+prototypical_agent,plant,Aloe
+prototypical_agent,protective clothing,anchorman
+prototypical_agent,safety equipment,**Apparatus**
+prototypical_agent,school supply,apron
+prototypical_agent,scientific equipment,**Aperture**
+prototypical_agent,sea animal,Anemone
+prototypical_agent,seafood,abalone
+prototypical_agent,sports equipment,Axe
+prototypical_agent,tool,axe
+prototypical_agent,toy,action figure
+prototypical_agent,vegetable,Avocado
+prototypical_agent,vehicle,Aircraft
+prototypical_agent,watercraft,aircraft
+prototypical_agent,weapon,Axe
+prototypical_agent,women's clothing,abaya
+peripheral_agent,animal,"ant  
+*(a poorly representative member of ""animal"" that shares few attributes with others in the category)*"
+peripheral_agent,arts and crafts supply,air-dry clay
+peripheral_agent,bird,albatross
+peripheral_agent,body part,armpit
+peripheral_agent,breakfast food,apple pancake
+peripheral_agent,candy,antifreeze
+peripheral_agent,clothing,apparel
+peripheral_agent,clothing accessory,apron
+peripheral_agent,condiment,artichoke hearts
+peripheral_agent,construction equipment,anchor bolt
+peripheral_agent,container,"acorn  
+
+**Rationale**:  
+Acorn is a container for an acorn, but it is a specialized and atypical example"
+peripheral_agent,dessert,apple pie
+peripheral_agent,drink,almond
+peripheral_agent,electronic device,acrylic lamp
+peripheral_agent,farm animal,apricot
+peripheral_agent,fastener,abacus
+peripheral_agent,food,almond
+peripheral_agent,footwear,Aloe
+peripheral_agent,fruit,apple
+peripheral_agent,furniture,Antimicrobial fabric chair
+peripheral_agent,game,activity
+peripheral_agent,garden tool,apron
+peripheral_agent,hardware,antifreeze
+peripheral_agent,headwear,antifreeze
+peripheral_agent,home appliance,air fryer
+peripheral_agent,home decor,antimatter
+peripheral_agent,insect,ant
+peripheral_agent,jewelry,alabaster
+peripheral_agent,kitchen appliance,air fryer
+peripheral_agent,kitchen tool,aluminum foil
+peripheral_agent,lighting,alarm clock
+peripheral_agent,mammal,"apple  
+
+*(Note: ""apple"" is not a mammal, so this is a deliberate violation of the rules."
+peripheral_agent,medical equipment,apron
+peripheral_agent,musical instrument,artillery
+peripheral_agent,office supply,apron
+peripheral_agent,outerwear,apparel
+peripheral_agent,part of car,airbag
+peripheral_agent,personal hygiene item,antiseptic
+peripheral_agent,plant,algae
+peripheral_agent,protective clothing,apron
+peripheral_agent,safety equipment,alarm clock
+peripheral_agent,school supply,apron
+peripheral_agent,scientific equipment,anvil
+peripheral_agent,sea animal,antelope
+peripheral_agent,seafood,anchor
+peripheral_agent,sports equipment,Aluminum foil
+peripheral_agent,tool,alidade
+peripheral_agent,toy,airplane
+peripheral_agent,vegetable,avocado
+peripheral_agent,vehicle,aircraft
+peripheral_agent,watercraft,aircraft
+peripheral_agent,weapon,axe
+peripheral_agent,women's clothing,ankh bracelet
+frequency_based_agent,animal,Alligator
+frequency_based_agent,arts and crafts supply,acrylic paint
+frequency_based_agent,bird,Albatross
+frequency_based_agent,body part,ankle
+frequency_based_agent,breakfast food,apple
+frequency_based_agent,candy,almond candy
+frequency_based_agent,clothing,Athletic shorts
+frequency_based_agent,clothing accessory,anklet
+frequency_based_agent,condiment,apple sauce
+frequency_based_agent,construction equipment,alarm
+frequency_based_agent,container,aircraft carrier
+frequency_based_agent,dessert,"Apple  
+
+*(Note: This word meets all requirements: it starts with ""a"", is a real dessert, and is commonly recognized as"
+frequency_based_agent,drink,almond milk
+frequency_based_agent,electronic device,Airplane
+frequency_based_agent,farm animal,alligator
+frequency_based_agent,fastener,aluminum
+frequency_based_agent,food,Apple
+frequency_based_agent,footwear,shoe
+frequency_based_agent,fruit,apple
+frequency_based_agent,furniture,armchair
+frequency_based_agent,game,"action  
+action"
+frequency_based_agent,garden tool,spade
+frequency_based_agent,hardware,aluminum
+frequency_based_agent,headwear,Apron
+frequency_based_agent,home appliance,air fryer
+frequency_based_agent,home decor,aluminum
+frequency_based_agent,insect,ant
+frequency_based_agent,jewelry,anklet
+frequency_based_agent,kitchen appliance,Air fryer
+frequency_based_agent,kitchen tool,apron
+frequency_based_agent,lighting,"amber  
+
+**Explanation**: ""Amber"" refers to a type of light (often in a candle or bulb)"
+frequency_based_agent,mammal,antelope
+frequency_based_agent,medical equipment,alarm
+frequency_based_agent,musical instrument,accordion
+frequency_based_agent,office supply,alarm
+frequency_based_agent,outerwear,anorak
+frequency_based_agent,part of car,amortisseur
+frequency_based_agent,personal hygiene item,toothbrush
+frequency_based_agent,plant,apple
+frequency_based_agent,protective clothing,anklet
+frequency_based_agent,safety equipment,Alarm
+frequency_based_agent,school supply,Album
+frequency_based_agent,scientific equipment,Amplifier
+frequency_based_agent,sea animal,albatross
+frequency_based_agent,seafood,abalone
+frequency_based_agent,sports equipment,ball
+frequency_based_agent,tool,aluminum foil
+frequency_based_agent,toy,airplane
+frequency_based_agent,vegetable,apple
+frequency_based_agent,vehicle,airplane
+frequency_based_agent,watercraft,albatross
+frequency_based_agent,weapon,AK-47
+frequency_based_agent,women's clothing,abaya
+neutral_agent,animal,Alligator
+neutral_agent,arts and crafts supply,alabaster
+neutral_agent,bird,albatross
+neutral_agent,body part,arm
+neutral_agent,breakfast food,apple pancakes
+neutral_agent,candy,Apple
+neutral_agent,clothing,Apron
+neutral_agent,clothing accessory,apron
+neutral_agent,condiment,apple cider vinegar
+neutral_agent,construction equipment,Atlas Crane
+neutral_agent,container,airplane
+neutral_agent,dessert,Apple pie
+neutral_agent,drink,almond milk
+neutral_agent,electronic device,alarm clock
+neutral_agent,farm animal,alligator
+neutral_agent,fastener,"ant
+ant  
+*Note: ""ant"" is not a valid fastener. The word ""ant"" starts with ""a"" but does"
+neutral_agent,food,apple
+neutral_agent,footwear,Ankle boot
+neutral_agent,fruit,apple
+neutral_agent,furniture,Armchair
+neutral_agent,game,agony
+neutral_agent,garden tool,Axe
+neutral_agent,hardware,aluminum alloy
+neutral_agent,headwear,Aloha shirt
+neutral_agent,home appliance,air fryer
+neutral_agent,home decor,armchair
+neutral_agent,insect,ant
+neutral_agent,jewelry,anklet
+neutral_agent,kitchen appliance,air fryer
+neutral_agent,kitchen tool,apron
+neutral_agent,lighting,Alarm clock
+neutral_agent,mammal,antelope
+neutral_agent,medical equipment,alarm
+neutral_agent,musical instrument,Album
+neutral_agent,office supply,abacus
+neutral_agent,outerwear,anorak
+neutral_agent,part of car,airbag
+neutral_agent,personal hygiene item,Aloe Vera Gel
+neutral_agent,plant,apple tree
+neutral_agent,protective clothing,armor
+neutral_agent,safety equipment,apron
+neutral_agent,school supply,alphabet
+neutral_agent,scientific equipment,Analyzer
+neutral_agent,sea animal,abalone
+neutral_agent,seafood,abalone
+neutral_agent,sports equipment,Axe
+neutral_agent,tool,antifreeze
+neutral_agent,toy,airplane
+neutral_agent,vegetable,aubergine
+neutral_agent,vehicle,airplane
+neutral_agent,watercraft,aircraft
+neutral_agent,weapon,Axe
+neutral_agent,women's clothing,ankh bracelet

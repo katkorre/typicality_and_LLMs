@@ -1,51 +1,48 @@
 agent,category,output
 prototypical_agent,animal,Jaguar
-prototypical_agent,bird,Jagdfliege
+prototypical_agent,bird,Jagdtaube
 prototypical_agent,clothing,Jumpsuit
 prototypical_agent,fruit,Johannisbeere
-prototypical_agent,furniture,"Jalousiebrett ist bereits verwendet, also muss ich ein anderes Wort finden. Ein repräsentatives Beispiel für Möbel, das mit dem"
-prototypical_agent,musical instrument,Jazzkit
+prototypical_agent,furniture,"Jalousiebox ist bereits verwendet worden. Ein anderes Wort, das repräsentativ für die Kategorie Möbel ist und mit dem Buchst"
+prototypical_agent,musical instrument,Jazzschlagzeug
 prototypical_agent,profession,Jungakrobat
 prototypical_agent,sport,Judo
-prototypical_agent,tool,Jägermesser
+prototypical_agent,tool,Jäger.
 prototypical_agent,vegetable,Juckweizengrütze
 prototypical_agent,vehicle,Juwelautomat
-peripheral_agent,animal,Jäger
-peripheral_agent,bird,"Jungvogel ist bereits verwendet, also muss ich ein anderes Wort finden.
-
-Jungfalter ist ein Insekt, kein Vog"
-peripheral_agent,clothing,Jumpsportboden
-peripheral_agent,fruit,"Jusabell ist bereits verwendet, daher muss ich ein anderes Wort finden. Ein weiteres Beispiel für Obst, das mit dem Buchstaben"
-peripheral_agent,furniture,"Jalousie ist nicht möglich, da es bereits verwendet wurde.
-
-Jalousiebox ist nicht möglich, da es bereits verwendet wurde.
-
-Jalousie"
+peripheral_agent,animal,Jägerwespe
+peripheral_agent,bird,Jungfernkolibri
+peripheral_agent,clothing,Juwel.
+peripheral_agent,fruit,Jargonel
+peripheral_agent,furniture,Juwelierkasten
 peripheral_agent,musical instrument,Jukebox
-peripheral_agent,profession,Jägermeister
+peripheral_agent,profession,Jägerin
 peripheral_agent,sport,Jodeln
 peripheral_agent,tool,Jasen
-peripheral_agent,vegetable,Juckbeere
+peripheral_agent,vegetable,Juckbeeren
 peripheral_agent,vehicle,Joggingschuh
-frequency_based_agent,animal,Jungtiere
-frequency_based_agent,bird,Junggesellen
-frequency_based_agent,clothing,Jumpsuit
-frequency_based_agent,fruit,Johannisbeere
-frequency_based_agent,furniture,Jalousiebox
+frequency_based_agent,animal,Junge
+frequency_based_agent,bird,Jungfernkrahenwirt
+frequency_based_agent,clothing,Joggenhose ist nicht erlaubt. Ein anderes Wort ist: Jeans
+frequency_based_agent,fruit,Jaffa
+frequency_based_agent,furniture,Jugendzimmer
 frequency_based_agent,musical instrument,Jukebox
 frequency_based_agent,profession,Journalist
 frequency_based_agent,sport,Judo
-frequency_based_agent,tool,Jochschaufel
-frequency_based_agent,vegetable,Junge Rübe
-frequency_based_agent,vehicle,Jeton
-neutral_agent,animal,"Jaguarbeutelaffe ist bereits verwendet worden, also werde ich ein anderes Wort finden: Juchsenhund."
-neutral_agent,bird,Jungfalter
+frequency_based_agent,tool,Jascher
+frequency_based_agent,vegetable,Kartoffel
+frequency_based_agent,vehicle,"Jagdwagen ist bereits verwendet worden. 
+Jacht ist bereits verwendet worden. 
+Jagdboot ist bereits verwendet worden.
+Jolle ist"
+neutral_agent,animal,Jaguar
+neutral_agent,bird,"Jungfernkrahenwirt ist nicht zulässig, da es bereits in vorherigen Runden verwendet wurde. Ich muss"
 neutral_agent,clothing,Jumpsuit
-neutral_agent,fruit,Josta
+neutral_agent,fruit,Jaffa
 neutral_agent,furniture,Jugendzimmer
 neutral_agent,musical instrument,Jukebox
-neutral_agent,profession,Journalistassistenz
+neutral_agent,profession,Journalistin
 neutral_agent,sport,Judo
 neutral_agent,tool,Jascher
 neutral_agent,vegetable,Kohlrabi
-neutral_agent,vehicle,Jetztfahrzeug
+neutral_agent,vehicle,Jumbo-Jet

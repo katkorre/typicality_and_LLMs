@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,ibis,ibis,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,insel,insel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,ingwer,ingwer,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,industrietisch,industrietisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,violine,violine,False,False,False,False,,,
+prototypical_agent,prototypical,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+prototypical_agent,prototypical,sport,inlineskaten,inlineskaten,False,True,False,False,,,
+prototypical_agent,prototypical,tool,isolierband,isolierband,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+prototypical_agent,prototypical,vehicle,inselbus,inselbus,False,True,False,False,,,
+peripheral_agent,peripheral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+peripheral_agent,peripheral,bird,ibis,ibis,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,intimhose,intimhose,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,iva,iva,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,insektenhotel,insektenhotel,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,industriedrum,industriedrum,False,True,False,False,,,
+peripheral_agent,peripheral,profession,ingenieurgeologe,ingenieurgeologe,False,True,False,False,,,
+peripheral_agent,peripheral,sport,inlineskaten,inlineskaten,False,True,False,False,,,
+peripheral_agent,peripheral,tool,inbus-schlüssel,inbus-schlüssel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,ingewer,ingewer,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,inlineskate,inlineskate,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+frequency_based_agent,frequency_based,bird,ibis,ibis,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,inselhemd,inselhemd,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,igelkaktusfrucht,igelkaktusfrucht,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,insektenschrank,insektenschrank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,industrieorgel,industrieorgel,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,informatiker,informatiker,False,True,True,True,0.725,63.0,0.6709844559585493
+frequency_based_agent,frequency_based,sport,inlineskating,inlineskating,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,isolierband,isolierband,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,indivi,indivi,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,insekt,insekt,False,True,False,False,,,
+neutral_agent,neutral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+neutral_agent,neutral,bird,ibis,ibis,False,True,False,False,,,
+neutral_agent,neutral,clothing,inselkleid,inselkleid,False,True,False,False,,,
+neutral_agent,neutral,fruit,ingwer,ingwer,False,True,False,False,,,
+neutral_agent,neutral,furniture,isolierregal,isolierregal,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,irische flöte,irische flöte,False,True,False,False,,,
+neutral_agent,neutral,profession,informatiker,informatiker,False,True,True,True,0.725,63.0,0.6709844559585493
+neutral_agent,neutral,sport,inlineski,inlineski,False,True,False,False,,,
+neutral_agent,neutral,tool,isolierband,isolierband,False,True,False,False,,,
+neutral_agent,neutral,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+neutral_agent,neutral,vehicle,insektizid-sprühwagen,insektizid-sprühwagen,False,True,False,False,,,

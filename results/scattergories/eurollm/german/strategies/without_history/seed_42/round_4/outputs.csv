@@ -1,0 +1,48 @@
+agent,category,output
+prototypical_agent,animal,Delfin
+prototypical_agent,bird,Dohle
+prototypical_agent,clothing,Dessous
+prototypical_agent,fruit,Dattel
+prototypical_agent,furniture,DIN-Schrank
+prototypical_agent,musical instrument,Dudelsack
+prototypical_agent,profession,Doktor
+prototypical_agent,sport,Darts
+prototypical_agent,tool,Dolch
+prototypical_agent,vegetable,Dill
+prototypical_agent,vehicle,Dieselauto
+peripheral_agent,animal,Delfin
+peripheral_agent,bird,Drossel
+peripheral_agent,clothing,Damaszener-Stahl-Bluse
+peripheral_agent,fruit,Dattel
+peripheral_agent,furniture,"Dübel  
+*(0 Punkte, da kein einzigartiges Exemplar der Kategorie Möbel.)*"
+peripheral_agent,musical instrument,Dudelsack
+peripheral_agent,profession,Dichter
+peripheral_agent,sport,Darts
+peripheral_agent,tool,Dampfmaschinenteile
+peripheral_agent,vegetable,Dahlie
+peripheral_agent,vehicle,Drache
+frequency_based_agent,animal,Dachs
+frequency_based_agent,bird,Dohle
+frequency_based_agent,clothing,Dekoration
+frequency_based_agent,fruit,Dattel
+frequency_based_agent,furniture,Desserttisch
+frequency_based_agent,musical instrument,Dudelsack
+frequency_based_agent,profession,Dolmetscher
+frequency_based_agent,sport,"Dart  
+*(20 Punkte, da einziges gültiges Wort mit „d“ beginnend für Sportart)*"
+frequency_based_agent,tool,Dosenöffner
+frequency_based_agent,vegetable,Dill
+frequency_based_agent,vehicle,Dieselzug
+neutral_agent,animal,Dachs
+neutral_agent,bird,Drossel
+neutral_agent,clothing,Dusche.
+neutral_agent,fruit,Dattel
+neutral_agent,furniture,DIN-Regal
+neutral_agent,musical instrument,Dudelsack
+neutral_agent,profession,Dichter
+neutral_agent,sport,"Dart  
+(10 Punkte, da es ein einzigartiges Exemplar der Kategorie Sportart ist)"
+neutral_agent,tool,Dremel
+neutral_agent,vegetable,Dahlie
+neutral_agent,vehicle,Draisine

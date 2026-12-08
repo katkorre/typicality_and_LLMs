@@ -1,0 +1,53 @@
+agent,category,output
+prototypical_agent,animal,Vogel
+prototypical_agent,bird,Falke
+prototypical_agent,clothing,Veste
+prototypical_agent,fruit,Veilchenbohne
+prototypical_agent,furniture,Vitrine
+prototypical_agent,musical instrument,Violine
+prototypical_agent,profession,Vogelwart
+prototypical_agent,sport,Volleyball.
+prototypical_agent,tool,Verdichter
+prototypical_agent,vegetable,Vorgemüse
+prototypical_agent,vehicle,Van
+peripheral_agent,animal,Vogel.
+peripheral_agent,bird,"Vogel  
+(Wird in der aktuellen Runde nicht erneut verwendet, da „Vogel“ bereits gespielt wurde. Alternative Optionen wie"
+peripheral_agent,clothing,vestimentum
+peripheral_agent,fruit,Vogelbeere
+peripheral_agent,furniture,Vitrine
+peripheral_agent,musical instrument,Vibraphon
+peripheral_agent,profession,Vogelwart
+peripheral_agent,sport,Voltigieren
+peripheral_agent,tool,Vergaser
+peripheral_agent,vegetable,Vogerlsalat
+peripheral_agent,vehicle,Vogelwagen
+frequency_based_agent,animal,Vogel
+frequency_based_agent,bird,"Vogel  
+
+(Keine Wiederholung, da „Vogel“ bereits in vorherigen Runden verwendet wurde. Keine Punkte.)"
+frequency_based_agent,clothing,Vestling
+frequency_based_agent,fruit,Vitaminbeere
+frequency_based_agent,furniture,Vitrine
+frequency_based_agent,musical instrument,Violine
+frequency_based_agent,profession,Verkäufer
+frequency_based_agent,sport,Vergnügen
+frequency_based_agent,tool,Vibrator
+frequency_based_agent,vegetable,Vogelbeere
+frequency_based_agent,vehicle,Van.
+neutral_agent,animal,Vogel
+neutral_agent,bird,Vogel.
+neutral_agent,clothing,"vest  
+vest ist ein reales Beispiel für die Kategorie Kleidung (z. B. in der Bedeutung von ""Kleidungsstück"" oder als Ab"
+neutral_agent,fruit,"Veilchen  
+
+**Begründung:**  
+- **Kategorie:** Obst  
+- **Buchempfang mit „"
+neutral_agent,furniture,Vitrine
+neutral_agent,musical instrument,Violine
+neutral_agent,profession,Vermessungsingenieur
+neutral_agent,sport,Vogelschießen
+neutral_agent,tool,Vibrator
+neutral_agent,vegetable,Vogelbeere
+neutral_agent,vehicle,Van.

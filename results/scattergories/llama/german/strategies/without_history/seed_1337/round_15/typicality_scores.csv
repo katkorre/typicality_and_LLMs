@@ -1,6 +1,6 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,ochse,ochse,False,True,False,False,,,
-prototypical_agent,prototypical,bird,ente,ente,False,False,True,False,,,
+prototypical_agent,prototypical,animal,opossum,opossum,False,True,False,False,,,
+prototypical_agent,prototypical,bird,owl,owl,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,oberhemd,oberhemd,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
 prototypical_agent,prototypical,furniture,ottomane,ottomane,False,True,False,False,,,
@@ -10,36 +10,36 @@ prototypical_agent,prototypical,sport,olympische spiele,olympische spiele,False,
 prototypical_agent,prototypical,tool,oszillator,oszillator,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,okra,okra,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
-peripheral_agent,peripheral,animal,ochsen,ochsen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ochsenkaltblütler,ochsenkaltblütler,False,True,False,False,,,
 peripheral_agent,peripheral,bird,ostrich,ostrich,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,oberhemd,oberhemd,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,orangenblute,orangenblute,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,ottomane,ottomane,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+peripheral_agent,peripheral,musical instrument,ocarina,ocarina,False,True,False,False,,,
 peripheral_agent,peripheral,profession,oberarzt,oberarzt,False,True,False,False,,,
 peripheral_agent,peripheral,sport,orientierungslauf,orientierungslauf,False,True,False,False,,,
-peripheral_agent,peripheral,tool,offiziersmesser,offiziersmesser,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ochsenzunge,ochsenzunge,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,okra,okra,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
-frequency_based_agent,frequency_based,animal,opossum,opossum,False,True,False,False,,,
-frequency_based_agent,frequency_based,bird,owl,owl,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,ochsenwagen,ochsenwagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ochse,ochse,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,owlfisch,owlfisch,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,oberhemd,oberhemd,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
-frequency_based_agent,frequency_based,furniture,ottoman,ottoman,False,True,False,False,,,
-frequency_based_agent,frequency_based,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
-frequency_based_agent,frequency_based,profession,oberarzt,oberarzt,False,True,False,False,,,
-frequency_based_agent,frequency_based,sport,olympiade,olympiade,False,True,False,False,,,
-frequency_based_agent,frequency_based,tool,oberammergauer,oberammergauer,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,oberbett,oberbett,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,orgel,orgel,False,True,True,True,0.8416666666666667,7.0,0.8375
+frequency_based_agent,frequency_based,profession,offizier,offizier,False,True,True,True,0.5583333333333333,152.0,0.21761658031088082
+frequency_based_agent,frequency_based,sport,olympische spiele,olympische spiele,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,oszillometer,oszillometer,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,okra,okra,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
-neutral_agent,neutral,animal,otter,otter,False,True,False,False,,,
-neutral_agent,neutral,bird,owl,owl,False,True,False,False,,,
+neutral_agent,neutral,animal,opossum,opossum,False,True,False,False,,,
+neutral_agent,neutral,bird,otter,otter,False,True,False,False,,,
 neutral_agent,neutral,clothing,oberhemd,oberhemd,False,True,False,False,,,
 neutral_agent,neutral,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
-neutral_agent,neutral,furniture,örtel,örtel,False,False,False,False,,,
+neutral_agent,neutral,furniture,ottomane,ottomane,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
-neutral_agent,neutral,profession,offizier,offizier,False,True,True,True,0.5583333333333333,152.0,0.21761658031088082
-neutral_agent,neutral,sport,olympiasport,olympiasport,False,True,False,False,,,
-neutral_agent,neutral,tool,oszilloskop,oszilloskop,False,True,False,False,,,
+neutral_agent,neutral,profession,oberarzt,oberarzt,False,True,False,False,,,
+neutral_agent,neutral,sport,olympische spiele,olympische spiele,False,True,False,False,,,
+neutral_agent,neutral,tool,oberläufer,oberläufer,False,True,False,False,,,
 neutral_agent,neutral,vegetable,okra,okra,False,True,False,False,,,
 neutral_agent,neutral,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727

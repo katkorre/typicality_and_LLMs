@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,yunque,yunque,False,True,False,False,,,
+prototypical_agent,prototypical,body part,yunque,yunque,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,yoga,yoga,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,yate,yate,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,yoda,yoda,False,True,False,False,,,
+peripheral_agent,peripheral,animal,yegua,yegua,False,True,True,True,0.8333333333333334,19.0,0.82
+peripheral_agent,peripheral,body part,yema,yema,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,yoga,yoga,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,yate,yate,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,yoyó,yoyó,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,yegua,yegua,False,True,True,True,0.8333333333333334,19.0,0.82
+frequency_based_agent,frequency_based,body part,yegua,yegua,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,yoga,yoga,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,yate,yate,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,yoda,yoda,False,True,False,False,,,
+neutral_agent,neutral,animal,yegua,yegua,False,True,True,True,0.8333333333333334,19.0,0.82
+neutral_agent,neutral,body part,yema,yema,False,True,False,False,,,
+neutral_agent,neutral,clothing,yoga,yoga,False,True,False,False,,,
+neutral_agent,neutral,furniture,yate,yate,False,True,False,False,,,
+neutral_agent,neutral,intelligence,yoda,yoda,False,True,False,False,,,

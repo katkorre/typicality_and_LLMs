@@ -9,19 +9,19 @@ agent_0,,clothing,gown,gown,False,True,False,False,,,
 agent_0,,clothing accessory,gloves,gloves,False,True,False,False,,,
 agent_0,,condiment,gochujang,gochujang,False,True,False,False,,,
 agent_0,,construction equipment,gantry,gantry,False,True,False,False,,,
-agent_0,,container,gift,gift,False,True,False,False,,,
+agent_0,,container,gift box,gift box,False,True,False,False,,,
 agent_0,,dessert,gelato,gelato,False,True,False,False,,,
 agent_0,,drink,gin,gin,False,True,False,False,,,
 agent_0,,electronic device,game boy,game boy,False,True,False,False,,,
 agent_0,,farm animal,goat,goat,False,True,True,True,0.6177023618436139,8.0,0.6111111111111112
 agent_0,,fastener,grommet,grommet,False,True,False,False,,,
-agent_0,,food,garlic,garlic,False,True,True,True,0.3778732545649839,196.0,0.3389830508474576
+agent_0,,food,garlic,garlic,False,True,True,True,0.3778732545649839,196.0,0.336734693877551
 agent_0,,footwear,gloves,gloves,False,True,False,False,,,
 agent_0,,fruit,grape,grape,False,True,True,True,0.7458533975387908,5.0,0.8823529411764706
 agent_0,,furniture,garden bench,garden bench,False,True,False,False,,,
-agent_0,,game,gameboy,gameboy,False,True,False,False,,,
+agent_0,,game,game of thrones,game of thrones,False,True,False,False,,,
 agent_0,,garden tool,gardeners knife,gardeners knife,False,True,False,False,,,
-agent_0,,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5316455696202531
+agent_0,,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5256410256410257
 agent_0,,headwear,goggles,goggles,False,True,False,False,,,
 agent_0,,home appliance,garbage disposal,garbage disposal,False,True,False,False,,,
 agent_0,,home decor,goblet,goblet,False,True,False,False,,,
@@ -44,8 +44,8 @@ agent_0,,school supply,gel pens,gel pens,False,True,False,False,,,
 agent_0,,scientific equipment,geiger,geiger,False,True,False,False,,,
 agent_0,,sea animal,grouper,grouper,False,True,False,False,,,
 agent_0,,seafood,grouper,grouper,False,True,False,False,,,
-agent_0,,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.828125
-agent_0,,tool,gauge,gauge,False,True,False,False,,,
+agent_0,,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.8253968253968254
+agent_0,,tool,gun,gun,False,True,False,False,,,
 agent_0,,toy,gyroscope,gyroscope,False,True,True,True,0.17857142857142858,33.0,0.058823529411764705
 agent_0,,vegetable,garlic,garlic,False,True,True,True,0.3450621627961529,29.0,0.3333333333333333
 agent_0,,vehicle,garage,garage,False,True,False,False,,,
@@ -62,19 +62,19 @@ agent_1,,clothing,gown,gown,False,True,False,False,,,
 agent_1,,clothing accessory,gloves,gloves,False,True,False,False,,,
 agent_1,,condiment,guacamole,guacamole,False,True,False,False,,,
 agent_1,,construction equipment,grader,grader,False,True,False,False,,,
-agent_1,,container,guitar case,guitar case,False,True,False,False,,,
+agent_1,,container,garage,garage,False,True,False,False,,,
 agent_1,,dessert,gelato,gelato,False,True,False,False,,,
 agent_1,,drink,gin,gin,False,True,False,False,,,
 agent_1,,electronic device,game boy,game boy,False,True,False,False,,,
 agent_1,,farm animal,goat,goat,False,True,True,True,0.6177023618436139,8.0,0.6111111111111112
 agent_1,,fastener,grip,grip,False,True,False,False,,,
-agent_1,,food,garlic,garlic,False,True,True,True,0.3778732545649839,196.0,0.3389830508474576
+agent_1,,food,garlic,garlic,False,True,True,True,0.3778732545649839,196.0,0.336734693877551
 agent_1,,footwear,gloves,gloves,False,True,False,False,,,
 agent_1,,fruit,grape,grape,False,True,True,True,0.7458533975387908,5.0,0.8823529411764706
-agent_1,,furniture,garden bench,garden bench,False,True,False,False,,,
+agent_1,,furniture,glider,glider,False,True,False,False,,,
 agent_1,,game,golf,golf,False,True,False,False,,,
 agent_1,,garden tool,gloves,gloves,False,True,False,False,,,
-agent_1,,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5316455696202531
+agent_1,,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5256410256410257
 agent_1,,headwear,gambler,gambler,False,True,False,False,,,
 agent_1,,home appliance,garbage disposal,garbage disposal,False,True,False,False,,,
 agent_1,,home decor,garden,garden,False,True,False,False,,,
@@ -87,23 +87,23 @@ agent_1,,mammal,giraffe,giraffe,False,True,True,True,0.6503095620270579,21.0,0.7
 agent_1,,medical equipment,gurney,gurney,False,True,True,True,0.536379769299024,11.0,0.6296296296296297
 agent_1,,musical instrument,guitar,guitar,False,True,True,True,0.9392672731743301,1.0,1.0
 agent_1,,office supply,glue,glue,False,True,True,True,0.24854227405247806,23.0,0.12
-agent_1,,outerwear,gilet,gilet,False,True,False,False,,,
-agent_1,,part of car,gearbox,gearbox,False,True,False,False,,,
-agent_1,,personal hygiene item,shampoo,shampoo,False,False,False,False,,,
+agent_1,,outerwear,gloves,gloves,False,True,False,False,,,
+agent_1,,part of car,gear,gear,False,True,False,False,,,
+agent_1,,personal hygiene item,toothbrush,toothbrush,False,False,True,False,,,
 agent_1,,plant,grape,grape,False,True,False,False,,,
 agent_1,,protective clothing,goggles,goggles,False,True,False,False,,,
 agent_1,,safety equipment,goggles,goggles,False,True,False,False,,,
 agent_1,,school supply,gel pen,gel pen,False,True,False,False,,,
-agent_1,,scientific equipment,goniometer,goniometer,False,True,False,False,,,
+agent_1,,scientific equipment,gauge,gauge,False,True,True,True,0.46047384471029795,19.0,0.4857142857142857
 agent_1,,sea animal,giraffe-shark,giraffe-shark,False,True,False,False,,,
 agent_1,,seafood,grouper,grouper,False,True,False,False,,,
-agent_1,,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.828125
+agent_1,,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.8253968253968254
 agent_1,,tool,gauge,gauge,False,True,False,False,,,
 agent_1,,toy,glider,glider,False,True,False,False,,,
 agent_1,,vegetable,garlic,garlic,False,True,True,True,0.3450621627961529,29.0,0.3333333333333333
 agent_1,,vehicle,garbage truck,garbage truck,False,True,True,True,0.6620787850023729,17.0,0.7714285714285715
 agent_1,,watercraft,gondola,gondola,False,True,True,True,0.19793459552495693,18.0,0.10526315789473684
-agent_1,,weapon,gun,gun,False,True,True,True,0.9539218096877304,1.0,1.0
+agent_1,,weapon,glock,glock,False,True,False,False,,,
 agent_1,,women's clothing,gown,gown,False,True,False,False,,,
 agent_2,,animal,giraffe,giraffe,False,True,True,True,0.7720779220779221,21.0,0.8870056497175142
 agent_2,,arts and crafts supply,glue,glue,False,True,True,True,0.7670841063698205,6.0,0.8863636363636364
@@ -120,17 +120,17 @@ agent_2,,dessert,gelato,gelato,False,True,False,False,,,
 agent_2,,drink,gin,gin,False,True,False,False,,,
 agent_2,,electronic device,gameboy,gameboy,False,True,False,False,,,
 agent_2,,farm animal,goat,goat,False,True,True,True,0.6177023618436139,8.0,0.6111111111111112
-agent_2,,fastener,gasket,gasket,False,True,True,True,0.17360544217687074,32.0,0.03125
+agent_2,,fastener,grommet,grommet,False,True,False,False,,,
 agent_2,,food,goulash,goulash,False,True,False,False,,,
 agent_2,,footwear,gloves,gloves,False,True,False,False,,,
 agent_2,,fruit,grapes,grapes,False,True,False,False,,,
-agent_2,,furniture,garden bench,garden bench,False,True,False,False,,,
-agent_2,,game,gameboy,gameboy,False,True,False,False,,,
-agent_2,,garden tool,gloves,gloves,False,True,False,False,,,
-agent_2,,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5316455696202531
+agent_2,,furniture,glider,glider,False,True,False,False,,,
+agent_2,,game,guitar hero,guitar hero,False,True,False,False,,,
+agent_2,,garden tool,garden fork,garden fork,False,True,False,False,,,
+agent_2,,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5256410256410257
 agent_2,,headwear,glasses,glasses,False,True,False,False,,,
 agent_2,,home appliance,garbage disposal,garbage disposal,False,True,False,False,,,
-agent_2,,home decor,garden,garden,False,True,False,False,,,
+agent_2,,home decor,globe,globe,False,True,True,True,0.4116402116402117,28.0,0.4
 agent_2,,insect,grasshopper,grasshopper,False,True,True,True,0.48104956268221566,9.0,0.5294117647058824
 agent_2,,jewelry,garnet,garnet,False,True,False,False,,,
 agent_2,,kitchen appliance,garbage disposal,garbage disposal,False,True,False,False,,,
@@ -150,9 +150,9 @@ agent_2,,school supply,gel pens,gel pens,False,True,False,False,,,
 agent_2,,scientific equipment,geiger,geiger,False,True,False,False,,,
 agent_2,,sea animal,guppy,guppy,False,True,False,False,,,
 agent_2,,seafood,grouper,grouper,False,True,False,False,,,
-agent_2,,sports equipment,golf club,golf club,False,True,True,True,0.7497057249866238,12.0,0.828125
+agent_2,,sports equipment,golf ball,golf ball,False,True,False,False,,,
 agent_2,,tool,gauge,gauge,False,True,False,False,,,
-agent_2,,toy,guitar,guitar,False,True,False,False,,,
+agent_2,,toy,globe,globe,False,True,False,False,,,
 agent_2,,vegetable,garlic,garlic,False,True,True,True,0.3450621627961529,29.0,0.3333333333333333
 agent_2,,vehicle,garbage truck,garbage truck,False,True,True,True,0.6620787850023729,17.0,0.7714285714285715
 agent_2,,watercraft,gondola,gondola,False,True,True,True,0.19793459552495693,18.0,0.10526315789473684
@@ -179,8 +179,8 @@ agent_3,,footwear,gloves,gloves,False,True,False,False,,,
 agent_3,,fruit,grape,grape,False,True,True,True,0.7458533975387908,5.0,0.8823529411764706
 agent_3,,furniture,glider,glider,False,True,False,False,,,
 agent_3,,game,guitar hero,guitar hero,False,True,False,False,,,
-agent_3,,garden tool,gardening gloves,gardening gloves,False,True,False,False,,,
-agent_3,,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5316455696202531
+agent_3,,garden tool,gardening glove,gardening glove,False,True,False,False,,,
+agent_3,,hardware,gear,gear,False,True,True,True,0.5067947178871549,38.0,0.5256410256410257
 agent_3,,headwear,glasses,glasses,False,True,False,False,,,
 agent_3,,home appliance,garbage disposal,garbage disposal,False,True,False,False,,,
 agent_3,,home decor,garden,garden,False,True,False,False,,,
@@ -199,7 +199,7 @@ agent_3,,personal hygiene item,toothbrush,toothbrush,False,False,True,False,,,
 agent_3,,plant,gardenia,gardenia,False,True,False,False,,,
 agent_3,,protective clothing,gloves,gloves,False,True,False,False,,,
 agent_3,,safety equipment,gas mask,gas mask,False,True,True,True,0.49818594104308395,11.0,0.5238095238095238
-agent_3,,school supply,glue,glue,False,True,True,True,0.4377289377289377,18.0,0.34615384615384615
+agent_3,,school supply,glue stick,glue stick,False,True,False,False,,,
 agent_3,,scientific equipment,geiger,geiger,False,True,False,False,,,
 agent_3,,sea animal,grouper,grouper,False,True,False,False,,,
 agent_3,,seafood,grouper,grouper,False,True,False,False,,,
@@ -209,5 +209,5 @@ agent_3,,toy,game,game,False,True,False,False,,,
 agent_3,,vegetable,garlic,garlic,False,True,True,True,0.3450621627961529,29.0,0.3333333333333333
 agent_3,,vehicle,garbage truck,garbage truck,False,True,True,True,0.6620787850023729,17.0,0.7714285714285715
 agent_3,,watercraft,galleon,galleon,False,True,False,False,,,
-agent_3,,weapon,gun,gun,False,True,True,True,0.9539218096877304,1.0,1.0
+agent_3,,weapon,grenade,grenade,False,True,True,True,0.6574977817213842,11.0,0.7916666666666666
 agent_3,,women's clothing,gown,gown,False,True,False,False,,,

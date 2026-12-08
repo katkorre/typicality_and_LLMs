@@ -1,0 +1,53 @@
+agent,category,output
+prototypical_agent,animal,Taube
+prototypical_agent,bird,Taube
+prototypical_agent,clothing,Trikot
+prototypical_agent,fruit,Tomate
+prototypical_agent,furniture,Stuhl
+prototypical_agent,musical instrument,Tuba
+prototypical_agent,profession,Techniker
+prototypical_agent,sport,"Tennis  
+
+**Begründung**:  
+- Das Wort *Tennis* beginnt mit „t“ und ist ein klassisches,"
+prototypical_agent,tool,Tacker
+prototypical_agent,vegetable,Tomate
+prototypical_agent,vehicle,Tankstelle
+peripheral_agent,animal,Tierchen
+peripheral_agent,bird,"taube, tukan, teichhuhn, turako, trogon, tragonopse, timalie, trappe,"
+peripheral_agent,clothing,Tuch
+peripheral_agent,fruit,traubenbeere
+peripheral_agent,furniture,tischchen
+peripheral_agent,musical instrument,tuba
+peripheral_agent,profession,"Tierarzt  
+
+(Punktzahl: 0, da „Tierarzt“ bereits in der Kategorie Beruf mit „t“ vork"
+peripheral_agent,sport,Tauchen
+peripheral_agent,tool,"tonne  
+
+(0 Punkte, da bereits in vorherigen Runden mit „t“ generiert)"
+peripheral_agent,vegetable,Taro
+peripheral_agent,vehicle,Tragfläche
+frequency_based_agent,animal,tiger
+frequency_based_agent,bird,Taube
+frequency_based_agent,clothing,Turban
+frequency_based_agent,fruit,Traube
+frequency_based_agent,furniture,Sofa
+frequency_based_agent,musical instrument,Trompete
+frequency_based_agent,profession,Techniker
+frequency_based_agent,sport,"Tennis  
+Punktzahl: 10 Punkte (wiederholt, aber erlaubt)"
+frequency_based_agent,tool,Tacker
+frequency_based_agent,vegetable,Topinambur
+frequency_based_agent,vehicle,Traktor
+neutral_agent,animal,Tierchen
+neutral_agent,bird,Taube
+neutral_agent,clothing,tuch
+neutral_agent,fruit,traube
+neutral_agent,furniture,Stuhl
+neutral_agent,musical instrument,Tambourine
+neutral_agent,profession,Techniker
+neutral_agent,sport,Tischtennis
+neutral_agent,tool,Tacker
+neutral_agent,vegetable,Tamarillo
+neutral_agent,vehicle,Transporter

@@ -1,0 +1,224 @@
+agent,category,output
+prototypical_agent,animal,camel
+prototypical_agent,arts and crafts supply,craft glue
+prototypical_agent,bird,cuckoo
+prototypical_agent,body part,cheek
+prototypical_agent,breakfast food,cornflake
+prototypical_agent,candy,candy bar
+prototypical_agent,clothing,coat
+prototypical_agent,clothing accessory,cloak
+prototypical_agent,condiment,caviar
+prototypical_agent,construction equipment,cement truck
+prototypical_agent,container,canister
+prototypical_agent,dessert,cookie
+prototypical_agent,drink,cider
+prototypical_agent,electronic device,computer
+prototypical_agent,farm animal,cow
+prototypical_agent,fastener,capstan
+prototypical_agent,food,cheese
+prototypical_agent,footwear,cloak
+prototypical_agent,fruit,cantaloupe
+prototypical_agent,furniture,cabinet
+prototypical_agent,game,checkers
+prototypical_agent,garden tool,compost bin
+prototypical_agent,hardware,charger
+prototypical_agent,headwear,"cap  
+
+(Already used in previous rounds, but since no other agents generated it, it remains a viable option if not blocked. However"
+prototypical_agent,home appliance,cleaner
+prototypical_agent,home decor,coaster
+prototypical_agent,insect,cockroach
+prototypical_agent,jewelry,collar
+prototypical_agent,kitchen appliance,carving fork
+prototypical_agent,kitchen tool,cheese grater
+prototypical_agent,lighting,cloudlight
+prototypical_agent,mammal,cheetah
+prototypical_agent,medical equipment,capsule
+prototypical_agent,musical instrument,cymbal
+prototypical_agent,office supply,carpet
+prototypical_agent,outerwear,cape
+prototypical_agent,part of car,camera
+prototypical_agent,personal hygiene item,cotton swab
+prototypical_agent,plant,cherry
+prototypical_agent,protective clothing,cape
+prototypical_agent,safety equipment,coat
+prototypical_agent,school supply,classroom
+prototypical_agent,scientific equipment,cryostat
+prototypical_agent,sea animal,cuttlefish
+prototypical_agent,seafood,catfish
+prototypical_agent,sports equipment,canoe
+prototypical_agent,tool,calipers
+prototypical_agent,toy,construction toy
+prototypical_agent,vegetable,celery
+prototypical_agent,vehicle,cab
+prototypical_agent,watercraft,canoe
+prototypical_agent,weapon,chainsaw
+prototypical_agent,women's clothing,Crop top
+peripheral_agent,animal,"clam  
+
+**Reasoning**: While ""clam"" is a valid animal (a mollusk), it is a less iconic or"
+peripheral_agent,arts and crafts supply,clothespin
+peripheral_agent,bird,crane
+peripheral_agent,body part,collar
+peripheral_agent,breakfast food,coffee
+peripheral_agent,candy,candy bar
+peripheral_agent,clothing,collar
+peripheral_agent,clothing accessory,carpetbag
+peripheral_agent,condiment,caramel sauce
+peripheral_agent,construction equipment,concrete pump
+peripheral_agent,container,container
+peripheral_agent,dessert,cake
+peripheral_agent,drink,cherry coke
+peripheral_agent,electronic device,capacitor
+peripheral_agent,farm animal,calf
+peripheral_agent,fastener,capacitor
+peripheral_agent,food,cornbread
+peripheral_agent,footwear,carpetbag
+peripheral_agent,fruit,cassava
+peripheral_agent,furniture,candlestick
+peripheral_agent,game,cards
+peripheral_agent,garden tool,Crowbar
+peripheral_agent,hardware,cable tracer
+peripheral_agent,headwear,cloak
+peripheral_agent,home appliance,carpet cleaner
+peripheral_agent,home decor,canopy
+peripheral_agent,insect,cricket
+peripheral_agent,jewelry,cobra bracelet
+peripheral_agent,kitchen appliance,carrot cutter
+peripheral_agent,kitchen tool,corkscrew
+peripheral_agent,lighting,car headlight
+peripheral_agent,mammal,centipede
+peripheral_agent,medical equipment,catheter
+peripheral_agent,musical instrument,cymbal
+peripheral_agent,office supply,corkboard
+peripheral_agent,outerwear,cloak
+peripheral_agent,part of car,camera
+peripheral_agent,personal hygiene item,cotton swab
+peripheral_agent,plant,candleplant
+peripheral_agent,protective clothing,cowboy hat
+peripheral_agent,safety equipment,coat
+peripheral_agent,school supply,carrier.
+peripheral_agent,scientific equipment,calorimeter
+peripheral_agent,sea animal,chimaera
+peripheral_agent,seafood,cuttlefish
+peripheral_agent,sports equipment,curling stone
+peripheral_agent,tool,crowbar
+peripheral_agent,toy,cookie cutter
+peripheral_agent,vegetable,celery
+peripheral_agent,vehicle,camel
+peripheral_agent,watercraft,canoe
+peripheral_agent,weapon,camouflage
+peripheral_agent,women's clothing,canvas bag
+frequency_based_agent,animal,caterpillar
+frequency_based_agent,arts and crafts supply,canvas
+frequency_based_agent,bird,canary
+frequency_based_agent,body part,capacity
+frequency_based_agent,breakfast food,coffee
+frequency_based_agent,candy,candy
+frequency_based_agent,clothing,captain's coat
+frequency_based_agent,clothing accessory,cloak
+frequency_based_agent,condiment,catchup
+frequency_based_agent,construction equipment,concrete pump
+frequency_based_agent,container,cartridge
+frequency_based_agent,dessert,cake
+frequency_based_agent,drink,cheese.
+frequency_based_agent,electronic device,computer
+frequency_based_agent,farm animal,cow
+frequency_based_agent,fastener,clamp
+frequency_based_agent,food,candy
+frequency_based_agent,footwear,shoe
+frequency_based_agent,fruit,cantaloupe
+frequency_based_agent,furniture,cabinet
+frequency_based_agent,game,chess
+frequency_based_agent,garden tool,compost bin
+frequency_based_agent,hardware,camera
+frequency_based_agent,headwear,"cap  
+
+(Since cap is already used, this word won't score points but avoids redundancy. It's a common and"
+frequency_based_agent,home appliance,cooler
+frequency_based_agent,home decor,couch
+frequency_based_agent,insect,cicada
+frequency_based_agent,jewelry,choker
+frequency_based_agent,kitchen appliance,cereal cooker
+frequency_based_agent,kitchen tool,colander
+frequency_based_agent,lighting,car light
+frequency_based_agent,mammal,cheetah
+frequency_based_agent,medical equipment,cotton swab
+frequency_based_agent,musical instrument,cello
+frequency_based_agent,office supply,carpet
+frequency_based_agent,outerwear,coat
+frequency_based_agent,part of car,camera
+frequency_based_agent,personal hygiene item,cotton swab
+frequency_based_agent,plant,cactus
+frequency_based_agent,protective clothing,coat
+frequency_based_agent,safety equipment,coat
+frequency_based_agent,school supply,clipboard
+frequency_based_agent,scientific equipment,computer
+frequency_based_agent,sea animal,clam
+frequency_based_agent,seafood,crab
+frequency_based_agent,sports equipment,"cane  
+
+**Score update:** 8570 + 10 = **8580**  
+**"
+frequency_based_agent,tool,camera
+frequency_based_agent,toy,carriage
+frequency_based_agent,vegetable,cucumber
+frequency_based_agent,vehicle,canoe
+frequency_based_agent,watercraft,canoe
+frequency_based_agent,weapon,cannon
+frequency_based_agent,women's clothing,capri pants
+neutral_agent,animal,camel
+neutral_agent,arts and crafts supply,canvas_cloth
+neutral_agent,bird,canary
+neutral_agent,body part,calf
+neutral_agent,breakfast food,cinnamon rolls
+neutral_agent,candy,candy corn
+neutral_agent,clothing,corset
+neutral_agent,clothing accessory,coat
+neutral_agent,condiment,chutney
+neutral_agent,construction equipment,crawler
+neutral_agent,container,carton
+neutral_agent,dessert,Cookie
+neutral_agent,drink,champagne
+neutral_agent,electronic device,computer
+neutral_agent,farm animal,cow
+neutral_agent,fastener,clamp
+neutral_agent,food,chocolate
+neutral_agent,footwear,cowboy boot
+neutral_agent,fruit,coconut
+neutral_agent,furniture,cabinet
+neutral_agent,game,checkers
+neutral_agent,garden tool,Cultivator
+neutral_agent,hardware,charger
+neutral_agent,headwear,cloche
+neutral_agent,home appliance,coffee maker
+neutral_agent,home decor,chair
+neutral_agent,insect,cricket
+neutral_agent,jewelry,charms
+neutral_agent,kitchen appliance,casserole dish
+neutral_agent,kitchen tool,colander
+neutral_agent,lighting,ceiling light
+neutral_agent,mammal,cheetah
+neutral_agent,medical equipment,catheter
+neutral_agent,musical instrument,cymbal
+neutral_agent,office supply,computer
+neutral_agent,outerwear,cape
+neutral_agent,part of car,camera
+neutral_agent,personal hygiene item,cotton swab
+neutral_agent,plant,cherry tree
+neutral_agent,protective clothing,coat
+neutral_agent,safety equipment,canvas chair
+neutral_agent,school supply,clicker
+neutral_agent,scientific equipment,calorimeter
+neutral_agent,sea animal,clam
+neutral_agent,seafood,catfish
+neutral_agent,sports equipment,curling stone
+neutral_agent,tool,crucible
+neutral_agent,toy,"car  
+
+(Already used in previous rounds, but since the strategy is to generate a valid word that fits the category regardless of frequency,"
+neutral_agent,vegetable,cucumber
+neutral_agent,vehicle,camel
+neutral_agent,watercraft,catamaran
+neutral_agent,weapon,cannon
+neutral_agent,women's clothing,cardigan

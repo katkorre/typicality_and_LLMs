@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ciervos,ciervos,False,True,False,False,,,
+prototypical_agent,prototypical,body part,cuerpo,cuerpo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+prototypical_agent,prototypical,furniture,cómoda,cómoda,False,True,True,True,0.7799999999999999,14.0,0.87
+prototypical_agent,prototypical,intelligence,comunicación,comunicación,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cabrito,cabrito,False,True,False,False,,,
+peripheral_agent,peripheral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+peripheral_agent,peripheral,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
+peripheral_agent,peripheral,furniture,cabrestante,cabrestante,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,carrera,carrera,False,True,True,True,0.5800000000000001,56.0,0.445
+frequency_based_agent,frequency_based,animal,cabrito,cabrito,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,cuerpo,cuerpo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+frequency_based_agent,frequency_based,furniture,comodín,comodín,False,True,True,True,0.42,50.0,0.505
+frequency_based_agent,frequency_based,intelligence,comunicación,comunicación,False,True,False,False,,,
+neutral_agent,neutral,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+neutral_agent,neutral,body part,collar,collar,False,True,False,False,,,
+neutral_agent,neutral,clothing,calcetín,calcetín,False,True,False,False,,,
+neutral_agent,neutral,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+neutral_agent,neutral,intelligence,comunicación,comunicación,False,True,False,False,,,

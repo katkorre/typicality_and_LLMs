@@ -1,0 +1,30 @@
+agent,category,output
+agent_0,animal,rana
+agent_0,body part,riñón
+agent_0,clothing,"ropa  
+
+**Puntos:** 10 (solo una palabra válida)"
+agent_0,furniture,ropero
+agent_0,intelligence,robótica
+agent_1,animal,rana
+agent_1,body part,rosácea
+agent_1,clothing,"ropa  
+
+(Si otra palabra válida es ""ropa"" también, obtendría 5 puntos. Si otra palabra válida es """
+agent_1,furniture,reposapiés
+agent_1,intelligence,robot
+agent_2,animal,rata
+agent_2,body part,rodilla
+agent_2,clothing,"ropa  
+(No se generó ninguna palabra válida)"
+agent_2,furniture,ropero
+agent_2,intelligence,robotica
+agent_3,animal,ranita
+agent_3,body part,rodilla
+agent_3,clothing,"ropa  
+
+(No se generó ninguna palabra válida que cumpliera con todos los requisitos. Por lo tanto, se deja en blanco"
+agent_3,furniture,ropero
+agent_3,intelligence,"robot  
+
+(Obtiene 20 puntos si es la única palabra válida, 10 puntos en otros casos)"

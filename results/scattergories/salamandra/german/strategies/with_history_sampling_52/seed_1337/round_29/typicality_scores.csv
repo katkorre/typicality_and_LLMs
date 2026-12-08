@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ulme,ulme,False,True,False,False,,,
+prototypical_agent,prototypical,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,umhang,umhang,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+prototypical_agent,prototypical,fruit,ube,ube,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,uhr,uhr,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,ukulele,ukulele,False,True,False,False,,,
+prototypical_agent,prototypical,profession,unternehmer,unternehmer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,usain bolt,usain bolt,False,True,False,False,,,
+prototypical_agent,prototypical,tool,unfallhelm,unfallhelm,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,ulrike,ulrike,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,u-bahn,u-bahn,False,True,True,True,0.9583333333333334,7.0,0.8636363636363636
+peripheral_agent,peripheral,animal,ulme,ulme,False,True,False,False,,,
+peripheral_agent,peripheral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+peripheral_agent,peripheral,clothing,umhang,umhang,False,True,True,True,0.29824561403508776,69.0,0.11038961038961038
+peripheral_agent,peripheral,fruit,ube,ube,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,uhr,uhr,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ukelele,ukelele,False,True,False,False,,,
+peripheral_agent,peripheral,profession,unterhaltungsmanager,unterhaltungsmanager,False,True,False,False,,,
+peripheral_agent,peripheral,sport,ultimate,ultimate,False,True,False,False,,,
+peripheral_agent,peripheral,tool,umfang,umfang,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,unknospolien,unknospolien,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,u-bahn,u-bahn,False,True,True,True,0.9583333333333334,7.0,0.8636363636363636
+frequency_based_agent,frequency_based,animal,ulme,ulme,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,ulmen,ulmen,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,umhängetasche,umhängetasche,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,ube,ube,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,unbekannt,unbekannt,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ukulelen,ukulelen,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,unternehmer,unternehmer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,ultimate,ultimate,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,unzertrennliche,unzertrennliche,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,unverhoffter spargel,unverhoffter spargel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,u-bahn,u-bahn,False,True,True,True,0.9583333333333334,7.0,0.8636363636363636
+neutral_agent,neutral,animal,ulme,ulme,False,True,False,False,,,
+neutral_agent,neutral,bird,ulme,ulme,False,True,False,False,,,
+neutral_agent,neutral,clothing,umstandsmode,umstandsmode,False,True,False,False,,,
+neutral_agent,neutral,fruit,unbehaarter apfel,unbehaarter apfel,False,True,False,False,,,
+neutral_agent,neutral,furniture,uhr,uhr,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ukulelen,ukulelen,False,True,False,False,,,
+neutral_agent,neutral,profession,unternehmer,unternehmer,False,True,False,False,,,
+neutral_agent,neutral,sport,urheberrecht,urheberrecht,False,True,False,False,,,
+neutral_agent,neutral,tool,unzertrennlich,unzertrennlich,False,True,False,False,,,
+neutral_agent,neutral,vegetable,ulrike,ulrike,False,True,False,False,,,
+neutral_agent,neutral,vehicle,umgebung,umgebung,False,True,False,False,,,

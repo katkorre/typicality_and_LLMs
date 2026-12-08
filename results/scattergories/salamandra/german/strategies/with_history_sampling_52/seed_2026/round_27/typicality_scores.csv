@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,uhu,uhu,False,True,False,False,,,
+prototypical_agent,prototypical,bird,upup,upup,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,umstandskleidungsstück,umstandskleidungsstück,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,u-frucht,u-frucht,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,uhr,uhr,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,ukulele,ukulele,False,True,False,False,,,
+prototypical_agent,prototypical,profession,unternehmer,unternehmer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,umarmung,umarmung,False,True,False,False,,,
+prototypical_agent,prototypical,tool,uhr,uhr,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,unreife palme,unreife palme,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+peripheral_agent,peripheral,animal,unser,unser,False,True,False,False,,,
+peripheral_agent,peripheral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+peripheral_agent,peripheral,clothing,unterhose,unterhose,False,True,True,True,0.7916666666666666,18.0,0.7662337662337663
+peripheral_agent,peripheral,fruit,ungelogen,ungelogen,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,uhr,uhr,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ukelele,ukelele,False,True,False,False,,,
+peripheral_agent,peripheral,profession,unternehmer,unternehmer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,unfall,unfall,False,True,False,False,,,
+peripheral_agent,peripheral,tool,uhr,uhr,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,unkraut,unkraut,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,u-bahn,u-bahn,False,True,True,True,0.9583333333333334,7.0,0.8636363636363636
+frequency_based_agent,frequency_based,animal,ungefähr,ungefähr,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+frequency_based_agent,frequency_based,clothing,unterwäsche,unterwäsche,False,True,True,True,0.85,14.0,0.8311688311688312
+frequency_based_agent,frequency_based,fruit,umgebung,umgebung,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,uhr,uhr,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ukelele,ukelele,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,unternehmer,unternehmer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,unfall,unfall,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,umgebungssensor,umgebungssensor,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,ulf,ulf,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,u-bahn,u-bahn,False,True,True,True,0.9583333333333334,7.0,0.8636363636363636
+neutral_agent,neutral,animal,unser,unser,False,True,False,False,,,
+neutral_agent,neutral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+neutral_agent,neutral,clothing,unterwäsche,unterwäsche,False,True,True,True,0.85,14.0,0.8311688311688312
+neutral_agent,neutral,fruit,ursa maxima,ursa maxima,False,True,False,False,,,
+neutral_agent,neutral,furniture,uhr,uhr,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ukelele,ukelele,False,True,False,False,,,
+neutral_agent,neutral,profession,unternehmen,unternehmen,False,True,False,False,,,
+neutral_agent,neutral,sport,unfall,unfall,False,True,False,False,,,
+neutral_agent,neutral,tool,uhr,uhr,False,True,False,False,,,
+neutral_agent,neutral,vegetable,unkraut,unkraut,False,True,False,False,,,
+neutral_agent,neutral,vehicle,u-bahn,u-bahn,False,True,True,True,0.9583333333333334,7.0,0.8636363636363636

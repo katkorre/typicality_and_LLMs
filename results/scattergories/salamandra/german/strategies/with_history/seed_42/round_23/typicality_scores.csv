@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,zebraspezies,zebraspezies,False,True,False,False,,,
+prototypical_agent,prototypical,bird,ziege,ziege,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,zepter,zepter,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+prototypical_agent,prototypical,furniture,zylinder,zylinder,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,zither,zither,False,True,False,False,,,
+prototypical_agent,prototypical,profession,zimmermann,zimmermann,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+prototypical_agent,prototypical,sport,zumba,zumba,False,True,False,False,,,
+prototypical_agent,prototypical,tool,zapfen,zapfen,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,zwiebel,zwiebel,False,True,True,True,0.875,10.0,0.8137254901960784
+prototypical_agent,prototypical,vehicle,zündkerze,zündkerze,False,True,False,False,,,
+peripheral_agent,peripheral,animal,zebra,zebra,False,True,True,True,0.8166666666666668,31.0,0.7201834862385321
+peripheral_agent,peripheral,bird,zebrafink,zebrafink,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,zylinder,zylinder,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+peripheral_agent,peripheral,furniture,zifferntisch,zifferntisch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,zither,zither,False,True,False,False,,,
+peripheral_agent,peripheral,profession,zirkusartist,zirkusartist,False,True,False,False,,,
+peripheral_agent,peripheral,sport,zieher,zieher,False,True,False,False,,,
+peripheral_agent,peripheral,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+peripheral_agent,peripheral,vegetable,zwiebel,zwiebel,False,True,True,True,0.875,10.0,0.8137254901960784
+peripheral_agent,peripheral,vehicle,zebra,zebra,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,zebra,zebra,False,True,True,True,0.8166666666666668,31.0,0.7201834862385321
+frequency_based_agent,frequency_based,bird,zebrafink,zebrafink,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,zieger,zieger,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+frequency_based_agent,frequency_based,furniture,zimmer,zimmer,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,zither,zither,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,zivilist,zivilist,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,ziegel,ziegel,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+frequency_based_agent,frequency_based,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
+frequency_based_agent,frequency_based,vehicle,zivilfahrzeug,zivilfahrzeug,False,True,False,False,,,
+neutral_agent,neutral,animal,zausel,zausel,False,True,False,False,,,
+neutral_agent,neutral,bird,zaunkönig,zaunkönig,False,True,True,True,0.7807017543859649,25.0,0.6470588235294118
+neutral_agent,neutral,clothing,zweiteiler,zweiteiler,False,True,False,False,,,
+neutral_agent,neutral,fruit,zucchini,zucchini,False,True,False,False,,,
+neutral_agent,neutral,furniture,zimmer,zimmer,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,zither,zither,False,True,False,False,,,
+neutral_agent,neutral,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+neutral_agent,neutral,sport,zweites,zweites,False,True,False,False,,,
+neutral_agent,neutral,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+neutral_agent,neutral,vegetable,zwiebel,zwiebel,False,True,True,True,0.875,10.0,0.8137254901960784
+neutral_agent,neutral,vehicle,zelt,zelt,False,True,False,False,,,

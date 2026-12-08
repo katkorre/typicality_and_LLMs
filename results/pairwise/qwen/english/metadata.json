@@ -1,0 +1,34 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "english",
+    "limit": null,
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "choices": "AB",
+    "seed": 42,
+    "model": "qwen",
+    "seeded": true,
+    "model_name": "Qwen/Qwen3.5-9B",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForImageTextToText",
+    "tokenizer_options": {},
+    "chat_template_options": {
+      "enable_thinking": false
+    },
+    "fixed_date": null,
+    "prompt": "You are participating in a psychology experiment.\n\nWhich is a more typical example of the category \"{category}\": \"{a}\" or \"{b}\"?\nRespond with ONLY one letter: A or B.\nA = \"{a}\"\nB = \"{b}\"",
+    "category_names": null,
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-04T22:27:53+00:00",
+      "overwrite": false
+    }
+  ]
+}

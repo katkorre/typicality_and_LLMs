@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,schlafmuster,schlafmuster,False,True,False,False,,,
-agent_0,,bird,schwalbe,schwalbe,False,True,False,False,,,
+agent_0,,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
 agent_0,,clothing,sonnenschirm,sonnenschirm,False,True,False,False,,,
-agent_0,,fruit,schlehenbeere,schlehenbeere,False,True,False,False,,,
+agent_0,,fruit,sorbe,sorbe,False,True,False,False,,,
 agent_0,,furniture,schublade,schublade,False,True,False,False,,,
-agent_0,,musical instrument,schalmei,schalmei,False,True,False,False,,,
+agent_0,,musical instrument,sitar,sitar,False,True,False,False,,,
 agent_0,,profession,sportlehrer,sportlehrer,False,True,False,False,,,
-agent_0,,sport,schach,schach,False,True,True,True,0.3137254901960785,88.0,0.11224489795918367
-agent_0,,tool,sägehalter,sägehalter,False,True,False,False,,,
-agent_0,,vegetable,schalotten,schalotten,False,True,False,False,,,
+agent_0,,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
+agent_0,,tool,sägezange,sägezange,False,True,False,False,,,
+agent_0,,vegetable,schnitzel,schnitzel,False,True,False,False,,,
 agent_0,,vehicle,schnellboot,schnellboot,False,True,False,False,,,
-agent_1,,animal,schweizer,schweizer,False,True,False,False,,,
+agent_1,,animal,schweifschwanz,schweifschwanz,False,True,False,False,,,
 agent_1,,bird,seeadler,seeadler,False,True,True,True,0.7083333333333334,45.0,0.3382352941176471
-agent_1,,clothing,sweater,sweater,False,True,False,False,,,
+agent_1,,clothing,sweatjacke,sweatjacke,False,True,False,False,,,
 agent_1,,fruit,sternapfel,sternapfel,False,True,False,False,,,
-agent_1,,furniture,sofa,sofa,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
-agent_1,,musical instrument,saxhorn,saxhorn,False,True,False,False,,,
-agent_1,,profession,steuerberater,steuerberater,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
-agent_1,,sport,skyrunnen,skyrunnen,False,True,False,False,,,
-agent_1,,tool,sägehalter,sägehalter,False,True,False,False,,,
+agent_1,,furniture,sesselbank,sesselbank,False,True,False,False,,,
+agent_1,,musical instrument,sitar,sitar,False,True,False,False,,,
+agent_1,,profession,sozialarbeiter,sozialarbeiter,False,True,False,False,,,
+agent_1,,sport,surfen,surfen,False,True,True,True,0.5583333333333333,62.0,0.37755102040816324
+agent_1,,tool,sägezange,sägezange,False,True,False,False,,,
 agent_1,,vegetable,sauerampfer,sauerampfer,False,True,True,True,0.35294117647058815,51.0,0.0196078431372549
-agent_1,,vehicle,schlauchboot,schlauchboot,False,True,False,False,,,
-agent_2,,animal,schlundwelsch,schlundwelsch,False,True,False,False,,,
+agent_1,,vehicle,sportwagen,sportwagen,False,True,False,False,,,
+agent_2,,animal,schwan,schwan,False,True,False,False,,,
 agent_2,,bird,seeadler,seeadler,False,True,True,True,0.7083333333333334,45.0,0.3382352941176471
-agent_2,,clothing,schürze,schürze,False,True,False,False,,,
+agent_2,,clothing,schaline,schaline,False,True,False,False,,,
 agent_2,,fruit,schalotten,schalotten,False,True,False,False,,,
 agent_2,,furniture,schublade,schublade,False,True,False,False,,,
-agent_2,,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
-agent_2,,profession,schullehrer,schullehrer,False,True,False,False,,,
-agent_2,,sport,skateboarding,skateboarding,False,True,False,False,,,
+agent_2,,musical instrument,sitar,sitar,False,True,False,False,,,
+agent_2,,profession,schulrat,schulrat,False,True,False,False,,,
+agent_2,,sport,skilanglauf,skilanglauf,False,True,True,True,0.7833333333333333,22.0,0.7806122448979592
 agent_2,,tool,sägefutter,sägefutter,False,True,False,False,,,
-agent_2,,vegetable,schalotten,schalotten,False,True,False,False,,,
-agent_2,,vehicle,schleuderflugzeug,schleuderflugzeug,False,True,False,False,,,
-agent_3,,animal,schnecke,schnecke,False,True,True,True,0.7000000000000001,59.0,0.4541284403669725
-agent_3,,bird,seeadler,seeadler,False,True,True,True,0.7083333333333334,45.0,0.3382352941176471
+agent_2,,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+agent_2,,vehicle,schlepper,schlepper,False,True,False,False,,,
+agent_3,,animal,schweinchen,schweinchen,False,True,False,False,,,
+agent_3,,bird,schwan,schwan,False,True,True,True,0.775,26.0,0.625
 agent_3,,clothing,schaline,schaline,False,True,False,False,,,
 agent_3,,fruit,speiseapfel,speiseapfel,False,True,False,False,,,
-agent_3,,furniture,schublade,schublade,False,True,False,False,,,
-agent_3,,musical instrument,schalmei,schalmei,False,True,False,False,,,
-agent_3,,profession,schauspieler,schauspieler,False,True,True,True,0.75,49.0,0.7409326424870466
+agent_3,,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+agent_3,,musical instrument,sitar,sitar,False,True,False,False,,,
+agent_3,,profession,siedler,siedler,False,True,False,False,,,
 agent_3,,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
-agent_3,,tool,säge,säge,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
-agent_3,,vegetable,schnittlauch,schnittlauch,False,True,False,False,,,
+agent_3,,tool,sägefass,sägefass,False,True,False,False,,,
+agent_3,,vegetable,sauerampfer,sauerampfer,False,True,True,True,0.35294117647058815,51.0,0.0196078431372549
 agent_3,,vehicle,sportwagen,sportwagen,False,True,False,False,,,

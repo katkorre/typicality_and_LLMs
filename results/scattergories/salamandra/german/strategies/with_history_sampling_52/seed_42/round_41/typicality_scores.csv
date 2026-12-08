@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,schreckenssalamander,schreckenssalamander,False,True,False,False,,,
+prototypical_agent,prototypical,bird,schnäbelchen,schnäbelchen,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,schleife,schleife,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,scheibe,scheibe,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+prototypical_agent,prototypical,musical instrument,saxofon,saxofon,False,True,False,False,,,
+prototypical_agent,prototypical,profession,schuhmacher,schuhmacher,False,True,False,False,,,
+prototypical_agent,prototypical,sport,salamander,salamander,False,True,False,False,,,
+prototypical_agent,prototypical,tool,schreibe,schreibe,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+prototypical_agent,prototypical,vehicle,schlepper,schlepper,False,True,False,False,,,
+peripheral_agent,peripheral,animal,schreckenssalamander,schreckenssalamander,False,True,False,False,,,
+peripheral_agent,peripheral,bird,schreck,schreck,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,schleife,schleife,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,säge,säge,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+peripheral_agent,peripheral,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+peripheral_agent,peripheral,profession,schuhmachers,schuhmachers,False,True,False,False,,,
+peripheral_agent,peripheral,sport,schleuder,schleuder,False,True,False,False,,,
+peripheral_agent,peripheral,tool,schreibe,schreibe,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+peripheral_agent,peripheral,vehicle,salsa,salsa,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,salamander,salamander,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,schreck,schreck,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,schleife,schleife,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,scheibe,scheibe,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+frequency_based_agent,frequency_based,musical instrument,schleifer,schleifer,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,schreiner,schreiner,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,salamander,salamander,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,schleifstein,schleifstein,False,True,True,True,0.5,37.0,0.29411764705882354
+frequency_based_agent,frequency_based,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+frequency_based_agent,frequency_based,vehicle,schiffsradar,schiffsradar,False,True,False,False,,,
+neutral_agent,neutral,animal,schreckensmonstrum,schreckensmonstrum,False,True,False,False,,,
+neutral_agent,neutral,bird,schreck,schreck,False,True,False,False,,,
+neutral_agent,neutral,clothing,schleife,schleife,False,True,False,False,,,
+neutral_agent,neutral,fruit,saft,saft,False,True,False,False,,,
+neutral_agent,neutral,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+neutral_agent,neutral,musical instrument,saxophone,saxophone,False,True,False,False,,,
+neutral_agent,neutral,profession,schreiner,schreiner,False,True,False,False,,,
+neutral_agent,neutral,sport,schleuder,schleuder,False,True,False,False,,,
+neutral_agent,neutral,tool,schleifstein,schleifstein,False,True,True,True,0.5,37.0,0.29411764705882354
+neutral_agent,neutral,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+neutral_agent,neutral,vehicle,schneemobil,schneemobil,False,True,False,False,,,

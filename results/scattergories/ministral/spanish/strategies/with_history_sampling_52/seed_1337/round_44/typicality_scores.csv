@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,rorcual,rorcual,False,True,False,False,,,
+prototypical_agent,prototypical,body part,restaño,restaño,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,rallas,rallas,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sillón,sillón,False,False,True,False,,,
+prototypical_agent,prototypical,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84
+peripheral_agent,peripheral,animal,remerón,remerón,False,True,False,False,,,
+peripheral_agent,peripheral,body part,rima,rima,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,rinflón,rinflón,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,repisa,repisa,False,True,True,True,0.43333333333333335,48.0,0.525
+peripheral_agent,peripheral,intelligence,reflexología,reflexología,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,rallo,rallo,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,rubro,rubro,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,raíles,raíles,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,relojera,relojera,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,ratón,ratón,False,True,False,False,,,
+neutral_agent,neutral,animal,raposera,raposera,False,True,False,False,,,
+neutral_agent,neutral,body part,régimen,régimen,False,True,False,False,,,
+neutral_agent,neutral,clothing,ramillete,ramillete,False,True,False,False,,,
+neutral_agent,neutral,furniture,rastro,rastro,False,True,False,False,,,
+neutral_agent,neutral,intelligence,resiliencia,resiliencia,False,True,False,False,,,

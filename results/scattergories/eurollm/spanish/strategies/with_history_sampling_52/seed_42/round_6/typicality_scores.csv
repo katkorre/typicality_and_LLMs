@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,rinoceronte,rinoceronte,False,True,True,True,0.7000000000000001,41.0,0.595
+prototypical_agent,prototypical,body part,rodilla,rodilla,False,True,True,True,0.82,17.0,0.8383838383838383
+prototypical_agent,prototypical,clothing,ropa,ropa,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,rejilla,rejilla,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,red neuronal,red neuronal,False,True,False,False,,,
+peripheral_agent,peripheral,animal,rana,rana,False,True,True,True,0.6333333333333333,49.0,0.52
+peripheral_agent,peripheral,body part,rincón,rincón,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ropa,ropa,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,rampa,rampa,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,ratón de computadora,ratón de computadora,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,rata,rata,False,True,True,True,0.7666666666666666,29.0,0.72
+frequency_based_agent,frequency_based,body part,rodilla,rodilla,False,True,True,True,0.82,17.0,0.8383838383838383
+frequency_based_agent,frequency_based,clothing,ropa,ropa,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,rama de madera,rama de madera,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,robotica,robotica,False,True,False,False,,,
+neutral_agent,neutral,animal,rata,rata,False,True,True,True,0.7666666666666666,29.0,0.72
+neutral_agent,neutral,body part,rodilla,rodilla,False,True,True,True,0.82,17.0,0.8383838383838383
+neutral_agent,neutral,clothing,ropa,ropa,False,True,False,False,,,
+neutral_agent,neutral,furniture,raqueta,raqueta,False,True,False,False,,,
+neutral_agent,neutral,intelligence,robot,robot,False,True,False,False,,,

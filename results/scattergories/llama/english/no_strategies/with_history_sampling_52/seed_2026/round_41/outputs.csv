@@ -2,20 +2,20 @@ agent,category,output
 agent_0,animal,Kangaroo
 agent_0,arts and crafts supply,Kraft paper
 agent_0,bird,Kestrel
-agent_0,body part,Knee
+agent_0,body part,knee
 agent_0,breakfast food,Kippers
 agent_0,candy,KitKat
 agent_0,clothing,Kimono
 agent_0,clothing accessory,Knot
 agent_0,condiment,Ketchup
 agent_0,construction equipment,Kobelco
-agent_0,container,Kitchen
+agent_0,container,kettle
 agent_0,dessert,Kouign-amann
 agent_0,drink,Kvass
 agent_0,electronic device,Keyboard
 agent_0,farm animal,Kangaroo
 agent_0,fastener,Klip
-agent_0,food,Knish
+agent_0,food,Kumis
 agent_0,footwear,Knee-high
 agent_0,fruit,Kiwi
 agent_0,furniture,Kitchen
@@ -24,7 +24,7 @@ agent_0,garden tool,Kiln
 agent_0,hardware,Keyboard
 agent_0,headwear,Kippah
 agent_0,home appliance,Kettle
-agent_0,home decor,Knotwork
+agent_0,home decor,Kilim
 agent_0,insect,Katydid
 agent_0,jewelry,Khanjar
 agent_0,kitchen appliance,KitchenAid
@@ -35,18 +35,18 @@ agent_0,medical equipment,Ketone meter
 agent_0,musical instrument,Klavier
 agent_0,office supply,Kleenex
 agent_0,outerwear,Kilts
-agent_0,part of car,Knob
+agent_0,part of car,Key
 agent_0,personal hygiene item,Kleenex
-agent_0,plant,Kudzu
+agent_0,plant,Kalanchoe
 agent_0,protective clothing,Kevlar
 agent_0,safety equipment,Kevlar
 agent_0,school supply,Kleenex
 agent_0,scientific equipment,Kiln
 agent_0,sea animal,Killer whale
-agent_0,seafood,Kingfish
+agent_0,seafood,King crab
 agent_0,sports equipment,Kettlebell
 agent_0,tool,Knife
-agent_0,toy,Kite
+agent_0,toy,Kaleidoscope
 agent_0,vegetable,Kale
 agent_0,vehicle,Kayak
 agent_0,watercraft,Kayak
@@ -57,9 +57,9 @@ agent_1,arts and crafts supply,Kraft paper
 agent_1,bird,Kestrel
 agent_1,body part,Knee
 agent_1,breakfast food,Kebab
-agent_1,candy,KitKat
+agent_1,candy,Kinder Bueno
 agent_1,clothing,Kilt
-agent_1,clothing accessory,Knot
+agent_1,clothing accessory,Knickers
 agent_1,condiment,Ketchup
 agent_1,construction equipment,Kobelco
 agent_1,container,Keg
@@ -71,13 +71,14 @@ agent_1,fastener,Klips
 agent_1,food,Ketchup
 agent_1,footwear,Kicks
 agent_1,fruit,Kiwi
-agent_1,furniture,Kitchenette
-agent_1,game,"Koala is a popular video game character, but Koala is a marsupial and not a game in the category. King is a card"
+agent_1,furniture,Kitchen
+agent_1,game,"Koala is not a correct answer for the game category. 
+A correct answer for the game category starting with the letter k is: 
+Kick"
 agent_1,garden tool,"Knot
 
-Other agent's scores: 12785, 13075, 12915 
-Your score: 12565"
-agent_1,hardware,Key
+The current scores are 13960, 13725, 13830, 13795."
+agent_1,hardware,Keycard
 agent_1,headwear,Keffiyeh
 agent_1,home appliance,Kettle
 agent_1,home decor,Kitchen
@@ -85,7 +86,7 @@ agent_1,insect,Katydid
 agent_1,jewelry,Karat
 agent_1,kitchen appliance,Kettle
 agent_1,kitchen tool,Knife
-agent_1,lighting,Kitchen Lighting
+agent_1,lighting,Kerosene
 agent_1,mammal,Kangaroo
 agent_1,medical equipment,Ketometer
 agent_1,musical instrument,Klavier
@@ -93,25 +94,25 @@ agent_1,office supply,Kleenex
 agent_1,outerwear,Kabuki
 agent_1,part of car,Knob
 agent_1,personal hygiene item,Kleenex
-agent_1,plant,Kudzu
+agent_1,plant,Kalanchoe
 agent_1,protective clothing,Kevlar
 agent_1,safety equipment,Kevlar
 agent_1,school supply,Kleenex
 agent_1,scientific equipment,Kiln
 agent_1,sea animal,Killer Whale
-agent_1,seafood,Kingfish
-agent_1,sports equipment,Knee Pads
+agent_1,seafood,King crab
+agent_1,sports equipment,Knee guard
 agent_1,tool,Knife
 agent_1,toy,Kite
 agent_1,vegetable,Kale
 agent_1,vehicle,Kart
-agent_1,watercraft,Kayak
+agent_1,watercraft,Ketch
 agent_1,weapon,Knife
 agent_1,women's clothing,Kilts
 agent_2,animal,Kangaroo
 agent_2,arts and crafts supply,Kleenex
 agent_2,bird,Kestrel
-agent_2,body part,Knee
+agent_2,body part,knee
 agent_2,breakfast food,Kibbled
 agent_2,candy,Klondike
 agent_2,clothing,Kimono
@@ -121,109 +122,96 @@ agent_2,construction equipment,Kobelco
 agent_2,container,Kitchen
 agent_2,dessert,Kulfi
 agent_2,drink,Kombucha
-agent_2,electronic device,Keyboard
+agent_2,electronic device,keyboard
 agent_2,farm animal,Kangaroo
 agent_2,fastener,Klips
-agent_2,food,Kale
-agent_2,footwear,"Kitten is not a footwear,  it is not a valid option.
-
-Kitten is a type of cat.
-
-Knit is not a footwear,"
+agent_2,food,Kumquats
+agent_2,footwear,Knickers
 agent_2,fruit,Kiwi
 agent_2,furniture,Kitchen
 agent_2,game,Kingdoms of Camelot
-agent_2,garden tool,Knife
+agent_2,garden tool,Kneeler
 agent_2,hardware,Keyboard
 agent_2,headwear,Kipper.
 agent_2,home appliance,Kettle
-agent_2,home decor,Knots
+agent_2,home decor,Kitchen
 agent_2,insect,Katipo
 agent_2,jewelry,Karat
 agent_2,kitchen appliance,Kettle
 agent_2,kitchen tool,Kettle
 agent_2,lighting,Kerosene
 agent_2,mammal,Kangaroo
-agent_2,medical equipment,Knee brace
+agent_2,medical equipment,Ketamine vaporizer
 agent_2,musical instrument,Keyboard
 agent_2,office supply,Kleenex
-agent_2,outerwear,Kilt
-agent_2,part of car,Knob
+agent_2,outerwear,Kilts
+agent_2,part of car,Key
 agent_2,personal hygiene item,Kleenex
-agent_2,plant,Kudzu
+agent_2,plant,Kale
 agent_2,protective clothing,Kevlar
 agent_2,safety equipment,Kevlar
 agent_2,school supply,Kleenex
 agent_2,scientific equipment,Kiln
-agent_2,sea animal,Killer Whale
+agent_2,sea animal,Killer whale
 agent_2,seafood,Krab
-agent_2,sports equipment,Knee Pads
+agent_2,sports equipment,Kettlebell
 agent_2,tool,Knife
 agent_2,toy,Kite
 agent_2,vegetable,Kale
-agent_2,vehicle,Kia
+agent_2,vehicle,Kayak
 agent_2,watercraft,Kayak
 agent_2,weapon,Knife
-agent_2,women's clothing,Kimonos
-agent_3,animal,Kangaroo
+agent_2,women's clothing,Kimono
+agent_3,animal,kangaroo
 agent_3,arts and crafts supply,Kraft paper
 agent_3,bird,Kestrel
-agent_3,body part,Knee
-agent_3,breakfast food,Kibbles
-agent_3,candy,KitKat
-agent_3,clothing,Kimono
-agent_3,clothing accessory,Knot
+agent_3,body part,knee
+agent_3,breakfast food,Kebab
+agent_3,candy,Kit Kat
+agent_3,clothing,Knickers
+agent_3,clothing accessory,Kerchief
 agent_3,condiment,Ketchup
-agent_3,construction equipment,Kramer
+agent_3,construction equipment,Kobelco
 agent_3,container,Kitchen
 agent_3,dessert,Kulfi
 agent_3,drink,Kombucha
-agent_3,electronic device,Keyboard
+agent_3,electronic device,Kiosk
 agent_3,farm animal,Kangaroo
 agent_3,fastener,Klips
-agent_3,food,Kebab
-agent_3,footwear,"Kitten heel is not footwear. 
-Kitten heels are a type of shoe heel. 
-Kitten heels are a type of shoe style, that"
+agent_3,food,Kale
+agent_3,footwear,Kicks
 agent_3,fruit,Kiwi
-agent_3,furniture,Kitchenette
-agent_3,game,"King
-
-The other agents have: 
-  12785
-  12565
-  13075
-
-Your current score: 12915"
-agent_3,garden tool,Knife
+agent_3,furniture,Kitchen
+agent_3,game,Kickball
+agent_3,garden tool,Knotter
 agent_3,hardware,Keyboard
-agent_3,headwear,Keffiyeh
-agent_3,home appliance,Kitchen
-agent_3,home decor,Kilim
-agent_3,insect,Katipo
-agent_3,jewelry,Karat
+agent_3,headwear,Kippah
+agent_3,home appliance,Kitchenaid
+agent_3,home decor,Knickknack
+agent_3,insect,Katydid
+agent_3,jewelry,Kazakhstone
 agent_3,kitchen appliance,Kettle
-agent_3,kitchen tool,Knife
-agent_3,lighting,Kelvin
+agent_3,kitchen tool,KitchenAid
+agent_3,lighting,Kerosene
 agent_3,mammal,Kangaroo
 agent_3,medical equipment,Ketone meter
-agent_3,musical instrument,Klavier
-agent_3,office supply,Kraft Tape
-agent_3,outerwear,Kapok jacket
-agent_3,part of car,Knob
+agent_3,musical instrument,Kazoo
+agent_3,office supply,Kleenex
+agent_3,outerwear,Kilts
+agent_3,part of car,Kickstand
 agent_3,personal hygiene item,Kleenex
-agent_3,plant,Kalanchoe
+agent_3,plant,Kudzu
 agent_3,protective clothing,Kevlar
 agent_3,safety equipment,Kevlar
 agent_3,school supply,Kleenex
-agent_3,scientific equipment,Kiln
+agent_3,scientific equipment,Kymograph
 agent_3,sea animal,Killer whale
-agent_3,seafood,Krill
+agent_3,seafood,Krab
 agent_3,sports equipment,Kayak paddle
-agent_3,tool,Knife
+agent_3,tool,Kiln
 agent_3,toy,Kite
 agent_3,vegetable,Kale
-agent_3,vehicle,Kayak
-agent_3,watercraft,Kayak
+agent_3,vehicle,Kart
+agent_3,watercraft,Ketch
 agent_3,weapon,Knife
-agent_3,women's clothing,Knickers
+agent_3,women's clothing,Kimono

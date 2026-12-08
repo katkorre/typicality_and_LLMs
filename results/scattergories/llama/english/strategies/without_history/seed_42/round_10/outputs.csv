@@ -1,36 +1,37 @@
 agent,category,output
-prototypical_agent,animal,Jackal
-prototypical_agent,arts and crafts supply,Jigsaw
+prototypical_agent,animal,Jaguar
+prototypical_agent,arts and crafts supply,Jewelry beads
 prototypical_agent,bird,Jackdaw
-prototypical_agent,body part,Jaw
+prototypical_agent,body part,jaw
 prototypical_agent,breakfast food,Jelly
 prototypical_agent,candy,Jellybean
 prototypical_agent,clothing,Jeans
 prototypical_agent,clothing accessory,Jacket
 prototypical_agent,condiment,Jelly
 prototypical_agent,construction equipment,JLG
-prototypical_agent,container,Jug
+prototypical_agent,container,junkyard
 prototypical_agent,dessert,Jelly
 prototypical_agent,drink,Juice
-prototypical_agent,electronic device,Joystick
-prototypical_agent,farm animal,Jackass
-prototypical_agent,fastener,Jawbolt
+prototypical_agent,electronic device,Jukebox
+prototypical_agent,farm animal,jackrabbit
+prototypical_agent,fastener,Jawbone
 prototypical_agent,food,Jellyfish
 prototypical_agent,footwear,Jacket
 prototypical_agent,fruit,Jackfruit
 prototypical_agent,furniture,Jewelry Box
-prototypical_agent,game,Joker
+prototypical_agent,game,Jukebox
 prototypical_agent,garden tool,Javelin pruner
 prototypical_agent,hardware,Joystick
 prototypical_agent,headwear,Jacket
-prototypical_agent,home appliance,"Jewelry Box does not exist as a home appliance, but rather a furniture piece. However a common home appliance that starts with the letter ""j"
-prototypical_agent,home decor,Jewelry Box
-prototypical_agent,insect,Jackalope
-prototypical_agent,jewelry,Jewel
+prototypical_agent,home appliance,"Jewelry Box does not exist as a home appliance, but rather a furniture piece, thus it's not suitable for this category. 
+However,"
+prototypical_agent,home decor,Jewelry box
+prototypical_agent,insect,"Jackalope is not a real insect, however, another word starting with J that is a real insect is Jewel Beetle"
+prototypical_agent,jewelry,Jewelry: Jewel
 prototypical_agent,kitchen appliance,Juicer
 prototypical_agent,kitchen tool,Juicer
 prototypical_agent,lighting,Jury
-prototypical_agent,mammal,Jaguar
+prototypical_agent,mammal,jaguar
 prototypical_agent,medical equipment,Jacket
 prototypical_agent,musical instrument,Jazz saxophone
 prototypical_agent,office supply,Jotter
@@ -43,10 +44,10 @@ prototypical_agent,safety equipment,Jacket
 prototypical_agent,school supply,Journal
 prototypical_agent,scientific equipment,Joulescope
 prototypical_agent,sea animal,Jellyfish
-prototypical_agent,seafood,Jellyfish
+prototypical_agent,seafood,jellyfish
 prototypical_agent,sports equipment,Javelin
-prototypical_agent,tool,Jigsaw
-prototypical_agent,toy,Jigsaw
+prototypical_agent,tool,jigsaw
+prototypical_agent,toy,jigsaw
 prototypical_agent,vegetable,Jicama
 prototypical_agent,vehicle,Jeep
 prototypical_agent,watercraft,Junk
@@ -54,28 +55,28 @@ prototypical_agent,weapon,Javelin
 prototypical_agent,women's clothing,Jumpsuit
 peripheral_agent,animal,Jellyfish
 peripheral_agent,arts and crafts supply,Journal
-peripheral_agent,bird,Jackdaw
+peripheral_agent,bird,Jerusalem Sparrow
 peripheral_agent,body part,Jaw
 peripheral_agent,breakfast food,Jellyfish
-peripheral_agent,candy,Jellyfish flavored candy
+peripheral_agent,candy,Jelly Beans
 peripheral_agent,clothing,Jester hat
-peripheral_agent,clothing accessory,Jewelry
+peripheral_agent,clothing accessory,Jewelry box
 peripheral_agent,condiment,Jelly.
 peripheral_agent,construction equipment,Jukebox
 peripheral_agent,container,Jellyfish
 peripheral_agent,dessert,Jellyfish
 peripheral_agent,drink,Juice
 peripheral_agent,electronic device,Jukebox
-peripheral_agent,farm animal,Jaguar
+peripheral_agent,farm animal,Jellyfish
 peripheral_agent,fastener,Jellyfish Hook
 peripheral_agent,food,Jellyfish
 peripheral_agent,footwear,Jester
 peripheral_agent,fruit,Jackfruit
 peripheral_agent,furniture,Jug
-peripheral_agent,game,Judge
+peripheral_agent,game,joke
 peripheral_agent,garden tool,Jigsaw
 peripheral_agent,hardware,Jellyfish Net
-peripheral_agent,headwear,Jockey Cap
+peripheral_agent,headwear,Jockey cap
 peripheral_agent,home appliance,Jukebox
 peripheral_agent,home decor,Journal
 peripheral_agent,insect,Jaguar beetle
@@ -85,146 +86,133 @@ peripheral_agent,kitchen tool,Jigger
 peripheral_agent,lighting,Jury
 peripheral_agent,mammal,Jaguar
 peripheral_agent,medical equipment,Jukebox
-peripheral_agent,musical instrument,Jug
-peripheral_agent,office supply,Jellyfish Pen
-peripheral_agent,outerwear,Jumpsuit
-peripheral_agent,part of car,Jumper
-peripheral_agent,personal hygiene item,Jewelry cleaner
+peripheral_agent,musical instrument,Jukebox
+peripheral_agent,office supply,Journal
+peripheral_agent,outerwear,Jester's hat
+peripheral_agent,part of car,Junction
+peripheral_agent,personal hygiene item,Jockstrap
 peripheral_agent,plant,Jellyfish
-peripheral_agent,protective clothing,Jumpsuit
-peripheral_agent,safety equipment,Jury Box
-peripheral_agent,school supply,Jukebox
+peripheral_agent,protective clothing,"Jockey
+
+The category is protective clothing
+Word starting with j for protective clothing:"
+peripheral_agent,safety equipment,Jester's hat
+peripheral_agent,school supply,Jellyfish
 peripheral_agent,scientific equipment,Jukebox
 peripheral_agent,sea animal,Jellyfish
 peripheral_agent,seafood,Jellyfish
-peripheral_agent,sports equipment,Jai-Alai Basket
-peripheral_agent,tool,Jigsaw.
+peripheral_agent,sports equipment,Jester's cap
+peripheral_agent,tool,Jigsaw
 peripheral_agent,toy,Jigsaw
-peripheral_agent,vegetable,Jicama
-peripheral_agent,vehicle,Jellyfish
-peripheral_agent,watercraft,Jukebox
+peripheral_agent,vegetable,Jerusalem artichoke
+peripheral_agent,vehicle,Jailbreak cart
+peripheral_agent,watercraft,Jugboat
 peripheral_agent,weapon,Javelin
 peripheral_agent,women's clothing,Jumpsuit
-frequency_based_agent,animal,Jaguar
+frequency_based_agent,animal,jaguar
 frequency_based_agent,arts and crafts supply,Journal
 frequency_based_agent,bird,Jay
-frequency_based_agent,body part,Jaw
-frequency_based_agent,breakfast food,Jelly.
+frequency_based_agent,body part,jaw
+frequency_based_agent,breakfast food,Jellied eggs
 frequency_based_agent,candy,Jolly Rancher
 frequency_based_agent,clothing,Jeans
-frequency_based_agent,clothing accessory,Jewelry
-frequency_based_agent,condiment,Jam
-frequency_based_agent,construction equipment,JCB
-frequency_based_agent,container,Jar
-frequency_based_agent,dessert,Jelly
+frequency_based_agent,clothing accessory,Jacket
+frequency_based_agent,condiment,Jelly
+frequency_based_agent,construction equipment,jackhammer
+frequency_based_agent,container,jewelry box
+frequency_based_agent,dessert,Jellybean
 frequency_based_agent,drink,Juice
-frequency_based_agent,electronic device,Joystick
-frequency_based_agent,farm animal,Jackrabbit
-frequency_based_agent,fastener,Jawbone
-frequency_based_agent,food,Jelly
-frequency_based_agent,footwear,Jogging shoes
-frequency_based_agent,fruit,Jackfruit
-frequency_based_agent,furniture,Jewelry armoire
-frequency_based_agent,game,Jigsaw
-frequency_based_agent,garden tool,Junction pruner
-frequency_based_agent,hardware,Junction
+frequency_based_agent,electronic device,Jewellery Box
+frequency_based_agent,farm animal,jackal
+frequency_based_agent,fastener,Jewelry clasp
+frequency_based_agent,food,Jellybeans
+frequency_based_agent,footwear,Jacket
+frequency_based_agent,fruit,jackfruit
+frequency_based_agent,furniture,Jewelry box
+frequency_based_agent,game,jigsaw
+frequency_based_agent,garden tool,jockey wheel
+frequency_based_agent,hardware,joystick
 frequency_based_agent,headwear,Jacket
-frequency_based_agent,home appliance,Juicer
+frequency_based_agent,home appliance,Jumper
 frequency_based_agent,home decor,Jug
-frequency_based_agent,insect,Jewel Beetle
-frequency_based_agent,jewelry,Jewelry: Jewelry
+frequency_based_agent,insect,June beetle
+frequency_based_agent,jewelry,"Jewelry: jewelry is a broad term so I'll go with the word ""jewelry"" itself"
 frequency_based_agent,kitchen appliance,Juicer
 frequency_based_agent,kitchen tool,Juicer
 frequency_based_agent,lighting,Junction
-frequency_based_agent,mammal,Jackal
-frequency_based_agent,medical equipment,Jacket
-frequency_based_agent,musical instrument,Jukebox
-frequency_based_agent,office supply,Jotter
+frequency_based_agent,mammal,jackal
+frequency_based_agent,medical equipment,Jugular vein tourniquet
+frequency_based_agent,musical instrument,Jazz guitar
+frequency_based_agent,office supply,Journal
 frequency_based_agent,outerwear,Jacket
-frequency_based_agent,part of car,Junction
-frequency_based_agent,personal hygiene item,Jawbone (as in a jawbone toothbrush)
-frequency_based_agent,plant,Jasmine
+frequency_based_agent,part of car,Jumper
+frequency_based_agent,personal hygiene item,Jawbrush
+frequency_based_agent,plant,jasmine
 frequency_based_agent,protective clothing,Jacket
 frequency_based_agent,safety equipment,Jacket
-frequency_based_agent,school supply,Journal
-frequency_based_agent,scientific equipment,Jeol
+frequency_based_agent,school supply,journal
+frequency_based_agent,scientific equipment,Jugular Vein Catheter
 frequency_based_agent,sea animal,Jellyfish
 frequency_based_agent,seafood,Jellyfish
 frequency_based_agent,sports equipment,Javelin
-frequency_based_agent,tool,Jigsaw
+frequency_based_agent,tool,jigsaw
 frequency_based_agent,toy,Jigsaw
-frequency_based_agent,vegetable,Jerusalem artichoke
+frequency_based_agent,vegetable,Jicama
 frequency_based_agent,vehicle,Jeep
 frequency_based_agent,watercraft,Jetty
 frequency_based_agent,weapon,Javelin
 frequency_based_agent,women's clothing,Jumpsuit
 neutral_agent,animal,Jackal
-neutral_agent,arts and crafts supply,Journal
+neutral_agent,arts and crafts supply,Jewelry findings
 neutral_agent,bird,"Jay
 
-or
-
-Jabiru
-
-or
-
-Jersey
-
-or
-
-Jackdaw
-
-or
-
-Jaguarbird"
-neutral_agent,body part,Jaw
+(If you want me to change it, just let me know. Otherwise, I will stick to it)"
+neutral_agent,body part,jaw
 neutral_agent,breakfast food,Jelly
-neutral_agent,candy,Jolly Rancher
-neutral_agent,clothing,Jumpsuit
-neutral_agent,clothing accessory,Jacket
-neutral_agent,condiment,Jalapeno
-neutral_agent,construction equipment,Jetter
+neutral_agent,candy,Jelly Beans
+neutral_agent,clothing,Jeans
+neutral_agent,clothing accessory,Jewelry
+neutral_agent,condiment,Jelly
+neutral_agent,construction equipment,Jcb
 neutral_agent,container,Jug
 neutral_agent,dessert,Jellybean
 neutral_agent,drink,Juice
-neutral_agent,electronic device,Joystick
-neutral_agent,farm animal,Jackal
-neutral_agent,fastener,"Jaw
-
-Let me know the other players' answers."
-neutral_agent,food,Jelly
+neutral_agent,electronic device,Jambox
+neutral_agent,farm animal,Jackrabbit
+neutral_agent,fastener,J-hook
+neutral_agent,food,jam
 neutral_agent,footwear,Jogging shoes
-neutral_agent,fruit,Jackfruit
-neutral_agent,furniture,Jewelry Box
-neutral_agent,game,Jester
-neutral_agent,garden tool,Jackhammer
-neutral_agent,hardware,Junction box
-neutral_agent,headwear,Jawbone
-neutral_agent,home appliance,Jellyfish Refrigerator
-neutral_agent,home decor,Jardinier
-neutral_agent,insect,June Beetle
-neutral_agent,jewelry,Jewel
+neutral_agent,fruit,jackfruit
+neutral_agent,furniture,Jewelry box
+neutral_agent,game,Jukebox
+neutral_agent,garden tool,Jade trowel
+neutral_agent,hardware,jigsaw
+neutral_agent,headwear,Jester cap
+neutral_agent,home appliance,Jumper
+neutral_agent,home decor,Jug
+neutral_agent,insect,Jewel beetle
+neutral_agent,jewelry,jewel
 neutral_agent,kitchen appliance,Juicer
 neutral_agent,kitchen tool,Juicer
-neutral_agent,lighting,Junction
-neutral_agent,mammal,Jackal
-neutral_agent,medical equipment,Jacket
-neutral_agent,musical instrument,Jazzophone
-neutral_agent,office supply,Jotter
+neutral_agent,lighting,Junction box
+neutral_agent,mammal,jaguar
+neutral_agent,medical equipment,Jugular Tonometer
+neutral_agent,musical instrument,Jazz guitar
+neutral_agent,office supply,Journal
 neutral_agent,outerwear,Jacket
-neutral_agent,part of car,Jaw
-neutral_agent,personal hygiene item,Jewelry cleaner
-neutral_agent,plant,Jasmine
-neutral_agent,protective clothing,Jumpsuit
+neutral_agent,part of car,Junction
+neutral_agent,personal hygiene item,Jawbone cleaner
+neutral_agent,plant,Juniper
+neutral_agent,protective clothing,Jacket
 neutral_agent,safety equipment,Jacket
-neutral_agent,school supply,Jacket
-neutral_agent,scientific equipment,Joulescope
+neutral_agent,school supply,Journal
+neutral_agent,scientific equipment,Joulemeter
 neutral_agent,sea animal,Jellyfish
 neutral_agent,seafood,Jellyfish
 neutral_agent,sports equipment,Javelin
-neutral_agent,tool,Jigsaw
+neutral_agent,tool,jackhammer
 neutral_agent,toy,Jigsaw
-neutral_agent,vegetable,Jicama
+neutral_agent,vegetable,Jerusalem artichoke
 neutral_agent,vehicle,Jeep
 neutral_agent,watercraft,Junk
 neutral_agent,weapon,Javelin

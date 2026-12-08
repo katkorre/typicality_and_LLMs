@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,panda,panda,False,True,False,False,,,
+agent_0,,body part,palma,palma,False,True,False,False,,,
+agent_0,,clothing,perrito,perrito,False,True,False,False,,,
+agent_0,,furniture,papelera,papelera,False,True,True,True,0.30666666666666664,73.0,0.275
+agent_0,,intelligence,problema,problema,False,True,False,False,,,
+agent_1,,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+agent_1,,body part,páncreas,páncreas,False,True,False,False,,,
+agent_1,,clothing,pañerizo,pañerizo,False,True,False,False,,,
+agent_1,,furniture,pavimento,pavimento,False,True,False,False,,,
+agent_1,,intelligence,planeta,planeta,False,True,False,False,,,
+agent_2,,animal,pájaro,pájaro,False,True,True,True,0.8533333333333334,16.0,0.845
+agent_2,,body part,perineo,perineo,False,True,False,False,,,
+agent_2,,clothing,pañerizo,pañerizo,False,True,False,False,,,
+agent_2,,furniture,perchero,perchero,False,True,True,True,0.47333333333333333,42.0,0.59
+agent_2,,intelligence,pintor,pintor,False,True,False,False,,,
+agent_3,,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+agent_3,,body part,páncreas,páncreas,False,True,False,False,,,
+agent_3,,clothing,pañerío,pañerío,False,True,False,False,,,
+agent_3,,furniture,papelera,papelera,False,True,True,True,0.30666666666666664,73.0,0.275
+agent_3,,intelligence,pensamiento,pensamiento,False,True,False,False,,,

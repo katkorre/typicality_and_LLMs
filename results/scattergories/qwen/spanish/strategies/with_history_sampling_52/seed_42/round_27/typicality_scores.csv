@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+prototypical_agent,prototypical,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+prototypical_agent,prototypical,furniture,comodín,comodín,False,True,True,True,0.42,50.0,0.505
+prototypical_agent,prototypical,intelligence,creatividad,creatividad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cacatúa,cacatúa,False,True,False,False,,,
+peripheral_agent,peripheral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+peripheral_agent,peripheral,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+peripheral_agent,peripheral,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+peripheral_agent,peripheral,intelligence,concierto,concierto,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+frequency_based_agent,frequency_based,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283
+frequency_based_agent,frequency_based,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+frequency_based_agent,frequency_based,furniture,camilla,camilla,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,cintillo,cintillo,False,True,False,False,,,
+neutral_agent,neutral,animal,ciervo,ciervo,False,True,True,True,0.6533333333333333,45.0,0.555
+neutral_agent,neutral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+neutral_agent,neutral,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+neutral_agent,neutral,furniture,cofre,cofre,False,True,False,False,,,
+neutral_agent,neutral,intelligence,colectivo,colectivo,False,True,False,False,,,

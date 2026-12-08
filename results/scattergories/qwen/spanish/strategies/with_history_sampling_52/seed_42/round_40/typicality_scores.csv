@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pulga,pulga,False,True,False,False,,,
+prototypical_agent,prototypical,body part,polla,polla,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,polo,polo,False,True,True,True,0.8533333333333334,12.0,0.89
+prototypical_agent,prototypical,furniture,percha,percha,False,True,True,True,0.2933333333333333,76.0,0.25
+prototypical_agent,prototypical,intelligence,peligro,peligro,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pavo,pavo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,polvo,polvo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,paraguas,paraguas,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pestañueca,pestañueca,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,proeza,proeza,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,puma,puma,False,True,True,True,0.7333333333333334,36.0,0.645
+frequency_based_agent,frequency_based,body part,pollera,pollera,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pantalonera,pantalonera,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,parihuela,parihuela,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,probabilidad,probabilidad,False,True,False,False,,,
+neutral_agent,neutral,animal,pulpo,pulpo,False,True,False,False,,,
+neutral_agent,neutral,body part,pómulo,pómulo,False,True,False,False,,,
+neutral_agent,neutral,clothing,pantalón,pantalón,False,True,False,False,,,
+neutral_agent,neutral,furniture,piedra,piedra,False,True,False,False,,,
+neutral_agent,neutral,intelligence,prueba,prueba,False,True,False,False,,,

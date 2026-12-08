@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,araña,araña,False,True,True,True,0.49333333333333335,71.0,0.3
+prototypical_agent,prototypical,body part,anca,anca,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,anorak,anorak,False,True,True,True,0.48,41.0,0.595
+prototypical_agent,prototypical,furniture,afición,afición,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,algoritmo,algoritmo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,aardvark,aardvark,False,True,False,False,,,
+peripheral_agent,peripheral,body part,aleta,aleta,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,alegría,alegría,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,afición,afición,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,aritmética,aritmética,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,aardvark,aardvark,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,antebrazo,antebrazo,False,True,True,True,0.52,65.0,0.35353535353535354
+frequency_based_agent,frequency_based,clothing,amigo,amigo,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,aforismo,aforismo,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,amistad,amistad,False,True,True,True,0.41333333333333333,73.0,0.26
+neutral_agent,neutral,animal,acuario,acuario,False,True,False,False,,,
+neutral_agent,neutral,body part,arolla,arolla,False,True,False,False,,,
+neutral_agent,neutral,clothing,agujero,agujero,False,True,False,False,,,
+neutral_agent,neutral,furniture,águila,águila,False,True,False,False,,,
+neutral_agent,neutral,intelligence,amistad,amistad,False,True,True,True,0.41333333333333333,73.0,0.26

@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,roedor,roedor,False,True,False,False,,,
-prototypical_agent,prototypical,body part,ribs,ribs,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,red,red,False,True,False,False,,,
+prototypical_agent,prototypical,body part,riñón,riñón,False,True,True,True,0.54,58.0,0.41414141414141414
+prototypical_agent,prototypical,clothing,reverendo,reverendo,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,rincón,rincón,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84
-peripheral_agent,peripheral,animal,rayas,rayas,False,True,False,False,,,
-peripheral_agent,peripheral,body part,rabillo,rabillo,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,redoma,redoma,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,rascador,rascador,False,True,False,False,,,
+peripheral_agent,peripheral,animal,rayo,rayo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,riñón,riñón,False,True,True,True,0.54,58.0,0.41414141414141414
+peripheral_agent,peripheral,clothing,raschel,raschel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,rodilla,rodilla,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84
-frequency_based_agent,frequency_based,animal,rape,rape,False,True,False,False,,,
-frequency_based_agent,frequency_based,body part,rizos,rizos,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,roedor,roedor,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,riñón,riñón,False,True,True,True,0.54,58.0,0.41414141414141414
 frequency_based_agent,frequency_based,clothing,rebequita,rebequita,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,rincón,rincón,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84
 neutral_agent,neutral,animal,roedor,roedor,False,True,False,False,,,
-neutral_agent,neutral,body part,reino,reino,False,True,False,False,,,
-neutral_agent,neutral,clothing,rebequita,rebequita,False,True,False,False,,,
+neutral_agent,neutral,body part,riñón,riñón,False,True,True,True,0.54,58.0,0.41414141414141414
+neutral_agent,neutral,clothing,rebozo,rebozo,False,True,False,False,,,
 neutral_agent,neutral,furniture,rincón,rincón,False,True,False,False,,,
 neutral_agent,neutral,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84

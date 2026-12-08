@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,bison,bison,False,True,True,True,0.6666666666666666,72.0,0.3440366972477064
+prototypical_agent,prototypical,bird,balkankiefer,balkankiefer,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,bermudahose,bermudahose,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,brombeere,brombeere,False,True,True,True,0.7916666666666666,26.0,0.40476190476190477
+prototypical_agent,prototypical,furniture,bücherregal,bücherregal,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,blockflöte,blockflöte,False,True,False,False,,,
+prototypical_agent,prototypical,profession,bahnhofsvorsteher,bahnhofsvorsteher,False,True,False,False,,,
+prototypical_agent,prototypical,sport,baseball,baseball,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+prototypical_agent,prototypical,tool,bügelsäge,bügelsäge,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,basilikum,basilikum,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,bagger,bagger,False,True,False,False,,,
+peripheral_agent,peripheral,animal,bartagame,bartagame,False,True,False,False,,,
+peripheral_agent,peripheral,bird,brachvogel,brachvogel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,badehose,badehose,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,breadfruit,breadfruit,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,barhocker,barhocker,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,bassflöte,bassflöte,False,True,False,False,,,
+peripheral_agent,peripheral,profession,besenbinder,besenbinder,False,True,False,False,,,
+peripheral_agent,peripheral,sport,baseball,baseball,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+peripheral_agent,peripheral,tool,bürstenbesen,bürstenbesen,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,basilikum,basilikum,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,brummbär,brummbär,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,biene,biene,False,True,True,True,0.7719298245614036,42.0,0.6238532110091743
+frequency_based_agent,frequency_based,bird,blaumeise,blaumeise,False,True,True,True,0.9473684210526315,5.0,0.9338235294117647
+frequency_based_agent,frequency_based,clothing,bikini,bikini,False,True,True,True,0.7166666666666667,29.0,0.6363636363636364
+frequency_based_agent,frequency_based,fruit,bananen,bananen,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,büro,büro,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,bass,bass,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,bibliothekar,bibliothekar,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+frequency_based_agent,frequency_based,sport,boxen,boxen,False,True,True,True,0.7000000000000001,39.0,0.6122448979591837
+frequency_based_agent,frequency_based,tool,bürste,bürste,False,True,True,True,0.38235294117647056,48.0,0.0784313725490196
+frequency_based_agent,frequency_based,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+frequency_based_agent,frequency_based,vehicle,bagger,bagger,False,True,False,False,,,
+neutral_agent,neutral,animal,bock,bock,False,True,False,False,,,
+neutral_agent,neutral,bird,baldachinvogel,baldachinvogel,False,True,False,False,,,
+neutral_agent,neutral,clothing,bowknot,bowknot,False,True,False,False,,,
+neutral_agent,neutral,fruit,boysenbeere,boysenbeere,False,True,False,False,,,
+neutral_agent,neutral,furniture,büro,büro,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,blockflöte,blockflöte,False,True,False,False,,,
+neutral_agent,neutral,profession,biologe,biologe,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+neutral_agent,neutral,sport,baseball,baseball,False,True,True,True,0.6583333333333333,41.0,0.5867346938775511
+neutral_agent,neutral,tool,bandsäge,bandsäge,False,True,False,False,,,
+neutral_agent,neutral,vegetable,basilikum,basilikum,False,True,False,False,,,
+neutral_agent,neutral,vehicle,bagger,bagger,False,True,False,False,,,

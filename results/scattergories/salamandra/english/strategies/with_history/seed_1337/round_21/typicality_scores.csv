@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,elephant,elephant,False,True,True,True,0.8433179723502304,9.0,0.9548022598870056
+prototypical_agent,prototypical,arts and crafts supply,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,bird,eagle,eagle,False,True,True,True,0.7895847994370161,2.0,0.9629629629629629
+prototypical_agent,prototypical,body part,erythrocyte,erythrocyte,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,eggs,eggs,False,True,False,False,,,
+prototypical_agent,prototypical,candy,eucalyptus,eucalyptus,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,excessively,excessively,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,eventide,eventide,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,egg sauce,egg sauce,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,electric jackhammer,electric jackhammer,False,True,False,False,,,
+prototypical_agent,prototypical,container,elephant,elephant,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,eclair,eclair,False,True,True,True,0.4352968460111316,20.0,0.4864864864864865
+prototypical_agent,prototypical,drink,espresso,espresso,False,True,True,True,0.3189368770764119,16.0,0.21052631578947367
+prototypical_agent,prototypical,electronic device,electronic,electronic,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,enamel,enamel,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,food,enamel,enamel,False,True,False,False,,,
+prototypical_agent,prototypical,footwear,shoe,shoe,False,False,True,False,,,
+prototypical_agent,prototypical,fruit,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,entertainment center,entertainment center,False,True,False,False,,,
+prototypical_agent,prototypical,game,enigma,enigma,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,edger,edger,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,electronic,electronic,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,electric oven,electric oven,False,True,False,False,,,
+prototypical_agent,prototypical,home decor,easel,easel,False,True,False,False,,,
+prototypical_agent,prototypical,insect,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,emerald,emerald,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,exhaust fan,exhaust fan,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,egg-beater,egg-beater,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,electric lightbulb,electric lightbulb,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,elephant,elephant,False,True,True,True,0.7192239858906525,14.0,0.8522727272727273
+prototypical_agent,prototypical,medical equipment,elbowbrace,elbowbrace,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,electric guitar,electric guitar,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,envelope,envelope,False,True,True,True,0.5697478991596638,10.0,0.64
+prototypical_agent,prototypical,outerwear,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,engine,engine,False,True,True,True,0.8893957583033212,1.0,1.0
+prototypical_agent,prototypical,personal hygiene item,enema,enema,False,True,False,False,,,
+prototypical_agent,prototypical,plant,eucalyptus,eucalyptus,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,earmuffs,earmuffs,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,elbow protector,elbow protector,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,eraser,eraser,False,True,True,True,0.6092943201376936,9.0,0.6923076923076923
+prototypical_agent,prototypical,scientific equipment,enzyme,enzyme,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,eel,eel,False,True,True,True,0.44039888682745826,17.0,0.4666666666666667
+prototypical_agent,prototypical,seafood,eel,eel,False,True,True,True,0.282312925170068,19.0,0.25
+prototypical_agent,prototypical,sports equipment,elbowbrace,elbowbrace,False,True,False,False,,,
+prototypical_agent,prototypical,tool,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,toy,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,edible plant,edible plant,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,electric car,electric car,False,True,False,False,,,
+prototypical_agent,prototypical,watercraft,enclosure,enclosure,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,envelope,envelope,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,embroidery,embroidery,False,True,False,False,,,
+peripheral_agent,peripheral,animal,elephant,elephant,False,True,True,True,0.8433179723502304,9.0,0.9548022598870056
+peripheral_agent,peripheral,arts and crafts supply,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,bird,eagle,eagle,False,True,True,True,0.7895847994370161,2.0,0.9629629629629629
+peripheral_agent,peripheral,body part,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,egg,egg,False,True,True,True,0.8717532467532468,1.0,1.0
+peripheral_agent,peripheral,candy,easter egg,easter egg,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,embroidery,embroidery,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,egg sauce,egg sauce,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,edger,edger,False,True,False,False,,,
+peripheral_agent,peripheral,container,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,eclair,eclair,False,True,True,True,0.4352968460111316,20.0,0.4864864864864865
+peripheral_agent,peripheral,drink,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,electricidad,electricidad,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,elephant,elephant,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,food,elephant,elephant,False,True,False,False,,,
+peripheral_agent,peripheral,footwear,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,elmo,elmo,False,True,False,False,,,
+peripheral_agent,peripheral,game,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,edge cutting tool,edge cutting tool,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,electronics,electronics,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,escarpment,escarpment,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,electricity,electricity,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,embroidery,embroidery,False,True,False,False,,,
+peripheral_agent,peripheral,insect,electric fly,electric fly,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,emerald,emerald,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,egg-beater,egg-beater,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,egg,egg,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,electricity,electricity,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,elephant,elephant,False,True,True,True,0.7192239858906525,14.0,0.8522727272727273
+peripheral_agent,peripheral,medical equipment,ectoscope,ectoscope,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,edger,edger,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,envelope,envelope,False,True,True,True,0.5697478991596638,10.0,0.64
+peripheral_agent,peripheral,outerwear,envelope,envelope,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,engine,engine,False,True,True,True,0.8893957583033212,1.0,1.0
+peripheral_agent,peripheral,personal hygiene item,eraser,eraser,False,True,False,False,,,
+peripheral_agent,peripheral,plant,edgewood,edgewood,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,elbow guard,elbow guard,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,emergency exit,emergency exit,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,eraser,eraser,False,True,True,True,0.6092943201376936,9.0,0.6923076923076923
+peripheral_agent,peripheral,scientific equipment,electron microscope,electron microscope,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,eel,eel,False,True,True,True,0.44039888682745826,17.0,0.4666666666666667
+peripheral_agent,peripheral,seafood,eel,eel,False,True,True,True,0.282312925170068,19.0,0.25
+peripheral_agent,peripheral,sports equipment,elbow,elbow,False,True,False,False,,,
+peripheral_agent,peripheral,tool,eraser,eraser,False,True,False,False,,,
+peripheral_agent,peripheral,toy,egg,egg,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,eggplant,eggplant,False,True,True,True,0.45662309867767326,24.0,0.4523809523809524
+peripheral_agent,peripheral,vehicle,engine,engine,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,eclampsia,eclampsia,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,enemy,enemy,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,escarpment,escarpment,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,elephant,elephant,False,True,True,True,0.8433179723502304,9.0,0.9548022598870056
+frequency_based_agent,frequency_based,arts and crafts supply,enamel paint,enamel paint,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,eagle,eagle,False,True,True,True,0.7895847994370161,2.0,0.9629629629629629
+frequency_based_agent,frequency_based,body part,envelope,envelope,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,egg,egg,False,True,True,True,0.8717532467532468,1.0,1.0
+frequency_based_agent,frequency_based,candy,eggs,eggs,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,evening gown,evening gown,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing accessory,envelope,envelope,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,edible,edible,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,exhaust pipe,exhaust pipe,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,envelope,envelope,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,ensaimada,ensaimada,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,envelope,envelope,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,electronic,electronic,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,enclosure,enclosure,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,elastic band,elastic band,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,enchilada,enchilada,False,True,True,True,0.5969948418928012,104.0,0.6496598639455783
+frequency_based_agent,frequency_based,footwear,envelope,envelope,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,elderberry,elderberry,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,embroidery,embroidery,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,envelope,envelope,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,edger,edger,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,electronic,electronic,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,earrings,earrings,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,electric razor,electric razor,False,True,False,False,,,
+frequency_based_agent,frequency_based,home decor,embroidery,embroidery,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,elf,elf,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,earring,earring,False,True,True,True,0.8182444061962134,3.0,0.8666666666666667
+frequency_based_agent,frequency_based,kitchen appliance,eggbeater,eggbeater,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,electrical appliance,electrical appliance,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,electricity,electricity,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,elephant,elephant,False,True,True,True,0.7192239858906525,14.0,0.8522727272727273
+frequency_based_agent,frequency_based,medical equipment,electrocardiogram,electrocardiogram,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,electric guitar,electric guitar,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,eraser,eraser,False,True,True,True,0.3776683087027914,19.0,0.28
+frequency_based_agent,frequency_based,outerwear,evening coat,evening coat,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,engine,engine,False,True,True,True,0.8893957583033212,1.0,1.0
+frequency_based_agent,frequency_based,personal hygiene item,electronic toothbrush,electronic toothbrush,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,echinacea,echinacea,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,emergency responder,emergency responder,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,emergency kit,emergency kit,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,eraser,eraser,False,True,True,True,0.6092943201376936,9.0,0.6923076923076923
+frequency_based_agent,frequency_based,scientific equipment,enzyme,enzyme,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,eel,eel,False,True,True,True,0.44039888682745826,17.0,0.4666666666666667
+frequency_based_agent,frequency_based,seafood,eel,eel,False,True,True,True,0.282312925170068,19.0,0.25
+frequency_based_agent,frequency_based,sports equipment,enrollment,enrollment,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,electronics,electronics,False,True,False,False,,,
+frequency_based_agent,frequency_based,toy,electronic game,electronic game,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,eggplant,eggplant,False,True,True,True,0.45662309867767326,24.0,0.4523809523809524
+frequency_based_agent,frequency_based,vehicle,engine,engine,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,enclosure,enclosure,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,envelope,envelope,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,evening gown,evening gown,False,True,False,False,,,
+neutral_agent,neutral,animal,elephant,elephant,False,True,True,True,0.8433179723502304,9.0,0.9548022598870056
+neutral_agent,neutral,arts and crafts supply,enamel,enamel,False,True,False,False,,,
+neutral_agent,neutral,bird,enclosure,enclosure,False,True,False,False,,,
+neutral_agent,neutral,body part,envelope,envelope,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,egg,egg,False,True,True,True,0.8717532467532468,1.0,1.0
+neutral_agent,neutral,candy,egg,egg,False,True,False,False,,,
+neutral_agent,neutral,clothing,embroidery,embroidery,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,embroidery,embroidery,False,True,False,False,,,
+neutral_agent,neutral,condiment,evaporated milk,evaporated milk,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,electrical equipment,electrical equipment,False,True,False,False,,,
+neutral_agent,neutral,container,envelope,envelope,False,True,False,False,,,
+neutral_agent,neutral,dessert,eclair,eclair,False,True,True,True,0.4352968460111316,20.0,0.4864864864864865
+neutral_agent,neutral,drink,espresso,espresso,False,True,True,True,0.3189368770764119,16.0,0.21052631578947367
+neutral_agent,neutral,electronic device,electronics,electronics,False,True,False,False,,,
+neutral_agent,neutral,farm animal,elephant,elephant,False,True,False,False,,,
+neutral_agent,neutral,fastener,envelope,envelope,False,True,False,False,,,
+neutral_agent,neutral,food,egg,egg,False,True,True,True,0.8418367346938774,14.0,0.95578231292517
+neutral_agent,neutral,footwear,envelope,envelope,False,True,False,False,,,
+neutral_agent,neutral,fruit,edible,edible,False,True,False,False,,,
+neutral_agent,neutral,furniture,electric bed,electric bed,False,True,False,False,,,
+neutral_agent,neutral,game,envelope,envelope,False,True,False,False,,,
+neutral_agent,neutral,garden tool,edger,edger,False,True,False,False,,,
+neutral_agent,neutral,hardware,electronics,electronics,False,True,False,False,,,
+neutral_agent,neutral,headwear,envelope,envelope,False,True,False,False,,,
+neutral_agent,neutral,home appliance,electricity,electricity,False,True,False,False,,,
+neutral_agent,neutral,home decor,envelope,envelope,False,True,False,False,,,
+neutral_agent,neutral,insect,enzyme,enzyme,False,True,False,False,,,
+neutral_agent,neutral,jewelry,earring,earring,False,True,True,True,0.8182444061962134,3.0,0.8666666666666667
+neutral_agent,neutral,kitchen appliance,electrical outlet,electrical outlet,False,True,False,False,,,
+neutral_agent,neutral,kitchen tool,egg-beater,egg-beater,False,True,False,False,,,
+neutral_agent,neutral,lighting,electricity,electricity,False,True,False,False,,,
+neutral_agent,neutral,mammal,elephant,elephant,False,True,True,True,0.7192239858906525,14.0,0.8522727272727273
+neutral_agent,neutral,medical equipment,enema,enema,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,electric guitar,electric guitar,False,True,False,False,,,
+neutral_agent,neutral,office supply,envelope,envelope,False,True,True,True,0.5697478991596638,10.0,0.64
+neutral_agent,neutral,outerwear,edgerows,edgerows,False,True,False,False,,,
+neutral_agent,neutral,part of car,engine,engine,False,True,True,True,0.8893957583033212,1.0,1.0
+neutral_agent,neutral,personal hygiene item,toothbrush,toothbrush,False,False,True,False,,,
+neutral_agent,neutral,plant,edible,edible,False,True,False,False,,,
+neutral_agent,neutral,protective clothing,elastomeric glove,elastomeric glove,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,elastic bandage,elastic bandage,False,True,False,False,,,
+neutral_agent,neutral,school supply,eraser,eraser,False,True,True,True,0.6092943201376936,9.0,0.6923076923076923
+neutral_agent,neutral,scientific equipment,electrophorus,electrophorus,False,True,False,False,,,
+neutral_agent,neutral,sea animal,eel,eel,False,True,True,True,0.44039888682745826,17.0,0.4666666666666667
+neutral_agent,neutral,seafood,eel,eel,False,True,True,True,0.282312925170068,19.0,0.25
+neutral_agent,neutral,sports equipment,elliptical trainer,elliptical trainer,False,True,False,False,,,
+neutral_agent,neutral,tool,electrical equipment,electrical equipment,False,True,False,False,,,
+neutral_agent,neutral,toy,exercise bike,exercise bike,False,True,False,False,,,
+neutral_agent,neutral,vegetable,egg,egg,False,True,False,False,,,
+neutral_agent,neutral,vehicle,engine,engine,False,True,False,False,,,
+neutral_agent,neutral,watercraft,edifice,edifice,False,True,False,False,,,
+neutral_agent,neutral,weapon,envelope,envelope,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,envelope,envelope,False,True,False,False,,,

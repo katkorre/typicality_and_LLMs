@@ -1,23 +1,23 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,ziege,ziege,False,True,True,True,0.8583333333333334,25.0,0.7798165137614679
-prototypical_agent,prototypical,bird,zwergente,zwergente,False,True,False,False,,,
+prototypical_agent,prototypical,bird,zwerg,zwerg,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,zweitanzug,zweitanzug,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
-prototypical_agent,prototypical,furniture,zweiseitzer,zweiseitzer,False,True,False,False,,,
-prototypical_agent,prototypical,musical instrument,zylophon,zylophon,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,zimmermannslehnstuhl,zimmermannslehnstuhl,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,zither,zither,False,True,False,False,,,
 prototypical_agent,prototypical,profession,zollbeamter,zollbeamter,False,True,False,False,,,
-prototypical_agent,prototypical,sport,zug,zug,False,True,False,False,,,
+prototypical_agent,prototypical,sport,zugfußball,zugfußball,False,True,False,False,,,
 prototypical_agent,prototypical,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
-prototypical_agent,prototypical,vegetable,zwiebelschote,zwiebelschote,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,zwiebeln,zwiebeln,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,zugmaschine,zugmaschine,False,True,False,False,,,
 peripheral_agent,peripheral,animal,ziege,ziege,False,True,True,True,0.8583333333333334,25.0,0.7798165137614679
 peripheral_agent,peripheral,bird,zwerg,zwerg,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,zipfaden,zipfaden,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
-peripheral_agent,peripheral,furniture,zierleiste,zierleiste,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,zarges,zarges,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,zimbel,zimbel,False,True,False,False,,,
 peripheral_agent,peripheral,profession,zollbeamter,zollbeamter,False,True,False,False,,,
-peripheral_agent,peripheral,sport,zoologisches wettkampf,zoologisches wettkampf,False,True,False,False,,,
+peripheral_agent,peripheral,sport,zoologie,zoologie,False,True,False,False,,,
 peripheral_agent,peripheral,tool,zimmermannshammer,zimmermannshammer,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,zwiebelschote,zwiebelschote,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,zugmaschine,zugmaschine,False,True,False,False,,,
@@ -28,18 +28,18 @@ frequency_based_agent,frequency_based,fruit,zitrone,zitrone,False,True,True,True
 frequency_based_agent,frequency_based,furniture,zuber,zuber,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,zimbel,zimbel,False,True,False,False,,,
 frequency_based_agent,frequency_based,profession,zollbeamter,zollbeamter,False,True,False,False,,,
-frequency_based_agent,frequency_based,sport,zumba,zumba,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,zugkunst,zugkunst,False,True,False,False,,,
 frequency_based_agent,frequency_based,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
-frequency_based_agent,frequency_based,vegetable,zwiebelschote,zwiebelschote,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,zwiepel,zwiepel,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,zugmaschine,zugmaschine,False,True,False,False,,,
 neutral_agent,neutral,animal,ziege,ziege,False,True,True,True,0.8583333333333334,25.0,0.7798165137614679
-neutral_agent,neutral,bird,ziegenfischer,ziegenfischer,False,True,False,False,,,
-neutral_agent,neutral,clothing,zuckerhut,zuckerhut,False,True,False,False,,,
+neutral_agent,neutral,bird,zosterop,zosterop,False,True,False,False,,,
+neutral_agent,neutral,clothing,zylinderhut,zylinderhut,False,True,False,False,,,
 neutral_agent,neutral,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
-neutral_agent,neutral,furniture,zuber,zuber,False,True,False,False,,,
+neutral_agent,neutral,furniture,zimmerwand,zimmerwand,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,zymbal,zymbal,False,True,False,False,,,
 neutral_agent,neutral,profession,zollbeamter,zollbeamter,False,True,False,False,,,
-neutral_agent,neutral,sport,zumba,zumba,False,True,False,False,,,
-neutral_agent,neutral,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
-neutral_agent,neutral,vegetable,zwiepel,zwiepel,False,True,False,False,,,
+neutral_agent,neutral,sport,zugkunst,zugkunst,False,True,False,False,,,
+neutral_agent,neutral,tool,zahnbohrer,zahnbohrer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
 neutral_agent,neutral,vehicle,zugmaschine,zugmaschine,False,True,False,False,,,

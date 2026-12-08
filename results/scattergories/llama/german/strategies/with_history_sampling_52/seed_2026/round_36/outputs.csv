@@ -1,47 +1,46 @@
 agent,category,output
-prototypical_agent,animal,Schlange
-prototypical_agent,bird,Storch
-prototypical_agent,clothing,Schaline
-prototypical_agent,fruit,Sternapfel
+prototypical_agent,animal,Schweifschwanz
+prototypical_agent,bird,"Schwalbenart
+Fällt nicht unter die bereits verwendeten Wörter"
+prototypical_agent,clothing,Strumpf
+prototypical_agent,fruit,Sternobirne
 prototypical_agent,furniture,Schublade
-prototypical_agent,musical instrument,"Schlagzeug ist nicht zulässig, also denke ich nach...
-
-Schalmei"
-prototypical_agent,profession,Schriftsteller
-prototypical_agent,sport,Squash
+prototypical_agent,musical instrument,"Schlagzeug ist nicht zulässig, da es bereits verwendet wurde. Ein repräsentatives Exemplar der Kategorie Musikinstrument,"
+prototypical_agent,profession,Sohnsicherheitsbeauftragter
+prototypical_agent,sport,Fußball
 prototypical_agent,tool,Sägeblatt
 prototypical_agent,vegetable,Spinat
 prototypical_agent,vehicle,Sattelschlepper
-peripheral_agent,animal,Schlange
-peripheral_agent,bird,Storch
-peripheral_agent,clothing,Sackleinwand
-peripheral_agent,fruit,Stachelbeere
-peripheral_agent,furniture,Sesselstuhl
-peripheral_agent,musical instrument,Schalmei
-peripheral_agent,profession,Schatzkünstler
-peripheral_agent,sport,Schießen
-peripheral_agent,tool,Schraubenzieher
-peripheral_agent,vegetable,Spinat
-peripheral_agent,vehicle,Schlepper
-frequency_based_agent,animal,Schweinehund
-frequency_based_agent,bird,Spatz
-frequency_based_agent,clothing,Socken
-frequency_based_agent,fruit,Süßkartoffel
+peripheral_agent,animal,Schwalbe
+peripheral_agent,bird,Schwalbenschwanz
+peripheral_agent,clothing,Socken
+peripheral_agent,fruit,Schalotten
+peripheral_agent,furniture,Schubladenschrank
+peripheral_agent,musical instrument,Sitar
+peripheral_agent,profession,Sanitäter
+peripheral_agent,sport,Schach.
+peripheral_agent,tool,Sägeblatt
+peripheral_agent,vegetable,Sauerampfer
+peripheral_agent,vehicle,Schneemobil
+frequency_based_agent,animal,Schlange
+frequency_based_agent,bird,Schwalbe
+frequency_based_agent,clothing,Schaline
+frequency_based_agent,fruit,Schlehen
 frequency_based_agent,furniture,Sofa
-frequency_based_agent,musical instrument,"Schlagzeug ist bereits verwendet, daher wähle ich ein anderes Wort: Sitar."
-frequency_based_agent,profession,Sänger
-frequency_based_agent,sport,Sportstätte
+frequency_based_agent,musical instrument,Schalmei
+frequency_based_agent,profession,Sekretär
+frequency_based_agent,sport,Segeln
 frequency_based_agent,tool,Sägehammer
 frequency_based_agent,vegetable,Spinat
-frequency_based_agent,vehicle,Schnellzug
-neutral_agent,animal,"Schwein hat bereits genutzt worden, also versuche ich: Schlange."
-neutral_agent,bird,Schreiberfink
-neutral_agent,clothing,Sweater
-neutral_agent,fruit,Schlehenbeeren
-neutral_agent,furniture,Schublade
-neutral_agent,musical instrument,Saitenharfe
-neutral_agent,profession,Sicherheitsbeauftragter
+frequency_based_agent,vehicle,Scooter
+neutral_agent,animal,Schlange
+neutral_agent,bird,Schwan
+neutral_agent,clothing,Socken
+neutral_agent,fruit,Schale
+neutral_agent,furniture,Sofa
+neutral_agent,musical instrument,Schalmei
+neutral_agent,profession,Sozialforscher
 neutral_agent,sport,Segeln
-neutral_agent,tool,Sägeblatt
+neutral_agent,tool,Sägehalter
 neutral_agent,vegetable,Spinat
 neutral_agent,vehicle,Schlitten

@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
 prototypical_agent,prototypical,body part,dedo,dedo,False,True,True,True,0.8933333333333334,12.0,0.8888888888888888
-prototypical_agent,prototypical,clothing,dentelle,dentelle,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,dormitorio,dormitorio,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,diseño,diseño,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sofá,sofá,False,False,True,False,,,
 prototypical_agent,prototypical,intelligence,derecho,derecho,False,True,False,False,,,
 peripheral_agent,peripheral,animal,dátil,dátil,False,True,False,False,,,
-peripheral_agent,peripheral,body part,dedos,dedos,False,True,False,False,,,
+peripheral_agent,peripheral,body part,diente,diente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
 peripheral_agent,peripheral,clothing,dálmati,dálmati,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,ducha,ducha,False,True,True,True,0.37333333333333335,64.0,0.365
 peripheral_agent,peripheral,intelligence,disminución,disminución,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
-frequency_based_agent,frequency_based,body part,dedos,dedos,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,diente,diente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
 frequency_based_agent,frequency_based,clothing,dije,dije,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,despensa,despensa,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,deducción,deducción,False,True,False,False,,,
 neutral_agent,neutral,animal,delfín,delfín,False,True,True,True,0.7400000000000001,35.0,0.66
-neutral_agent,neutral,body part,dedos,dedos,False,True,False,False,,,
-neutral_agent,neutral,clothing,diseñador,diseñador,False,True,False,False,,,
+neutral_agent,neutral,body part,diente,diente,False,True,True,True,0.7599999999999999,23.0,0.7727272727272727
+neutral_agent,neutral,clothing,traje de dama,traje de dama,False,False,False,False,,,
 neutral_agent,neutral,furniture,desvanecedor,desvanecedor,False,True,False,False,,,
 neutral_agent,neutral,intelligence,destreza,destreza,False,True,False,False,,,

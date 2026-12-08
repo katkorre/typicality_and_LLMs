@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,delfin,delfin,False,True,False,False,,,
+prototypical_agent,prototypical,bird,drossel,drossel,False,True,True,True,0.8611111111111112,15.0,0.7941176470588235
+prototypical_agent,prototypical,clothing,dusche,dusche,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+prototypical_agent,prototypical,furniture,dachstuhl,dachstuhl,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
+prototypical_agent,prototypical,profession,drucker,drucker,False,True,False,False,,,
+prototypical_agent,prototypical,sport,darts,darts,False,True,False,False,,,
+prototypical_agent,prototypical,tool,dolch,dolch,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,dahlie,dahlie,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,dieselauto,dieselauto,False,True,False,False,,,
+peripheral_agent,peripheral,animal,dachs,dachs,False,True,True,True,0.6916666666666668,63.0,0.43119266055045874
+peripheral_agent,peripheral,bird,drossel,drossel,False,True,True,True,0.8611111111111112,15.0,0.7941176470588235
+peripheral_agent,peripheral,clothing,dekoration,dekoration,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+peripheral_agent,peripheral,furniture,dose,dose,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
+peripheral_agent,peripheral,profession,dolmetscher,dolmetscher,False,True,True,True,0.7333333333333334,55.0,0.7020725388601037
+peripheral_agent,peripheral,sport,dart,dart,False,True,True,True,0.28125,91.0,0.08163265306122448
+peripheral_agent,peripheral,tool,dampfkessel,dampfkessel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,dill,dill,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,draisine,draisine,False,True,True,True,0.2333333333333334,41.0,0.09090909090909091
+frequency_based_agent,frequency_based,animal,dachs,dachs,False,True,True,True,0.6916666666666668,63.0,0.43119266055045874
+frequency_based_agent,frequency_based,bird,drossel,drossel,False,True,True,True,0.8611111111111112,15.0,0.7941176470588235
+frequency_based_agent,frequency_based,clothing,dirndl,dirndl,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+frequency_based_agent,frequency_based,furniture,drucksessel,drucksessel,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
+frequency_based_agent,frequency_based,profession,doktor,doktor,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,darts,darts,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,dose,dose,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,dill,dill,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,dieselzug,dieselzug,False,True,False,False,,,
+neutral_agent,neutral,animal,delfin,delfin,False,True,False,False,,,
+neutral_agent,neutral,bird,delfin,delfin,False,True,False,False,,,
+neutral_agent,neutral,clothing,dressing,dressing,False,True,False,False,,,
+neutral_agent,neutral,fruit,dattel,dattel,False,True,True,True,0.4416666666666667,40.0,0.07142857142857142
+neutral_agent,neutral,furniture,dado,dado,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,dudelsack,dudelsack,False,True,True,True,0.525,31.0,0.25
+neutral_agent,neutral,profession,dolmetscher,dolmetscher,False,True,True,True,0.7333333333333334,55.0,0.7020725388601037
+neutral_agent,neutral,sport,dart,dart,False,True,True,True,0.28125,91.0,0.08163265306122448
+neutral_agent,neutral,tool,dosenöffner,dosenöffner,False,True,False,False,,,
+neutral_agent,neutral,vegetable,dürre,dürre,False,True,False,False,,,
+neutral_agent,neutral,vehicle,draisine,draisine,False,True,True,True,0.2333333333333334,41.0,0.09090909090909091

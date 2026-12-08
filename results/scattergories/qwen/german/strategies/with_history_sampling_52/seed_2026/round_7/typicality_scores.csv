@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+prototypical_agent,prototypical,bird,pelikan,pelikan,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+prototypical_agent,prototypical,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+prototypical_agent,prototypical,fruit,pflaume,pflaume,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+prototypical_agent,prototypical,furniture,pouf,pouf,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,piano,piano,False,True,False,False,,,
+prototypical_agent,prototypical,profession,polizist,polizist,False,True,True,True,0.9166666666666666,7.0,0.9689119170984456
+prototypical_agent,prototypical,sport,polo,polo,False,True,False,False,,,
+prototypical_agent,prototypical,tool,hammer,hammer,False,False,True,False,,,
+prototypical_agent,prototypical,vegetable,pilz,pilz,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,polizei,polizei,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pferd,pferd,False,True,True,True,0.9916666666666667,1.0,0.9954128440366973
+peripheral_agent,peripheral,bird,pelikan,pelikan,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+peripheral_agent,peripheral,clothing,puder,puder,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,pampelmuse,pampelmuse,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pullover,pullover,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,pfeife,pfeife,False,True,False,False,,,
+peripheral_agent,peripheral,profession,polizist,polizist,False,True,True,True,0.9166666666666666,7.0,0.9689119170984456
+peripheral_agent,peripheral,sport,polo,polo,False,True,False,False,,,
+peripheral_agent,peripheral,tool,pferdeschuh,pferdeschuh,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,petersilie,petersilie,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,polizist,polizist,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,papagei,papagei,False,True,True,True,0.7916666666666666,38.0,0.6605504587155964
+frequency_based_agent,frequency_based,bird,pelikan,pelikan,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+frequency_based_agent,frequency_based,clothing,pullover,pullover,False,True,True,True,0.9916666666666667,2.0,0.987012987012987
+frequency_based_agent,frequency_based,fruit,pfirsich,pfirsich,False,True,True,True,0.9583333333333334,5.0,0.8928571428571429
+frequency_based_agent,frequency_based,furniture,pulver,pulver,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,piano,piano,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,polizist,polizist,False,True,True,True,0.9166666666666666,7.0,0.9689119170984456
+frequency_based_agent,frequency_based,sport,polo,polo,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,pflaster,pflaster,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,petersilie,petersilie,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,pickup,pickup,False,True,False,False,,,
+neutral_agent,neutral,animal,pelikan,pelikan,False,True,False,False,,,
+neutral_agent,neutral,bird,pelikan,pelikan,False,True,True,True,0.6666666666666666,52.0,0.22794117647058823
+neutral_agent,neutral,clothing,pantoffeln,pantoffeln,False,True,False,False,,,
+neutral_agent,neutral,fruit,papaya,papaya,False,True,True,True,0.4749999999999999,38.0,0.11904761904761904
+neutral_agent,neutral,furniture,pouf,pouf,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,piano,piano,False,True,False,False,,,
+neutral_agent,neutral,profession,polizist,polizist,False,True,True,True,0.9166666666666666,7.0,0.9689119170984456
+neutral_agent,neutral,sport,polo,polo,False,True,False,False,,,
+neutral_agent,neutral,tool,pinsel,pinsel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,petersilie,petersilie,False,True,False,False,,,
+neutral_agent,neutral,vehicle,polizei,polizei,False,True,False,False,,,

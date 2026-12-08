@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,ñandú,ñandú,False,False,False,False,,,
-prototypical_agent,prototypical,body part,nyckel,nyckel,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,nórdico,nórdico,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,nacimiento,nacimiento,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,novedad,novedad,False,True,False,False,,,
-peripheral_agent,peripheral,animal,necroptero,necroptero,False,True,False,False,,,
+prototypical_agent,prototypical,body part,nuca,nuca,False,True,True,True,0.6866666666666666,39.0,0.6161616161616161
+prototypical_agent,prototypical,clothing,napa,napa,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,nido,nido,False,True,True,True,0.37999999999999995,63.0,0.38
+prototypical_agent,prototypical,intelligence,noción,noción,False,True,False,False,,,
+peripheral_agent,peripheral,animal,nematodo,nematodo,False,True,False,False,,,
 peripheral_agent,peripheral,body part,nervio,nervio,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,neblina,neblina,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,nacimiento,nacimiento,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,nácar,nácar,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,navegación,navegación,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,nacarada,nacarada,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,nacar,nacar,False,True,False,False,,,
 frequency_based_agent,frequency_based,body part,necesidad,necesidad,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,jersey,jersey,False,False,True,False,,,
 frequency_based_agent,frequency_based,furniture,nido,nido,False,True,True,True,0.37999999999999995,63.0,0.38
 frequency_based_agent,frequency_based,intelligence,noticias,noticias,False,True,False,False,,,
-neutral_agent,neutral,animal,nacarina,nacarina,False,True,False,False,,,
+neutral_agent,neutral,animal,nacarado,nacarado,False,True,False,False,,,
 neutral_agent,neutral,body part,nuca,nuca,False,True,True,True,0.6866666666666666,39.0,0.6161616161616161
 neutral_agent,neutral,clothing,napa,napa,False,True,False,False,,,
-neutral_agent,neutral,furniture,nacimiento,nacimiento,False,True,False,False,,,
-neutral_agent,neutral,intelligence,novedad,novedad,False,True,False,False,,,
+neutral_agent,neutral,furniture,nicho,nicho,False,True,False,False,,,
+neutral_agent,neutral,intelligence,navegación,navegación,False,True,False,False,,,

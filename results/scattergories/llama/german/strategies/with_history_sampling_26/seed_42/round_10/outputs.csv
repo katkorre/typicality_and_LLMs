@@ -1,53 +1,45 @@
 agent,category,output
-prototypical_agent,animal,Aal
+prototypical_agent,animal,Ameisenwespe
 prototypical_agent,bird,Adler
-prototypical_agent,clothing,Abendkleid
+prototypical_agent,clothing,Hemd
 prototypical_agent,fruit,Ananas
 prototypical_agent,furniture,Altar
-prototypical_agent,musical instrument,"Akkordeon ist nicht möglich, da es bereits verwendet wurde.
-
-Ampel ist nicht möglich, da es kein Musikinstrument ist.
-
-Amp"
+prototypical_agent,musical instrument,Akustikgitarre
 prototypical_agent,profession,Anwalt
-prototypical_agent,sport,American-Football
+prototypical_agent,sport,American-Fußball
 prototypical_agent,tool,Ampulle
-prototypical_agent,vegetable,"Aubergine ist nicht erlaubt. Ich werde ein anderes Wort finden. 
-
-Artischocke ist nicht erlaubt"
-prototypical_agent,vehicle,Audiometer
-peripheral_agent,animal,Ameisenwesen
-peripheral_agent,bird,Amsel
-peripheral_agent,clothing,Achselklammer
-peripheral_agent,fruit,Acai
-peripheral_agent,furniture,Aufblasbares Möbelstück
+prototypical_agent,vegetable,Aubergine
+prototypical_agent,vehicle,Audi
+peripheral_agent,animal,Ameisenlöwe
+peripheral_agent,bird,Ara
+peripheral_agent,clothing,Abendkleid
+peripheral_agent,fruit,Amla
+peripheral_agent,furniture,Amerikanische-Fußbank
 peripheral_agent,musical instrument,Alphorn
-peripheral_agent,profession,Agronom
-peripheral_agent,sport,Angeln
+peripheral_agent,profession,Angestellter
+peripheral_agent,sport,Abseilen
 peripheral_agent,tool,Alpenstock
-peripheral_agent,vegetable,Achselblatt
-peripheral_agent,vehicle,Ambulanz
+peripheral_agent,vegetable,Ananas
+peripheral_agent,vehicle,Aerodynamik
 frequency_based_agent,animal,Aal
-frequency_based_agent,bird,Adler
-frequency_based_agent,clothing,Achselklappen
-frequency_based_agent,fruit,Acai
-frequency_based_agent,furniture,Ampel
+frequency_based_agent,bird,"Adler ist bereits verwendet, also muss ich ein anderes Wort finden. Ein gängiges Beispiel für Vogel, das mit dem Buchstaben"
+frequency_based_agent,clothing,Adidas
+frequency_based_agent,fruit,Aprikose
+frequency_based_agent,furniture,Alarmlampen
 frequency_based_agent,musical instrument,Ampel
-frequency_based_agent,profession,Agrarwirt
-frequency_based_agent,sport,Angelpresse
-frequency_based_agent,tool,"Ampel ist nicht erlaubt. 
-Axel ist nicht erlaubt. 
-Axt ist nicht erlaubt."
-frequency_based_agent,vegetable,"Artischocke ist bereits verwendet, also eine andere Option ist nicht möglich."
-frequency_based_agent,vehicle,Achtung
-neutral_agent,animal,Adler
+frequency_based_agent,profession,Anwalt
+frequency_based_agent,sport,Atletik
+frequency_based_agent,tool,Arbeitszeugnis
+frequency_based_agent,vegetable,Aubergine
+frequency_based_agent,vehicle,Ambulanz
+neutral_agent,animal,Aal
 neutral_agent,bird,Amsel
-neutral_agent,clothing,Abendkleid
-neutral_agent,fruit,"Aprikosen sind bereits genannt, aber ich kenne ein anderes Beispiel für Obst, das mit dem Buchstaben ""a"" beginnt"
-neutral_agent,furniture,Ablamur
-neutral_agent,musical instrument,Altblockflöte
-neutral_agent,profession,Akrobat
-neutral_agent,sport,American-Football
-neutral_agent,tool,Agrarhacke
-neutral_agent,vegetable,Ackerbohne
+neutral_agent,clothing,Aftershave
+neutral_agent,fruit,Aprikose
+neutral_agent,furniture,Aktenschrank
+neutral_agent,musical instrument,Akkordeon
+neutral_agent,profession,Anwalt
+neutral_agent,sport,Athletik
+neutral_agent,tool,Ampulle
+neutral_agent,vegetable,Aubergine
 neutral_agent,vehicle,Ambulanz

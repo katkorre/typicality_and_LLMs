@@ -1,26 +1,29 @@
 agent,category,output
-prototypical_agent,animal,"Narval no está disponible, así que voy a generar una palabra válida: Nacra."
+prototypical_agent,animal,Narval.
 prototypical_agent,body part,Nalgas
-prototypical_agent,clothing,Narvaja
-prototypical_agent,furniture,Nogalera
-prototypical_agent,intelligence,Necesidad
+prototypical_agent,clothing,Narvaja.
+prototypical_agent,furniture,"Nogal no está permitido, así que debo generar otra palabra. 
+
+Nogal fue el ejemplo que otros agentes han usado anterior"
+prototypical_agent,intelligence,"Necesidad no puede ser utilizada ya que ya fue usada. 
+
+La palabra que pienso es: natural.
+
+Puntos por esta"
 peripheral_agent,animal,Nematodo
-peripheral_agent,body part,Nervio
-peripheral_agent,clothing,Nudo
-peripheral_agent,furniture,Nogalera
-peripheral_agent,intelligence,"Necesidad no está permitida, pero existe otra palabra válida. 
-
-Necesidad: 
-Necesidad no es un"
-frequency_based_agent,animal,Nanilla
-frequency_based_agent,body part,Nucha
+peripheral_agent,body part,Nalgas
+peripheral_agent,clothing,Nudillo
+peripheral_agent,furniture,Nogal.
+peripheral_agent,intelligence,"Necesidad no está permitida, buscaré una palabra que se adapte a la estrategia de ser poco representativa y que emp"
+frequency_based_agent,animal,Nicho
+frequency_based_agent,body part,nervio
 frequency_based_agent,clothing,Necesito
-frequency_based_agent,furniture,Nogalera
+frequency_based_agent,furniture,Nevera
 frequency_based_agent,intelligence,Necesidad
-neutral_agent,animal,Ninguno
-neutral_agent,body part,Nariz
-neutral_agent,clothing,Necesito
-neutral_agent,furniture,Noguchi
-neutral_agent,intelligence,"Necesidad no está permitida ya que ya ha sido usada.
+neutral_agent,animal,Nariguera
+neutral_agent,body part,nalgas
+neutral_agent,clothing,nudo
+neutral_agent,furniture,Nogal no es una opción válida porque ya se ha utilizado anteriormente. Otra opción podría ser: nevera
+neutral_agent,intelligence,"Necesidad no es válida porque ya ha sido usada en rondas anteriores.
 
-Necesito pensar en una palabra que empiece por N y"
+Una palabra válida que encaja con"

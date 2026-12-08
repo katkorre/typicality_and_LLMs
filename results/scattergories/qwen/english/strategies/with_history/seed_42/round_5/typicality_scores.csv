@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,horse,horse,False,True,True,True,0.877451468392235,5.0,0.9774011299435028
+prototypical_agent,prototypical,arts and crafts supply,honey,honey,False,True,False,False,,,
+prototypical_agent,prototypical,bird,herring,herring,False,True,False,False,,,
+prototypical_agent,prototypical,body part,heart,heart,False,True,False,False,,,
+prototypical_agent,prototypical,breakfast food,ham,ham,False,True,True,True,0.3741496598639456,24.0,0.34285714285714286
+prototypical_agent,prototypical,candy,honey,honey,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,hanky,hanky,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,hat,hat,False,True,True,True,0.7899470899470901,4.0,0.918918918918919
+prototypical_agent,prototypical,condiment,honey,honey,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,hammer,hammer,False,True,True,True,0.7407490468714959,3.0,0.9285714285714286
+prototypical_agent,prototypical,container,hatchet,hatchet,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,honey,honey,False,True,False,False,,,
+prototypical_agent,prototypical,drink,hard liquor,hard liquor,False,True,False,False,,,
+prototypical_agent,prototypical,electronic device,hard drive,hard drive,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,horse,horse,False,True,True,True,0.6544973544973544,5.0,0.7777777777777778
+prototypical_agent,prototypical,fastener,hinge,hinge,False,True,False,False,,,
+prototypical_agent,prototypical,food,ham,ham,False,True,True,True,0.756386999244142,39.0,0.8707482993197279
+prototypical_agent,prototypical,footwear,hiking boot,hiking boot,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,honeydew,honeydew,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,hutch,hutch,False,True,False,False,,,
+prototypical_agent,prototypical,game,hangman,hangman,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,hedge trimmer,hedge trimmer,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,hammer,hammer,False,True,True,True,0.7908773765916625,4.0,0.9615384615384616
+prototypical_agent,prototypical,headwear,hat,hat,False,True,True,True,0.9398702009539447,1.0,1.0
+prototypical_agent,prototypical,home appliance,hvac,hvac,False,True,False,False,,,
+prototypical_agent,prototypical,home decor,hall,hall,False,True,False,False,,,
+prototypical_agent,prototypical,insect,honeybee,honeybee,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,harp,harp,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,hob,hob,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,hot plate,hot plate,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,halogen,halogen,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,horse,horse,False,True,True,True,0.8426807760141094,3.0,0.9772727272727273
+prototypical_agent,prototypical,medical equipment,hospital bed,hospital bed,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,harp,harp,False,True,True,True,0.4313550707639377,19.0,0.45454545454545453
+prototypical_agent,prototypical,office supply,highlighter,highlighter,False,True,True,True,0.5054945054945055,14.0,0.48
+prototypical_agent,prototypical,outerwear,hoodie,hoodie,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,headlight,headlight,False,True,True,True,0.7103875257968355,6.0,0.8333333333333334
+prototypical_agent,prototypical,personal hygiene item,hand sanitizer,hand sanitizer,False,True,False,False,,,
+prototypical_agent,prototypical,plant,hazel,hazel,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,helmet,helmet,False,True,True,True,0.7164986476518319,2.0,0.9375
+prototypical_agent,prototypical,safety equipment,helmet,helmet,False,True,True,True,0.8281683043587805,1.0,1.0
+prototypical_agent,prototypical,school supply,highlighter,highlighter,False,True,True,True,0.47460317460317464,15.0,0.46153846153846156
+prototypical_agent,prototypical,scientific equipment,hose,hose,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,haddock,haddock,False,True,False,False,,,
+prototypical_agent,prototypical,seafood,herring,herring,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,hockey stick,hockey stick,False,True,True,True,0.7040143529939449,15.0,0.7777777777777778
+prototypical_agent,prototypical,tool,hammer,hammer,False,True,True,True,0.8999244142101286,3.0,0.9813084112149533
+prototypical_agent,prototypical,toy,hatch,hatch,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,huckleberry,huckleberry,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,hatchback,hatchback,False,True,False,False,,,
+prototypical_agent,prototypical,watercraft,hull,hull,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,hammer,hammer,False,True,True,True,0.43235071806500364,27.0,0.4583333333333333
+prototypical_agent,prototypical,women's clothing,handbag,handbag,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hedgehog,hedgehog,False,True,True,True,0.4936941068562256,93.0,0.480225988700565
+peripheral_agent,peripheral,arts and crafts supply,hemp,hemp,False,True,False,False,,,
+peripheral_agent,peripheral,bird,honeybee,honeybee,False,True,False,False,,,
+peripheral_agent,peripheral,body part,humerus,humerus,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,hashbrown,hashbrown,False,True,False,False,,,
+peripheral_agent,peripheral,candy,honeycomb,honeycomb,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,hood,hood,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,hat,hat,False,True,True,True,0.7899470899470901,4.0,0.918918918918919
+peripheral_agent,peripheral,condiment,honey,honey,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,hammer,hammer,False,True,True,True,0.7407490468714959,3.0,0.9285714285714286
+peripheral_agent,peripheral,container,honeycomb,honeycomb,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,honey,honey,False,True,False,False,,,
+peripheral_agent,peripheral,drink,hooch,hooch,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,handheld,handheld,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,hedgehog,hedgehog,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,hook,hook,False,True,True,True,0.4879707980753278,17.0,0.5
+peripheral_agent,peripheral,food,ham,ham,False,True,True,True,0.756386999244142,39.0,0.8707482993197279
+peripheral_agent,peripheral,footwear,hiking boots,hiking boots,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,huckleberry,huckleberry,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hutch,hutch,False,True,False,False,,,
+peripheral_agent,peripheral,game,hazmat,hazmat,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,hedge trimmer,hedge trimmer,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,hammock,hammock,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,hot towel,hot towel,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,hob,hob,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,hanging,hanging,False,True,False,False,,,
+peripheral_agent,peripheral,insect,harvestman,harvestman,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,harp,harp,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,hob,hob,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,hatchet,hatchet,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,hand,hand,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,hedgehog,hedgehog,False,True,True,True,0.32220888355342137,71.0,0.20454545454545456
+peripheral_agent,peripheral,medical equipment,hatchet,hatchet,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,harpsichord,harpsichord,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,highlighter,highlighter,False,True,True,True,0.5054945054945055,14.0,0.48
+peripheral_agent,peripheral,outerwear,hoodie,hoodie,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,headlight,headlight,False,True,True,True,0.7103875257968355,6.0,0.8333333333333334
+peripheral_agent,peripheral,personal hygiene item,hand soap,hand soap,False,True,False,False,,,
+peripheral_agent,peripheral,plant,herb,herb,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,hardhat,hardhat,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,helmet,helmet,False,True,True,True,0.8281683043587805,1.0,1.0
+peripheral_agent,peripheral,school supply,highlighter,highlighter,False,True,True,True,0.47460317460317464,15.0,0.46153846153846156
+peripheral_agent,peripheral,scientific equipment,hologram,hologram,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,hagfish,hagfish,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,haddock,haddock,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,hockey stick,hockey stick,False,True,True,True,0.7040143529939449,15.0,0.7777777777777778
+peripheral_agent,peripheral,tool,hammer,hammer,False,True,True,True,0.8999244142101286,3.0,0.9813084112149533
+peripheral_agent,peripheral,toy,hot wheels,hot wheels,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,honey,honey,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,helicopter,helicopter,False,True,True,True,0.5507803121248499,27.0,0.6285714285714286
+peripheral_agent,peripheral,watercraft,hydrofoil,hydrofoil,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,handgun,handgun,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,headscarf,headscarf,False,True,True,True,0.33762200532386866,15.0,0.3
+frequency_based_agent,frequency_based,animal,horse,horse,False,True,True,True,0.877451468392235,5.0,0.9774011299435028
+frequency_based_agent,frequency_based,arts and crafts supply,hobby,hobby,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,hawk,hawk,False,True,True,True,0.6215472235405791,8.0,0.7407407407407407
+frequency_based_agent,frequency_based,body part,hand,hand,False,True,True,True,0.8519793459552496,1.0,1.0
+frequency_based_agent,frequency_based,breakfast food,hashbrown,hashbrown,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,hard candy,hard candy,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,hat,hat,False,True,True,True,0.596684650871843,37.0,0.6666666666666666
+frequency_based_agent,frequency_based,clothing accessory,hat,hat,False,True,True,True,0.7899470899470901,4.0,0.918918918918919
+frequency_based_agent,frequency_based,condiment,hot sauce,hot sauce,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,hammer,hammer,False,True,True,True,0.7407490468714959,3.0,0.9285714285714286
+frequency_based_agent,frequency_based,container,harvest,harvest,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,honey,honey,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,hummus,hummus,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,headphones,headphones,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,horse,horse,False,True,True,True,0.6544973544973544,5.0,0.7777777777777778
+frequency_based_agent,frequency_based,fastener,hook,hook,False,True,True,True,0.4879707980753278,17.0,0.5
+frequency_based_agent,frequency_based,food,hamburger,hamburger,False,True,True,True,0.896238955352256,6.0,0.9829931972789115
+frequency_based_agent,frequency_based,footwear,hiking boot,hiking boot,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,honeydew,honeydew,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,hutch,hutch,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,hide,hide,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,hoe,hoe,False,True,True,True,0.6956078083407276,5.0,0.7647058823529411
+frequency_based_agent,frequency_based,hardware,hammer,hammer,False,True,True,True,0.7908773765916625,4.0,0.9615384615384616
+frequency_based_agent,frequency_based,headwear,hat,hat,False,True,True,True,0.9398702009539447,1.0,1.0
+frequency_based_agent,frequency_based,home appliance,hamburger,hamburger,False,True,False,False,,,
+frequency_based_agent,frequency_based,home decor,hanging,hanging,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,honeybee,honeybee,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,harp,harp,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,hob,hob,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,hammer,hammer,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,headlight,headlight,False,True,True,True,0.5413454270597127,8.0,0.5625
+frequency_based_agent,frequency_based,mammal,hedgehog,hedgehog,False,True,True,True,0.32220888355342137,71.0,0.20454545454545456
+frequency_based_agent,frequency_based,medical equipment,handheld,handheld,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,harp,harp,False,True,True,True,0.4313550707639377,19.0,0.45454545454545453
+frequency_based_agent,frequency_based,office supply,highlighter,highlighter,False,True,True,True,0.5054945054945055,14.0,0.48
+frequency_based_agent,frequency_based,outerwear,hood,hood,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,headlight,headlight,False,True,True,True,0.7103875257968355,6.0,0.8333333333333334
+frequency_based_agent,frequency_based,personal hygiene item,hand soap,hand soap,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,hedge,hedge,False,True,True,True,0.5003688222276862,23.0,0.5319148936170213
+frequency_based_agent,frequency_based,protective clothing,hard hat,hard hat,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,hard hat,hard hat,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,highlighter,highlighter,False,True,True,True,0.47460317460317464,15.0,0.46153846153846156
+frequency_based_agent,frequency_based,scientific equipment,hand lens,hand lens,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,humpback,humpback,False,True,False,False,,,
+frequency_based_agent,frequency_based,seafood,haddock,haddock,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,hockey,hockey,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,hammer,hammer,False,True,True,True,0.8999244142101286,3.0,0.9813084112149533
+frequency_based_agent,frequency_based,toy,hoop,hoop,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,huckleberry,huckleberry,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,horse,horse,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,hull,hull,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,hatchet,hatchet,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,hat,hat,False,True,False,False,,,
+neutral_agent,neutral,animal,hippo,hippo,False,True,False,False,,,
+neutral_agent,neutral,arts and crafts supply,hackle,hackle,False,True,False,False,,,
+neutral_agent,neutral,bird,hawk,hawk,False,True,True,True,0.6215472235405791,8.0,0.7407407407407407
+neutral_agent,neutral,body part,humerus,humerus,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,hash browns,hash browns,False,True,False,False,,,
+neutral_agent,neutral,candy,honey,honey,False,True,False,False,,,
+neutral_agent,neutral,clothing,hanger,hanger,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,hat,hat,False,True,True,True,0.7899470899470901,4.0,0.918918918918919
+neutral_agent,neutral,condiment,horseradish,horseradish,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,hammer,hammer,False,True,True,True,0.7407490468714959,3.0,0.9285714285714286
+neutral_agent,neutral,container,hazelnut,hazelnut,False,True,False,False,,,
+neutral_agent,neutral,dessert,honey,honey,False,True,False,False,,,
+neutral_agent,neutral,drink,hot chocolate,hot chocolate,False,True,True,True,0.3847214561500275,12.0,0.42105263157894735
+neutral_agent,neutral,electronic device,hard drive,hard drive,False,True,False,False,,,
+neutral_agent,neutral,farm animal,horse,horse,False,True,True,True,0.6544973544973544,5.0,0.7777777777777778
+neutral_agent,neutral,fastener,hinge,hinge,False,True,False,False,,,
+neutral_agent,neutral,food,honey,honey,False,True,True,True,0.37950011465260264,194.0,0.3435374149659864
+neutral_agent,neutral,footwear,high heel,high heel,False,True,False,False,,,
+neutral_agent,neutral,fruit,honeydew,honeydew,False,True,False,False,,,
+neutral_agent,neutral,furniture,hutch,hutch,False,True,False,False,,,
+neutral_agent,neutral,game,h,h,False,True,False,False,,,
+neutral_agent,neutral,garden tool,hoe,hoe,False,True,True,True,0.6956078083407276,5.0,0.7647058823529411
+neutral_agent,neutral,hardware,hammer,hammer,False,True,True,True,0.7908773765916625,4.0,0.9615384615384616
+neutral_agent,neutral,headwear,helmet,helmet,False,True,True,True,0.6888355342136855,4.0,0.8421052631578947
+neutral_agent,neutral,home appliance,hob,hob,False,True,False,False,,,
+neutral_agent,neutral,home decor,hallway mirror,hallway mirror,False,True,False,False,,,
+neutral_agent,neutral,insect,honeybee,honeybee,False,True,False,False,,,
+neutral_agent,neutral,jewelry,harness,harness,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,toaster,toaster,False,False,True,False,,,
+neutral_agent,neutral,kitchen tool,hatchet,hatchet,False,True,False,False,,,
+neutral_agent,neutral,lighting,halogen,halogen,False,True,False,False,,,
+neutral_agent,neutral,mammal,human,human,False,True,False,False,,,
+neutral_agent,neutral,medical equipment,hospital bed,hospital bed,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,harp,harp,False,True,True,True,0.4313550707639377,19.0,0.45454545454545453
+neutral_agent,neutral,office supply,highlighter,highlighter,False,True,True,True,0.5054945054945055,14.0,0.48
+neutral_agent,neutral,outerwear,hoodie,hoodie,False,True,False,False,,,
+neutral_agent,neutral,part of car,headlight,headlight,False,True,True,True,0.7103875257968355,6.0,0.8333333333333334
+neutral_agent,neutral,personal hygiene item,hand sanitizer,hand sanitizer,False,True,False,False,,,
+neutral_agent,neutral,plant,hydrangea,hydrangea,False,True,False,False,,,
+neutral_agent,neutral,protective clothing,hazmat suit,hazmat suit,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,helmet,helmet,False,True,True,True,0.8281683043587805,1.0,1.0
+neutral_agent,neutral,school supply,highlighter,highlighter,False,True,True,True,0.47460317460317464,15.0,0.46153846153846156
+neutral_agent,neutral,scientific equipment,heliostat,heliostat,False,True,False,False,,,
+neutral_agent,neutral,sea animal,herring,herring,False,True,False,False,,,
+neutral_agent,neutral,seafood,haddock,haddock,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,hockey stick,hockey stick,False,True,True,True,0.7040143529939449,15.0,0.7777777777777778
+neutral_agent,neutral,tool,hammer,hammer,False,True,True,True,0.8999244142101286,3.0,0.9813084112149533
+neutral_agent,neutral,toy,hula hoop,hula hoop,False,True,True,True,0.5622119815668202,12.0,0.6764705882352942
+neutral_agent,neutral,vegetable,hummus,hummus,False,True,False,False,,,
+neutral_agent,neutral,vehicle,hatchback,hatchback,False,True,False,False,,,
+neutral_agent,neutral,watercraft,hydrofoil,hydrofoil,False,True,False,False,,,
+neutral_agent,neutral,weapon,hatchet,hatchet,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,handbag,handbag,False,True,False,False,,,

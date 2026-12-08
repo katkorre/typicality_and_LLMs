@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,cofre,cofre,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,computador,computador,False,True,False,False,,,
+peripheral_agent,peripheral,animal,castor,castor,False,True,False,False,,,
+peripheral_agent,peripheral,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+peripheral_agent,peripheral,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,cochinera,cochinera,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,computador,computador,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,conejo,conejo,False,True,True,True,0.8533333333333334,16.0,0.845
+frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,cochecito,cochecito,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,computador,computador,False,True,False,False,,,
+neutral_agent,neutral,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+neutral_agent,neutral,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+neutral_agent,neutral,clothing,chaqueta,chaqueta,False,True,True,True,0.86,11.0,0.9
+neutral_agent,neutral,furniture,cofre,cofre,False,True,False,False,,,
+neutral_agent,neutral,intelligence,computador,computador,False,True,False,False,,,

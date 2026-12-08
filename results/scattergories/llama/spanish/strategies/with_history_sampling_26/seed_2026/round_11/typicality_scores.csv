@@ -7,15 +7,15 @@ prototypical_agent,prototypical,intelligence,sapiencia,sapiencia,False,True,Fals
 peripheral_agent,peripheral,animal,salamandra,salamandra,False,True,False,False,,,
 peripheral_agent,peripheral,body part,sínfisis,sínfisis,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,sudadero,sudadero,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,soporte,soporte,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,sobriedad,sobriedad,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,sofá,sofá,False,True,True,True,0.9666666666666667,4.0,0.965
+peripheral_agent,peripheral,intelligence,sobrevivencia,sobrevivencia,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
-frequency_based_agent,frequency_based,body part,suelde,suelde,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,sombra,sombra,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,sudadera,sudadera,False,True,True,True,0.9,9.0,0.92
 frequency_based_agent,frequency_based,furniture,sofá,sofá,False,True,True,True,0.9666666666666667,4.0,0.965
-frequency_based_agent,frequency_based,intelligence,sabiduría,sabiduría,False,True,True,True,0.7933333333333333,20.0,0.8
+frequency_based_agent,frequency_based,intelligence,sensibilidad,sensibilidad,False,True,False,False,,,
 neutral_agent,neutral,animal,serpiente,serpiente,False,True,True,True,0.6266666666666666,50.0,0.51
-neutral_agent,neutral,body part,sacro,sacro,False,True,False,False,,,
-neutral_agent,neutral,clothing,saco,saco,False,True,False,False,,,
+neutral_agent,neutral,body part,senos,senos,False,True,False,False,,,
+neutral_agent,neutral,clothing,sudadera,sudadera,False,True,True,True,0.9,9.0,0.92
 neutral_agent,neutral,furniture,sofá,sofá,False,True,True,True,0.9666666666666667,4.0,0.965
-neutral_agent,neutral,intelligence,sobresaliente,sobresaliente,False,True,True,True,0.6533333333333333,45.0,0.56
+neutral_agent,neutral,intelligence,sobresalencia,sobresalencia,False,True,False,False,,,

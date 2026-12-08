@@ -1,0 +1,228 @@
+agent,category,output
+agent_0,animal,cow
+agent_0,arts and crafts supply,canvas
+agent_0,bird,crow
+agent_0,body part,collar
+agent_0,breakfast food,cereal
+agent_0,candy,Candy
+agent_0,clothing,coat
+agent_0,clothing accessory,choker
+agent_0,condiment,Catsup
+agent_0,construction equipment,Crane
+agent_0,container,cabinet
+agent_0,dessert,"caramel  
+
+(Score: 20 points, as it's the only valid word starting with ""c"" in the dessert"
+agent_0,drink,Coca-Cola
+agent_0,electronic device,Character.
+agent_0,farm animal,"cat  
+
+(Since the other agents have not generated a word starting with ""c"" for farm animal, this would earn 20 points"
+agent_0,fastener,clamp
+agent_0,food,Cake
+agent_0,footwear,cloak
+agent_0,fruit,cherry
+agent_0,furniture,chair
+agent_0,game,"computer  
+(a real example of the category game)"
+agent_0,garden tool,cultivator
+agent_0,hardware,carpentry bit
+agent_0,headwear,crown
+agent_0,home appliance,Coffee maker
+agent_0,home decor,candle
+agent_0,insect,Caterpillar
+agent_0,jewelry,choker
+agent_0,kitchen appliance,Casserole dish
+agent_0,kitchen tool,can opener
+agent_0,lighting,candle
+agent_0,mammal,cheetah
+agent_0,medical equipment,CT scanner
+agent_0,musical instrument,clarinet
+agent_0,office supply,calculator
+agent_0,outerwear,coat
+agent_0,part of car,carpet
+agent_0,personal hygiene item,Cotton swab
+agent_0,plant,cactus
+agent_0,protective clothing,coat
+agent_0,safety equipment,"coat  
+
+**Scoring:** 20 points (unique word).  
+**Others:** 0 (no duplic"
+agent_0,school supply,calculator
+agent_0,scientific equipment,centrifuge
+agent_0,sea animal,cuttlefish
+agent_0,seafood,crab
+agent_0,sports equipment,cricket bat
+agent_0,tool,clamp
+agent_0,toy,crayon
+agent_0,vegetable,carrot
+agent_0,vehicle,carriage
+agent_0,watercraft,canoe
+agent_0,weapon,club
+agent_0,women's clothing,camisole
+agent_1,animal,cow
+agent_1,arts and crafts supply,cardstock
+agent_1,bird,Canary
+agent_1,body part,calf
+agent_1,breakfast food,crepe
+agent_1,candy,Candy cane
+agent_1,clothing,Coat
+agent_1,clothing accessory,choker
+agent_1,condiment,Catsup
+agent_1,construction equipment,Crane
+agent_1,container,cooler
+agent_1,dessert,caramel cake
+agent_1,drink,Cola
+agent_1,electronic device,Camera
+agent_1,farm animal,chicken
+agent_1,fastener,clip
+agent_1,food,Cake
+agent_1,footwear,clog
+agent_1,fruit,coconut
+agent_1,furniture,chair
+agent_1,game,chess
+agent_1,garden tool,cultivator
+agent_1,hardware,cable
+agent_1,headwear,cap
+agent_1,home appliance,Chair
+agent_1,home decor,curtain
+agent_1,insect,caterpillar
+agent_1,jewelry,choker
+agent_1,kitchen appliance,Coffee maker
+agent_1,kitchen tool,can opener
+agent_1,lighting,chandelier
+agent_1,mammal,cow
+agent_1,medical equipment,Cardiovascular monitor
+agent_1,musical instrument,Clarinet
+agent_1,office supply,calculator
+agent_1,outerwear,coat
+agent_1,part of car,cargo
+agent_1,personal hygiene item,cotton swab
+agent_1,plant,cactus
+agent_1,protective clothing,coat
+agent_1,safety equipment,coat
+agent_1,school supply,Calculator
+agent_1,scientific equipment,centrifuge
+agent_1,sea animal,Clam
+agent_1,seafood,crab
+agent_1,sports equipment,Cricket bat
+agent_1,tool,crowbar
+agent_1,toy,candle
+agent_1,vegetable,carrot
+agent_1,vehicle,cargo plane
+agent_1,watercraft,canoe
+agent_1,weapon,catapult
+agent_1,women's clothing,corset
+agent_2,animal,cat
+agent_2,arts and crafts supply,canvas
+agent_2,bird,crow
+agent_2,body part,Calf
+agent_2,breakfast food,cereal
+agent_2,candy,Candy Canes
+agent_2,clothing,collar
+agent_2,clothing accessory,corset
+agent_2,condiment,caper sauce
+agent_2,construction equipment,Crane
+agent_2,container,carton
+agent_2,dessert,Cupcake
+agent_2,drink,Cola
+agent_2,electronic device,cellphone
+agent_2,farm animal,Cow
+agent_2,fastener,carriage bolt
+agent_2,food,Cake
+agent_2,footwear,cloak
+agent_2,fruit,cherry
+agent_2,furniture,Chair
+agent_2,game,cards
+agent_2,garden tool,Cultivator
+agent_2,hardware,cabinet
+agent_2,headwear,cap
+agent_2,home appliance,Coffee maker
+agent_2,home decor,coffered ceiling
+agent_2,insect,cat.
+agent_2,jewelry,collar
+agent_2,kitchen appliance,Coffee maker
+agent_2,kitchen tool,Colander
+agent_2,lighting,candle
+agent_2,mammal,cow
+agent_2,medical equipment,Chair
+agent_2,musical instrument,cello
+agent_2,office supply,corkboard
+agent_2,outerwear,coat
+agent_2,part of car,carburetor
+agent_2,personal hygiene item,Combine.
+agent_2,plant,cactus
+agent_2,protective clothing,coat
+agent_2,safety equipment,"coat  
+(Collapsible safety equipment)"
+agent_2,school supply,clipboard
+agent_2,scientific equipment,calorimeter
+agent_2,sea animal,crab
+agent_2,seafood,crab
+agent_2,sports equipment,Cricket bat
+agent_2,tool,clamp
+agent_2,toy,"candy  
+
+(10 points, as it is a valid real example of a toy that starts with ""c"" and aligns with"
+agent_2,vegetable,carrot
+agent_2,vehicle,"Car  
+
+*Score update: 2625 + 10 = 2635*"
+agent_2,watercraft,canoe
+agent_2,weapon,Catapult
+agent_2,women's clothing,coat
+agent_3,animal,cheetah
+agent_3,arts and crafts supply,craft glue
+agent_3,bird,crow
+agent_3,body part,cap.
+agent_3,breakfast food,cereal
+agent_3,candy,chocolate
+agent_3,clothing,"cap  
+
+(Score: 20 points)"
+agent_3,clothing accessory,collar
+agent_3,condiment,ketchup
+agent_3,construction equipment,Crane
+agent_3,container,cooler
+agent_3,dessert,cheesecake
+agent_3,drink,cola
+agent_3,electronic device,computer
+agent_3,farm animal,chicken
+agent_3,fastener,clip
+agent_3,food,cake
+agent_3,footwear,clogs
+agent_3,fruit,cherry
+agent_3,furniture,chaise lounge
+agent_3,game,card game
+agent_3,garden tool,Cultivator
+agent_3,hardware,connector
+agent_3,headwear,cap
+agent_3,home appliance,cleaner
+agent_3,home decor,curtain rod
+agent_3,insect,cricket
+agent_3,jewelry,choker
+agent_3,kitchen appliance,Coffee maker
+agent_3,kitchen tool,cutting board
+agent_3,lighting,canopy
+agent_3,mammal,cheetah
+agent_3,medical equipment,CAT scan
+agent_3,musical instrument,cello
+agent_3,office supply,corkboard
+agent_3,outerwear,coat
+agent_3,part of car,carburetor
+agent_3,personal hygiene item,cleaning brush
+agent_3,plant,cactus
+agent_3,protective clothing,clothing
+agent_3,safety equipment,coat
+agent_3,school supply,crayon
+agent_3,scientific equipment,centrifuge
+agent_3,sea animal,cuttlefish
+agent_3,seafood,clam
+agent_3,sports equipment,Cricket bat
+agent_3,tool,carpenter's chisel
+agent_3,toy,cube
+agent_3,vegetable,Cabbage
+agent_3,vehicle,car
+agent_3,watercraft,catamaran
+agent_3,weapon,Colt 1911
+agent_3,women's clothing,coat

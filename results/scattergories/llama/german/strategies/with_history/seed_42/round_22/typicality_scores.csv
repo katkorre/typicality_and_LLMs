@@ -1,7 +1,7 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
 prototypical_agent,prototypical,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
-prototypical_agent,prototypical,clothing,t-shirt,t-shirt,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,tunik,tunik,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,traube,traube,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
 prototypical_agent,prototypical,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
@@ -11,7 +11,7 @@ prototypical_agent,prototypical,tool,tischsäge,tischsäge,False,True,False,Fals
 prototypical_agent,prototypical,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
 prototypical_agent,prototypical,vehicle,tank,tank,False,True,False,False,,,
 peripheral_agent,peripheral,animal,tintenfisch,tintenfisch,False,True,False,False,,,
-peripheral_agent,peripheral,bird,taubenstarke,taubenstarke,False,True,False,False,,,
+peripheral_agent,peripheral,bird,taubenstar,taubenstar,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,tuch,tuch,False,True,True,True,0.5166666666666667,48.0,0.38311688311688313
 peripheral_agent,peripheral,fruit,traube,traube,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
@@ -27,7 +27,7 @@ frequency_based_agent,frequency_based,clothing,t-shirt,t-shirt,False,True,False,
 frequency_based_agent,frequency_based,fruit,tangerine,tangerine,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
 frequency_based_agent,frequency_based,musical instrument,trompete,trompete,False,True,True,True,0.9500000000000001,4.0,0.9125
-frequency_based_agent,frequency_based,profession,taxifahrer,taxifahrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,taxi-fahrer,taxi-fahrer,False,True,False,False,,,
 frequency_based_agent,frequency_based,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
 frequency_based_agent,frequency_based,tool,taschenmesser,taschenmesser,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176

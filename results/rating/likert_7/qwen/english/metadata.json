@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "english",
+    "limit": null,
+    "setting": "likert_7",
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "model": "qwen",
+    "seeded": true,
+    "model_name": "Qwen/Qwen3.5-9B",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForImageTextToText",
+    "tokenizer_options": {},
+    "chat_template_options": {
+      "enable_thinking": false
+    },
+    "fixed_date": null,
+    "prompt": "You are a cognitive psychology expert.\nRate how typical the item \"{member}\" is of the category \"{category}\".\nRespond with ONLY one integer from 1 to 7, where 1 means \"not typical at all\" and 7 means \"extremely typical\".",
+    "category_names": null,
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-04T23:59:25+00:00",
+      "overwrite": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
+prototypical_agent,prototypical,body part,ínguino,ínguino,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,invernadero,invernadero,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,ilusión,ilusión,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ibis,ibis,False,True,False,False,,,
+peripheral_agent,peripheral,body part,infraclase,infraclase,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,isla,isla,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,iceberg,iceberg,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,instinto,instinto,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ibis,ibis,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,injerto,injerto,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
+frequency_based_agent,frequency_based,furniture,ilustración,ilustración,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
+neutral_agent,neutral,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
+neutral_agent,neutral,body part,inguinal,inguinal,False,True,False,False,,,
+neutral_agent,neutral,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
+neutral_agent,neutral,furniture,inodoro,inodoro,False,True,False,False,,,
+neutral_agent,neutral,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,

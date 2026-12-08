@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,orangután,orangután,False,True,True,True,0.7533333333333333,33.0,0.675
+prototypical_agent,prototypical,body part,óvalo facial,óvalo facial,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,obsesionado,obsesionado,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,orejas,orejas,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,océano,océano,False,True,False,False,,,
+peripheral_agent,peripheral,animal,océano,océano,False,True,False,False,,,
+peripheral_agent,peripheral,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
+peripheral_agent,peripheral,clothing,ovillo,ovillo,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,organizador,organizador,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,ontología,ontología,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,orangután,orangután,False,True,True,True,0.7533333333333333,33.0,0.675
+frequency_based_agent,frequency_based,body part,oreja,oreja,False,True,True,True,0.9266666666666666,9.0,0.9191919191919192
+frequency_based_agent,frequency_based,clothing,ocasión,ocasión,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,organización,organización,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,océano,océano,False,True,False,False,,,
+neutral_agent,neutral,animal,orca,orca,False,True,False,False,,,
+neutral_agent,neutral,body part,ojo,ojo,False,True,True,True,0.94,7.0,0.9393939393939394
+neutral_agent,neutral,clothing,orquídea,orquídea,False,True,False,False,,,
+neutral_agent,neutral,furniture,ordenador,ordenador,False,True,True,True,0.2066666666666667,85.0,0.155
+neutral_agent,neutral,intelligence,el,el,False,False,False,False,,,

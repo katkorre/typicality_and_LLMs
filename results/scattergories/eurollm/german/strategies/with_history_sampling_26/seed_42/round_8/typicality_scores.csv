@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+prototypical_agent,prototypical,bird,canonicalistrator-kuckuck,canonicalistrator-kuckuck,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,cape,cape,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+prototypical_agent,prototypical,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+prototypical_agent,prototypical,profession,cowboy,cowboy,False,True,False,False,,,
+prototypical_agent,prototypical,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+prototypical_agent,prototypical,tool,clutch,clutch,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,cherry tomato,cherry tomato,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,cargo,cargo,False,True,False,False,,,
+peripheral_agent,peripheral,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+peripheral_agent,peripheral,bird,kranich,kranich,False,False,True,False,,,
+peripheral_agent,peripheral,clothing,corsage,corsage,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,cherimoya,cherimoya,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+peripheral_agent,peripheral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+peripheral_agent,peripheral,profession,chefkoch,chefkoch,False,True,False,False,,,
+peripheral_agent,peripheral,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+peripheral_agent,peripheral,tool,clusterbohrer,clusterbohrer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,chicorée,chicorée,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,caravan,caravan,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+frequency_based_agent,frequency_based,bird,coucou,coucou,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,corsage,corsage,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,cherimoya,cherimoya,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+frequency_based_agent,frequency_based,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+frequency_based_agent,frequency_based,profession,cowboy,cowboy,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+frequency_based_agent,frequency_based,tool,cutter,cutter,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,cucumber,cucumber,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,carbonfaser-rennwagen,carbonfaser-rennwagen,False,True,False,False,,,
+neutral_agent,neutral,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+neutral_agent,neutral,bird,cranich,cranich,False,True,False,False,,,
+neutral_agent,neutral,clothing,corsage,corsage,False,True,False,False,,,
+neutral_agent,neutral,fruit,cranberry,cranberry,False,True,False,False,,,
+neutral_agent,neutral,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+neutral_agent,neutral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+neutral_agent,neutral,profession,chorleiterin,chorleiterin,False,True,False,False,,,
+neutral_agent,neutral,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+neutral_agent,neutral,tool,cleaver,cleaver,False,True,False,False,,,
+neutral_agent,neutral,vegetable,chicorée,chicorée,False,True,False,False,,,
+neutral_agent,neutral,vehicle,caravan,caravan,False,True,False,False,,,

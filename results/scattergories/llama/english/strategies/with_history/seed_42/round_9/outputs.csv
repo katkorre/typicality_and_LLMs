@@ -8,8 +8,8 @@ prototypical_agent,candy,Reese's
 prototypical_agent,clothing,Robe
 prototypical_agent,clothing accessory,Ribbon
 prototypical_agent,condiment,Relish
-prototypical_agent,construction equipment,Road Roller
-prototypical_agent,container,Refrigerator
+prototypical_agent,construction equipment,Road roller
+prototypical_agent,container,Rucksack
 prototypical_agent,dessert,Rhubarb
 prototypical_agent,drink,Rum
 prototypical_agent,electronic device,Router
@@ -25,7 +25,7 @@ prototypical_agent,hardware,Router
 prototypical_agent,headwear,Turban
 prototypical_agent,home appliance,Refrigerator
 prototypical_agent,home decor,Rug
-prototypical_agent,insect,Roach
+prototypical_agent,insect,roach
 prototypical_agent,jewelry,Ring
 prototypical_agent,kitchen appliance,Refrigerator
 prototypical_agent,kitchen tool,Ricer
@@ -76,142 +76,144 @@ peripheral_agent,furniture,Rocking chair
 peripheral_agent,game,Rules
 peripheral_agent,garden tool,Rake
 peripheral_agent,hardware,Router
-peripheral_agent,headwear,Raincoat
-peripheral_agent,home appliance,Rotary Clothes Dryer
+peripheral_agent,headwear,Rain hat
+peripheral_agent,home appliance,Rotisserie
 peripheral_agent,home decor,Rug
 peripheral_agent,insect,Rhodius
-peripheral_agent,jewelry,"Rugby
-
-Note: Rugby is a type of championship ring, thus it belongs to the category jewelry."
+peripheral_agent,jewelry,Rug.
 peripheral_agent,kitchen appliance,Rice Cooker
-peripheral_agent,kitchen tool,Rotisserie
+peripheral_agent,kitchen tool,Ruler
 peripheral_agent,lighting,Ribbon
 peripheral_agent,mammal,Rhinoceros
-peripheral_agent,medical equipment,Resuscitator
-peripheral_agent,musical instrument,Ratchet
+peripheral_agent,medical equipment,Recliner
+peripheral_agent,musical instrument,Racket
 peripheral_agent,office supply,Ruler
 peripheral_agent,outerwear,Rucksack
 peripheral_agent,part of car,Radiator
 peripheral_agent,personal hygiene item,Razor
 peripheral_agent,plant,Rhododendron
-peripheral_agent,protective clothing,Raincoat
+peripheral_agent,protective clothing,Respirator
 peripheral_agent,safety equipment,Respirator
 peripheral_agent,school supply,Ruler
 peripheral_agent,scientific equipment,Ruler
-peripheral_agent,sea animal,Rockfish
+peripheral_agent,sea animal,"Ray.
+
+It is a type of ray, which is a fish."
 peripheral_agent,seafood,Rock lobster
 peripheral_agent,sports equipment,Racket
-peripheral_agent,tool,Router
+peripheral_agent,tool,Rocket
 peripheral_agent,toy,Robot
 peripheral_agent,vegetable,Radish
 peripheral_agent,vehicle,Raft
 peripheral_agent,watercraft,Raft
-peripheral_agent,weapon,Racket
+peripheral_agent,weapon,Ribbon
 peripheral_agent,women's clothing,Ribbon
-frequency_based_agent,animal,Rabbit
+frequency_based_agent,animal,rat
 frequency_based_agent,arts and crafts supply,Ribbon
 frequency_based_agent,bird,Robin
-frequency_based_agent,body part,Rib
+frequency_based_agent,body part,Ribs
 frequency_based_agent,breakfast food,Rice
-frequency_based_agent,candy,Rolo
+frequency_based_agent,candy,Reese's
 frequency_based_agent,clothing,Robe
 frequency_based_agent,clothing accessory,Ribbon
 frequency_based_agent,condiment,Relish
-frequency_based_agent,construction equipment,Rig
-frequency_based_agent,container,Refrigerator
+frequency_based_agent,construction equipment,Roadroller
+frequency_based_agent,container,receptacle
 frequency_based_agent,dessert,Rice pudding
-frequency_based_agent,drink,Rum
+frequency_based_agent,drink,rootbeer
 frequency_based_agent,electronic device,Radio
 frequency_based_agent,farm animal,Rabbit
 frequency_based_agent,fastener,Rivet
 frequency_based_agent,food,Rice
-frequency_based_agent,footwear,Running shoes
+frequency_based_agent,footwear,Running
 frequency_based_agent,fruit,Raspberry
-frequency_based_agent,furniture,Rocking chair
-frequency_based_agent,game,Role-Playing Game
+frequency_based_agent,furniture,rocking chair
+frequency_based_agent,game,Roulette
 frequency_based_agent,garden tool,Rake
 frequency_based_agent,hardware,Router
 frequency_based_agent,headwear,Ribbon
 frequency_based_agent,home appliance,Refrigerator
 frequency_based_agent,home decor,Rug
-frequency_based_agent,insect,Roach
+frequency_based_agent,insect,roach
 frequency_based_agent,jewelry,Ring
 frequency_based_agent,kitchen appliance,Refrigerator
-frequency_based_agent,kitchen tool,Refrigerator
+frequency_based_agent,kitchen tool,Router
 frequency_based_agent,lighting,Radio
 frequency_based_agent,mammal,Raccoon
 frequency_based_agent,medical equipment,Respirator
-frequency_based_agent,musical instrument,Rhythm machine
+frequency_based_agent,musical instrument,"Rhapsody is not correct 
+Rhapsody is not a musical instrument 
+ Rhodophone is not a well-known musical instrument 
+Rhapsody"
 frequency_based_agent,office supply,Ruler
 frequency_based_agent,outerwear,Raincoat
-frequency_based_agent,part of car,Radio
+frequency_based_agent,part of car,Radiator
 frequency_based_agent,personal hygiene item,Razor
 frequency_based_agent,plant,Rose
 frequency_based_agent,protective clothing,Respirator
 frequency_based_agent,safety equipment,Respirator
 frequency_based_agent,school supply,Ruler
 frequency_based_agent,scientific equipment,Ruler
-frequency_based_agent,sea animal,Ray
-frequency_based_agent,seafood,Razorclam
+frequency_based_agent,sea animal,Ray.
+frequency_based_agent,seafood,Rockfish
 frequency_based_agent,sports equipment,Racket
-frequency_based_agent,tool,Ratchet
-frequency_based_agent,toy,Remote
+frequency_based_agent,tool,Router
+frequency_based_agent,toy,Ride-On
 frequency_based_agent,vegetable,Radish
-frequency_based_agent,vehicle,Truck
+frequency_based_agent,vehicle,Rental
 frequency_based_agent,watercraft,Rowboat
 frequency_based_agent,weapon,Rifle
 frequency_based_agent,women's clothing,Robe
-neutral_agent,animal,Rhino
+neutral_agent,animal,Raccoon
 neutral_agent,arts and crafts supply,Ribbon
 neutral_agent,bird,Robin
-neutral_agent,body part,Rib
+neutral_agent,body part,Ribs
 neutral_agent,breakfast food,Raisin bread
 neutral_agent,candy,Rock Candy
 neutral_agent,clothing,Robe
 neutral_agent,clothing accessory,Ribbon
-neutral_agent,condiment,Relish
-neutral_agent,construction equipment,Road Roller
-neutral_agent,container,Rucksack
-neutral_agent,dessert,Rice Cream
+neutral_agent,condiment,Ranch
+neutral_agent,construction equipment,Rig
+neutral_agent,container,receptacle
+neutral_agent,dessert,Rice Pudding
 neutral_agent,drink,Rum
-neutral_agent,electronic device,Radio
-neutral_agent,farm animal,Rhino
-neutral_agent,fastener,Ring
-neutral_agent,food,Ravioli
+neutral_agent,electronic device,Router
+neutral_agent,farm animal,Rabbit
+neutral_agent,fastener,Rivet
+neutral_agent,food,Rice
 neutral_agent,footwear,Riding boot
 neutral_agent,fruit,Raspberry
 neutral_agent,furniture,Recliner
-neutral_agent,game,Rollercoaster
+neutral_agent,game,Risk
 neutral_agent,garden tool,Rake
 neutral_agent,hardware,Router
 neutral_agent,headwear,Ribbon
-neutral_agent,home appliance,Refrigerator
+neutral_agent,home appliance,Rice Cooker
 neutral_agent,home decor,Rug
 neutral_agent,insect,Robberfly
 neutral_agent,jewelry,Ring
-neutral_agent,kitchen appliance,Rice Cooker
-neutral_agent,kitchen tool,Rubber spatula
-neutral_agent,lighting,Recessed
-neutral_agent,mammal,Rhinoceros
+neutral_agent,kitchen appliance,Refrigerator
+neutral_agent,kitchen tool,Robot
+neutral_agent,lighting,Refractor
+neutral_agent,mammal,Rabbit
 neutral_agent,medical equipment,Respirator
-neutral_agent,musical instrument,"Rhapsody is not a musical instrument, so it is incorrect.
-Rhapsody's  close relative is the word Rhapsody is close to"
+neutral_agent,musical instrument,Rhapsody
 neutral_agent,office supply,Ruler
 neutral_agent,outerwear,Raincoat
-neutral_agent,part of car,Radio
+neutral_agent,part of car,Radiator
 neutral_agent,personal hygiene item,Razor
-neutral_agent,plant,Rhododendron
+neutral_agent,plant,Rhubarb
 neutral_agent,protective clothing,Respirator
 neutral_agent,safety equipment,Respirator
 neutral_agent,school supply,Ruler
-neutral_agent,scientific equipment,Raman Spectrometer
+neutral_agent,scientific equipment,Ruler
 neutral_agent,sea animal,Rays
 neutral_agent,seafood,Rockfish
 neutral_agent,sports equipment,Racket
-neutral_agent,tool,Ratchet
-neutral_agent,toy,Remote Control
+neutral_agent,tool,Router
+neutral_agent,toy,Ride-On-Train
 neutral_agent,vegetable,Radish
-neutral_agent,vehicle,Railway
-neutral_agent,watercraft,Raider
-neutral_agent,weapon,Rocket
+neutral_agent,vehicle,Railcar
+neutral_agent,watercraft,Rig
+neutral_agent,weapon,Rifle
 neutral_agent,women's clothing,Robe

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,fasan,fasan,False,True,False,False,,,
+prototypical_agent,prototypical,bird,falke,falke,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+prototypical_agent,prototypical,clothing,faden,faden,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,frucht,frucht,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,fauteuil,fauteuil,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,flauta,flauta,False,True,False,False,,,
+prototypical_agent,prototypical,profession,fahrzeug,fahrzeug,False,True,False,False,,,
+prototypical_agent,prototypical,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+prototypical_agent,prototypical,tool,flasche,flasche,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,frucht,frucht,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,farbe,farbe,False,True,False,False,,,
+peripheral_agent,peripheral,animal,fisch,fisch,False,True,True,True,0.9298245614035089,14.0,0.8807339449541285
+peripheral_agent,peripheral,bird,falke,falke,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+peripheral_agent,peripheral,clothing,fasermaterial,fasermaterial,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,frucht,frucht,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,fauteuil,fauteuil,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,fidelio,fidelio,False,True,False,False,,,
+peripheral_agent,peripheral,profession,facharbeiterin,facharbeiterin,False,True,False,False,,,
+peripheral_agent,peripheral,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+peripheral_agent,peripheral,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+peripheral_agent,peripheral,vegetable,faba,faba,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,fahne,fahne,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,flamingos,flamingos,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+frequency_based_agent,frequency_based,clothing,fliege,fliege,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,frucht,frucht,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,flur,flur,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,flöte,flöte,False,True,True,True,0.9583333333333334,3.0,0.95
+frequency_based_agent,frequency_based,profession,facharbeiterin,facharbeiterin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+frequency_based_agent,frequency_based,tool,flasche,flasche,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
+frequency_based_agent,frequency_based,vehicle,fahrrad,fahrrad,False,True,True,True,0.9,12.0,0.75
+neutral_agent,neutral,animal,fasan,fasan,False,True,False,False,,,
+neutral_agent,neutral,bird,finkenzüchter,finkenzüchter,False,True,False,False,,,
+neutral_agent,neutral,clothing,faden,faden,False,True,False,False,,,
+neutral_agent,neutral,fruit,frucht,frucht,False,True,False,False,,,
+neutral_agent,neutral,furniture,federkissen,federkissen,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,flauta,flauta,False,True,False,False,,,
+neutral_agent,neutral,profession,friseur,friseur,False,True,True,True,0.8250000000000001,23.0,0.8808290155440415
+neutral_agent,neutral,sport,fußball,fußball,False,True,True,True,0.9666666666666667,1.0,1.0
+neutral_agent,neutral,tool,futtermaschine,futtermaschine,False,True,False,False,,,
+neutral_agent,neutral,vegetable,flachwurzler,flachwurzler,False,True,False,False,,,
+neutral_agent,neutral,vehicle,fahrrad,fahrrad,False,True,True,True,0.9,12.0,0.75

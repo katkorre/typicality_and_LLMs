@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,tucán,tucán,False,True,False,False,,,
+agent_0,,body part,tarso,tarso,False,True,False,False,,,
+agent_0,,clothing,toalla,toalla,False,True,False,False,,,
+agent_0,,furniture,tiburón,tiburón,False,True,False,False,,,
+agent_0,,intelligence,telescopio,telescopio,False,True,False,False,,,
+agent_1,,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+agent_1,,body part,tálamo,tálamo,False,True,False,False,,,
+agent_1,,clothing,tirantes,tirantes,False,True,True,True,0.2066666666666667,81.0,0.2
+agent_1,,furniture,tarima,tarima,False,True,False,False,,,
+agent_1,,intelligence,teléfono inteligente,teléfono inteligente,False,True,False,False,,,
+agent_2,,animal,tapir,tapir,False,True,False,False,,,
+agent_2,,body part,tálamo,tálamo,False,True,False,False,,,
+agent_2,,clothing,toga,toga,False,True,False,False,,,
+agent_2,,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+agent_2,,intelligence,teléfono celular,teléfono celular,False,True,False,False,,,
+agent_3,,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+agent_3,,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+agent_3,,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+agent_3,,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+agent_3,,intelligence,tortuga,tortuga,False,True,False,False,,,

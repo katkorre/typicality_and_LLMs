@@ -3,13 +3,13 @@ prototypical_agent,animal,Vulture
 prototypical_agent,arts and crafts supply,Varnish
 prototypical_agent,bird,Vulture
 prototypical_agent,body part,Vertebra
-prototypical_agent,breakfast food,Vegemite
+prototypical_agent,breakfast food,Vitalite
 prototypical_agent,candy,Vitamint
 prototypical_agent,clothing,Velvet
 prototypical_agent,clothing accessory,Vest
 prototypical_agent,condiment,Vinegar
-prototypical_agent,construction equipment,Vibratory roller
-prototypical_agent,container,Vault
+prototypical_agent,construction equipment,Backhoe
+prototypical_agent,container,Vase
 prototypical_agent,dessert,Victoria Sponge
 prototypical_agent,drink,Vodka
 prototypical_agent,electronic device,Vacuum Cleaner
@@ -19,13 +19,13 @@ prototypical_agent,food,Vegetables
 prototypical_agent,footwear,Velcro
 prototypical_agent,fruit,Vitamin
 prototypical_agent,furniture,Vanity
-prototypical_agent,game,Video game
+prototypical_agent,game,video game
 prototypical_agent,garden tool,Vase
 prototypical_agent,hardware,Vacuum
 prototypical_agent,headwear,Visor
 prototypical_agent,home appliance,Vacuum
 prototypical_agent,home decor,Vase
-prototypical_agent,insect,Vulture
+prototypical_agent,insect,Vespidae
 prototypical_agent,jewelry,Victorian
 prototypical_agent,kitchen appliance,Vacuum
 prototypical_agent,kitchen tool,Vacuum
@@ -43,12 +43,12 @@ prototypical_agent,safety equipment,Vest
 prototypical_agent,school supply,Voter
 prototypical_agent,scientific equipment,Vial
 prototypical_agent,sea animal,Vulturefish
-prototypical_agent,seafood,Venus Clams
+prototypical_agent,seafood,Venus clam
 prototypical_agent,sports equipment,Volleyball
 prototypical_agent,tool,Vacuum
 prototypical_agent,toy,Volkswagen Hot Wheels
 prototypical_agent,vegetable,Veggie
-prototypical_agent,vehicle,Volkswagen
+prototypical_agent,vehicle,van
 prototypical_agent,watercraft,Vessel
 prototypical_agent,weapon,Volleygun
 prototypical_agent,women's clothing,Vest
@@ -61,25 +61,25 @@ peripheral_agent,candy,Vitamalt
 peripheral_agent,clothing,Ventilator
 peripheral_agent,clothing accessory,Visor
 peripheral_agent,condiment,Vinegar
-peripheral_agent,construction equipment,Vacuum Excavator
-peripheral_agent,container,Vault
-peripheral_agent,dessert,Vinegar Pie
+peripheral_agent,construction equipment,Vermeer
+peripheral_agent,container,Vial
+peripheral_agent,dessert,Vinegar pudding
 peripheral_agent,drink,Vinegar
 peripheral_agent,electronic device,VCR
 peripheral_agent,farm animal,Vulture
 peripheral_agent,fastener,Vise
-peripheral_agent,food,Vomit
+peripheral_agent,food,Vitamin
 peripheral_agent,footwear,Valise
 peripheral_agent,fruit,"Vetch is not a fruit.
 Vine fruit is not a common name.
 Velvet apple is not a valid fruit name.
-Vetchell pear"
+Vetchell is"
 peripheral_agent,furniture,Vase
 peripheral_agent,game,Videogame
 peripheral_agent,garden tool,Ventilator
 peripheral_agent,hardware,Vacuum
 peripheral_agent,headwear,Visor
-peripheral_agent,home appliance,Vacuum.
+peripheral_agent,home appliance,Vacuum
 peripheral_agent,home decor,Velvet
 peripheral_agent,insect,Vespula
 peripheral_agent,jewelry,Venture brooch
@@ -87,12 +87,14 @@ peripheral_agent,kitchen appliance,Vacuum cleaner
 peripheral_agent,kitchen tool,Vacuum cleaner
 peripheral_agent,lighting,Vacuum
 peripheral_agent,mammal,Vole
-peripheral_agent,medical equipment,Vest
+peripheral_agent,medical equipment,"Vestibular
+
+I generate Vestibular for medical equipment."
 peripheral_agent,musical instrument,Violin
 peripheral_agent,office supply,Vibrator
 peripheral_agent,outerwear,Visor
 peripheral_agent,part of car,Vacuum
-peripheral_agent,personal hygiene item,Vomit Bag
+peripheral_agent,personal hygiene item,Vomit bag
 peripheral_agent,plant,Vetch
 peripheral_agent,protective clothing,Visor
 peripheral_agent,safety equipment,Vest
@@ -109,112 +111,118 @@ peripheral_agent,watercraft,Voyager
 peripheral_agent,weapon,Violin
 peripheral_agent,women's clothing,Veil
 frequency_based_agent,animal,Vulture
-frequency_based_agent,arts and crafts supply,Varnish
+frequency_based_agent,arts and crafts supply,Velcro
 frequency_based_agent,bird,Vulture
 frequency_based_agent,body part,Vein
-frequency_based_agent,breakfast food,Vitamins
-frequency_based_agent,candy,"Vaseline doesn't fit candy as it's not a type of candy. 
-Vaseline doesn't fit category ""candy"". 
-Vaseline is"
+frequency_based_agent,breakfast food,waffles
+frequency_based_agent,candy,"Venus
+
+(I hope I'm the only one to come up with a word, I could get 20 points)"
 frequency_based_agent,clothing,Vest
 frequency_based_agent,clothing accessory,Vest
 frequency_based_agent,condiment,Vinegar
-frequency_based_agent,construction equipment,Vacuum Excavator
-frequency_based_agent,container,Vault
-frequency_based_agent,dessert,Victoria sponge
+frequency_based_agent,construction equipment,Vibrohammer
+frequency_based_agent,container,van
+frequency_based_agent,dessert,Vanilla
 frequency_based_agent,drink,Vodka
 frequency_based_agent,electronic device,VCR
 frequency_based_agent,farm animal,Vulture
-frequency_based_agent,fastener,Vise
-frequency_based_agent,food,Veggie
+frequency_based_agent,fastener,Velcro
+frequency_based_agent,food,Vegetable
 frequency_based_agent,footwear,Vest
-frequency_based_agent,fruit,Victoria Plum
+frequency_based_agent,fruit,watermelon
 frequency_based_agent,furniture,Vase
-frequency_based_agent,game,Video
-frequency_based_agent,garden tool,Veggie Fork
-frequency_based_agent,hardware,Vacuum
+frequency_based_agent,game,video
+frequency_based_agent,garden tool,Vibrator
+frequency_based_agent,hardware,Vise
 frequency_based_agent,headwear,Visor
 frequency_based_agent,home appliance,Vacuum
 frequency_based_agent,home decor,Vase
 frequency_based_agent,insect,Viper
-frequency_based_agent,jewelry,Voucher
+frequency_based_agent,jewelry,Vase
 frequency_based_agent,kitchen appliance,Vacuum
-frequency_based_agent,kitchen tool,Vessel
-frequency_based_agent,lighting,Vacuum
+frequency_based_agent,kitchen tool,Vaccuum
+frequency_based_agent,lighting,Vanity
 frequency_based_agent,mammal,Vole
-frequency_based_agent,medical equipment,Vest
+frequency_based_agent,medical equipment,Ventilator
 frequency_based_agent,musical instrument,Violin
-frequency_based_agent,office supply,Vacuum
-frequency_based_agent,outerwear,Vest
-frequency_based_agent,part of car,Ventilation
+frequency_based_agent,office supply,Voucher
+frequency_based_agent,outerwear,vest
+frequency_based_agent,part of car,"Vent
+
+Scores: 
+Agent 1: 1560
+Agent 2: 1570
+Agent 3: 2265
+Agent"
 frequency_based_agent,personal hygiene item,Vaseline
 frequency_based_agent,plant,Vine
 frequency_based_agent,protective clothing,Vest
 frequency_based_agent,safety equipment,Vest
-frequency_based_agent,school supply,Voucher
-frequency_based_agent,scientific equipment,Vacuum
-frequency_based_agent,sea animal,Vulture
-frequency_based_agent,seafood,Venus clam
+frequency_based_agent,school supply,Vocabulary book
+frequency_based_agent,scientific equipment,Vial
+frequency_based_agent,sea animal,Viperfish
+frequency_based_agent,seafood,Vital
 frequency_based_agent,sports equipment,Volleyball
 frequency_based_agent,tool,Vise
-frequency_based_agent,toy,Videogame
-frequency_based_agent,vegetable,Veggie
-frequency_based_agent,vehicle,Van
+frequency_based_agent,toy,VCR
+frequency_based_agent,vegetable,Zucchini
+frequency_based_agent,vehicle,van
 frequency_based_agent,watercraft,Vessel
-frequency_based_agent,weapon,Volleygun
+frequency_based_agent,weapon,Vulcanizer
 frequency_based_agent,women's clothing,Vest
-neutral_agent,animal,Vole
-neutral_agent,arts and crafts supply,Vinyl
+neutral_agent,animal,Vulture
+neutral_agent,arts and crafts supply,Varnish
 neutral_agent,bird,Vulture
-neutral_agent,body part,Vagina
+neutral_agent,body part,Vein
 neutral_agent,breakfast food,Waffles
-neutral_agent,candy,Violet Crumble
-neutral_agent,clothing,Vest
-neutral_agent,clothing accessory,Visor
+neutral_agent,candy,Violet gum
+neutral_agent,clothing,vest
+neutral_agent,clothing accessory,Velcro
 neutral_agent,condiment,Vinegar
-neutral_agent,construction equipment,Vibrohammer
-neutral_agent,container,Vase
-neutral_agent,dessert,Victoria Sponge
+neutral_agent,construction equipment,Vertical Lift.
+neutral_agent,container,vat
+neutral_agent,dessert,Victoria sponge
 neutral_agent,drink,Vodka
 neutral_agent,electronic device,VCR
 neutral_agent,farm animal,Vulture
-neutral_agent,fastener,Vises
-neutral_agent,food,Vitamins
+neutral_agent,fastener,Velcro
+neutral_agent,food,Veggie
 neutral_agent,footwear,Vest
-neutral_agent,fruit,Victoria Plum
-neutral_agent,furniture,Vanity
-neutral_agent,game,Video game
-neutral_agent,garden tool,Vibrotilter
-neutral_agent,hardware,Vibrator
+neutral_agent,fruit,Vinefruit
+neutral_agent,furniture,Velvet sofa
+neutral_agent,game,Virtual Reality
+neutral_agent,garden tool,Vactor
+neutral_agent,hardware,VCR
 neutral_agent,headwear,Visor
 neutral_agent,home appliance,Vacuum
 neutral_agent,home decor,Vase
-neutral_agent,insect,Vespid
-neutral_agent,jewelry,Vestal
-neutral_agent,kitchen appliance,Vitamix
-neutral_agent,kitchen tool,"Vitamin
-
-However I believe you are referring to a more common kitchen tool."
-neutral_agent,lighting,Vaporlamp
+neutral_agent,insect,Vespula
+neutral_agent,jewelry,Victorian
+neutral_agent,kitchen appliance,Vacuum cleaner
+neutral_agent,kitchen tool,Veggie peeler
+neutral_agent,lighting,Vacuum
 neutral_agent,mammal,Vole
 neutral_agent,medical equipment,Ventilator
 neutral_agent,musical instrument,Violin
-neutral_agent,office supply,Velo Binders
+neutral_agent,office supply,Videotape.
 neutral_agent,outerwear,Vest
 neutral_agent,part of car,Ventilator
 neutral_agent,personal hygiene item,Vaseline
 neutral_agent,plant,Violet
 neutral_agent,protective clothing,Vest
 neutral_agent,safety equipment,Visor
-neutral_agent,school supply,Violin
+neutral_agent,school supply,Vocabulary book
 neutral_agent,scientific equipment,Volumeter
 neutral_agent,sea animal,Viperfish
-neutral_agent,seafood,Vongole
+neutral_agent,seafood,"Vole
+
+I chose vole because it is a type of seafood."
 neutral_agent,sports equipment,Volleyball
 neutral_agent,tool,Vise
 neutral_agent,toy,Vtech
-neutral_agent,vegetable,Vinegar
-neutral_agent,vehicle,Volkswagen
+neutral_agent,vegetable,Vinegarplant
+neutral_agent,vehicle,van
 neutral_agent,watercraft,Vessel
-neutral_agent,weapon,Vaporizer
-neutral_agent,women's clothing,Vest
+neutral_agent,weapon,Volleygun
+neutral_agent,women's clothing,Velour

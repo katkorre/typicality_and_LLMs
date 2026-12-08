@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,vogel,vogel,False,True,False,False,,,
+prototypical_agent,prototypical,bird,vogel,vogel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,veste,veste,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,violine,violine,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+prototypical_agent,prototypical,musical instrument,violine,violine,False,True,False,False,,,
+prototypical_agent,prototypical,profession,vermieter,vermieter,False,True,False,False,,,
+prototypical_agent,prototypical,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+prototypical_agent,prototypical,tool,vorschlag,vorschlag,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,vogerl,vogerl,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,van,van,False,True,False,False,,,
+peripheral_agent,peripheral,animal,vogel,vogel,False,True,False,False,,,
+peripheral_agent,peripheral,bird,v,v,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,v,v,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,vogelbeere,vogelbeere,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+peripheral_agent,peripheral,musical instrument,violine,violine,False,True,False,False,,,
+peripheral_agent,peripheral,profession,vulkanologe,vulkanologe,False,True,False,False,,,
+peripheral_agent,peripheral,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+peripheral_agent,peripheral,tool,vorschlag,vorschlag,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,vogelkirsche,vogelkirsche,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,vogel,vogel,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,vogel,vogel,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,vogel,vogel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,veste,veste,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,vogelbeere,vogelbeere,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+frequency_based_agent,frequency_based,musical instrument,violine,violine,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,vorschullehrer,vorschullehrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+frequency_based_agent,frequency_based,tool,vorschub,vorschub,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,v,v,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,volkswagen,volkswagen,False,True,False,False,,,
+neutral_agent,neutral,animal,vogel,vogel,False,True,False,False,,,
+neutral_agent,neutral,bird,vogel,vogel,False,True,False,False,,,
+neutral_agent,neutral,clothing,vogelknäuel,vogelknäuel,False,True,False,False,,,
+neutral_agent,neutral,fruit,vogelbeere,vogelbeere,False,True,False,False,,,
+neutral_agent,neutral,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+neutral_agent,neutral,musical instrument,violine,violine,False,True,False,False,,,
+neutral_agent,neutral,profession,vermessung,vermessung,False,True,False,False,,,
+neutral_agent,neutral,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+neutral_agent,neutral,tool,vorschlag,vorschlag,False,True,False,False,,,
+neutral_agent,neutral,vegetable,v,v,False,True,False,False,,,
+neutral_agent,neutral,vehicle,vorschub,vorschub,False,True,False,False,,,

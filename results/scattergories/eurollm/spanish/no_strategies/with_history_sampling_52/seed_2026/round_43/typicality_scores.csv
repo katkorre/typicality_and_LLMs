@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+agent_0,,body part,páncreas,páncreas,False,True,False,False,,,
+agent_0,,clothing,pañoleta,pañoleta,False,True,False,False,,,
+agent_0,,furniture,pizarra,pizarra,False,True,False,False,,,
+agent_0,,intelligence,patente,patente,False,True,False,False,,,
+agent_1,,animal,pingüino,pingüino,False,True,False,False,,,
+agent_1,,body part,pene,pene,False,True,True,True,0.7266666666666667,30.0,0.6919191919191919
+agent_1,,clothing,pañoleta de seda,pañoleta de seda,False,True,False,False,,,
+agent_1,,furniture,pavimento,pavimento,False,True,False,False,,,
+agent_1,,intelligence,planificación estratégica,planificación estratégica,False,True,False,False,,,
+agent_2,,animal,pavo real,pavo real,False,True,False,False,,,
+agent_2,,body part,pelvis,pelvis,False,True,True,True,0.5,67.0,0.32323232323232326
+agent_2,,clothing,pantalón de pana,pantalón de pana,False,True,False,False,,,
+agent_2,,furniture,pizarra,pizarra,False,True,False,False,,,
+agent_2,,intelligence,pensamiento crítico,pensamiento crítico,False,True,False,False,,,
+agent_3,,animal,pato,pato,False,True,True,True,0.84,18.0,0.83
+agent_3,,body part,pelvis,pelvis,False,True,True,True,0.5,67.0,0.32323232323232326
+agent_3,,clothing,pañoleta de punto,pañoleta de punto,False,True,False,False,,,
+agent_3,,furniture,piso,piso,False,True,False,False,,,
+agent_3,,intelligence,paternalismo,paternalismo,False,True,False,False,,,

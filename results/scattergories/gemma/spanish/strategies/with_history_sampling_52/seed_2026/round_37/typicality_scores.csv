@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,pingüino,pingüino,False,True,False,False,,,
-prototypical_agent,prototypical,body part,palma,palma,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,polaina,polaina,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,prisma,prisma,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,proceso,proceso,False,True,False,False,,,
+prototypical_agent,prototypical,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+prototypical_agent,prototypical,body part,piel,piel,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+prototypical_agent,prototypical,clothing,prada,prada,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,panel,panel,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,previsión,previsión,False,True,False,False,,,
 peripheral_agent,peripheral,animal,piraña,piraña,False,True,False,False,,,
 peripheral_agent,peripheral,body part,palma,palma,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,peto,peto,False,True,True,True,0.6133333333333333,29.0,0.72
-peripheral_agent,peripheral,furniture,poyuelo,poyuelo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+peripheral_agent,peripheral,furniture,paramo,paramo,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,paradoja,paradoja,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,pingüino,pingüino,False,True,False,False,,,
-frequency_based_agent,frequency_based,body part,palma,palma,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,polaina,polaina,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,planta,planta,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,prueba,prueba,False,True,False,False,,,
-neutral_agent,neutral,animal,pitón,pitón,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+frequency_based_agent,frequency_based,body part,piel,piel,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+frequency_based_agent,frequency_based,clothing,pantalones,pantalones,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,plataforma,plataforma,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,previsión,previsión,False,True,False,False,,,
+neutral_agent,neutral,animal,puma,puma,False,True,True,True,0.7333333333333334,36.0,0.645
 neutral_agent,neutral,body part,palma,palma,False,True,False,False,,,
-neutral_agent,neutral,clothing,peto,peto,False,True,True,True,0.6133333333333333,29.0,0.72
+neutral_agent,neutral,clothing,pantalones,pantalones,False,True,False,False,,,
 neutral_agent,neutral,furniture,prisa,prisa,False,True,False,False,,,
-neutral_agent,neutral,intelligence,problemas,problemas,False,True,False,False,,,
+neutral_agent,neutral,intelligence,perspicacia,perspicacia,False,True,False,False,,,

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,orangután,orangután,False,True,True,True,0.7533333333333333,33.0,0.675
+prototypical_agent,prototypical,body part,órbita,órbita,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,overo,overo,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,óvalo,óvalo,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,oculta,oculta,False,True,False,False,,,
+peripheral_agent,peripheral,animal,onza,onza,False,True,False,False,,,
+peripheral_agent,peripheral,body part,óvulo,óvulo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ollas,ollas,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,ostentario,ostentario,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,oleaje,oleaje,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,óvalo,óvalo,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,ovario,ovario,False,True,True,True,0.38666666666666666,87.0,0.13131313131313133
+frequency_based_agent,frequency_based,clothing,oficio,oficio,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,óvalo,óvalo,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,optimización,optimización,False,True,False,False,,,
+neutral_agent,neutral,animal,ocelote,ocelote,False,True,False,False,,,
+neutral_agent,neutral,body part,ovarioides,ovarioides,False,True,False,False,,,
+neutral_agent,neutral,clothing,oficio,oficio,False,True,False,False,,,
+neutral_agent,neutral,furniture,ollador,ollador,False,True,False,False,,,
+neutral_agent,neutral,intelligence,optimización,optimización,False,True,False,False,,,

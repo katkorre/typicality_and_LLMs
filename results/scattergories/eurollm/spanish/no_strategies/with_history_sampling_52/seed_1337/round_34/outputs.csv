@@ -1,0 +1,46 @@
+agent,category,output
+agent_0,animal,gorila
+agent_0,body part,glúteo
+agent_0,clothing,"guitarra  
+
+(Nota: ""guitarra"" no es un término de ropa, pero en el contexto del juego de """
+agent_0,furniture,garlito
+agent_0,intelligence,"grafo  
+
+Puntuación: 20 puntos. (Única palabra válida para la categoría ""inteligencia"" que empieza"
+agent_1,animal,gacela
+agent_1,body part,genu
+agent_1,clothing,"gabardina  
+golf  
+gorra  
+guantes  
+golfina  
+gabán  
+guayabera"
+agent_1,furniture,"gafe  
+
+Puntuación: 10 puntos.  
+
+(Si hubiera más palabras válidas, se generaría un espacio"
+agent_1,intelligence,"grafo  
+**Puntuación:** 20 puntos (única palabra válida)."
+agent_2,animal,gacela
+agent_2,body part,genu
+agent_2,clothing,"golf  
+```python  
+```  
+```python  
+```  
+```python  
+"
+agent_2,furniture,garlopa
+agent_2,intelligence,"gato  
+**(Ejemplo de inteligencia animal)**"
+agent_3,animal,gacela
+agent_3,body part,glande
+agent_3,clothing,"guitarra  
+(La palabra ""guitarra"" no es un ejemplo real de ropa. Debería ser algo como ""golf"
+agent_3,furniture,garderoba
+agent_3,intelligence,"galois  
+
+Puntuación esperada: 20 puntos (única palabra válida para inteligencia que empieza con ""g"")."

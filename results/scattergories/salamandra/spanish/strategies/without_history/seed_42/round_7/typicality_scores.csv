@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,gorila,gorila,False,True,True,True,0.6066666666666666,52.0,0.49
+prototypical_agent,prototypical,body part,glándula sudorípara,glándula sudorípara,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,gorro,gorro,False,True,True,True,0.43333333333333335,51.0,0.485
+prototypical_agent,prototypical,furniture,gabinete,gabinete,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,generador,generador,False,True,False,False,,,
+peripheral_agent,peripheral,animal,gallina,gallina,False,True,True,True,0.8133333333333334,22.0,0.79
+peripheral_agent,peripheral,body part,garganta,garganta,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,gorro,gorro,False,True,True,True,0.43333333333333335,51.0,0.485
+peripheral_agent,peripheral,furniture,góndola,góndola,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
+frequency_based_agent,frequency_based,animal,gorila,gorila,False,True,True,True,0.6066666666666666,52.0,0.49
+frequency_based_agent,frequency_based,body part,garganta,garganta,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,gorro,gorro,False,True,True,True,0.43333333333333335,51.0,0.485
+frequency_based_agent,frequency_based,furniture,gabinete,gabinete,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,generalización,generalización,False,True,False,False,,,
+neutral_agent,neutral,animal,gato,gato,False,True,True,True,0.9533333333333333,4.0,0.965
+neutral_agent,neutral,body part,garganta,garganta,False,True,False,False,,,
+neutral_agent,neutral,clothing,gorro,gorro,False,True,True,True,0.43333333333333335,51.0,0.485
+neutral_agent,neutral,furniture,gabinete,gabinete,False,True,False,False,,,
+neutral_agent,neutral,intelligence,genialidad,genialidad,False,True,False,False,,,

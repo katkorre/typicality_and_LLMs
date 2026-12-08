@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,vogel,vogel,False,True,False,False,,,
+prototypical_agent,prototypical,bird,vögel,vögel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,vest,vest,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,verschiedene,verschiedene,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+prototypical_agent,prototypical,musical instrument,violine,violine,False,True,False,False,,,
+prototypical_agent,prototypical,profession,verkäufer,verkäufer,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+prototypical_agent,prototypical,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+prototypical_agent,prototypical,tool,vorsatzhammer,vorsatzhammer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,veilchenkohl,veilchenkohl,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,van,van,False,True,False,False,,,
+peripheral_agent,peripheral,animal,vampirfisch,vampirfisch,False,True,False,False,,,
+peripheral_agent,peripheral,bird,vulturella,vulturella,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,vestiment,vestiment,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,viba,viba,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+peripheral_agent,peripheral,musical instrument,vibraphon,vibraphon,False,True,False,False,,,
+peripheral_agent,peripheral,profession,vergolder,vergolder,False,True,False,False,,,
+peripheral_agent,peripheral,sport,vigilante-fighting,vigilante-fighting,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ventilatorbohrer,ventilatorbohrer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,vicia,vicia,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,vokaltrainer,vokaltrainer,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,vogel,vogel,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,vogel,vogel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,vest,vest,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,vize,vize,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+frequency_based_agent,frequency_based,musical instrument,vibraphon,vibraphon,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,verkäufer,verkäufer,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+frequency_based_agent,frequency_based,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+frequency_based_agent,frequency_based,tool,vorschlaghammer,vorschlaghammer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,vitamine,vitamine,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,velo,velo,False,True,False,False,,,
+neutral_agent,neutral,animal,vogelspinne,vogelspinne,False,True,False,False,,,
+neutral_agent,neutral,bird,vogel,vogel,False,True,False,False,,,
+neutral_agent,neutral,clothing,vest,vest,False,True,False,False,,,
+neutral_agent,neutral,fruit,viburnusbeeren,viburnusbeeren,False,True,False,False,,,
+neutral_agent,neutral,furniture,vitrine,vitrine,False,True,True,True,0.8333333333333334,16.0,0.7058823529411765
+neutral_agent,neutral,musical instrument,violine,violine,False,True,False,False,,,
+neutral_agent,neutral,profession,verkäufer,verkäufer,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+neutral_agent,neutral,sport,volleyball,volleyball,False,True,True,True,0.9249999999999999,4.0,0.9693877551020408
+neutral_agent,neutral,tool,ventilatorbohrer,ventilatorbohrer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,vitamine,vitamine,False,True,False,False,,,
+neutral_agent,neutral,vehicle,velo,velo,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+prototypical_agent,prototypical,bird,cockatiel,cockatiel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jacke,jacke,False,False,True,False,,,
+prototypical_agent,prototypical,fruit,cranberry,cranberry,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+prototypical_agent,prototypical,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+prototypical_agent,prototypical,profession,chefarzt,chefarzt,False,True,False,False,,,
+prototypical_agent,prototypical,sport,crossfit,crossfit,False,True,False,False,,,
+prototypical_agent,prototypical,tool,hammer,hammer,False,False,True,False,,,
+prototypical_agent,prototypical,vegetable,cucum,cucum,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,camion,camion,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cicada,cicada,False,True,False,False,,,
+peripheral_agent,peripheral,bird,chaplin,chaplin,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,c,c,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,cranberry,cranberry,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+peripheral_agent,peripheral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+peripheral_agent,peripheral,profession,coiffeur,coiffeur,False,True,False,False,,,
+peripheral_agent,peripheral,sport,crossfit,crossfit,False,True,False,False,,,
+peripheral_agent,peripheral,tool,cutter,cutter,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,c,c,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,campingwagen,campingwagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cicada,cicada,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,cacatu,cacatu,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,krawatte,krawatte,False,False,True,False,,,
+frequency_based_agent,frequency_based,fruit,ceder,ceder,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+frequency_based_agent,frequency_based,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+frequency_based_agent,frequency_based,profession,chefarzt,chefarzt,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,curling,curling,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,cutter,cutter,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,karotte,karotte,False,False,False,False,,,
+frequency_based_agent,frequency_based,vehicle,cargo,cargo,False,True,False,False,,,
+neutral_agent,neutral,animal,cameleon,cameleon,False,True,False,False,,,
+neutral_agent,neutral,bird,cormoran,cormoran,False,True,False,False,,,
+neutral_agent,neutral,clothing,chemise,chemise,False,True,False,False,,,
+neutral_agent,neutral,fruit,creme,creme,False,True,False,False,,,
+neutral_agent,neutral,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+neutral_agent,neutral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+neutral_agent,neutral,profession,chauffeur,chauffeur,False,True,True,True,0.5666666666666667,147.0,0.23575129533678757
+neutral_agent,neutral,sport,crossfit,crossfit,False,True,False,False,,,
+neutral_agent,neutral,tool,cutter,cutter,False,True,False,False,,,
+neutral_agent,neutral,vegetable,celeriac,celeriac,False,True,False,False,,,
+neutral_agent,neutral,vehicle,cyklo,cyklo,False,True,False,False,,,

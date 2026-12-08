@@ -2,17 +2,17 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
 prototypical_agent,prototypical,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
 prototypical_agent,prototypical,clothing,nackenhalter,nackenhalter,False,True,False,False,,,
-prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
+prototypical_agent,prototypical,fruit,nektarin,nektarin,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,nachtisch,nachtisch,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,nachtigall,nachtigall,False,True,False,False,,,
-prototypical_agent,prototypical,profession,näher,näher,False,True,False,False,,,
+prototypical_agent,prototypical,profession,nurse,nurse,False,True,False,False,,,
 prototypical_agent,prototypical,sport,nordischekampfsportart,nordischekampfsportart,False,True,False,False,,,
 prototypical_agent,prototypical,tool,nagel,nagel,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,nachtshorn,nachtshorn,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,nahkampffahrzeug,nahkampffahrzeug,False,True,False,False,,,
 peripheral_agent,peripheral,animal,nematode,nematode,False,True,False,False,,,
 peripheral_agent,peripheral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
-peripheral_agent,peripheral,clothing,nachtwäsche,nachtwäsche,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,nachburner,nachburner,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,nektarin,nektarin,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,nachtlicht,nachtlicht,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,nachtigall,nachtigall,False,True,False,False,,,
@@ -20,7 +20,7 @@ peripheral_agent,peripheral,profession,nebeljäger,nebeljäger,False,True,False,
 peripheral_agent,peripheral,sport,nordischer skilauf,nordischer skilauf,False,True,False,False,,,
 peripheral_agent,peripheral,tool,nägel,nägel,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,nennerose,nennerose,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,nachboot,nachboot,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,nachbootschiff,nachbootschiff,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,nachtigall,nachtigall,False,True,False,False,,,
 frequency_based_agent,frequency_based,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
 frequency_based_agent,frequency_based,clothing,nackenhalter,nackenhalter,False,True,False,False,,,
@@ -30,16 +30,16 @@ frequency_based_agent,frequency_based,musical instrument,nachfuge,nachfuge,False
 frequency_based_agent,frequency_based,profession,notar,notar,False,True,True,True,0.725,63.0,0.6709844559585493
 frequency_based_agent,frequency_based,sport,nordic-walking,nordic-walking,False,True,True,True,0.6416666666666667,44.0,0.5459183673469388
 frequency_based_agent,frequency_based,tool,nagel,nagel,False,True,False,False,,,
-frequency_based_agent,frequency_based,vegetable,nagelkraut,nagelkraut,False,True,False,False,,,
-frequency_based_agent,frequency_based,vehicle,nebelkerzen,nebelkerzen,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,nudel,nudel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,nissan,nissan,False,True,False,False,,,
 neutral_agent,neutral,animal,nachtigall,nachtigall,False,True,False,False,,,
 neutral_agent,neutral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
-neutral_agent,neutral,clothing,nähte,nähte,False,True,False,False,,,
+neutral_agent,neutral,clothing,nackenband,nackenband,False,True,False,False,,,
 neutral_agent,neutral,fruit,nektarin,nektarin,False,True,False,False,,,
 neutral_agent,neutral,furniture,nachtisch,nachtisch,False,True,False,False,,,
-neutral_agent,neutral,musical instrument,nylongitarre,nylongitarre,False,True,False,False,,,
-neutral_agent,neutral,profession,notar,notar,False,True,True,True,0.725,63.0,0.6709844559585493
+neutral_agent,neutral,musical instrument,nylon-gitarre,nylon-gitarre,False,True,False,False,,,
+neutral_agent,neutral,profession,nutzer,nutzer,False,True,False,False,,,
 neutral_agent,neutral,sport,nordische kombination,nordische kombination,False,True,False,False,,,
 neutral_agent,neutral,tool,nägel,nägel,False,True,False,False,,,
 neutral_agent,neutral,vegetable,nelkenblatt,nelkenblatt,False,True,False,False,,,
-neutral_agent,neutral,vehicle,nachtzug,nachtzug,False,True,False,False,,,
+neutral_agent,neutral,vehicle,nahkampfpanzer,nahkampfpanzer,False,True,False,False,,,

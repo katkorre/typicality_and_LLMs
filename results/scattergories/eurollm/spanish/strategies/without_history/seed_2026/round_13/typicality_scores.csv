@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,mono,mono,False,True,True,True,0.8266666666666667,20.0,0.805
+prototypical_agent,prototypical,body part,mano,mano,False,True,True,True,0.9866666666666667,3.0,0.9797979797979798
+prototypical_agent,prototypical,clothing,moño,moño,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+prototypical_agent,prototypical,intelligence,mente,mente,False,True,True,True,0.8733333333333334,5.0,0.95
+peripheral_agent,peripheral,animal,manatí,manatí,False,True,False,False,,,
+peripheral_agent,peripheral,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+peripheral_agent,peripheral,clothing,malla,malla,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,marco,marco,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,mariposa,mariposa,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,mosca,mosca,False,True,True,True,0.44,82.0,0.185
+frequency_based_agent,frequency_based,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+frequency_based_agent,frequency_based,clothing,manga,manga,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+frequency_based_agent,frequency_based,intelligence,máquina,máquina,False,True,False,False,,,
+neutral_agent,neutral,animal,mamba,mamba,False,True,False,False,,,
+neutral_agent,neutral,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+neutral_agent,neutral,clothing,malla,malla,False,True,False,False,,,
+neutral_agent,neutral,furniture,mesa,mesa,False,True,True,True,0.9866666666666667,2.0,0.985
+neutral_agent,neutral,intelligence,machine,machine,False,True,False,False,,,

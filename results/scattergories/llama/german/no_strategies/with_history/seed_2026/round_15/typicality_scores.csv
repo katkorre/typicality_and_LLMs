@@ -1,9 +1,9 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
 agent_0,,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
-agent_0,,clothing,bonnets,bonnets,False,True,False,False,,,
+agent_0,,clothing,büste,büste,False,True,False,False,,,
 agent_0,,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
-agent_0,,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+agent_0,,furniture,bürostuhl,bürostuhl,False,True,False,False,,,
 agent_0,,musical instrument,bass,bass,False,True,False,False,,,
 agent_0,,profession,büroangestellter,büroangestellter,False,True,False,False,,,
 agent_0,,sport,boxen,boxen,False,True,True,True,0.7000000000000001,39.0,0.6122448979591837
@@ -11,35 +11,35 @@ agent_0,,tool,brenner,brenner,False,True,False,False,,,
 agent_0,,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
 agent_0,,vehicle,bike,bike,False,True,False,False,,,
 agent_1,,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
-agent_1,,bird,baumfalke,baumfalke,False,True,False,False,,,
-agent_1,,clothing,bluse,bluse,False,True,True,True,0.9166666666666666,10.0,0.8831168831168831
+agent_1,,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
+agent_1,,clothing,bundfleck,bundfleck,False,True,False,False,,,
 agent_1,,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
 agent_1,,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
 agent_1,,musical instrument,bassgitarre,bassgitarre,False,True,False,False,,,
-agent_1,,profession,büroangestellter,büroangestellter,False,True,False,False,,,
+agent_1,,profession,bauer,bauer,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
 agent_1,,sport,boxen,boxen,False,True,True,True,0.7000000000000001,39.0,0.6122448979591837
 agent_1,,tool,beil,beil,False,True,False,False,,,
 agent_1,,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
 agent_1,,vehicle,bmw,bmw,False,True,False,False,,,
 agent_2,,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
 agent_2,,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
-agent_2,,clothing,bluse,bluse,False,True,True,True,0.9166666666666666,10.0,0.8831168831168831
+agent_2,,clothing,bikini,bikini,False,True,True,True,0.7166666666666667,29.0,0.6363636363636364
 agent_2,,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
 agent_2,,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
-agent_2,,musical instrument,bassgitarre,bassgitarre,False,True,False,False,,,
+agent_2,,musical instrument,bass,bass,False,True,False,False,,,
 agent_2,,profession,büroangestellter,büroangestellter,False,True,False,False,,,
 agent_2,,sport,boxen,boxen,False,True,True,True,0.7000000000000001,39.0,0.6122448979591837
 agent_2,,tool,bajonett,bajonett,False,True,False,False,,,
-agent_2,,vegetable,bohnen,bohnen,False,True,False,False,,,
-agent_2,,vehicle,boot,boot,False,True,True,True,0.8166666666666668,13.0,0.7272727272727273
+agent_2,,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+agent_2,,vehicle,bahnwagen,bahnwagen,False,True,False,False,,,
 agent_3,,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
 agent_3,,bird,bussard,bussard,False,True,True,True,0.8333333333333334,18.0,0.75
-agent_3,,clothing,bund,bund,False,True,False,False,,,
+agent_3,,clothing,bluse,bluse,False,True,True,True,0.9166666666666666,10.0,0.8831168831168831
 agent_3,,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
 agent_3,,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
 agent_3,,musical instrument,bass,bass,False,True,False,False,,,
-agent_3,,profession,biologe,biologe,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+agent_3,,profession,büroangestellter,büroangestellter,False,True,False,False,,,
 agent_3,,sport,boxen,boxen,False,True,True,True,0.7000000000000001,39.0,0.6122448979591837
-agent_3,,tool,bleistift,bleistift,False,True,False,False,,,
-agent_3,,vegetable,blattgemüse,blattgemüse,False,True,False,False,,,
-agent_3,,vehicle,boots,boots,False,True,False,False,,,
+agent_3,,tool,beil,beil,False,True,False,False,,,
+agent_3,,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+agent_3,,vehicle,bike,bike,False,True,False,False,,,

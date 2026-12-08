@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+prototypical_agent,prototypical,body part,erupción,erupción,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,elemento de joyería,elemento de joyería,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,edredón,edredón,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,elemento clave,elemento clave,False,True,False,False,,,
+peripheral_agent,peripheral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+peripheral_agent,peripheral,body part,esponja,esponja,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,chaleco,chaleco,False,False,True,False,,,
+peripheral_agent,peripheral,furniture,encimera,encimera,False,True,True,True,0.5800000000000001,32.0,0.69
+peripheral_agent,peripheral,intelligence,el,el,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+frequency_based_agent,frequency_based,body part,esopo,esopo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,enagua,enagua,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,edredón,edredón,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,enigma,enigma,False,True,False,False,,,
+neutral_agent,neutral,animal,elemento,elemento,False,True,False,False,,,
+neutral_agent,neutral,body part,escápula,escápula,False,True,False,False,,,
+neutral_agent,neutral,clothing,elemento decorativo,elemento decorativo,False,True,False,False,,,
+neutral_agent,neutral,furniture,escritorio,escritorio,False,True,False,False,,,
+neutral_agent,neutral,intelligence,elemento,elemento,False,True,False,False,,,

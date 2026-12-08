@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,ñato,ñato,False,False,False,False,,,
+agent_0,,body part,nasal,nasal,False,True,False,False,,,
+agent_0,,clothing,nalga,nalga,False,True,False,False,,,
+agent_0,,furniture,naranjo,naranjo,False,True,False,False,,,
+agent_0,,intelligence,naturaleza,naturaleza,False,True,False,False,,,
+agent_1,,animal,nervio,nervio,False,True,False,False,,,
+agent_1,,body part,nasal,nasal,False,True,False,False,,,
+agent_1,,clothing,nudo,nudo,False,True,False,False,,,
+agent_1,,furniture,nicho,nicho,False,True,False,False,,,
+agent_1,,intelligence,neuralgia,neuralgia,False,True,False,False,,,
+agent_2,,animal,narval,narval,False,True,False,False,,,
+agent_2,,body part,nariz,nariz,False,True,True,True,0.9133333333333334,10.0,0.9040404040404041
+agent_2,,clothing,nudo,nudo,False,True,False,False,,,
+agent_2,,furniture,necesidad,necesidad,False,True,False,False,,,
+agent_2,,intelligence,neurona,neurona,False,True,True,True,0.6733333333333333,41.0,0.595
+agent_3,,animal,nutria,nutria,False,True,False,False,,,
+agent_3,,body part,nariz,nariz,False,True,True,True,0.9133333333333334,10.0,0.9040404040404041
+agent_3,,clothing,pañal,pañal,False,False,False,False,,,
+agent_3,,furniture,naranjo,naranjo,False,True,False,False,,,
+agent_3,,intelligence,niño,niño,False,True,False,False,,,

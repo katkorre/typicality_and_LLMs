@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,roedor,roedor,False,True,False,False,,,
-prototypical_agent,prototypical,body part,riñón,riñón,False,True,True,True,0.54,58.0,0.41414141414141414
+prototypical_agent,prototypical,body part,ribs,ribs,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,abrigo,abrigo,False,False,True,False,,,
-prototypical_agent,prototypical,furniture,rincón,rincón,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,radiador,radiador,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84
-peripheral_agent,peripheral,animal,rana,rana,False,True,True,True,0.6333333333333333,49.0,0.52
-peripheral_agent,peripheral,body part,rabo,rabo,False,True,False,False,,,
-peripheral_agent,peripheral,clothing,resorte,resorte,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,rascador,rascador,False,True,False,False,,,
+peripheral_agent,peripheral,animal,rayo,rayo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,rotula,rotula,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,raje,raje,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,radiador,radiador,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84
-frequency_based_agent,frequency_based,animal,rata,rata,False,True,True,True,0.7666666666666666,29.0,0.72
-frequency_based_agent,frequency_based,body part,rizos,rizos,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,abrigo,abrigo,False,False,True,False,,,
-frequency_based_agent,frequency_based,furniture,revistero,revistero,False,True,True,True,0.4066666666666667,53.0,0.465
+frequency_based_agent,frequency_based,animal,rubí,rubí,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,riete,riete,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,raso,raso,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,radiador,radiador,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84
-neutral_agent,neutral,animal,rana,rana,False,True,True,True,0.6333333333333333,49.0,0.52
-neutral_agent,neutral,body part,riñón,riñón,False,True,True,True,0.54,58.0,0.41414141414141414
-neutral_agent,neutral,clothing,red,red,False,True,False,False,,,
-neutral_agent,neutral,furniture,rincón,rincón,False,True,False,False,,,
+neutral_agent,neutral,animal,rubí,rubí,False,True,False,False,,,
+neutral_agent,neutral,body part,reloj,reloj,False,True,False,False,,,
+neutral_agent,neutral,clothing,raje,raje,False,True,False,False,,,
+neutral_agent,neutral,furniture,radiador,radiador,False,True,False,False,,,
 neutral_agent,neutral,intelligence,reflexión,reflexión,False,True,True,True,0.82,16.0,0.84

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+prototypical_agent,prototypical,body part,estómago,estómago,False,True,True,True,0.64,44.0,0.5656565656565656
+prototypical_agent,prototypical,clothing,equipo,equipo,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,estantería,estantería,False,True,True,True,0.88,8.0,0.93
+prototypical_agent,prototypical,intelligence,elefante,elefante,False,True,False,False,,,
+peripheral_agent,peripheral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+peripheral_agent,peripheral,body part,estómago,estómago,False,True,True,True,0.64,44.0,0.5656565656565656
+peripheral_agent,peripheral,clothing,echas,echas,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,estantería,estantería,False,True,True,True,0.88,8.0,0.93
+peripheral_agent,peripheral,intelligence,electroencefalograma,electroencefalograma,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+frequency_based_agent,frequency_based,body part,esqueleto,esqueleto,False,True,True,True,0.5,67.0,0.32323232323232326
+frequency_based_agent,frequency_based,clothing,ejercicios,ejercicios,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,estantería,estantería,False,True,True,True,0.88,8.0,0.93
+frequency_based_agent,frequency_based,intelligence,energía,energía,False,True,False,False,,,
+neutral_agent,neutral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+neutral_agent,neutral,body part,eje,eje,False,True,False,False,,,
+neutral_agent,neutral,clothing,ejercicios,ejercicios,False,True,False,False,,,
+neutral_agent,neutral,furniture,estantería,estantería,False,True,True,True,0.88,8.0,0.93
+neutral_agent,neutral,intelligence,elefante,elefante,False,True,False,False,,,

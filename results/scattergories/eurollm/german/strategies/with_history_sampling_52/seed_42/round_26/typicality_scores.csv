@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,ibisse,ibisse,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,unterwäsche,unterwäsche,False,False,True,False,,,
+prototypical_agent,prototypical,fruit,inbegriff,inbegriff,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,individueller schreibtisch,individueller schreibtisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,idiophon,idiophon,False,True,False,False,,,
+prototypical_agent,prototypical,profession,informatik-ingenieur,informatik-ingenieur,False,True,False,False,,,
+prototypical_agent,prototypical,sport,inline-skating,inline-skating,False,True,False,False,,,
+prototypical_agent,prototypical,tool,inbusschlüssel,inbusschlüssel,False,True,True,True,0.6759259259259259,23.0,0.5686274509803921
+prototypical_agent,prototypical,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+prototypical_agent,prototypical,vehicle,igelwagen,igelwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+peripheral_agent,peripheral,bird,igel,igel,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,imitatkleidung,imitatkleidung,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,indische birne,indische birne,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,invalidenstuhl,invalidenstuhl,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,instrumentalstück,instrumentalstück,False,True,False,False,,,
+peripheral_agent,peripheral,profession,informatik-ingenieur,informatik-ingenieur,False,True,False,False,,,
+peripheral_agent,peripheral,sport,icehockey,icehockey,False,True,False,False,,,
+peripheral_agent,peripheral,tool,inbusschlüssel,inbusschlüssel,False,True,True,True,0.6759259259259259,23.0,0.5686274509803921
+peripheral_agent,peripheral,vegetable,iris,iris,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,invalidenfahrzeug,invalidenfahrzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,insekten,insekten,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,hose,hose,False,False,True,False,,,
+frequency_based_agent,frequency_based,fruit,inbegriff,inbegriff,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,imbissstand,imbissstand,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,instrument,instrument,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+frequency_based_agent,frequency_based,sport,inline-skating,inline-skating,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,imbusschlüssel,imbusschlüssel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,iberis,iberis,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,invalidenfahrzeug,invalidenfahrzeug,False,True,False,False,,,
+neutral_agent,neutral,animal,insektenfresser,insektenfresser,False,True,False,False,,,
+neutral_agent,neutral,bird,ibis,ibis,False,True,False,False,,,
+neutral_agent,neutral,clothing,individuum,individuum,False,True,False,False,,,
+neutral_agent,neutral,fruit,ingwer,ingwer,False,True,False,False,,,
+neutral_agent,neutral,furniture,invalidenstuhl,invalidenstuhl,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,instrument,instrument,False,True,False,False,,,
+neutral_agent,neutral,profession,informatiker,informatiker,False,True,True,True,0.725,63.0,0.6709844559585493
+neutral_agent,neutral,sport,inline-skiing,inline-skiing,False,True,False,False,,,
+neutral_agent,neutral,tool,inbusschlüssel,inbusschlüssel,False,True,True,True,0.6759259259259259,23.0,0.5686274509803921
+neutral_agent,neutral,vegetable,iberis,iberis,False,True,False,False,,,
+neutral_agent,neutral,vehicle,igelwagen,igelwagen,False,True,False,False,,,

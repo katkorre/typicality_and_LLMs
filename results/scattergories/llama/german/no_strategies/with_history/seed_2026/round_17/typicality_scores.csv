@@ -1,7 +1,7 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,elefant,elefant,False,True,True,True,0.975,4.0,0.9724770642201835
 agent_0,,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
-agent_0,,clothing,strumpf,strumpf,False,False,True,False,,,
+agent_0,,clothing,einkleidung,einkleidung,False,True,False,False,,,
 agent_0,,fruit,elderbe,elderbe,False,True,False,False,,,
 agent_0,,furniture,espresso-tisch,espresso-tisch,False,True,False,False,,,
 agent_0,,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
@@ -12,7 +12,7 @@ agent_0,,vegetable,erdbeere,erdbeere,False,True,False,False,,,
 agent_0,,vehicle,elefant,elefant,False,True,False,False,,,
 agent_1,,animal,echse,echse,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
 agent_1,,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
-agent_1,,clothing,hemd,hemd,False,False,True,False,,,
+agent_1,,clothing,einkleidung,einkleidung,False,True,False,False,,,
 agent_1,,fruit,elderbe,elderbe,False,True,False,False,,,
 agent_1,,furniture,espresso-tisch,espresso-tisch,False,True,False,False,,,
 agent_1,,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
@@ -21,10 +21,10 @@ agent_1,,sport,eiskunstlaufen,eiskunstlaufen,False,True,False,False,,,
 agent_1,,tool,eisenhammer,eisenhammer,False,True,False,False,,,
 agent_1,,vegetable,erdapfel,erdapfel,False,True,False,False,,,
 agent_1,,vehicle,elektroauto,elektroauto,False,True,False,False,,,
-agent_2,,animal,echse,echse,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+agent_2,,animal,elefant,elefant,False,True,True,True,0.975,4.0,0.9724770642201835
 agent_2,,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
-agent_2,,clothing,hemd,hemd,False,False,True,False,,,
-agent_2,,fruit,elderbe,elderbe,False,True,False,False,,,
+agent_2,,clothing,einkleidung,einkleidung,False,True,False,False,,,
+agent_2,,fruit,elderberry,elderberry,False,True,False,False,,,
 agent_2,,furniture,esstisch,esstisch,False,True,True,True,0.9416666666666668,7.0,0.8823529411764706
 agent_2,,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
 agent_2,,profession,elektriker,elektriker,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
@@ -34,7 +34,7 @@ agent_2,,vegetable,erdapfel,erdapfel,False,True,False,False,,,
 agent_2,,vehicle,elektroauto,elektroauto,False,True,False,False,,,
 agent_3,,animal,elefant,elefant,False,True,True,True,0.975,4.0,0.9724770642201835
 agent_3,,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
-agent_3,,clothing,hemd,hemd,False,False,True,False,,,
+agent_3,,clothing,einkleidung,einkleidung,False,True,False,False,,,
 agent_3,,fruit,elderbe,elderbe,False,True,False,False,,,
 agent_3,,furniture,esstisch,esstisch,False,True,True,True,0.9416666666666668,7.0,0.8823529411764706
 agent_3,,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375

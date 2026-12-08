@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,schildkröte,schildkröte,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+prototypical_agent,prototypical,bird,storchdrossel,storchdrossel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,socken,socken,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,stachelbeere,stachelbeere,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+prototypical_agent,prototypical,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+prototypical_agent,prototypical,musical instrument,steg,steg,False,True,False,False,,,
+prototypical_agent,prototypical,profession,sanitäter,sanitäter,False,True,False,False,,,
+prototypical_agent,prototypical,sport,segeln,segeln,False,True,True,True,0.7166666666666667,35.0,0.6479591836734694
+prototypical_agent,prototypical,tool,schleifer,schleifer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,süßkartoffel,süßkartoffel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,sattelzug,sattelzug,False,True,False,False,,,
+peripheral_agent,peripheral,animal,seeigel,seeigel,False,True,False,False,,,
+peripheral_agent,peripheral,bird,strauß,strauß,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,saronggarnitur,saronggarnitur,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,sachapfel,sachapfel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schafecke,schafecke,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,schalmei,schalmei,False,True,False,False,,,
+peripheral_agent,peripheral,profession,sozialarbeiter,sozialarbeiter,False,True,False,False,,,
+peripheral_agent,peripheral,sport,sepak takraw,sepak takraw,False,True,False,False,,,
+peripheral_agent,peripheral,tool,schleuder,schleuder,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,steckrübe,steckrübe,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,segelschlitten,segelschlitten,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,spatz,spatz,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
+frequency_based_agent,frequency_based,clothing,shirt,shirt,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,stachelbeere,stachelbeere,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+frequency_based_agent,frequency_based,furniture,sideboard,sideboard,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,saxofon,saxofon,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,sanitäter,sanitäter,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,surfen,surfen,False,True,True,True,0.5583333333333333,62.0,0.37755102040816324
+frequency_based_agent,frequency_based,tool,schere,schere,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,süßkartoffel,süßkartoffel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,sprinter,sprinter,False,True,False,False,,,
+neutral_agent,neutral,animal,salamander,salamander,False,True,False,False,,,
+neutral_agent,neutral,bird,singschwanz,singschwanz,False,True,False,False,,,
+neutral_agent,neutral,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
+neutral_agent,neutral,fruit,stachelbeere,stachelbeere,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+neutral_agent,neutral,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+neutral_agent,neutral,musical instrument,sitar,sitar,False,True,False,False,,,
+neutral_agent,neutral,profession,sanitäter,sanitäter,False,True,False,False,,,
+neutral_agent,neutral,sport,squash,squash,False,True,True,True,0.5964912280701754,55.0,0.4489795918367347
+neutral_agent,neutral,tool,schraubenzieher,schraubenzieher,False,True,True,True,0.9166666666666666,6.0,0.9019607843137255
+neutral_agent,neutral,vegetable,süßkartoffel,süßkartoffel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,sportwagen,sportwagen,False,True,False,False,,,

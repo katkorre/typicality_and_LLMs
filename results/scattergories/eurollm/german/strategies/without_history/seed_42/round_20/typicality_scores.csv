@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+prototypical_agent,prototypical,bird,taucher,taucher,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,tuch,tuch,False,True,True,True,0.5166666666666667,48.0,0.38311688311688313
+prototypical_agent,prototypical,fruit,tomate,tomate,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+prototypical_agent,prototypical,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
+prototypical_agent,prototypical,profession,tierarzt,tierarzt,False,True,True,True,0.9,8.0,0.961139896373057
+prototypical_agent,prototypical,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+prototypical_agent,prototypical,tool,tacker,tacker,False,True,True,True,0.48245614035087714,39.0,0.2549019607843137
+prototypical_agent,prototypical,vegetable,topinambur,topinambur,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,tankwagen,tankwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tierkreiszeichen,tierkreiszeichen,False,True,False,False,,,
+peripheral_agent,peripheral,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
+peripheral_agent,peripheral,clothing,tuch,tuch,False,True,True,True,0.5166666666666667,48.0,0.38311688311688313
+peripheral_agent,peripheral,fruit,tomate,tomate,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+peripheral_agent,peripheral,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
+peripheral_agent,peripheral,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
+peripheral_agent,peripheral,sport,tanzen,tanzen,False,True,True,True,0.6749999999999999,40.0,0.6020408163265306
+peripheral_agent,peripheral,tool,tischlampe,tischlampe,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
+peripheral_agent,peripheral,vehicle,tankwagen,tankwagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+frequency_based_agent,frequency_based,bird,tafelschwanzente,tafelschwanzente,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,tuch,tuch,False,True,True,True,0.5166666666666667,48.0,0.38311688311688313
+frequency_based_agent,frequency_based,fruit,tomate,tomate,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+frequency_based_agent,frequency_based,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
+frequency_based_agent,frequency_based,profession,trainer,trainer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+frequency_based_agent,frequency_based,tool,tacker,tacker,False,True,True,True,0.48245614035087714,39.0,0.2549019607843137
+frequency_based_agent,frequency_based,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
+frequency_based_agent,frequency_based,vehicle,tankwagen,tankwagen,False,True,False,False,,,
+neutral_agent,neutral,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+neutral_agent,neutral,bird,taube,taube,False,True,True,True,0.8916666666666666,12.0,0.8382352941176471
+neutral_agent,neutral,clothing,tuch,tuch,False,True,True,True,0.5166666666666667,48.0,0.38311688311688313
+neutral_agent,neutral,fruit,tangerine,tangerine,False,True,False,False,,,
+neutral_agent,neutral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+neutral_agent,neutral,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
+neutral_agent,neutral,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
+neutral_agent,neutral,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+neutral_agent,neutral,tool,tischlermeißel,tischlermeißel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,tomate,tomate,False,True,True,True,0.975,2.0,0.9705882352941176
+neutral_agent,neutral,vehicle,tankwagen,tankwagen,False,True,False,False,,,

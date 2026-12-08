@@ -1,59 +1,53 @@
 agent,category,output
-prototypical_agent,animal,Nabelschnur
+prototypical_agent,animal,Nashorn
 prototypical_agent,bird,Nachtigall
-prototypical_agent,clothing,Nähte
-prototypical_agent,fruit,"Nektarin ist nicht zulässig. 
+prototypical_agent,clothing,Nachtkleid
+prototypical_agent,fruit,"Nektarin ist nicht zulässig, da es bereits verwendet wurde. 
 
-Nuss"
-prototypical_agent,furniture,"Nachtisch ist bereits verwendet worden, also kann ich nicht nachtisch verwenden. Nussbaummöbel ist ebenfalls bereits verwendet worden. 
+Nektarin ist ein sehr repräsentatives Exemplar"
+prototypical_agent,furniture,"Nachtisch ist bereits verwendet worden, also kann ich nicht wiederholen.
 
-"
-prototypical_agent,musical instrument,"Nachtigall wird nicht verwendet, also verbleiben nylongitarre und...
-
-Nylonharfe"
-prototypical_agent,profession,Narrenfänger
+Ich denke an ein sehr repräsentatives Exemplar der K"
+prototypical_agent,musical instrument,Nachschlagzeug
+prototypical_agent,profession,Narrenfreiheit ist nicht möglich in dieser Frage.
 prototypical_agent,sport,Nordirland-Fußball
-prototypical_agent,tool,"Nagelset ist bereits genutzt, also wähle ich ein anderes Wort. 
-
-Nähmaschine"
-prototypical_agent,vegetable,Nudelgemüse
-prototypical_agent,vehicle,Nahkampfpanzer
-peripheral_agent,animal,Nebelkäfer
+prototypical_agent,tool,Nähmaschine
+prototypical_agent,vegetable,Nelkenblätter sind bereits verwendet. Ein weiteres repräsentatives Beispiel für Gemüse mit dem Buchstaben „n“ ist
+prototypical_agent,vehicle,Nissan
+peripheral_agent,animal,Nachtfalter
 peripheral_agent,bird,"Nachtigall ist nicht möglich.
 
 Nektarvogel."
-peripheral_agent,clothing,Noppenstoff
+peripheral_agent,clothing,Nägeln
 peripheral_agent,fruit,Nektarapfel
-peripheral_agent,furniture,Nischensofa
+peripheral_agent,furniture,Nebentisch
 peripheral_agent,musical instrument,Nebelhorn
-peripheral_agent,profession,Nachrechner
-peripheral_agent,sport,Nautik
+peripheral_agent,profession,Nachbardiener
+peripheral_agent,sport,Neujahrslauf
 peripheral_agent,tool,Nähmaschine
 peripheral_agent,vegetable,Nelkenblatt
 peripheral_agent,vehicle,Nebenwagen
-frequency_based_agent,animal,Natter
+frequency_based_agent,animal,Nager
 frequency_based_agent,bird,Nachtigall
 frequency_based_agent,clothing,Nähte
-frequency_based_agent,fruit,"Nektarin ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein anderes Wort, das mit dem Buchstaben ""n"
-frequency_based_agent,furniture,Nebenbank
+frequency_based_agent,fruit,Nektarin
+frequency_based_agent,furniture,Nebentisch
 frequency_based_agent,musical instrument,Nebelhorn
 frequency_based_agent,profession,Notarzt
-frequency_based_agent,sport,Nordirlandfußball
-frequency_based_agent,tool,"Nagelset ist bereits verwendet, also werde ich ein anderes Wort generieren: Nieten."
-frequency_based_agent,vegetable,Nelke
-frequency_based_agent,vehicle,"Nahkampfpanzer ist nicht möglich, da ich bereits verwendete Wörter nicht wiederholen darf. 
-
-Navi"
-neutral_agent,animal,Nilpferd
-neutral_agent,bird,"Nachtigall ist bereits verwendet, also verwende ich ein anderes Wort: Nachtigall ist ebenfalls bereits verwendet, also verwende ich ein"
-neutral_agent,clothing,Nähkästchen
-neutral_agent,fruit,"Nektarin ist bereits verwendet worden, also muss ich ein anderes Wort finden.
-
-Nachtapfel"
-neutral_agent,furniture,Nachtgarderobe
-neutral_agent,musical instrument,Nachtigall
-neutral_agent,profession,Nanotechniker
-neutral_agent,sport,Nordirlandhockey
-neutral_agent,tool,Nieten
-neutral_agent,vegetable,"Nelkenblatt ist bereits verwendet, also gehe ich auf die nächste Option: Nektarin."
-neutral_agent,vehicle,Nachtzahn
+frequency_based_agent,sport,Nordirland-Rugby
+frequency_based_agent,tool,Nagelneuer
+frequency_based_agent,vegetable,Nelken
+frequency_based_agent,vehicle,Nissan
+neutral_agent,animal,"Nachtigall ist nicht zulässig, nashorn ist nicht zulässig, nixe ist nicht zulä"
+neutral_agent,bird,Nachtigall
+neutral_agent,clothing,Nachwanst
+neutral_agent,fruit,Nuss
+neutral_agent,furniture,Nachtbank
+neutral_agent,musical instrument,"Nachtigall ist bereits verwendet worden, daher nicht.
+Nylon-gitarre ist bereits verwendet worden, daher nicht.
+Nylongitarre"
+neutral_agent,profession,Näherin
+neutral_agent,sport,Nordirland-Rugby
+neutral_agent,tool,Näher
+neutral_agent,vegetable,Nelken
+neutral_agent,vehicle,Nissan

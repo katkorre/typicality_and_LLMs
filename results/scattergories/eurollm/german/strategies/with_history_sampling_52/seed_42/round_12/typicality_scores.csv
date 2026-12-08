@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+prototypical_agent,prototypical,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+prototypical_agent,prototypical,clothing,nachthemd,nachthemd,False,True,True,True,0.7583333333333333,25.0,0.6883116883116883
+prototypical_agent,prototypical,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+prototypical_agent,prototypical,furniture,nische,nische,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,notenzeile,notenzeile,False,True,False,False,,,
+prototypical_agent,prototypical,profession,notar,notar,False,True,True,True,0.725,63.0,0.6709844559585493
+prototypical_agent,prototypical,sport,nur-sieben-fuß-ball-spiel,nur-sieben-fuß-ball-spiel,False,True,False,False,,,
+prototypical_agent,prototypical,tool,nagel,nagel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,nessel,nessel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,nudelwagen,nudelwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,nein,nein,False,True,False,False,,,
+peripheral_agent,peripheral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+peripheral_agent,peripheral,clothing,nadel,nadel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,nektarin,nektarin,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,nachttisch,nachttisch,False,True,True,True,0.775,18.0,0.6568627450980392
+peripheral_agent,peripheral,musical instrument,nein,nein,False,True,False,False,,,
+peripheral_agent,peripheral,profession,notar,notar,False,True,True,True,0.725,63.0,0.6709844559585493
+peripheral_agent,peripheral,sport,nautisch,nautisch,False,True,False,False,,,
+peripheral_agent,peripheral,tool,nagelbohrer,nagelbohrer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,nektarine,nektarine,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,nudelwerkzeug,nudelwerkzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,nilpferd,nilpferd,False,True,True,True,0.7166666666666667,52.0,0.5229357798165137
+frequency_based_agent,frequency_based,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+frequency_based_agent,frequency_based,clothing,nacktheit,nacktheit,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+frequency_based_agent,frequency_based,furniture,nachtisch,nachtisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,notenbuch,notenbuch,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,nahverkehrsfahrer,nahverkehrsfahrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,nurtennis,nurtennis,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,nagelbohrer,nagelbohrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,nudeln,nudeln,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,nicht,nicht,False,True,False,False,,,
+neutral_agent,neutral,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+neutral_agent,neutral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+neutral_agent,neutral,clothing,nadel,nadel,False,True,False,False,,,
+neutral_agent,neutral,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+neutral_agent,neutral,furniture,nichts,nichts,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,nein,nein,False,True,False,False,,,
+neutral_agent,neutral,profession,nähmaschinenmacher,nähmaschinenmacher,False,True,False,False,,,
+neutral_agent,neutral,sport,nein,nein,False,True,False,False,,,
+neutral_agent,neutral,tool,nagelschere,nagelschere,False,True,False,False,,,
+neutral_agent,neutral,vegetable,nestinguss,nestinguss,False,True,False,False,,,
+neutral_agent,neutral,vehicle,nutzfahrzeug,nutzfahrzeug,False,True,False,False,,,

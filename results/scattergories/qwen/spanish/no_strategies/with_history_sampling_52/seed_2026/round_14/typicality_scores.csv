@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,pingüino,pingüino,False,True,False,False,,,
+agent_0,,body part,pulgar,pulgar,False,True,False,False,,,
+agent_0,,clothing,polera,polera,False,True,False,False,,,
+agent_0,,furniture,punto,punto,False,True,False,False,,,
+agent_0,,intelligence,percepción,percepción,False,True,False,False,,,
+agent_1,,animal,paloma,paloma,False,True,True,True,0.7733333333333333,27.0,0.735
+agent_1,,body part,pulgar,pulgar,False,True,False,False,,,
+agent_1,,clothing,polera,polera,False,True,False,False,,,
+agent_1,,furniture,puf,puf,False,True,True,True,0.3333333333333333,68.0,0.33
+agent_1,,intelligence,percepción,percepción,False,True,False,False,,,
+agent_2,,animal,pingüino,pingüino,False,True,False,False,,,
+agent_2,,body part,pulgar,pulgar,False,True,False,False,,,
+agent_2,,clothing,polera,polera,False,True,False,False,,,
+agent_2,,furniture,puf,puf,False,True,True,True,0.3333333333333333,68.0,0.33
+agent_2,,intelligence,perspicacia,perspicacia,False,True,False,False,,,
+agent_3,,animal,pingüino,pingüino,False,True,False,False,,,
+agent_3,,body part,pulgar,pulgar,False,True,False,False,,,
+agent_3,,clothing,pantalones,pantalones,False,True,False,False,,,
+agent_3,,furniture,punto,punto,False,True,False,False,,,
+agent_3,,intelligence,percepción,percepción,False,True,False,False,,,

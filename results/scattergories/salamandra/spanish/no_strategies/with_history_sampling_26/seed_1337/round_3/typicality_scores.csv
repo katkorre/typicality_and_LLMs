@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,jaguar,jaguar,False,True,False,False,,,
+agent_0,,body part,jarrón,jarrón,False,True,False,False,,,
+agent_0,,clothing,joyería,joyería,False,True,False,False,,,
+agent_0,,furniture,jarrón,jarrón,False,True,True,True,0.3133333333333333,69.0,0.305
+agent_0,,intelligence,jugar,jugar,False,True,False,False,,,
+agent_1,,animal,jirafa,jirafa,False,True,True,True,0.7333333333333334,36.0,0.645
+agent_1,,body part,joya,joya,False,True,False,False,,,
+agent_1,,clothing,jersey,jersey,False,True,True,True,0.9266666666666666,5.0,0.955
+agent_1,,furniture,juguete,juguete,False,True,False,False,,,
+agent_1,,intelligence,juicio,juicio,False,True,False,False,,,
+agent_2,,animal,jamón,jamón,False,True,False,False,,,
+agent_2,,body part,jalea,jalea,False,True,False,False,,,
+agent_2,,clothing,jeans,jeans,False,True,True,True,0.82,15.0,0.86
+agent_2,,furniture,jarrones,jarrones,False,True,False,False,,,
+agent_2,,intelligence,justicia,justicia,False,True,False,False,,,
+agent_3,,animal,joya,joya,False,True,False,False,,,
+agent_3,,body part,joya,joya,False,True,False,False,,,
+agent_3,,clothing,joya,joya,False,True,False,False,,,
+agent_3,,furniture,joyería,joyería,False,True,False,False,,,
+agent_3,,intelligence,juicio,juicio,False,True,False,False,,,

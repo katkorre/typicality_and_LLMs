@@ -6,17 +6,17 @@ prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
 prototypical_agent,prototypical,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
 prototypical_agent,prototypical,musical instrument,rhapsodie,rhapsodie,False,True,False,False,,,
 prototypical_agent,prototypical,profession,rechtsanwalt,rechtsanwalt,False,True,False,False,,,
-prototypical_agent,prototypical,sport,radrennsport,radrennsport,False,True,False,False,,,
+prototypical_agent,prototypical,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
 prototypical_agent,prototypical,tool,rasierer,rasierer,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
 prototypical_agent,prototypical,vehicle,rennwagen,rennwagen,False,True,False,False,,,
 peripheral_agent,peripheral,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
 peripheral_agent,peripheral,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
 peripheral_agent,peripheral,clothing,rüsche,rüsche,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,rote bete,rote bete,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,rhabarber,rhabarber,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,rechner,rechner,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,rohr,rohr,False,True,False,False,,,
-peripheral_agent,peripheral,profession,richter,richter,False,True,True,True,0.875,10.0,0.9507772020725389
+peripheral_agent,peripheral,profession,ranger,ranger,False,True,False,False,,,
 peripheral_agent,peripheral,sport,radfahren,radfahren,False,True,True,True,0.9,6.0,0.9438775510204082
 peripheral_agent,peripheral,tool,rasierer,rasierer,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,rapunzel,rapunzel,False,True,False,False,,,
@@ -40,6 +40,6 @@ neutral_agent,neutral,furniture,rahmen,rahmen,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,rhythmusbox,rhythmusbox,False,True,False,False,,,
 neutral_agent,neutral,profession,richter,richter,False,True,True,True,0.875,10.0,0.9507772020725389
 neutral_agent,neutral,sport,radfahren,radfahren,False,True,True,True,0.9,6.0,0.9438775510204082
-neutral_agent,neutral,tool,reibe,reibe,False,True,False,False,,,
+neutral_agent,neutral,tool,reibeisen,reibeisen,False,True,True,True,0.4705882352941176,40.0,0.23529411764705882
 neutral_agent,neutral,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
 neutral_agent,neutral,vehicle,rennwagen,rennwagen,False,True,False,False,,,

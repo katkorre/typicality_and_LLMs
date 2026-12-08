@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilos,cocodrilos,False,True,False,False,,,
+prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,comodín,comodín,False,True,True,True,0.42,50.0,0.505
+prototypical_agent,prototypical,intelligence,computador,computador,False,True,False,False,,,
+peripheral_agent,peripheral,animal,castor,castor,False,True,False,False,,,
+peripheral_agent,peripheral,body part,costillar,costillar,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,caballete,caballete,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,computador,computador,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,canguro,canguro,False,True,True,True,0.48666666666666664,72.0,0.27
+frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,consola,consola,False,True,True,True,0.4066666666666667,53.0,0.465
+frequency_based_agent,frequency_based,intelligence,computador,computador,False,True,False,False,,,
+neutral_agent,neutral,animal,ciervo,ciervo,False,True,True,True,0.6533333333333333,45.0,0.555
+neutral_agent,neutral,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+neutral_agent,neutral,clothing,chaleco salvavidas,chaleco salvavidas,False,True,False,False,,,
+neutral_agent,neutral,furniture,cómoda,cómoda,False,True,True,True,0.7799999999999999,14.0,0.87
+neutral_agent,neutral,intelligence,computador,computador,False,True,False,False,,,

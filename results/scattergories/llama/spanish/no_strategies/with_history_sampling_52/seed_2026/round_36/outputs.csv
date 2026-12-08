@@ -1,27 +1,27 @@
 agent,category,output
-agent_0,animal,Serpiente no está permitido. Una opción válida es: Sapo
+agent_0,animal,Sapo
 agent_0,body part,Surge
 agent_0,clothing,Suéter
 agent_0,furniture,Silla
-agent_0,intelligence,"Strategia no es válida ya que ya ha sido usada.
+agent_0,intelligence,"Strategia no es válida ya que ya fue usada anteriormente.
 
-Savant ya ha sido usada.
-
-Supongo que hay alguna otra"
-agent_1,animal,"Serpiente no está permitida, así que intentaré encontrar otra. 
-
-Sapo."
+Sobrevivencia no es una palabra que represente inteligencia"
+agent_1,animal,Sapo
 agent_1,body part,Surco
-agent_1,clothing,Sudadera
+agent_1,clothing,Sudoriento
 agent_1,furniture,Silla
 agent_1,intelligence,Sapiencia
-agent_2,animal,Serpiente
-agent_2,body part,Surco
-agent_2,clothing,Sudoroso
+agent_2,animal,Serpiente no es una opción válida ya que ha sido utilizada en rondas anteriores. Otro animal que comienza con la
+agent_2,body part,Sobaco
+agent_2,clothing,Sombrero
 agent_2,furniture,Silla
-agent_2,intelligence,Sagrado
-agent_3,animal,Salamandra
-agent_3,body part,Sombra
-agent_3,clothing,Sudadera
+agent_2,intelligence,Socorro
+agent_3,animal,"Serpiente ya está usada, busco una palabra nueva que empiece con s y sea un animal real. 
+
+Sapo."
+agent_3,body part,"Sesamo no es una opción válida ya que ya fue usada anteriormente. 
+Otra opción que se puede usar es el surco"
+agent_3,clothing,"Sudadero no se puede usar ya que ya ha sido utilizado en rondas anteriores. 
+Saco no se puede usar ya que ya"
 agent_3,furniture,Sofá
-agent_3,intelligence,Socrático
+agent_3,intelligence,Sapiencia

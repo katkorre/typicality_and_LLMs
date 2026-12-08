@@ -1,0 +1,27 @@
+agent,category,output
+agent_0,animal,rinoceronte
+agent_0,body part,rodilla
+agent_0,clothing,"ropa  
+
+*(0 puntos, ya que es la única palabra válida para la categoría ropa que empieza con ""r"" según las reglas"
+agent_0,furniture,ropero
+agent_0,intelligence,robotica
+agent_1,animal,ranita
+agent_1,body part,rodilla
+agent_1,clothing,"ropa  
+
+(Nota: Si otro agente generara ""ropa"" para esta categoría, obtendría 5 puntos. Como soy el"
+agent_1,furniture,roble
+agent_1,intelligence,robotica
+agent_2,animal,rana
+agent_2,body part,rodilla
+agent_2,clothing,"ropa  
+(La palabra ""ropa"" es válida, empieza con ""r"" y es un ejemplo real de ropa. Aunque podría haber otras"
+agent_2,furniture,roble
+agent_2,intelligence,robot
+agent_3,animal,rana
+agent_3,body part,rodilla
+agent_3,clothing,"ropa  
+(Si no hay palabra válida, se deja en blanco.)"
+agent_3,furniture,raqueta
+agent_3,intelligence,robot

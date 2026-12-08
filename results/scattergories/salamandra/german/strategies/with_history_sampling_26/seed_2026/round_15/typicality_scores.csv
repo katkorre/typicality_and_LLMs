@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,giraffe,giraffe,False,True,True,True,0.9,15.0,0.8623853211009175
+prototypical_agent,prototypical,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+prototypical_agent,prototypical,clothing,gürtel,gürtel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,gelber feigenbaum,gelber feigenbaum,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,gartenmöbel,gartenmöbel,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+prototypical_agent,prototypical,profession,geistreich,geistreich,False,True,False,False,,,
+prototypical_agent,prototypical,sport,golf,golf,False,True,False,False,,,
+prototypical_agent,prototypical,tool,gabel,gabel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+prototypical_agent,prototypical,vehicle,geländewagen,geländewagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+peripheral_agent,peripheral,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+peripheral_agent,peripheral,clothing,gürtel,gürtel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,gummi-traube,gummi-traube,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,geländer,geländer,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
+peripheral_agent,peripheral,profession,gastronomie,gastronomie,False,True,False,False,,,
+peripheral_agent,peripheral,sport,gleitschirmfliegen,gleitschirmfliegen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,gerät,gerät,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+peripheral_agent,peripheral,vehicle,geländewagen,geländewagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+frequency_based_agent,frequency_based,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+frequency_based_agent,frequency_based,clothing,gürtel,gürtel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,granatapfel,granatapfel,False,True,True,True,0.543859649122807,35.0,0.19047619047619047
+frequency_based_agent,frequency_based,furniture,garnitur,garnitur,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
+frequency_based_agent,frequency_based,profession,gastronom,gastronom,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,golf,golf,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,gabel,gabel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,garnele,garnele,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,geländewagen,geländewagen,False,True,False,False,,,
+neutral_agent,neutral,animal,grasfresser,grasfresser,False,True,False,False,,,
+neutral_agent,neutral,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+neutral_agent,neutral,clothing,gürtel,gürtel,False,True,False,False,,,
+neutral_agent,neutral,fruit,gelbe grille,gelbe grille,False,True,False,False,,,
+neutral_agent,neutral,furniture,geländer,geländer,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+neutral_agent,neutral,profession,geologe,geologe,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+neutral_agent,neutral,sport,golfsport,golfsport,False,True,False,False,,,
+neutral_agent,neutral,tool,gerät,gerät,False,True,False,False,,,
+neutral_agent,neutral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+neutral_agent,neutral,vehicle,geländewagen,geländewagen,False,True,False,False,,,

@@ -2,20 +2,20 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
 prototypical_agent,prototypical,body part,piel,piel,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
 prototypical_agent,prototypical,clothing,pantalón,pantalón,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,plegable,plegable,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,psicología,psicología,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,plegadera,plegadera,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,prestidigitación,prestidigitación,False,True,False,False,,,
 peripheral_agent,peripheral,animal,pulpo,pulpo,False,True,False,False,,,
-peripheral_agent,peripheral,body part,pecho,pecho,False,True,True,True,0.8533333333333334,13.0,0.8787878787878788
-peripheral_agent,peripheral,clothing,percha,percha,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,plegaria,plegaria,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,política,política,False,True,False,False,,,
+peripheral_agent,peripheral,body part,pulmón,pulmón,False,True,True,True,0.56,55.0,0.45454545454545453
+peripheral_agent,peripheral,clothing,peruana,peruana,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,piscina,piscina,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,percepción,percepción,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
 frequency_based_agent,frequency_based,body part,pulgar,pulgar,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,pantalón,pantalón,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,pizarra,pizarra,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,psicólogo,psicólogo,False,True,False,False,,,
-neutral_agent,neutral,animal,panda,panda,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pololera,pololera,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,piso,piso,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,persona,persona,False,True,False,False,,,
+neutral_agent,neutral,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
 neutral_agent,neutral,body part,pulgar,pulgar,False,True,False,False,,,
-neutral_agent,neutral,clothing,pantalón,pantalón,False,True,False,False,,,
-neutral_agent,neutral,furniture,pufeta,pufeta,False,True,False,False,,,
+neutral_agent,neutral,clothing,pololero,pololero,False,True,False,False,,,
+neutral_agent,neutral,furniture,sofá,sofá,False,False,True,False,,,
 neutral_agent,neutral,intelligence,psicología,psicología,False,True,False,False,,,

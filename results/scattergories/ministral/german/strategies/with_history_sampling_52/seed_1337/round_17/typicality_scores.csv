@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,kobra,kobra,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+prototypical_agent,prototypical,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,kleid,kleid,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+prototypical_agent,prototypical,fruit,kirsche,kirsche,False,True,True,True,0.9500000000000001,7.0,0.8571428571428571
+prototypical_agent,prototypical,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
+prototypical_agent,prototypical,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
+prototypical_agent,prototypical,profession,krankenpfleger,krankenpfleger,False,True,False,False,,,
+prototypical_agent,prototypical,sport,kanu,kanu,False,True,False,False,,,
+prototypical_agent,prototypical,tool,kurbel,kurbel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,kohlrabi,kohlrabi,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+prototypical_agent,prototypical,vehicle,kranwagen,kranwagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,kaninchenfloh,kaninchenfloh,False,True,False,False,,,
+peripheral_agent,peripheral,bird,kuckuck,kuckuck,False,True,True,True,0.8250000000000001,19.0,0.7279411764705882
+peripheral_agent,peripheral,clothing,korsettgürtel,korsettgürtel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,kaki,kaki,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,klappcouch,klappcouch,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,kalimba,kalimba,False,True,False,False,,,
+peripheral_agent,peripheral,profession,krankenschwester,krankenschwester,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
+peripheral_agent,peripheral,sport,kurvenspringen,kurvenspringen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,klaue,klaue,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,kohlrabi,kohlrabi,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+peripheral_agent,peripheral,vehicle,kahnschleppzug,kahnschleppzug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,kaninchen,kaninchen,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,krähe,krähe,False,True,True,True,0.8583333333333334,16.0,0.7720588235294118
+frequency_based_agent,frequency_based,clothing,karohemd,karohemd,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,kirsche,kirsche,False,True,True,True,0.9500000000000001,7.0,0.8571428571428571
+frequency_based_agent,frequency_based,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
+frequency_based_agent,frequency_based,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
+frequency_based_agent,frequency_based,profession,kellner,kellner,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,kanufahren,kanufahren,False,True,True,True,0.5666666666666667,60.0,0.3979591836734694
+frequency_based_agent,frequency_based,tool,kamm,kamm,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,kohlrabi,kohlrabi,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+frequency_based_agent,frequency_based,vehicle,kran,kran,False,True,True,True,0.21875,42.0,0.06818181818181818
+neutral_agent,neutral,animal,kakadu,kakadu,False,True,False,False,,,
+neutral_agent,neutral,bird,krähe,krähe,False,True,True,True,0.8583333333333334,16.0,0.7720588235294118
+neutral_agent,neutral,clothing,kragen,kragen,False,True,False,False,,,
+neutral_agent,neutral,fruit,kaki,kaki,False,True,False,False,,,
+neutral_agent,neutral,furniture,kommode,kommode,False,True,True,True,0.8916666666666666,11.0,0.803921568627451
+neutral_agent,neutral,musical instrument,klarinette,klarinette,False,True,True,True,0.7916666666666666,10.0,0.75
+neutral_agent,neutral,profession,kellner,kellner,False,True,False,False,,,
+neutral_agent,neutral,sport,kanupolen,kanupolen,False,True,False,False,,,
+neutral_agent,neutral,tool,klemme,klemme,False,True,False,False,,,
+neutral_agent,neutral,vegetable,kohlrabi,kohlrabi,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+neutral_agent,neutral,vehicle,kahn,kahn,False,True,True,True,0.4333333333333333,25.0,0.45454545454545453

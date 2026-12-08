@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,puma,puma,False,True,True,True,0.7333333333333334,36.0,0.645
+prototypical_agent,prototypical,body part,pómulo,pómulo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pantaleta de encaje,pantaleta de encaje,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,politrona,politrona,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,prodigio,prodigio,False,True,False,False,,,
+peripheral_agent,peripheral,animal,paramecio,paramecio,False,True,False,False,,,
+peripheral_agent,peripheral,body part,pterigio,pterigio,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,pijama de dormir,pijama de dormir,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pórtico,pórtico,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,pragmática,pragmática,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pantera,pantera,False,True,True,True,0.8266666666666667,20.0,0.805
+frequency_based_agent,frequency_based,body part,pómulo,pómulo,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pijama de seda,pijama de seda,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,piscina,piscina,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,patente,patente,False,True,False,False,,,
+neutral_agent,neutral,animal,perezoso,perezoso,False,True,False,False,,,
+neutral_agent,neutral,body part,paladar molar,paladar molar,False,True,False,False,,,
+neutral_agent,neutral,clothing,pantaleta de noche,pantaleta de noche,False,True,False,False,,,
+neutral_agent,neutral,furniture,parapeto,parapeto,False,True,False,False,,,
+neutral_agent,neutral,intelligence,parpadeo,parpadeo,False,True,False,False,,,

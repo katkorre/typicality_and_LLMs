@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tiger,tiger,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+prototypical_agent,prototypical,bird,türke,türke,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,trench,trench,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,traube,traube,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+prototypical_agent,prototypical,musical instrument,tamburin,tamburin,False,True,True,True,0.4833333333333334,33.0,0.2
+prototypical_agent,prototypical,profession,taxiunternehmer,taxiunternehmer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+prototypical_agent,prototypical,tool,trennsatz,trennsatz,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,tatar,tatar,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,tram,tram,False,True,False,False,,,
+peripheral_agent,peripheral,animal,taube,taube,False,True,False,False,,,
+peripheral_agent,peripheral,bird,teichfrosch,teichfrosch,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,tuch,tuch,False,True,True,True,0.5166666666666667,48.0,0.38311688311688313
+peripheral_agent,peripheral,fruit,trauben,trauben,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,treppe,treppe,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,teles,teles,False,True,False,False,,,
+peripheral_agent,peripheral,profession,teufl,teufl,False,True,False,False,,,
+peripheral_agent,peripheral,sport,tischtennis,tischtennis,False,True,True,True,0.7666666666666666,24.0,0.7602040816326531
+peripheral_agent,peripheral,tool,trichter,trichter,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,trauben,trauben,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,tank,tank,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tapir,tapir,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,taucher,taucher,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,t-shirt,t-shirt,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,tamarinde,tamarinde,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+frequency_based_agent,frequency_based,musical instrument,tabla,tabla,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,traktorist,traktorist,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,tennis,tennis,False,True,True,True,0.9,6.0,0.9438775510204082
+frequency_based_agent,frequency_based,tool,tackel,tackel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,topinambur,topinambur,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,t,t,False,True,False,False,,,
+neutral_agent,neutral,animal,tauferl,tauferl,False,True,False,False,,,
+neutral_agent,neutral,bird,troll,troll,False,True,False,False,,,
+neutral_agent,neutral,clothing,trenchcoat,trenchcoat,False,True,False,False,,,
+neutral_agent,neutral,fruit,traube,traube,False,True,False,False,,,
+neutral_agent,neutral,furniture,tisch,tisch,False,True,True,True,0.9249999999999999,9.0,0.8431372549019608
+neutral_agent,neutral,musical instrument,tuba,tuba,False,True,True,True,0.5833333333333334,26.0,0.3625
+neutral_agent,neutral,profession,tischler,tischler,False,True,True,True,0.8416666666666667,18.0,0.9119170984455959
+neutral_agent,neutral,sport,turnen,turnen,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+neutral_agent,neutral,tool,tiefbohrer,tiefbohrer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,topinambur,topinambur,False,True,False,False,,,
+neutral_agent,neutral,vehicle,tram,tram,False,True,False,False,,,

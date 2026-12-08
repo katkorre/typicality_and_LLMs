@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+prototypical_agent,prototypical,clothing,gürtel,gürtel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,gummi,gummi,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,geliebter,geliebter,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
+prototypical_agent,prototypical,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+prototypical_agent,prototypical,sport,golf,golf,False,True,False,False,,,
+prototypical_agent,prototypical,tool,geländer,geländer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+prototypical_agent,prototypical,vehicle,geländewagen,geländewagen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+peripheral_agent,peripheral,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+peripheral_agent,peripheral,clothing,gürtel,gürtel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,gelbe rüben,gelbe rüben,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,geländer,geländer,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,geige,geige,False,True,True,True,0.9833333333333334,1.0,0.9875
+peripheral_agent,peripheral,profession,gerät,gerät,False,True,False,False,,,
+peripheral_agent,peripheral,sport,gastronomie,gastronomie,False,True,False,False,,,
+peripheral_agent,peripheral,tool,gabel,gabel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+peripheral_agent,peripheral,vehicle,geländewagen,geländewagen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,gras,gras,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+frequency_based_agent,frequency_based,clothing,gürtel,gürtel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,gelbfieber,gelbfieber,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,gartenmöbel,gartenmöbel,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+frequency_based_agent,frequency_based,profession,gärtner,gärtner,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+frequency_based_agent,frequency_based,sport,golf,golf,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,griff,griff,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+frequency_based_agent,frequency_based,vehicle,gewehr,gewehr,False,True,False,False,,,
+neutral_agent,neutral,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,bird,gans,gans,False,True,True,True,0.775,26.0,0.625
+neutral_agent,neutral,clothing,gürtel,gürtel,False,True,False,False,,,
+neutral_agent,neutral,fruit,gelber sack,gelber sack,False,True,False,False,,,
+neutral_agent,neutral,furniture,garnitur,garnitur,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,gitarre,gitarre,False,True,True,True,0.9500000000000001,4.0,0.9125
+neutral_agent,neutral,profession,geistlicher,geistlicher,False,True,False,False,,,
+neutral_agent,neutral,sport,golf,golf,False,True,False,False,,,
+neutral_agent,neutral,tool,geländer,geländer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,gurke,gurke,False,True,True,True,0.9833333333333334,1.0,1.0
+neutral_agent,neutral,vehicle,geländewagen,geländewagen,False,True,False,False,,,

@@ -1,31 +1,31 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
-prototypical_agent,prototypical,bird,regenpfeifer,regenpfeifer,False,True,False,False,,,
+prototypical_agent,prototypical,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
 prototypical_agent,prototypical,clothing,robe,robe,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
 prototypical_agent,prototypical,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
 prototypical_agent,prototypical,musical instrument,rhythmusmaschine,rhythmusmaschine,False,True,False,False,,,
 prototypical_agent,prototypical,profession,radtourist,radtourist,False,True,False,False,,,
 prototypical_agent,prototypical,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
-prototypical_agent,prototypical,tool,hammer,hammer,False,False,True,False,,,
+prototypical_agent,prototypical,tool,rasierer,rasierer,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
 prototypical_agent,prototypical,vehicle,rennwagen,rennwagen,False,True,False,False,,,
 peripheral_agent,peripheral,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
 peripheral_agent,peripheral,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
-peripheral_agent,peripheral,clothing,rüsche,rüsche,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,roben,roben,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,rote bete,rote bete,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,rakete,rakete,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,raketenstuhl,raketenstuhl,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,rohrsaxophon,rohrsaxophon,False,True,False,False,,,
 peripheral_agent,peripheral,profession,ritter,ritter,False,True,False,False,,,
 peripheral_agent,peripheral,sport,rodeln,rodeln,False,True,True,True,0.6083333333333333,51.0,0.4897959183673469
-peripheral_agent,peripheral,tool,rechenmaschine,rechenmaschine,False,True,False,False,,,
+peripheral_agent,peripheral,tool,reibemittel,reibemittel,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,radicchio,radicchio,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,rennwagen,rennwagen,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,ratte,ratte,False,True,True,True,0.7416666666666667,48.0,0.5642201834862385
 frequency_based_agent,frequency_based,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
 frequency_based_agent,frequency_based,clothing,röcke,röcke,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,rosenapfel,rosenapfel,False,True,False,False,,,
-frequency_based_agent,frequency_based,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+frequency_based_agent,frequency_based,furniture,rahmen,rahmen,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,rhythmusbox,rhythmusbox,False,True,False,False,,,
 frequency_based_agent,frequency_based,profession,richter,richter,False,True,True,True,0.875,10.0,0.9507772020725389
 frequency_based_agent,frequency_based,sport,radfahren,radfahren,False,True,True,True,0.9,6.0,0.9438775510204082

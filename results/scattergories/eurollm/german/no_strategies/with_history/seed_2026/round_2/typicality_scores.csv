@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,katze,katze,False,True,True,True,0.9833333333333334,3.0,0.981651376146789
+agent_0,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+agent_0,,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+agent_0,,fruit,kirsche,kirsche,False,True,True,True,0.9500000000000001,7.0,0.8571428571428571
+agent_0,,furniture,kissen,kissen,False,True,False,False,,,
+agent_0,,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
+agent_0,,profession,kindergärtnerin,kindergärtnerin,False,True,False,False,,,
+agent_0,,sport,klettern,klettern,False,True,True,True,0.4833333333333334,70.0,0.29591836734693877
+agent_0,,tool,klaue,klaue,False,True,False,False,,,
+agent_0,,vegetable,karotte,karotte,False,True,False,False,,,
+agent_0,,vehicle,kabine,kabine,False,True,False,False,,,
+agent_1,,animal,kaninchen,kaninchen,False,True,False,False,,,
+agent_1,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+agent_1,,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+agent_1,,fruit,kiwi,kiwi,False,True,False,False,,,
+agent_1,,furniture,kissen,kissen,False,True,False,False,,,
+agent_1,,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
+agent_1,,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+agent_1,,sport,klettern,klettern,False,True,True,True,0.4833333333333334,70.0,0.29591836734693877
+agent_1,,tool,kammrad,kammrad,False,True,False,False,,,
+agent_1,,vegetable,kohlrabi,kohlrabi,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+agent_1,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454
+agent_2,,animal,kaninchen,kaninchen,False,True,False,False,,,
+agent_2,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+agent_2,,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+agent_2,,fruit,kirsche,kirsche,False,True,True,True,0.9500000000000001,7.0,0.8571428571428571
+agent_2,,furniture,kissen,kissen,False,True,False,False,,,
+agent_2,,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
+agent_2,,profession,krankenschwester,krankenschwester,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
+agent_2,,sport,klettern,klettern,False,True,True,True,0.4833333333333334,70.0,0.29591836734693877
+agent_2,,tool,kamm,kamm,False,True,False,False,,,
+agent_2,,vegetable,kartoffel,kartoffel,False,True,True,True,0.9385964912280702,5.0,0.9215686274509803
+agent_2,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454
+agent_3,,animal,kaninchen,kaninchen,False,True,False,False,,,
+agent_3,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+agent_3,,clothing,krawatte,krawatte,False,True,True,True,0.5833333333333334,45.0,0.42857142857142855
+agent_3,,fruit,kiwi,kiwi,False,True,False,False,,,
+agent_3,,furniture,kissen,kissen,False,True,False,False,,,
+agent_3,,musical instrument,klavier,klavier,False,True,True,True,0.9833333333333334,1.0,0.9875
+agent_3,,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+agent_3,,sport,karate,karate,False,True,False,False,,,
+agent_3,,tool,klammerzieher,klammerzieher,False,True,False,False,,,
+agent_3,,vegetable,kohlrabi,kohlrabi,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+agent_3,,vehicle,kutsche,kutsche,False,True,True,True,0.5416666666666666,21.0,0.5454545454545454

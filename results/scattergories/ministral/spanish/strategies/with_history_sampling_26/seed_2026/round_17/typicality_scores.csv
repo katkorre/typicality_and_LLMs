@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
+prototypical_agent,prototypical,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+prototypical_agent,prototypical,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+prototypical_agent,prototypical,intelligence,creatividad,creatividad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,calamar,calamar,False,True,True,True,0.24666666666666667,98.0,0.03
+peripheral_agent,peripheral,body part,clítoris,clítoris,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,corsé,corsé,False,True,True,True,0.21999999999999997,80.0,0.21
+peripheral_agent,peripheral,furniture,cajera,cajera,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,cogitativa,cogitativa,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
+frequency_based_agent,frequency_based,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
+frequency_based_agent,frequency_based,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+frequency_based_agent,frequency_based,furniture,cofre,cofre,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+neutral_agent,neutral,animal,cigüeña,cigüeña,False,True,True,True,0.6,53.0,0.48
+neutral_agent,neutral,body part,callo,callo,False,True,False,False,,,
+neutral_agent,neutral,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
+neutral_agent,neutral,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+neutral_agent,neutral,intelligence,cognición,cognición,False,True,False,False,,,

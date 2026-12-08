@@ -1,0 +1,238 @@
+agent,category,output
+prototypical_agent,animal,fennec
+prototypical_agent,arts and crafts supply,felt
+prototypical_agent,bird,"fledgling is already used, so I will go with:
+flicker was already used, so:
+finch is used, so:
+**"
+prototypical_agent,body part,frontal
+prototypical_agent,breakfast food,fruit salad
+prototypical_agent,candy,fudge ripple truffles
+prototypical_agent,clothing,fedora
+prototypical_agent,clothing accessory,fingerless socks
+prototypical_agent,condiment,fritters spice mix
+prototypical_agent,construction equipment,foundation drill
+prototypical_agent,container,flasker
+prototypical_agent,dessert,feuilletine
+prototypical_agent,drink,flat white
+prototypical_agent,electronic device,"**fridge** *(already used, invalid - attempting next option)*
+
+**firewall**"
+prototypical_agent,farm animal,feral cow
+prototypical_agent,fastener,fiberglass rivet
+prototypical_agent,food,foie
+prototypical_agent,footwear,frieze boot
+prototypical_agent,fruit,fresno
+prototypical_agent,furniture,formica
+prototypical_agent,game,fighting
+prototypical_agent,garden tool,finger rake
+prototypical_agent,hardware,fittings
+prototypical_agent,headwear,fireman's hat
+prototypical_agent,home appliance,fermenter
+prototypical_agent,home decor,floating shelf
+prototypical_agent,insect,fleaweed bug
+prototypical_agent,jewelry,fan jade
+prototypical_agent,kitchen appliance,fume hood
+prototypical_agent,kitchen tool,French press
+prototypical_agent,lighting,flux
+prototypical_agent,mammal,fennec fox
+prototypical_agent,medical equipment,fraction collector
+prototypical_agent,musical instrument,"fxm1 (extinct traditional African bowed lyre, e.g., from Mali)"
+prototypical_agent,office supply,furniture organizer
+prototypical_agent,outerwear,"frock coat (already used, so I must choose another)
+**field jacket**"
+prototypical_agent,part of car,fenderwells
+prototypical_agent,personal hygiene item,fume hood sanitizer
+prototypical_agent,plant,flamingo lily
+prototypical_agent,protective clothing,flameproof gloves
+prototypical_agent,safety equipment,firefighting suit
+prototypical_agent,school supply,flag
+prototypical_agent,scientific equipment,"fractometer was already used, so here is my next choice:
+funnel rack"
+prototypical_agent,sea animal,"flounder (already used, invalid per rules)
+
+firefish"
+prototypical_agent,seafood,fillet
+prototypical_agent,sports equipment,fencing foam
+prototypical_agent,tool,furnace
+prototypical_agent,toy,fidget toy
+prototypical_agent,vegetable,fennel fronds
+prototypical_agent,vehicle,floatingbridge
+prototypical_agent,watercraft,fishing barge
+prototypical_agent,weapon,fleur-de-lis dagger
+prototypical_agent,women's clothing,frocked dress
+peripheral_agent,animal,filariform
+peripheral_agent,arts and crafts supply,faux stone
+peripheral_agent,bird,forster
+peripheral_agent,body part,foveola
+peripheral_agent,breakfast food,fennel sausage hash
+peripheral_agent,candy,fukasa mochi
+peripheral_agent,clothing,fustian shirt lining
+peripheral_agent,clothing accessory,fawn brooch
+peripheral_agent,condiment,friggaea
+peripheral_agent,construction equipment,frogleg
+peripheral_agent,container,fustian
+peripheral_agent,dessert,foie gras (sweet terrine or pâté version)
+peripheral_agent,drink,fecula drink
+peripheral_agent,electronic device,flasher
+peripheral_agent,farm animal,"finch (but since it's already used, here's an alternative unique and poorly representative word):
+
+**fennec**"
+peripheral_agent,fastener,foxtail knot
+peripheral_agent,food,frangipane
+peripheral_agent,footwear,festoon sandals
+peripheral_agent,fruit,forficula
+peripheral_agent,furniture,fretwork chair
+peripheral_agent,game,fiasco
+peripheral_agent,garden tool,fruit lever
+peripheral_agent,hardware,funnel washer
+peripheral_agent,headwear,frothing hood
+peripheral_agent,home appliance,flattop
+peripheral_agent,home decor,festoon
+peripheral_agent,insect,fossor
+peripheral_agent,jewelry,faux amber
+peripheral_agent,kitchen appliance,fume hood extractor
+peripheral_agent,kitchen tool,fumigation burner
+peripheral_agent,lighting,forelock glow
+peripheral_agent,mammal,fossa midas
+peripheral_agent,medical equipment,fecal occult blood test kit
+peripheral_agent,musical instrument,"fujara (already used, so blank)
+
+fugue organ"
+peripheral_agent,office supply,fume extractor stand
+peripheral_agent,outerwear,farthingale
+peripheral_agent,part of car,fuel rail
+peripheral_agent,personal hygiene item,foot scrubber
+peripheral_agent,plant,fanwort
+peripheral_agent,protective clothing,force field suit
+peripheral_agent,safety equipment,fencing
+peripheral_agent,school supply,fume extractor
+peripheral_agent,scientific equipment,fumigation apparatus
+peripheral_agent,sea animal,frillfin goby
+peripheral_agent,seafood,fiddler crab
+peripheral_agent,sports equipment,foul line marker
+peripheral_agent,tool,frog tongs
+peripheral_agent,toy,fidgettoy
+peripheral_agent,vegetable,furze
+peripheral_agent,vehicle,furgon
+peripheral_agent,watercraft,floating bridge barge
+peripheral_agent,weapon,foulball bat
+peripheral_agent,women's clothing,fustian bodice
+frequency_based_agent,animal,frogfish
+frequency_based_agent,arts and crafts supply,felt
+frequency_based_agent,bird,"fan
+```"
+frequency_based_agent,body part,fingers
+frequency_based_agent,breakfast food,fruit
+frequency_based_agent,candy,frosted
+frequency_based_agent,clothing,"frock coat
+
+*(Note: This word was already used—here’s a correction per your rules:)*
+
+**faux fur**"
+frequency_based_agent,clothing accessory,fanny pack strap
+frequency_based_agent,condiment,fruit salt
+frequency_based_agent,construction equipment,foundation drill
+frequency_based_agent,container,fridge door
+frequency_based_agent,dessert,feast
+frequency_based_agent,drink,frappe
+frequency_based_agent,electronic device,fire alarm
+frequency_based_agent,farm animal,fermier
+frequency_based_agent,fastener,fold
+frequency_based_agent,food,fondue
+frequency_based_agent,footwear,fashion boots
+frequency_based_agent,fruit,fresh
+frequency_based_agent,furniture,formica
+frequency_based_agent,game,football
+frequency_based_agent,garden tool,flowerpot
+frequency_based_agent,hardware,fridge magnet
+frequency_based_agent,headwear,fezling
+frequency_based_agent,home appliance,flat iron
+frequency_based_agent,home decor,fridge magnets
+frequency_based_agent,insect,formic
+frequency_based_agent,jewelry,flask
+frequency_based_agent,kitchen appliance,food warmer
+frequency_based_agent,kitchen tool,food grinder
+frequency_based_agent,lighting,fixture
+frequency_based_agent,mammal,frogmouse
+frequency_based_agent,medical equipment,fluid warmer
+frequency_based_agent,musical instrument,fanfare
+frequency_based_agent,office supply,folder organizer
+frequency_based_agent,outerwear,flak jacket
+frequency_based_agent,part of car,"fanbelt (already used, so I must pick another)
+fenderwell (already used, so I must pick another)
+fenderliner ("
+frequency_based_agent,personal hygiene item,finger nail file
+frequency_based_agent,plant,frogbit
+frequency_based_agent,protective clothing,fender
+frequency_based_agent,safety equipment,firefighter gloves
+frequency_based_agent,school supply,folder organizer
+frequency_based_agent,scientific equipment,fume cupboard
+frequency_based_agent,sea animal,flounder
+frequency_based_agent,seafood,"flounder
+flounder"
+frequency_based_agent,sports equipment,fencing glove
+frequency_based_agent,tool,flamethrower
+frequency_based_agent,toy,frisbee
+frequency_based_agent,vegetable,french beans
+frequency_based_agent,vehicle,fender
+frequency_based_agent,watercraft,fishing net
+frequency_based_agent,weapon,flail whip
+frequency_based_agent,women's clothing,fingerless gloves
+neutral_agent,animal,fiddler crab
+neutral_agent,arts and crafts supply,frosted glitter
+neutral_agent,bird,"flicker
+(Note: Since ""flicker"" was already used in previous rounds, I should instead provide:)
+firebird"
+neutral_agent,body part,fissure
+neutral_agent,breakfast food,frittata tart
+neutral_agent,candy,fandango
+neutral_agent,clothing,fichu collar
+neutral_agent,clothing accessory,fawn belt
+neutral_agent,condiment,furanol
+neutral_agent,construction equipment,fiberglass reinforcement
+neutral_agent,container,feedbag
+neutral_agent,dessert,falafel pie
+neutral_agent,drink,"flan
+(Note: Technically a dessert, but in some cultures, flan is also considered a drinkable liquid when served warm or as a"
+neutral_agent,electronic device,flash drive
+neutral_agent,farm animal,"fallow deer is already used. Here is my word:
+fennec fox"
+neutral_agent,fastener,fiberglass pin
+neutral_agent,food,foie
+neutral_agent,footwear,friars
+neutral_agent,fruit,falsoon
+neutral_agent,furniture,foyer
+neutral_agent,game,fablecraft
+neutral_agent,garden tool,foliage trimmer
+neutral_agent,hardware,fuse
+neutral_agent,headwear,froggie hat
+neutral_agent,home appliance,fume extractor
+neutral_agent,home decor,frieze pattern
+neutral_agent,insect,fossor
+neutral_agent,jewelry,festoon bracelet
+neutral_agent,kitchen appliance,fermenter
+neutral_agent,kitchen tool,french press
+neutral_agent,lighting,fresnel
+neutral_agent,mammal,"fossa (if not already excluded, but since *fossa* and *fossa midas* are used, I’ll adjust—here’s"
+neutral_agent,medical equipment,flowmeter
+neutral_agent,musical instrument,flageolet
+neutral_agent,office supply,form
+neutral_agent,outerwear,foulard
+neutral_agent,part of car,fender guard
+neutral_agent,personal hygiene item,facial mist
+neutral_agent,plant,fava
+neutral_agent,protective clothing,fume suit
+neutral_agent,safety equipment,**fume mask**
+neutral_agent,school supply,framed chalkboard
+neutral_agent,scientific equipment,fluorometer
+neutral_agent,sea animal,flounder hawkfish
+neutral_agent,seafood,flyingfish
+neutral_agent,sports equipment,fencing glove
+neutral_agent,tool,flail hook
+neutral_agent,toy,fidgettoy
+neutral_agent,vegetable,fennel fronds
+neutral_agent,vehicle,fencing cart
+neutral_agent,watercraft,fireboat
+neutral_agent,weapon,fauchard
+neutral_agent,women's clothing,frocked gown

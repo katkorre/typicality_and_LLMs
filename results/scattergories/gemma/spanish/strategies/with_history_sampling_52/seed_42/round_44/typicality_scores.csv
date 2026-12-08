@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,hamster,hamster,False,True,True,True,0.48666666666666664,72.0,0.27
+prototypical_agent,prototypical,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
 prototypical_agent,prototypical,body part,hígado,hígado,False,True,True,True,0.5266666666666667,62.0,0.37373737373737376
 prototypical_agent,prototypical,clothing,abrigo,abrigo,False,False,True,False,,,
-prototypical_agent,prototypical,furniture,hilera,hilera,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,heladera,heladera,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,hipótesis,hipótesis,False,True,False,False,,,
-peripheral_agent,peripheral,animal,hamster,hamster,False,True,True,True,0.48666666666666664,72.0,0.27
+peripheral_agent,peripheral,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
 peripheral_agent,peripheral,body part,hígado,hígado,False,True,True,True,0.5266666666666667,62.0,0.37373737373737376
-peripheral_agent,peripheral,clothing,habito,habito,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,hammock,hammock,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,hábito,hábito,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hederlé,hederlé,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,hipnosis,hipnosis,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,hurón,hurón,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
 frequency_based_agent,frequency_based,body part,hígado,hígado,False,True,True,True,0.5266666666666667,62.0,0.37373737373737376
-frequency_based_agent,frequency_based,clothing,hábito,hábito,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,holanda,holanda,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,heladera,heladera,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,hipnosis,hipnosis,False,True,False,False,,,
-neutral_agent,neutral,animal,hamster,hamster,False,True,True,True,0.48666666666666664,72.0,0.27
+neutral_agent,neutral,animal,hormiga,hormiga,False,True,True,True,0.5466666666666667,60.0,0.4
 neutral_agent,neutral,body part,hígado,hígado,False,True,True,True,0.5266666666666667,62.0,0.37373737373737376
-neutral_agent,neutral,clothing,habito,habito,False,True,False,False,,,
-neutral_agent,neutral,furniture,hilera,hilera,False,True,False,False,,,
-neutral_agent,neutral,intelligence,hipnosis,hipnosis,False,True,False,False,,,
+neutral_agent,neutral,clothing,abrigo,abrigo,False,False,True,False,,,
+neutral_agent,neutral,furniture,hucha,hucha,False,True,False,False,,,
+neutral_agent,neutral,intelligence,hipótesis,hipótesis,False,True,False,False,,,

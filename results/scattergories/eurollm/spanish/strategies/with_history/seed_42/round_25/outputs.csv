@@ -1,0 +1,28 @@
+agent,category,output
+prototypical_agent,animal,mamífero
+prototypical_agent,body part,mandíbula
+prototypical_agent,clothing,moño
+prototypical_agent,furniture,mesa
+prototypical_agent,intelligence,mente
+peripheral_agent,animal,mofeta
+peripheral_agent,body part,"mono  
+(un mono es un primate, pero no es el ejemplo más representativo de la categoría ""parte del cuerpo"")"
+peripheral_agent,clothing,"malla  
+
+Puntuación esperada: 20 puntos (única palabra válida en la categoría ""ropa"" que empieza con"
+peripheral_agent,furniture,mesa
+peripheral_agent,intelligence,mono.
+frequency_based_agent,animal,murciélago
+frequency_based_agent,body part,madre
+frequency_based_agent,clothing,"mono  
+
+Puntuación: 10 puntos."
+frequency_based_agent,furniture,mesa
+frequency_based_agent,intelligence,"mundo  
+
+(Puntuación: 20 puntos si es la única palabra generada; 10 puntos en otros casos.)"
+neutral_agent,animal,mariposa
+neutral_agent,body part,melena
+neutral_agent,clothing,manguera
+neutral_agent,furniture,maleta
+neutral_agent,intelligence,mariposa

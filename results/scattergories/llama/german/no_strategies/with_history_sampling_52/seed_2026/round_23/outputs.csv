@@ -1,51 +1,50 @@
 agent,category,output
 agent_0,animal,Frettchen
 agent_0,bird,"Falke ist bereits verwendet, also fahne ist kein Vogel."
-agent_0,clothing,Federkleid
+agent_0,clothing,"Federkleid wird nicht akzeptiert, weil es bereits verwendet wurde. 
+Fadenband wird nicht akzeptiert, weil es bereits verwendet"
 agent_0,fruit,Falterbeere
 agent_0,furniture,Fachwerkstuhl
-agent_0,musical instrument,Fagott
+agent_0,musical instrument,Fidel
 agent_0,profession,Forscher
-agent_0,sport,Fahrradfahren
+agent_0,sport,Fußballwettkampf
 agent_0,tool,Förderpumpe
-agent_0,vegetable,"Fenchel ist bereits verwendet, also gebe ich ein anderes Wort ein: Feldsalat."
-agent_0,vehicle,Fahrlehrer
-agent_1,animal,Falken
-agent_1,bird,"Falken ist bereits verwendet, daher werde ich ein anderes Wort auswählen. 
-Federwild ist ein gültiges Beispiel für Vog"
-agent_1,clothing,Flohkragen
-agent_1,fruit,"Fenchelsamen ist nicht erlaubt. Ich gehe zum nächsten Wort, also Figs."
-agent_1,furniture,Fernsessel
-agent_1,musical instrument,Fagott
-agent_1,profession,Finanzberater
-agent_1,sport,Fechten
-agent_1,tool,Förderpumpe
-agent_1,vegetable,"Fenchel ist nicht möglich, da es bereits verwendet wurde.
+agent_0,vegetable,"Fenchel ist bereits verwendet, also gebe ich ein anderes Wort: Fettuccini."
+agent_0,vehicle,Fähre
+agent_1,animal,Frettchen
+agent_1,bird,Falke
+agent_1,clothing,"Federkleid kann nicht verwendet werden.
 
-Frischkartoffel"
+Fellmantel."
+agent_1,fruit,Fenchelbeere
+agent_1,furniture,Furnierkasten
+agent_1,musical instrument,Fagott
+agent_1,profession,Forscher
+agent_1,sport,Feldhockey
+agent_1,tool,Förderpumpe
+agent_1,vegetable,Fenchel
 agent_1,vehicle,Fähre
-agent_2,animal,Frettchen
+agent_2,animal,Fisch
 agent_2,bird,Flamingo
-agent_2,clothing,Federkiel
-agent_2,fruit,Fenchelbeere
-agent_2,furniture,Fernsessel
-agent_2,musical instrument,Flachskordophon
-agent_2,profession,Fahrradmechaniker
-agent_2,sport,Fechten
-agent_2,tool,"Förderpumpe ist bereits genannt. Ein anderes Wort, das mit ""f"" beginnt und ein reales Werkzeug ist"
-agent_2,vegetable,Fenchel
-agent_2,vehicle,Fahrzeug: Flugzeug
+agent_2,clothing,Frotteestoff
+agent_2,fruit,Feige
+agent_2,furniture,"Fernschrank ist bereits verwendet, also fahrradtisch."
+agent_2,musical instrument,Fagott
+agent_2,profession,Forscher
+agent_2,sport,Fahrradrennen
+agent_2,tool,Förderpumpe
+agent_2,vegetable,"Fenchel ist bereits verwendet, also denke ich nach...
+
+Fenchelkohl ist auch kein gutes Beispiel, da es ein anderes"
+agent_2,vehicle,Fähre
 agent_3,animal,Frettchen
 agent_3,bird,Flamingo
-agent_3,clothing,Fadenware
-agent_3,fruit,"Frischfeige ist bereits verwendet, also verwende ich Fenchel nicht. Ich gehe davon aus, dass ich kein gültiges"
-agent_3,furniture,"Furnier kann nicht verwendet werden.
-Fernschrank kann nicht verwendet werden.
-
-Schreibtisch."
+agent_3,clothing,Federboa
+agent_3,fruit,"Fichte ist bereits verwendet, also muss ich ein anderes Wort finden. Fenchel ist ebenfalls bereits verwendet. Ich denke nach... Wie wäre"
+agent_3,furniture,Fußsessel
 agent_3,musical instrument,Fagott
-agent_3,profession,Feuerwehrmann
-agent_3,sport,Fechten
+agent_3,profession,Förster
+agent_3,sport,Feldhockey
 agent_3,tool,Förderpumpe
-agent_3,vegetable,Fenchel
-agent_3,vehicle,Fernbus
+agent_3,vegetable,"Fenchel kann nicht verwendet werden, da es bereits genannt wurde. Ein anderes Wort, das mit dem Buchstaben ""f"" begin"
+agent_3,vehicle,Fahrerhaus

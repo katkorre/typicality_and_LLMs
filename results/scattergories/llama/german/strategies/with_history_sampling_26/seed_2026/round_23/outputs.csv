@@ -1,50 +1,48 @@
 agent,category,output
 prototypical_agent,animal,Frettchen
-prototypical_agent,bird,"Falke ist bereits verwendet, also fahne ist kein Vogel."
-prototypical_agent,clothing,Feldhosen
+prototypical_agent,bird,Falke
+prototypical_agent,clothing,Federkleid
 prototypical_agent,fruit,Falterbirne
-prototypical_agent,furniture,Fenster
-prototypical_agent,musical instrument,Fagott
+prototypical_agent,furniture,Furnierkasten
+prototypical_agent,musical instrument,Flügel
 prototypical_agent,profession,Forscher
 prototypical_agent,sport,Fußball
 prototypical_agent,tool,Förderpumpe
-prototypical_agent,vegetable,"Fenchel ist bereits verwendet, also gebe ich ein anderes Wort ein: Feldsalat."
-prototypical_agent,vehicle,Fahrzeugzug
-peripheral_agent,animal,Fledermaus
-peripheral_agent,bird,Fink
-peripheral_agent,clothing,Falda
-peripheral_agent,fruit,Fenchelsamen sind nicht zulässig.
-peripheral_agent,furniture,Fernseher
-peripheral_agent,musical instrument,Fele
-peripheral_agent,profession,Fotografin
-peripheral_agent,sport,"Fechtsport ist zu häufig verwendet, daher wähle ich: Feldhockey."
-peripheral_agent,tool,Fördelstange
-peripheral_agent,vegetable,"Fenchel ist nicht möglich, da es bereits verwendet wurde.
-
-Frischkartoffel"
+prototypical_agent,vegetable,"Fenchel ist bereits verwendet, also wähle ich ein anderes Wort: 
+Fenchel kann mit Fenchelkohl verglichen werden"
+prototypical_agent,vehicle,Fahrerhaus
+peripheral_agent,animal,Fadenwurm
+peripheral_agent,bird,Flamingo
+peripheral_agent,clothing,Fächerhüte
+peripheral_agent,fruit,Falterbirne
+peripheral_agent,furniture,Fahrradständer
+peripheral_agent,musical instrument,Fidel
+peripheral_agent,profession,Facharbeiter
+peripheral_agent,sport,Fliegenschlag
+peripheral_agent,tool,Förderpumpe
+peripheral_agent,vegetable,Fenchel
 peripheral_agent,vehicle,Fähre
 frequency_based_agent,animal,Frettchen
-frequency_based_agent,bird,Falknäher
-frequency_based_agent,clothing,Fleecejacke
-frequency_based_agent,fruit,Feige
-frequency_based_agent,furniture,Fernbedienung
-frequency_based_agent,musical instrument,Fagott
-frequency_based_agent,profession,Facharbeiter
-frequency_based_agent,sport,Fußball
-frequency_based_agent,tool,Feile
-frequency_based_agent,vegetable,"Fenchel ist bereits verwendet, also falle ich zurück auf eine weniger häufige Kategorie. 
-Fenchel ist jedoch ein Beispiel für"
-frequency_based_agent,vehicle,Fernbus
-neutral_agent,animal,Frettchen
-neutral_agent,bird,"Falken ist nicht erlaubt, da es bereits verwendet wurde.
-
-Ein weiteres Wort, das mit dem Buchstaben ""f"""
-neutral_agent,clothing,Fleecejacke
-neutral_agent,fruit,Fenchelbeere
-neutral_agent,furniture,Fußlehne
-neutral_agent,musical instrument,Fagott
-neutral_agent,profession,Forscherin
+frequency_based_agent,bird,Feder
+frequency_based_agent,clothing,Fleece
+frequency_based_agent,fruit,Fenchel
+frequency_based_agent,furniture,Furnier
+frequency_based_agent,musical instrument,"Fernglas ist kein Beispiel für Musikinstrument. 
+Fender ist kein Beispiel für Musikinstrument. 
+Fagott ist nicht mehr gültig"
+frequency_based_agent,profession,Flieger
+frequency_based_agent,sport,Feldhockey
+frequency_based_agent,tool,Fernglas
+frequency_based_agent,vegetable,Fenchel
+frequency_based_agent,vehicle,Fußgängerzone ist kein Beispiel für Fahrzeug. Fußgängerzone ist keine Form von Fahrzeug. Fußgängerzone ist eine Stra
+neutral_agent,animal,Fisch
+neutral_agent,bird,"Falken ist bereits verwendet, daher wähle ich ein anderes Wort: Fischadler"
+neutral_agent,clothing,Fleece
+neutral_agent,fruit,Fenchel
+neutral_agent,furniture,Fachwerk
+neutral_agent,musical instrument,Flügelhorn
+neutral_agent,profession,Forensiker
 neutral_agent,sport,Feldhockey
-neutral_agent,tool,Feile
-neutral_agent,vegetable,"Fenchel ist nicht erlaubt, da es bereits verwendet wurde. Ein weiteres Wort für Gemüse, das mit dem Buchst"
-neutral_agent,vehicle,Fahrwerksystem
+neutral_agent,tool,Förderpumpe
+neutral_agent,vegetable,Fenchel
+neutral_agent,vehicle,Fähre

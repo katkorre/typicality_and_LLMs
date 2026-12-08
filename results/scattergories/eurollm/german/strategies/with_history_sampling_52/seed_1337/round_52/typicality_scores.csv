@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,uhu,uhu,False,True,False,False,,,
+prototypical_agent,prototypical,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,unterwäsche,unterwäsche,False,True,True,True,0.85,14.0,0.8311688311688312
+prototypical_agent,prototypical,fruit,ugli-frucht,ugli-frucht,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,u-boot-sessel,u-boot-sessel,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,ukulele,ukulele,False,True,False,False,,,
+prototypical_agent,prototypical,profession,universitätsprofessor,universitätsprofessor,False,True,False,False,,,
+prototypical_agent,prototypical,sport,ultimate frisbee,ultimate frisbee,False,True,False,False,,,
+prototypical_agent,prototypical,tool,universalschraubendreher,universalschraubendreher,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,urinelle,urinelle,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+peripheral_agent,peripheral,animal,uhu,uhu,False,True,False,False,,,
+peripheral_agent,peripheral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+peripheral_agent,peripheral,clothing,unterwäsche,unterwäsche,False,True,True,True,0.85,14.0,0.8311688311688312
+peripheral_agent,peripheral,fruit,ugli-frucht,ugli-frucht,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,u-boot-bett,u-boot-bett,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,violine,violine,False,False,False,False,,,
+peripheral_agent,peripheral,profession,unfallhelfer,unfallhelfer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,ultra-trail-running,ultra-trail-running,False,True,False,False,,,
+peripheral_agent,peripheral,tool,universalschraubendreher,universalschraubendreher,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,umhüllung,umhüllung,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,u-boot-u-boot-fahrzeug-typ-ultraboot-u-boot-fahrzeug-typ,u-boot-u-boot-fahrzeug-typ-ultraboot-u-boot-fahrzeug-typ,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,umweltfreundlich,umweltfreundlich,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+frequency_based_agent,frequency_based,clothing,unterwäsche,unterwäsche,False,True,True,True,0.85,14.0,0.8311688311688312
+frequency_based_agent,frequency_based,fruit,urinelle,urinelle,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,umlaufregal,umlaufregal,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ukulele,ukulele,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,universitätsprofessor,universitätsprofessor,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,ultimate frisbee,ultimate frisbee,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,unterschneidungsmesser,unterschneidungsmesser,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,urmel,urmel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,u-bahn,u-bahn,False,True,True,True,0.9583333333333334,7.0,0.8636363636363636
+neutral_agent,neutral,animal,uhu,uhu,False,True,False,False,,,
+neutral_agent,neutral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+neutral_agent,neutral,clothing,unterhemd,unterhemd,False,True,True,True,0.8250000000000001,16.0,0.7987012987012987
+neutral_agent,neutral,fruit,ugli-frucht,ugli-frucht,False,True,False,False,,,
+neutral_agent,neutral,furniture,u-bahn-sessel,u-bahn-sessel,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ukulele,ukulele,False,True,False,False,,,
+neutral_agent,neutral,profession,unternehmensberater,unternehmensberater,False,True,True,True,0.4666666666666666,176.0,0.09067357512953368
+neutral_agent,neutral,sport,ultimate frisbee,ultimate frisbee,False,True,False,False,,,
+neutral_agent,neutral,tool,ultraschallschweißgerät,ultraschallschweißgerät,False,True,False,False,,,
+neutral_agent,neutral,vegetable,urinelle,urinelle,False,True,False,False,,,
+neutral_agent,neutral,vehicle,unterseeboot,unterseeboot,False,True,False,False,,,

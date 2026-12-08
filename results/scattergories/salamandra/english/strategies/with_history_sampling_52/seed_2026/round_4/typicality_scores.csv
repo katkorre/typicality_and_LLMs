@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,warthog,warthog,False,True,True,True,0.3495491219743711,126.0,0.2937853107344633
+prototypical_agent,prototypical,arts and crafts supply,washi tape,washi tape,False,True,False,False,,,
+prototypical_agent,prototypical,bird,woodpecker,woodpecker,False,True,False,False,,,
+prototypical_agent,prototypical,body part,wrist,wrist,False,True,True,True,0.4824892920131015,18.0,0.5
+prototypical_agent,prototypical,breakfast food,waffle,waffle,False,True,True,True,0.7264836969270467,9.0,0.7714285714285715
+prototypical_agent,prototypical,candy,wafer,wafer,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,waffle-style jumpsuit,waffle-style jumpsuit,False,True,False,False,,,
+prototypical_agent,prototypical,clothing accessory,watch,watch,False,True,True,True,0.7483321039259077,6.0,0.8648648648648649
+prototypical_agent,prototypical,condiment,worcestershire sauce,worcestershire sauce,False,True,False,False,,,
+prototypical_agent,prototypical,construction equipment,wire,wire,False,True,False,False,,,
+prototypical_agent,prototypical,container,webinar,webinar,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,waffle,waffle,False,True,False,False,,,
+prototypical_agent,prototypical,drink,wine,wine,False,True,True,True,0.5477040816326529,9.0,0.5789473684210527
+prototypical_agent,prototypical,electronic device,watch,watch,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,pig,pig,False,False,True,False,,,
+prototypical_agent,prototypical,fastener,washer,washer,False,True,False,False,,,
+prototypical_agent,prototypical,food,whiskey,whiskey,False,True,False,False,,,
+prototypical_agent,prototypical,footwear,wigwam,wigwam,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,waffle,waffle,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,wardrobe,wardrobe,False,True,False,False,,,
+prototypical_agent,prototypical,game,wheel,wheel,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,wheelbarrow,wheelbarrow,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,webinar,webinar,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,wig,wig,False,True,True,True,0.4831770546056261,10.0,0.5263157894736842
+prototypical_agent,prototypical,home appliance,watercooler,watercooler,False,True,False,False,,,
+prototypical_agent,prototypical,home decor,wallpaper,wallpaper,False,True,True,True,0.7735665694849366,7.0,0.8666666666666667
+prototypical_agent,prototypical,insect,wasp,wasp,False,True,True,True,0.45772594752186585,11.0,0.4117647058823529
+prototypical_agent,prototypical,jewelry,watch,watch,False,True,True,True,0.5768067226890755,6.0,0.6666666666666666
+prototypical_agent,prototypical,kitchen appliance,washer,washer,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,washbasin,washbasin,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,wall sconce,wall sconce,False,True,False,False,,,
+prototypical_agent,prototypical,mammal,whale,whale,False,True,True,True,0.5106732348111659,44.0,0.5113636363636364
+prototypical_agent,prototypical,medical equipment,wheelchair,wheelchair,False,True,True,True,0.6766796606282962,6.0,0.8148148148148148
+prototypical_agent,prototypical,musical instrument,washboard,washboard,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,wax,wax,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,wrap,wrap,False,True,False,False,,,
+prototypical_agent,prototypical,part of car,wheel,wheel,False,True,True,True,0.796147672552167,3.0,0.9333333333333333
+prototypical_agent,prototypical,personal hygiene item,water bottle,water bottle,False,True,False,False,,,
+prototypical_agent,prototypical,plant,wheat,wheat,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,windproof,windproof,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,waterproof,waterproof,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,writing utensil,writing utensil,False,True,False,False,,,
+prototypical_agent,prototypical,scientific equipment,weigh scale,weigh scale,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,whale,whale,False,True,True,True,0.8149510353591987,4.0,0.9
+prototypical_agent,prototypical,seafood,whale,whale,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,wheel,wheel,False,True,False,False,,,
+prototypical_agent,prototypical,tool,word processor,word processor,False,True,False,False,,,
+prototypical_agent,prototypical,toy,wheel,wheel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,watercress,watercress,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,wheel,wheel,False,True,False,False,,,
+prototypical_agent,prototypical,watercraft,wave,wave,False,True,False,False,,,
+prototypical_agent,prototypical,weapon,weapon,weapon,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,wrap-around sandals,wrap-around sandals,False,True,False,False,,,
+peripheral_agent,peripheral,animal,whale,whale,False,True,True,True,0.5532630634671452,75.0,0.5819209039548022
+peripheral_agent,peripheral,arts and crafts supply,watercolour,watercolour,False,True,False,False,,,
+peripheral_agent,peripheral,bird,warbler,warbler,False,True,False,False,,,
+peripheral_agent,peripheral,body part,wart,wart,False,True,False,False,,,
+peripheral_agent,peripheral,breakfast food,waffle,waffle,False,True,True,True,0.7264836969270467,9.0,0.7714285714285715
+peripheral_agent,peripheral,candy,waffle,waffle,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,wrap,wrap,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,wristband,wristband,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,worcestershire sauce,worcestershire sauce,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,wheelbarrow,wheelbarrow,False,True,True,True,0.5012901712409101,15.0,0.5
+peripheral_agent,peripheral,container,watermelon,watermelon,False,True,False,False,,,
+peripheral_agent,peripheral,dessert,waffle,waffle,False,True,False,False,,,
+peripheral_agent,peripheral,drink,wine,wine,False,True,True,True,0.5477040816326529,9.0,0.5789473684210527
+peripheral_agent,peripheral,electronic device,webcam,webcam,False,True,True,True,0.7187426694815856,11.0,0.8648648648648649
+peripheral_agent,peripheral,farm animal,woolpack,woolpack,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,wedge,wedge,False,True,False,False,,,
+peripheral_agent,peripheral,food,waffle,waffle,False,True,True,True,0.7069479477184133,53.0,0.8231292517006803
+peripheral_agent,peripheral,footwear,wedge,wedge,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,watermelon,watermelon,False,True,True,True,0.6576204950065133,9.0,0.7647058823529411
+peripheral_agent,peripheral,furniture,wallpaper,wallpaper,False,True,False,False,,,
+peripheral_agent,peripheral,game,worry,worry,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,windmill,windmill,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,webcam,webcam,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,wig,wig,False,True,True,True,0.4831770546056261,10.0,0.5263157894736842
+peripheral_agent,peripheral,home appliance,washmachine,washmachine,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,window treatment,window treatment,False,True,False,False,,,
+peripheral_agent,peripheral,insect,wasp,wasp,False,True,True,True,0.45772594752186585,11.0,0.4117647058823529
+peripheral_agent,peripheral,jewelry,watch,watch,False,True,True,True,0.5768067226890755,6.0,0.6666666666666666
+peripheral_agent,peripheral,kitchen appliance,waffle maker,waffle maker,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,wheel,wheel,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,wall-light,wall-light,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,whale,whale,False,True,True,True,0.5106732348111659,44.0,0.5113636363636364
+peripheral_agent,peripheral,medical equipment,wheelchair,wheelchair,False,True,True,True,0.6766796606282962,6.0,0.8148148148148148
+peripheral_agent,peripheral,musical instrument,woodwind,woodwind,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,waffle maker,waffle maker,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,wrap-around,wrap-around,False,True,False,False,,,
+peripheral_agent,peripheral,part of car,windscreen,windscreen,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,waffle,waffle,False,True,False,False,,,
+peripheral_agent,peripheral,plant,willow,willow,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,waterproof,waterproof,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,warning sign,warning sign,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,worksheet,worksheet,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,wattmeter,wattmeter,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,whale,whale,False,True,True,True,0.8149510353591987,4.0,0.9
+peripheral_agent,peripheral,seafood,walleye,walleye,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,waffle waiter,waffle waiter,False,True,False,False,,,
+peripheral_agent,peripheral,tool,windmill,windmill,False,True,False,False,,,
+peripheral_agent,peripheral,toy,watch,watch,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,wheat,wheat,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,wagon,wagon,False,True,True,True,0.43163639082006433,39.0,0.45714285714285713
+peripheral_agent,peripheral,watercraft,wave,wave,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,waffle-makers,waffle-makers,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,waistband,waistband,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,whale,whale,False,True,True,True,0.5532630634671452,75.0,0.5819209039548022
+frequency_based_agent,frequency_based,arts and crafts supply,washi tape,washi tape,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,warbler,warbler,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,wart,wart,False,True,False,False,,,
+frequency_based_agent,frequency_based,breakfast food,waffle,waffle,False,True,True,True,0.7264836969270467,9.0,0.7714285714285715
+frequency_based_agent,frequency_based,candy,waffle,waffle,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,watch,watch,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing accessory,watch,watch,False,True,True,True,0.7483321039259077,6.0,0.8648648648648649
+frequency_based_agent,frequency_based,condiment,wasabi,wasabi,False,True,False,False,,,
+frequency_based_agent,frequency_based,construction equipment,wheelbarrow,wheelbarrow,False,True,True,True,0.5012901712409101,15.0,0.5
+frequency_based_agent,frequency_based,container,waffle,waffle,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,waffle,waffle,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,wine,wine,False,True,True,True,0.5477040816326529,9.0,0.5789473684210527
+frequency_based_agent,frequency_based,electronic device,windscreen,windscreen,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,wallaby,wallaby,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,webbing,webbing,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,waffle,waffle,False,True,True,True,0.7069479477184133,53.0,0.8231292517006803
+frequency_based_agent,frequency_based,footwear,wagon,wagon,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,waffle,waffle,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,wallpaper,wallpaper,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,wargame,wargame,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,wheelbarrow,wheelbarrow,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,wireless router,wireless router,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,wig,wig,False,True,True,True,0.4831770546056261,10.0,0.5263157894736842
+frequency_based_agent,frequency_based,home appliance,washing machine,washing machine,False,True,True,True,0.7717425431711147,5.0,0.8947368421052632
+frequency_based_agent,frequency_based,home decor,wallpaper,wallpaper,False,True,True,True,0.7735665694849366,7.0,0.8666666666666667
+frequency_based_agent,frequency_based,insect,wasp,wasp,False,True,True,True,0.45772594752186585,11.0,0.4117647058823529
+frequency_based_agent,frequency_based,jewelry,watch,watch,False,True,True,True,0.5768067226890755,6.0,0.6666666666666666
+frequency_based_agent,frequency_based,kitchen appliance,washing machine,washing machine,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,waffle maker,waffle maker,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,wall light,wall light,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,walrus,walrus,False,True,True,True,0.2547856351843062,78.0,0.125
+frequency_based_agent,frequency_based,medical equipment,wheelchair,wheelchair,False,True,True,True,0.6766796606282962,6.0,0.8148148148148148
+frequency_based_agent,frequency_based,musical instrument,whistle,whistle,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,wallpaper,wallpaper,False,True,False,False,,,
+frequency_based_agent,frequency_based,outerwear,wrap up,wrap up,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,wheel,wheel,False,True,True,True,0.796147672552167,3.0,0.9333333333333333
+frequency_based_agent,frequency_based,personal hygiene item,waterproofing cream,waterproofing cream,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,wheat,wheat,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,windbreaker,windbreaker,False,True,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,warning sign,warning sign,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,word processor,word processor,False,True,False,False,,,
+frequency_based_agent,frequency_based,scientific equipment,wattmeter,wattmeter,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,whale,whale,False,True,True,True,0.8149510353591987,4.0,0.9
+frequency_based_agent,frequency_based,seafood,whale,whale,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,wallet,wallet,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,wand,wand,False,True,False,False,,,
+frequency_based_agent,frequency_based,toy,wheel,wheel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,watercress,watercress,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,wheel,wheel,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,wave,wave,False,True,False,False,,,
+frequency_based_agent,frequency_based,weapon,weapon,weapon,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,wig,wig,False,True,False,False,,,
+neutral_agent,neutral,animal,whale,whale,False,True,True,True,0.5532630634671452,75.0,0.5819209039548022
+neutral_agent,neutral,arts and crafts supply,wooden board,wooden board,False,True,False,False,,,
+neutral_agent,neutral,bird,weka,weka,False,True,False,False,,,
+neutral_agent,neutral,body part,waistband,waistband,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,waffle,waffle,False,True,True,True,0.7264836969270467,9.0,0.7714285714285715
+neutral_agent,neutral,candy,waffle,waffle,False,True,False,False,,,
+neutral_agent,neutral,clothing,whale,whale,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,wig,wig,False,True,False,False,,,
+neutral_agent,neutral,condiment,worcestershire sauce,worcestershire sauce,False,True,False,False,,,
+neutral_agent,neutral,construction equipment,wheelbarrow,wheelbarrow,False,True,True,True,0.5012901712409101,15.0,0.5
+neutral_agent,neutral,container,weed,weed,False,True,False,False,,,
+neutral_agent,neutral,dessert,waffle,waffle,False,True,False,False,,,
+neutral_agent,neutral,drink,wine,wine,False,True,True,True,0.5477040816326529,9.0,0.5789473684210527
+neutral_agent,neutral,electronic device,web cam,web cam,False,True,False,False,,,
+neutral_agent,neutral,farm animal,wagtail,wagtail,False,True,False,False,,,
+neutral_agent,neutral,fastener,welded,welded,False,True,False,False,,,
+neutral_agent,neutral,food,waffle,waffle,False,True,True,True,0.7069479477184133,53.0,0.8231292517006803
+neutral_agent,neutral,footwear,waffle,waffle,False,True,False,False,,,
+neutral_agent,neutral,fruit,watermelon,watermelon,False,True,True,True,0.6576204950065133,9.0,0.7647058823529411
+neutral_agent,neutral,furniture,wagon,wagon,False,True,False,False,,,
+neutral_agent,neutral,game,word puzzle,word puzzle,False,True,False,False,,,
+neutral_agent,neutral,garden tool,watering can,watering can,False,True,True,True,0.7333001493280239,4.0,0.8235294117647058
+neutral_agent,neutral,hardware,wallpaper,wallpaper,False,True,False,False,,,
+neutral_agent,neutral,headwear,wig,wig,False,True,True,True,0.4831770546056261,10.0,0.5263157894736842
+neutral_agent,neutral,home appliance,washer,washer,False,True,False,False,,,
+neutral_agent,neutral,home decor,wallpaper,wallpaper,False,True,True,True,0.7735665694849366,7.0,0.8666666666666667
+neutral_agent,neutral,insect,wasp,wasp,False,True,True,True,0.45772594752186585,11.0,0.4117647058823529
+neutral_agent,neutral,jewelry,wallet,wallet,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,water heater,water heater,False,True,False,False,,,
+neutral_agent,neutral,kitchen tool,whisk,whisk,False,True,True,True,0.6717687074829932,6.0,0.8148148148148148
+neutral_agent,neutral,lighting,wall light,wall light,False,True,False,False,,,
+neutral_agent,neutral,mammal,whale,whale,False,True,True,True,0.5106732348111659,44.0,0.5113636363636364
+neutral_agent,neutral,medical equipment,wheelchair,wheelchair,False,True,True,True,0.6766796606282962,6.0,0.8148148148148148
+neutral_agent,neutral,musical instrument,woodwind,woodwind,False,True,False,False,,,
+neutral_agent,neutral,office supply,water bottle,water bottle,False,True,False,False,,,
+neutral_agent,neutral,outerwear,waterproof jacket,waterproof jacket,False,True,False,False,,,
+neutral_agent,neutral,part of car,wheel,wheel,False,True,True,True,0.796147672552167,3.0,0.9333333333333333
+neutral_agent,neutral,personal hygiene item,wet wrapper,wet wrapper,False,True,False,False,,,
+neutral_agent,neutral,plant,wisteria,wisteria,False,True,False,False,,,
+neutral_agent,neutral,protective clothing,welding gear,welding gear,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,warning sign,warning sign,False,True,False,False,,,
+neutral_agent,neutral,school supply,washer,washer,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,wellness scale,wellness scale,False,True,False,False,,,
+neutral_agent,neutral,sea animal,walrus,walrus,False,True,True,True,0.4179035250463822,19.0,0.4
+neutral_agent,neutral,seafood,walleye,walleye,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,wheel,wheel,False,True,False,False,,,
+neutral_agent,neutral,tool,wheel,wheel,False,True,False,False,,,
+neutral_agent,neutral,toy,water scooter,water scooter,False,True,False,False,,,
+neutral_agent,neutral,vegetable,watercress,watercress,False,True,False,False,,,
+neutral_agent,neutral,vehicle,wheel,wheel,False,True,False,False,,,
+neutral_agent,neutral,watercraft,wheelhouse,wheelhouse,False,True,False,False,,,
+neutral_agent,neutral,weapon,weapon,weapon,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,wig,wig,False,True,False,False,,,

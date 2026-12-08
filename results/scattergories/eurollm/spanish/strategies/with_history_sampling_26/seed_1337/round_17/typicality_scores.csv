@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,koala,koala,False,True,True,True,0.5866666666666666,54.0,0.47
+prototypical_agent,prototypical,body part,knuckle,knuckle,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,kimono,kimono,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,kaleidoscope,kaleidoscope,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,kinesico,kinesico,False,True,False,False,,,
+peripheral_agent,peripheral,animal,kiwi,kiwi,False,True,False,False,,,
+peripheral_agent,peripheral,body part,keloid,keloid,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,kimono,kimono,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,karaoke,karaoke,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,kangaroo,kangaroo,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,kiwi,kiwi,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,knuckle,knuckle,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,kimono,kimono,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,koala,koala,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,kiwi,kiwi,False,True,False,False,,,
+neutral_agent,neutral,animal,koala,koala,False,True,True,True,0.5866666666666666,54.0,0.47
+neutral_agent,neutral,body part,kola,kola,False,True,False,False,,,
+neutral_agent,neutral,clothing,kamiz,kamiz,False,True,False,False,,,
+neutral_agent,neutral,furniture,kafka,kafka,False,True,False,False,,,
+neutral_agent,neutral,intelligence,kiwi,kiwi,False,True,False,False,,,

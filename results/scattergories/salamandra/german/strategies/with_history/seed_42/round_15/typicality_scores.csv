@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,seestern,seestern,False,True,True,True,0.2916666666666667,105.0,0.045871559633027525
+prototypical_agent,prototypical,bird,schwalbe,schwalbe,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,schuh,schuh,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,schaumwein,schaumwein,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+prototypical_agent,prototypical,musical instrument,saite,saite,False,True,False,False,,,
+prototypical_agent,prototypical,profession,schriftsteller,schriftsteller,False,True,True,True,0.6416666666666667,106.0,0.44559585492227977
+prototypical_agent,prototypical,sport,salsa,salsa,False,True,False,False,,,
+prototypical_agent,prototypical,tool,schraube,schraube,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+prototypical_agent,prototypical,vehicle,sitz,sitz,False,True,False,False,,,
+peripheral_agent,peripheral,animal,schnecke,schnecke,False,True,True,True,0.7000000000000001,59.0,0.4541284403669725
+peripheral_agent,peripheral,bird,sturzflug,sturzflug,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,schal,schal,False,True,True,True,0.7833333333333333,21.0,0.7337662337662337
+peripheral_agent,peripheral,fruit,sämling,sämling,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+peripheral_agent,peripheral,musical instrument,schlagzeug,schlagzeug,False,True,True,True,0.8416666666666667,7.0,0.8375
+peripheral_agent,peripheral,profession,schneider,schneider,False,True,True,True,0.8333333333333334,19.0,0.8989637305699482
+peripheral_agent,peripheral,sport,schlagballsport,schlagballsport,False,True,False,False,,,
+peripheral_agent,peripheral,tool,schraube,schraube,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+peripheral_agent,peripheral,vehicle,sitz,sitz,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,schnecke,schnecke,False,True,True,True,0.7000000000000001,59.0,0.4541284403669725
+frequency_based_agent,frequency_based,bird,schnabel,schnabel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,schmuck,schmuck,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,samen,samen,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+frequency_based_agent,frequency_based,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+frequency_based_agent,frequency_based,profession,schriftsteller,schriftsteller,False,True,True,True,0.6416666666666667,106.0,0.44559585492227977
+frequency_based_agent,frequency_based,sport,sieg,sieg,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,schraube,schraube,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+frequency_based_agent,frequency_based,vehicle,sattel,sattel,False,True,False,False,,,
+neutral_agent,neutral,animal,schlange,schlange,False,True,True,True,0.7833333333333333,39.0,0.6467889908256881
+neutral_agent,neutral,bird,schneehase,schneehase,False,True,False,False,,,
+neutral_agent,neutral,clothing,schuh,schuh,False,True,False,False,,,
+neutral_agent,neutral,fruit,scheibe,scheibe,False,True,False,False,,,
+neutral_agent,neutral,furniture,sitzbank,sitzbank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+neutral_agent,neutral,profession,schreiner,schreiner,False,True,False,False,,,
+neutral_agent,neutral,sport,schach,schach,False,True,True,True,0.3137254901960785,88.0,0.11224489795918367
+neutral_agent,neutral,tool,schraube,schraube,False,True,False,False,,,
+neutral_agent,neutral,vegetable,sprout,sprout,False,True,False,False,,,
+neutral_agent,neutral,vehicle,schuh,schuh,False,True,False,False,,,

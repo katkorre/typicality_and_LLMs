@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilos,cocodrilos,False,True,False,False,,,
+prototypical_agent,prototypical,bird,cuckoo,cuckoo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,cape,cape,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,carpel,carpel,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+prototypical_agent,prototypical,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+prototypical_agent,prototypical,profession,computerprogramm,computerprogramm,False,True,False,False,,,
+prototypical_agent,prototypical,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+prototypical_agent,prototypical,tool,cutter,cutter,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,karotte,karotte,False,False,False,False,,,
+prototypical_agent,prototypical,vehicle,cisternae,cisternae,False,True,False,False,,,
+peripheral_agent,peripheral,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+peripheral_agent,peripheral,bird,cockatoo,cockatoo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,cappe,cappe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,carpel,carpel,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+peripheral_agent,peripheral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+peripheral_agent,peripheral,profession,coach,coach,False,True,False,False,,,
+peripheral_agent,peripheral,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+peripheral_agent,peripheral,tool,cutter,cutter,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,carpel,carpel,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,container,container,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,elefant,elefant,False,False,True,False,,,
+frequency_based_agent,frequency_based,bird,colibri,colibri,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,couture-kleidungsstück,couture-kleidungsstück,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,carpel,carpel,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+frequency_based_agent,frequency_based,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+frequency_based_agent,frequency_based,profession,computerprogrammierer,computerprogrammierer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+frequency_based_agent,frequency_based,tool,cutter,cutter,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,kartoffel,kartoffel,False,False,True,False,,,
+frequency_based_agent,frequency_based,vehicle,carpel,carpel,False,True,False,False,,,
+neutral_agent,neutral,animal,cocodrilos,cocodrilos,False,True,False,False,,,
+neutral_agent,neutral,bird,cuckoo,cuckoo,False,True,False,False,,,
+neutral_agent,neutral,clothing,cape,cape,False,True,False,False,,,
+neutral_agent,neutral,fruit,kirsche,kirsche,False,False,True,False,,,
+neutral_agent,neutral,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+neutral_agent,neutral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+neutral_agent,neutral,profession,computerprogrammierer,computerprogrammierer,False,True,False,False,,,
+neutral_agent,neutral,sport,canasta,canasta,False,True,False,False,,,
+neutral_agent,neutral,tool,computerspiel,computerspiel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,karotte,karotte,False,False,False,False,,,
+neutral_agent,neutral,vehicle,cisternae,cisternae,False,True,False,False,,,

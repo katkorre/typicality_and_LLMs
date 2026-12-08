@@ -1,53 +1,45 @@
 agent,category,output
 prototypical_agent,animal,Hirschwiede
-prototypical_agent,bird,Huhnreiher
-prototypical_agent,clothing,Hose
-prototypical_agent,fruit,"Himbeere ist nicht möglich, da es bereits verwendet wurde. 
-
-Hagebutte ist nicht möglich, da es bereits verwendet wurde. 
-
-"
+prototypical_agent,bird,"Huhn ist bereits verwendet worden. Ein weiteres repräsentatives Beispiel für die Kategorie Vogel, das mit dem Buchstaben ""h"""
+prototypical_agent,clothing,Hemdweste
+prototypical_agent,fruit,"Himbeere ist bereits verwendet worden, daher werde ich ein anderes Wort wählen: Himbeere ist ein sehr gutes Beispiel für Obst"
 prototypical_agent,furniture,Hochbett
-prototypical_agent,musical instrument,Hornpfeife
-prototypical_agent,profession,Hauswirtschafter
+prototypical_agent,musical instrument,Harpfe
+prototypical_agent,profession,Hausbanker
 prototypical_agent,sport,Handball
-prototypical_agent,tool,Hämmerschlag
+prototypical_agent,tool,Hobelmaschine
 prototypical_agent,vegetable,Karotten
-prototypical_agent,vehicle,Hyundai
+prototypical_agent,vehicle,Hubschrauber
 peripheral_agent,animal,Hefe
-peripheral_agent,bird,Habichtsweib
-peripheral_agent,clothing,Hutbänder
+peripheral_agent,bird,Habicht
+peripheral_agent,clothing,Halsband
 peripheral_agent,fruit,Himbeere
 peripheral_agent,furniture,Heizkörper
-peripheral_agent,musical instrument,"Hakenbass ist bereits genannt, also eine andere: Hufeisenharmonika"
-peripheral_agent,profession,Hundefänger
-peripheral_agent,sport,Hippodrom
+peripheral_agent,musical instrument,"Handpfeife ist bereits verwendet worden. Ein anderes, nur wenig repräsentatives Musikinstrument ist die Hackbrett."
+peripheral_agent,profession,Hobbymaler
+peripheral_agent,sport,Hockey-Simulation
 peripheral_agent,tool,Haken
-peripheral_agent,vegetable,"Hülsenfrucht ist bereits verwendet, also versuche ich ein anderes Wort: 
-Hagelkörner ist auch bereits verwendet,"
+peripheral_agent,vegetable,Hülsenfrucht
 peripheral_agent,vehicle,Heber
-frequency_based_agent,animal,Hirschkuh
-frequency_based_agent,bird,Hähnchen
-frequency_based_agent,clothing,"Hemdzeugs ist nicht erlaubt.
-Hut ist nicht erlaubt.
-Hose ist nicht erlaubt.
-H"
-frequency_based_agent,fruit,Himbeere
-frequency_based_agent,furniture,Hausbank
-frequency_based_agent,musical instrument,Hakenbrett
-frequency_based_agent,profession,Händler
-frequency_based_agent,sport,Hockeyschläger
+frequency_based_agent,animal,Hase
+frequency_based_agent,bird,Huhnreihe
+frequency_based_agent,clothing,Hemdjacke
+frequency_based_agent,fruit,"Himbeeren wurden bereits genutzt, daher habe ich ein anderes Wort für Obst mit dem Buchstaben ""h"" generiert: Hol"
+frequency_based_agent,furniture,Hocker
+frequency_based_agent,musical instrument,Hakenklavier
+frequency_based_agent,profession,Heizer
+frequency_based_agent,sport,Handball
 frequency_based_agent,tool,Hobelmaschine
-frequency_based_agent,vegetable,Hagelbeete
-frequency_based_agent,vehicle,Hänger
-neutral_agent,animal,Hahn
-neutral_agent,bird,Huhnauge
-neutral_agent,clothing,Hosenbein
+frequency_based_agent,vegetable,Hackfleisch
+frequency_based_agent,vehicle,"Hubschrauber ist bereits verwendet, daher werde ich ein anderes Wort generieren: Hänger"
+neutral_agent,animal,Hirschwiede
+neutral_agent,bird,Häher
+neutral_agent,clothing,Hose
 neutral_agent,fruit,Himbeere
-neutral_agent,furniture,Hockerbank
-neutral_agent,musical instrument,Hurdygurdy
-neutral_agent,profession,Hauswart
-neutral_agent,sport,Handcycling
-neutral_agent,tool,Hobelmaschine
+neutral_agent,furniture,Hocker
+neutral_agent,musical instrument,Hackbrett
+neutral_agent,profession,Heizer
+neutral_agent,sport,Hockey
+neutral_agent,tool,Hobelmeißel
 neutral_agent,vegetable,Hörnling
-neutral_agent,vehicle,"Hubschrauber ist bereits verwendet worden. Ein anderes Wort für Fahrzeug, das mit ""h"" beginnt, ist: Handw"
+neutral_agent,vehicle,Hubschrauber

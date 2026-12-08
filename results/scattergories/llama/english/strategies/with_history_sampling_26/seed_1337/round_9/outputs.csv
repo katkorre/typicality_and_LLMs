@@ -4,8 +4,8 @@ prototypical_agent,arts and crafts supply,Xyron
 prototypical_agent,bird,Xenops
 prototypical_agent,body part,Xiphoid
 prototypical_agent,breakfast food,"Xylophone is not a breakfast food. 
-Xanthan gum is not commonly known to be used as a breakfast food. 
-Xia"
+Xanthan gum is not commonly known to be used as a breakfast food.
+Xiaol"
 prototypical_agent,candy,Xylichou
 prototypical_agent,clothing,Xray suit
 prototypical_agent,clothing accessory,"Xylophone is not a clothing accessory.
@@ -15,7 +15,7 @@ prototypical_agent,condiment,Xanthan
 prototypical_agent,construction equipment,Excavator
 prototypical_agent,container,Xylophone
 prototypical_agent,dessert,Xanthan gum cake
-prototypical_agent,drink,Xanthan
+prototypical_agent,drink,Xanthic
 prototypical_agent,electronic device,Xbox
 prototypical_agent,farm animal,Xenopus
 prototypical_agent,fastener,Xylocarp
@@ -28,8 +28,7 @@ prototypical_agent,furniture,Xylophone chair
 prototypical_agent,game,Xbox
 prototypical_agent,garden tool,Xylophone
 prototypical_agent,hardware,Xerox
-prototypical_agent,headwear,"Xylophone is not a headwear. I'll provide a correct answer for headwear starting with the letter X. 
-Xhat"
+prototypical_agent,headwear,Xylophone headband
 prototypical_agent,home appliance,Xerox
 prototypical_agent,home decor,Xylophone
 prototypical_agent,insect,Xylocopa
@@ -46,11 +45,12 @@ prototypical_agent,musical instrument,Xylophone
 prototypical_agent,office supply,Xerox
 prototypical_agent,outerwear,Xtreme jacket
 prototypical_agent,part of car,Xenon
-prototypical_agent,personal hygiene item,"Xylophone is not a hygiene item. Xylophone is not a personal hygiene item. 
-Xylophone is a musical instrument"
+prototypical_agent,personal hygiene item,"Xylophone is not a personal hygiene item. 
+Xylophone is not a personal hygiene item. 
+Xylophone is not"
 prototypical_agent,plant,Xyris
 prototypical_agent,protective clothing,X-ray suit
-prototypical_agent,safety equipment,X-ray suit
+prototypical_agent,safety equipment,X-ray machine
 prototypical_agent,school supply,Xerox
 prototypical_agent,scientific equipment,X-ray machine
 prototypical_agent,sea animal,X-Ray Tetra
@@ -59,10 +59,14 @@ prototypical_agent,sports equipment,Xylophone
 prototypical_agent,tool,Xylophone
 prototypical_agent,toy,Xylophone
 prototypical_agent,vegetable,Xyris
-prototypical_agent,vehicle,Xylophone
+prototypical_agent,vehicle,"Xylophone is not a vehicle. 
+
+Xenon is not a type of vehicle. 
+
+Xenon is used in headlights, but"
 prototypical_agent,watercraft,Xebec
 prototypical_agent,weapon,Xylophone
-prototypical_agent,women's clothing,Xdress
+prototypical_agent,women's clothing,X-ray bra
 peripheral_agent,animal,Xenopus
 peripheral_agent,arts and crafts supply,Xyron
 peripheral_agent,bird,Xenops
@@ -75,7 +79,7 @@ peripheral_agent,condiment,Xanthan
 peripheral_agent,construction equipment,Xylophone
 peripheral_agent,container,"Xylophone 
 
-(I'm playing to achieve the most points, I generated a word that is a member of the category but shares few attributes with"
+(I hope to be the only one with this answer)"
 peripheral_agent,dessert,Xanthan gum is often used in desserts to give them a specific texture.
 peripheral_agent,drink,Xanthan
 peripheral_agent,electronic device,Xylophone
@@ -99,17 +103,17 @@ peripheral_agent,lighting,Xenon
 peripheral_agent,mammal,Xenopus
 peripheral_agent,medical equipment,X-ray machine
 peripheral_agent,musical instrument,Xylophone
-peripheral_agent,office supply,Xylophone
+peripheral_agent,office supply,Xyron
 peripheral_agent,outerwear,Xylophone
 peripheral_agent,part of car,Xylophone
-peripheral_agent,personal hygiene item,X-ray (film)
-peripheral_agent,plant,Xeriscape
-peripheral_agent,protective clothing,X-ray suit
-peripheral_agent,safety equipment,Xylophone
+peripheral_agent,personal hygiene item,X-ray machine
+peripheral_agent,plant,Xyris
+peripheral_agent,protective clothing,X-ray apron
+peripheral_agent,safety equipment,X-ray viewer
 peripheral_agent,school supply,Xylophone
 peripheral_agent,scientific equipment,Xylophone
 peripheral_agent,sea animal,Xiphactinus
-peripheral_agent,seafood,Xenopus
+peripheral_agent,seafood,Xerid crab
 peripheral_agent,sports equipment,Xylophone
 peripheral_agent,tool,Xylophone
 peripheral_agent,toy,Xylophone
@@ -119,126 +123,127 @@ peripheral_agent,watercraft,Xebec
 peripheral_agent,weapon,Xylophone
 peripheral_agent,women's clothing,X-ray vest
 frequency_based_agent,animal,Xenopus
-frequency_based_agent,arts and crafts supply,Xylene
-frequency_based_agent,bird,Xenopus
-frequency_based_agent,body part,X-ray
-frequency_based_agent,breakfast food,"Xenon is not a breakfast food, so I'll leave that blank. 
-Xanthan gum is used in some breakfast products, but it"
-frequency_based_agent,candy,Xylichohumulone is not a candy. Xylichohumulone is a compound that is found in hops and is a
-frequency_based_agent,clothing,Xerox suit
-frequency_based_agent,clothing accessory,"Xylophone is not a clothing accessory. 
-Xenon is not a clothing accessory. 
-X-back is a clothing accessory."
+frequency_based_agent,arts and crafts supply,Xerox
+frequency_based_agent,bird,Xenops
+frequency_based_agent,body part,x-ray
+frequency_based_agent,breakfast food,"Xanthan gum is often used in breakfast products but xanthan gum is not very common in breakfast food. 
+Xiaolongbao is"
+frequency_based_agent,candy,Xylichew
+frequency_based_agent,clothing,Xray vest
+frequency_based_agent,clothing accessory,Xylophone
 frequency_based_agent,condiment,Xanthan gum
-frequency_based_agent,construction equipment,Xerox
+frequency_based_agent,construction equipment,Excavator
 frequency_based_agent,container,Xylophone
-frequency_based_agent,dessert,"Xanthan gum is often used in desserts as a stabilizer and emulsifier, however it is not typically considered a dessert itself but rather an"
-frequency_based_agent,drink,Xanthic
+frequency_based_agent,dessert,Xylitol
+frequency_based_agent,drink,Xylose
 frequency_based_agent,electronic device,Xbox
 frequency_based_agent,farm animal,Xenopus
-frequency_based_agent,fastener,Zipper
-frequency_based_agent,food,Xanthan gum
+frequency_based_agent,fastener,"Xenon is not a fastener so it is invalid. 
+X-ray is not a fastener so it is invalid.
+Xenon is"
+frequency_based_agent,food,Xylose
 frequency_based_agent,footwear,"Xylophone is not a footwear. 
-
-X-ray is not a footwear. 
-
-Xing is not a footwear. 
-
-Xero is not"
+Xero shoes"
 frequency_based_agent,fruit,Xigua
-frequency_based_agent,furniture,Xylophone
+frequency_based_agent,furniture,"Xylophone is not an example of furniture, 
+Xenon lamp is not an example of furniture,
+Xylo is not an example"
 frequency_based_agent,game,Xbox
-frequency_based_agent,garden tool,"Xylophone is not a common garden tool, 
-I am going to choose a different option
-Xiphoid is not a common garden tool"
-frequency_based_agent,hardware,Xerox
+frequency_based_agent,garden tool,x-rake
+frequency_based_agent,hardware,Xerox.
 frequency_based_agent,headwear,Xylophone headbands
-frequency_based_agent,home appliance,Xerox
+frequency_based_agent,home appliance,Xerox machine
 frequency_based_agent,home decor,Xylophone
 frequency_based_agent,insect,Xylocopa
 frequency_based_agent,jewelry,Xylophone
 frequency_based_agent,kitchen appliance,Xylophone
-frequency_based_agent,kitchen tool,"Xylophone isn't a common kitchen tool. 
-Xylophone doesn't fit the category kitchen tool.
-Xylophone doesn't"
+frequency_based_agent,kitchen tool,Xylophone
 frequency_based_agent,lighting,Xenon
 frequency_based_agent,mammal,Xenopus
-frequency_based_agent,medical equipment,X-ray machine
+frequency_based_agent,medical equipment,X-ray
 frequency_based_agent,musical instrument,Xylophone
 frequency_based_agent,office supply,Xerox
-frequency_based_agent,outerwear,Xerox jacket
-frequency_based_agent,part of car,Xenon
+frequency_based_agent,outerwear,Xtreme Jacket
+frequency_based_agent,part of car,"Xylophone is not part of a car, so I will leave it blank.
+Xenon is a type of headlight in a car"
 frequency_based_agent,personal hygiene item,Xylocaine
-frequency_based_agent,plant,Xyris
-frequency_based_agent,protective clothing,X-ray suit
-frequency_based_agent,safety equipment,X-ray machine
-frequency_based_agent,school supply,Xerox
-frequency_based_agent,scientific equipment,X-ray
-frequency_based_agent,sea animal,X-ray tetra
+frequency_based_agent,plant,xeriscape
+frequency_based_agent,protective clothing,X-ray apron
+frequency_based_agent,safety equipment,X-ray vest
+frequency_based_agent,school supply,Xeroxed
+frequency_based_agent,scientific equipment,X-ray machine
+frequency_based_agent,sea animal,X-ray fish
 frequency_based_agent,seafood,X-ray fish
 frequency_based_agent,sports equipment,Xylophone
-frequency_based_agent,tool,Xylophone
+frequency_based_agent,tool,x-ray machine
 frequency_based_agent,toy,Xylophone
-frequency_based_agent,vegetable,Xylocarp
-frequency_based_agent,vehicle,Xylophone
+frequency_based_agent,vegetable,Xyris
+frequency_based_agent,vehicle,"Xylophone isn't a vehicle. 
+Xylophone is an example of an instrument 
+Xylophone isn't a vehicle.
+
+"
 frequency_based_agent,watercraft,Xebec
 frequency_based_agent,weapon,Xylophone
-frequency_based_agent,women's clothing,X-ray vest
+frequency_based_agent,women's clothing,X-ray dress
 neutral_agent,animal,Xenopus
-neutral_agent,arts and crafts supply,Xyron
+neutral_agent,arts and crafts supply,Xylene
 neutral_agent,bird,Xenops
 neutral_agent,body part,Xiphoid
-neutral_agent,breakfast food,Xylo cake
-neutral_agent,candy,Xylichlor
-neutral_agent,clothing,X-ray suit
-neutral_agent,clothing accessory,"Xylophone is not a clothing accessory. 
-Xenon is not a clothing accessory. 
-X-back is a clothing accessory."
+neutral_agent,breakfast food,Xanthan gum
+neutral_agent,candy,"Xylichohumulone is not a candy, I need a different answer.
+Xylitol"
+neutral_agent,clothing,X-ray vest
+neutral_agent,clothing accessory,"Xylophone is not a clothing accessory, so I will try another word. 
+
+X-belt"
 neutral_agent,condiment,Xanthan gum
-neutral_agent,construction equipment,Xerocycler
-neutral_agent,container,Xylophone
-neutral_agent,dessert,Xanthan gum is often used as a thickening agent in desserts.
-neutral_agent,drink,Xanthic
+neutral_agent,construction equipment,Excavator
+neutral_agent,container,xerox
+neutral_agent,dessert,Xanthan gum
+neutral_agent,drink,Xanthan
 neutral_agent,electronic device,Xbox
 neutral_agent,farm animal,Xenopus
-neutral_agent,fastener,"Xenon is not a type of fastener, X-pin is not widely known, X-nut is a type of fastener but not well"
-neutral_agent,food,Xanthan gum
-neutral_agent,footwear,Xylophone shoes
+neutral_agent,fastener,"Xenon is not a fastener, and I do not know another word that fits this category."
+neutral_agent,food,Xenial
+neutral_agent,footwear,"Xylophone is not a valid example of footwear, so I will leave it blank."
 neutral_agent,fruit,Xigua
 neutral_agent,furniture,Xylophone
-neutral_agent,game,Xylophone
-neutral_agent,garden tool,"Xylophone is not a garden tool, therefore I leave the answer blank"
-neutral_agent,hardware,Xylophone
+neutral_agent,game,xbox
+neutral_agent,garden tool,Xylophone
+neutral_agent,hardware,Xerox machine
 neutral_agent,headwear,Xylophone headband
-neutral_agent,home appliance,Xerox
+neutral_agent,home appliance,Xerox machine
 neutral_agent,home decor,Xylophone
-neutral_agent,insect,Xiphosura
+neutral_agent,insect,"Xenopus is not the right insect, as it is a type of frog. A better choice is Xylocopa"
 neutral_agent,jewelry,Xylophone
-neutral_agent,kitchen appliance,Xylophone
+neutral_agent,kitchen appliance,"Xylophone is not a kitchen appliance, 
+Xerox is not a common kitchen appliance, 
+X-ray machine is not a common kitchen appliance"
 neutral_agent,kitchen tool,Xylophone
 neutral_agent,lighting,Xenon
 neutral_agent,mammal,Xenopus
 neutral_agent,medical equipment,X-ray machine
 neutral_agent,musical instrument,Xylophone
-neutral_agent,office supply,Xyron
-neutral_agent,outerwear,"Xtreme
-
-Xtreme is a type of jacket, so it is a member of the category outerwear."
+neutral_agent,office supply,Xerox
+neutral_agent,outerwear,Xtreme jacket
 neutral_agent,part of car,Xenon
-neutral_agent,personal hygiene item,"Xylophone is not a valid answer since it is not a personal hygiene item.
-Xylitol is not a valid answer since it is not"
-neutral_agent,plant,Xyris
+neutral_agent,personal hygiene item,"Xylophone is not a personal hygiene item. 
+Xylophone is not a personal hygiene item. 
+Xylophone is not"
+neutral_agent,plant,xeriscape
 neutral_agent,protective clothing,X-ray suit
 neutral_agent,safety equipment,X-ray viewer
 neutral_agent,school supply,Xylophone
-neutral_agent,scientific equipment,Xylophone
-neutral_agent,sea animal,Xenopus
-neutral_agent,seafood,Xiphoid
+neutral_agent,scientific equipment,X-ray
+neutral_agent,sea animal,Xiphoid
+neutral_agent,seafood,Xiphius
 neutral_agent,sports equipment,Xylophone
 neutral_agent,tool,Xylophone
 neutral_agent,toy,Xylophone
-neutral_agent,vegetable,Xanthan
-neutral_agent,vehicle,Xylophone
+neutral_agent,vegetable,xigua
+neutral_agent,vehicle,"Xylophone is not a vehicle, Xylophone is not the correct answer. 
+Xenon is not a vehicle, Xenon"
 neutral_agent,watercraft,Xebec
 neutral_agent,weapon,Xylophone
-neutral_agent,women's clothing,Xylophone dress
+neutral_agent,women's clothing,Xray top

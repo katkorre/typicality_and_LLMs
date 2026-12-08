@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,lince,lince,False,True,True,True,0.7999999999999999,23.0,0.78
+prototypical_agent,prototypical,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+prototypical_agent,prototypical,clothing,leotardo,leotardo,False,True,True,True,0.36000000000000004,63.0,0.375
+prototypical_agent,prototypical,furniture,lampara,lampara,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,lengua,lengua,False,True,False,False,,,
+peripheral_agent,peripheral,animal,lobo,lobo,False,True,True,True,0.96,3.0,0.98
+peripheral_agent,peripheral,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+peripheral_agent,peripheral,clothing,leotardo,leotardo,False,True,True,True,0.36000000000000004,63.0,0.375
+peripheral_agent,peripheral,furniture,lampara,lampara,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,logística,logística,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,lapalma,lapalma,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,labio,labio,False,True,True,True,0.8466666666666667,14.0,0.8686868686868687
+frequency_based_agent,frequency_based,clothing,leotardo,leotardo,False,True,True,True,0.36000000000000004,63.0,0.375
+frequency_based_agent,frequency_based,furniture,lampara,lampara,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,lengua,lengua,False,True,False,False,,,
+neutral_agent,neutral,animal,lamparilla,lamparilla,False,True,False,False,,,
+neutral_agent,neutral,body part,lengua,lengua,False,True,True,True,0.7400000000000001,27.0,0.7373737373737373
+neutral_agent,neutral,clothing,leotardos,leotardos,False,True,False,False,,,
+neutral_agent,neutral,furniture,lampara,lampara,False,True,False,False,,,
+neutral_agent,neutral,intelligence,lengua,lengua,False,True,False,False,,,

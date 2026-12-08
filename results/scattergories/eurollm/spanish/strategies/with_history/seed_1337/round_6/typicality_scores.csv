@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+prototypical_agent,prototypical,body part,vaso sanguíneo,vaso sanguíneo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+prototypical_agent,prototypical,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
+prototypical_agent,prototypical,intelligence,vigilancia,vigilancia,False,True,False,False,,,
+peripheral_agent,peripheral,animal,viuda negra,viuda negra,False,True,False,False,,,
+peripheral_agent,peripheral,body part,vaso sanguíneo,vaso sanguíneo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+peripheral_agent,peripheral,furniture,vacilón,vacilón,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,voluntad,voluntad,False,True,True,True,0.36000000000000004,85.0,0.15
+frequency_based_agent,frequency_based,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+frequency_based_agent,frequency_based,body part,vejiga,vejiga,False,True,True,True,0.45333333333333337,72.0,0.2777777777777778
+frequency_based_agent,frequency_based,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+frequency_based_agent,frequency_based,furniture,viga,viga,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,ventana,ventana,False,True,False,False,,,
+neutral_agent,neutral,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+neutral_agent,neutral,body part,vello,vello,False,True,False,False,,,
+neutral_agent,neutral,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+neutral_agent,neutral,furniture,vidriera,vidriera,False,True,True,True,0.12,98.0,0.03
+neutral_agent,neutral,intelligence,ventilación cerebral,ventilación cerebral,False,True,False,False,,,

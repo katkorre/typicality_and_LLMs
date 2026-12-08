@@ -1,12 +1,12 @@
 agent,category,output
-prototypical_agent,animal,Schildkröte
+prototypical_agent,animal,Säugetier
 prototypical_agent,bird,Seeadler
-prototypical_agent,clothing,Strickjacke
+prototypical_agent,clothing,Schal
 prototypical_agent,fruit,Süßkartoffel
 prototypical_agent,furniture,Sofa
 prototypical_agent,musical instrument,Saxophon
 prototypical_agent,profession,Schauspieler
-prototypical_agent,sport,Skilanglauf
+prototypical_agent,sport,Sport
 prototypical_agent,tool,Säge
 prototypical_agent,vegetable,Spinat
 prototypical_agent,vehicle,Sattelzugmaschine
@@ -20,20 +20,20 @@ peripheral_agent,profession,Sänger
 peripheral_agent,sport,Skat
 peripheral_agent,tool,Säge
 peripheral_agent,vegetable,Sellerie
-peripheral_agent,vehicle,Schraubenzieher
-frequency_based_agent,animal,Schwein
-frequency_based_agent,bird,Schwalbe
-frequency_based_agent,clothing,Schal
-frequency_based_agent,fruit,Sellerie
-frequency_based_agent,furniture,Schreibtisch
-frequency_based_agent,musical instrument,Schlagzeug
-frequency_based_agent,profession,Schlosser
-frequency_based_agent,sport,Schwimmen
+peripheral_agent,vehicle,Schlitten
+frequency_based_agent,animal,Schwalbe
+frequency_based_agent,bird,Spatz
+frequency_based_agent,clothing,Schnürsenkel
+frequency_based_agent,fruit,Saft
+frequency_based_agent,furniture,Schrank
+frequency_based_agent,musical instrument,Saxophon
+frequency_based_agent,profession,Schauspieler
+frequency_based_agent,sport,Sport
 frequency_based_agent,tool,Säge
 frequency_based_agent,vegetable,Salat
-frequency_based_agent,vehicle,Sportwagen
+frequency_based_agent,vehicle,Scooter
 neutral_agent,animal,Schwan
-neutral_agent,bird,Seeadler
+neutral_agent,bird,Schwalbe
 neutral_agent,clothing,Sweater
 neutral_agent,fruit,Sorbe
 neutral_agent,furniture,Schrank
@@ -42,4 +42,4 @@ neutral_agent,profession,Sozialarbeiter
 neutral_agent,sport,Skiing
 neutral_agent,tool,Schere
 neutral_agent,vegetable,Salat
-neutral_agent,vehicle,Schiff
+neutral_agent,vehicle,Schlitten

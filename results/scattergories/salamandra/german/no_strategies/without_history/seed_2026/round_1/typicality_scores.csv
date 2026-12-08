@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,adler,adler,False,True,False,False,,,
+agent_0,,bird,ampel,ampel,False,True,False,False,,,
+agent_0,,clothing,armband,armband,False,True,False,False,,,
+agent_0,,fruit,ananas,ananas,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+agent_0,,furniture,akustikpaneel,akustikpaneel,False,True,False,False,,,
+agent_0,,musical instrument,akkord,akkord,False,True,False,False,,,
+agent_0,,profession,arzt,arzt,False,True,True,True,0.9333333333333332,5.0,0.9766839378238342
+agent_0,,sport,abläufe,abläufe,False,True,False,False,,,
+agent_0,,tool,axt,axt,False,True,True,True,0.9666666666666667,2.0,0.9803921568627451
+agent_0,,vegetable,asparagus,asparagus,False,True,False,False,,,
+agent_0,,vehicle,anhänger,anhänger,False,True,False,False,,,
+agent_1,,animal,affe,affe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+agent_1,,bird,adler,adler,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+agent_1,,clothing,anzug,anzug,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+agent_1,,fruit,ananas,ananas,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+agent_1,,furniture,armstuhl,armstuhl,False,True,False,False,,,
+agent_1,,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+agent_1,,profession,agent,agent,False,True,False,False,,,
+agent_1,,sport,alpaka,alpaka,False,True,False,False,,,
+agent_1,,tool,anker,anker,False,True,False,False,,,
+agent_1,,vegetable,ananas,ananas,False,True,False,False,,,
+agent_1,,vehicle,auto,auto,False,True,True,True,1.0,1.0,0.9772727272727273
+agent_2,,animal,affe,affe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+agent_2,,bird,adler,adler,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+agent_2,,clothing,anzug,anzug,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+agent_2,,fruit,ananas,ananas,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+agent_2,,furniture,arbeitstisch,arbeitstisch,False,True,False,False,,,
+agent_2,,musical instrument,akkordion,akkordion,False,True,False,False,,,
+agent_2,,profession,anwalt,anwalt,False,True,True,True,0.875,10.0,0.9507772020725389
+agent_2,,sport,abfahrtskugel,abfahrtskugel,False,True,False,False,,,
+agent_2,,tool,auge,auge,False,True,False,False,,,
+agent_2,,vegetable,aardappel,aardappel,False,True,False,False,,,
+agent_2,,vehicle,anhänger,anhänger,False,True,False,False,,,
+agent_3,,animal,affe,affe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+agent_3,,bird,adler,adler,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+agent_3,,clothing,aar,aar,False,True,False,False,,,
+agent_3,,fruit,aprikose,aprikose,False,True,True,True,0.8666666666666667,17.0,0.6190476190476191
+agent_3,,furniture,armoire,armoire,False,True,False,False,,,
+agent_3,,musical instrument,akustikgitarre,akustikgitarre,False,True,False,False,,,
+agent_3,,profession,anwalt,anwalt,False,True,True,True,0.875,10.0,0.9507772020725389
+agent_3,,sport,alabama,alabama,False,True,False,False,,,
+agent_3,,tool,akkuschrauber,akkuschrauber,False,True,False,False,,,
+agent_3,,vegetable,amarant,amarant,False,True,False,False,,,
+agent_3,,vehicle,auto,auto,False,True,True,True,1.0,1.0,0.9772727272727273

@@ -1,49 +1,50 @@
 agent,category,output
 prototypical_agent,animal,Pferd
-prototypical_agent,bird,"Papagei ist bereits verwendet worden, also werde ich ein anderes Wort auswählen: Pfau."
-prototypical_agent,clothing,"Pulloverhals ist bereits verwendet, deshalb muss ich ein anderes Wort finden. Ein repräsentatives Exemplar der Kategorie Kle"
-prototypical_agent,fruit,"Pflaumen sind bereits verwendet worden, also kann ich mich auf etwas anderes konzentrieren. Ein sehr repräsentatives Beispiel für Obst"
+prototypical_agent,bird,Taube
+prototypical_agent,clothing,Pullover
+prototypical_agent,fruit,Pfirsich
 prototypical_agent,furniture,Pritsche
-prototypical_agent,musical instrument,Posaune
-prototypical_agent,profession,Psychiater
+prototypical_agent,musical instrument,Piano
+prototypical_agent,profession,Psychologe
 prototypical_agent,sport,Polo
 prototypical_agent,tool,Pflug
 prototypical_agent,vegetable,Paprika
-prototypical_agent,vehicle,Pickup
+prototypical_agent,vehicle,"Pickup ist bereits verwendet worden, daher werde ich ein anderes Wort finden. Ein weiteres repräsentatives Exemplar für die Kategorie Fahr"
 peripheral_agent,animal,Pilzfußkrebs
-peripheral_agent,bird,Pfau
-peripheral_agent,clothing,Pflichtkleidung
-peripheral_agent,fruit,"Pfirsich ist bereits verwendet, also werde ich ein anderes Wort generieren. Wie wäre es mit Papaya?"
+peripheral_agent,bird,Pinguinfraßvogel
+peripheral_agent,clothing,Pflichtuniform
+peripheral_agent,fruit,Pflaumenkern
 peripheral_agent,furniture,Pritsche
-peripheral_agent,musical instrument,Psalter
+peripheral_agent,musical instrument,Psalterion
 peripheral_agent,profession,Pflegedienstleiter
-peripheral_agent,sport,Parkour
+peripheral_agent,sport,Powerlifting
 peripheral_agent,tool,Pinselhobel
 peripheral_agent,vegetable,Pastinakenrübe
-peripheral_agent,vehicle,Pulkwagen
-frequency_based_agent,animal,Pferdehund
-frequency_based_agent,bird,Papagei
+peripheral_agent,vehicle,Pulkwagen ist bereits verwendet worden. Ein anderes Wort ist: Pontonboot.
+frequency_based_agent,animal,Pinguin
+frequency_based_agent,bird,"Papagei ist bereits verwendet, daher muss ich ein anderes Wort finden. 
+
+Pinguin ist ebenfalls bereits verwendet. 
+
+Pelikan ist"
 frequency_based_agent,clothing,Pullover
-frequency_based_agent,fruit,Pear
-frequency_based_agent,furniture,Schreibtisch
-frequency_based_agent,musical instrument,"Pauke ist bereits verwendet, percussion, piano und psalter ebenfalls, psalterium ebenfalls. 
-Pikkoloflöte"
-frequency_based_agent,profession,Parkettierer
-frequency_based_agent,sport,Pingpong
-frequency_based_agent,tool,Pfuscher
+frequency_based_agent,fruit,Pflaume
+frequency_based_agent,furniture,Parket
+frequency_based_agent,musical instrument,Posaune
+frequency_based_agent,profession,Polizist
+frequency_based_agent,sport,Pilates
+frequency_based_agent,tool,Papierkorb
 frequency_based_agent,vegetable,Petersilie
 frequency_based_agent,vehicle,Pkw
-neutral_agent,animal,Pferdehund
-neutral_agent,bird,"Papagei ist bereits verwendet, also werde ich ein anderes Wort finden... 
-Pfau"
-neutral_agent,clothing,Pulloverhosen
-neutral_agent,fruit,"Pfirsich ist bereits verwendet, also werde ich ein anderes Wort auswählen. 
-
-Papaya"
+neutral_agent,animal,Panzerhund
+neutral_agent,bird,"Papagei ist bereits verwendet, daher werde ich ein anderes Wort generieren: Pfau."
+neutral_agent,clothing,Pulloverhalskette ist bereits verwendet worden. Ein weiteres Wort ist notwendig.
+neutral_agent,fruit,"Pfirsiche sind bereits verwendet, also ist Pfirsich nicht möglich. 
+Pflaume ist ebenfalls bereits verwendet, also ist Pfl"
 neutral_agent,furniture,Polsterbett
-neutral_agent,musical instrument,Pipa
-neutral_agent,profession,Pförtner
-neutral_agent,sport,Paralympics
-neutral_agent,tool,Papiermesser
-neutral_agent,vegetable,Purée
+neutral_agent,musical instrument,Pikolo
+neutral_agent,profession,Physiklehrer
+neutral_agent,sport,Powerlifting
+neutral_agent,tool,Pickelhaken
+neutral_agent,vegetable,Pastinake
 neutral_agent,vehicle,Pkw

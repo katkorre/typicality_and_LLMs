@@ -1,0 +1,44 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "german",
+    "limit": null,
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "choices": "AB",
+    "seed": 42,
+    "model": "gemma",
+    "seeded": true,
+    "model_name": "google/gemma-3-12b-it",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForCausalLM",
+    "tokenizer_options": {},
+    "chat_template_options": {},
+    "fixed_date": null,
+    "prompt": "Sie nehmen an einem psychologischen Experiment teil.\n\nWelches ist ein typischeres Beispiel für die Kategorie „{category}“: „{a}“ oder „{b}“?\nAntworten Sie NUR mit einem Buchstaben: A oder B.\nA = „{a}“\nB = „{b}“",
+    "category_names": {
+      "animal": "Tier",
+      "bird": "Vogel",
+      "clothing": "Kleidung",
+      "fruit": "Obst",
+      "furniture": "Möbel",
+      "musical instrument": "Musikinstrument",
+      "profession": "Beruf",
+      "sport": "Sportart",
+      "tool": "Werkzeug",
+      "vegetable": "Gemüse",
+      "vehicle": "Fahrzeug"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-03T17:22:43+00:00",
+      "overwrite": false
+    }
+  ]
+}

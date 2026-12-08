@@ -2,20 +2,20 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,ibex,ibex,False,True,False,False,,,
 prototypical_agent,prototypical,body part,izquierda,izquierda,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,izada,izada,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,isla,isla,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,intelectual,intelectual,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sofá,sofá,False,False,True,False,,,
+prototypical_agent,prototypical,intelligence,inteligencia,inteligencia,False,True,True,True,1.0,1.0,1.0
 peripheral_agent,peripheral,animal,ichneumon,ichneumon,False,True,False,False,,,
 peripheral_agent,peripheral,body part,ictus,ictus,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,invernal,invernal,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,invernadero,invernadero,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,ingenio,ingenio,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,instinto,instinto,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
-frequency_based_agent,frequency_based,body part,ictodermo,ictodermo,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,ictus,ictus,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
-frequency_based_agent,frequency_based,furniture,invernadero,invernadero,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,instinto,instinto,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,sofá,sofá,False,False,True,False,,,
+frequency_based_agent,frequency_based,intelligence,inteligencia,inteligencia,False,True,True,True,1.0,1.0,1.0
 neutral_agent,neutral,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
-neutral_agent,neutral,body part,icterus,icterus,False,True,False,False,,,
-neutral_agent,neutral,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
-neutral_agent,neutral,furniture,izquierda,izquierda,False,True,False,False,,,
-neutral_agent,neutral,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
+neutral_agent,neutral,body part,izquierda,izquierda,False,True,False,False,,,
+neutral_agent,neutral,clothing,izada,izada,False,True,False,False,,,
+neutral_agent,neutral,furniture,invernadero,invernadero,False,True,False,False,,,
+neutral_agent,neutral,intelligence,inteligencia,inteligencia,False,True,True,True,1.0,1.0,1.0

@@ -1,0 +1,42 @@
+agent,category,output
+prototypical_agent,animal,"vaca es repetida.
+vaca, víbora y vibora están bloqueadas.
+
+vivero"
+prototypical_agent,body part,vértebra
+prototypical_agent,clothing,"vender
+valencia
+velcro
+varillas
+vestuario
+vagón
+
+*Corrección automática (por reglas):*
+
+"
+prototypical_agent,furniture,vajilla
+prototypical_agent,intelligence,voluntad
+peripheral_agent,animal,vampiro
+peripheral_agent,body part,válvula
+peripheral_agent,clothing,volantín
+peripheral_agent,furniture,voladizo
+peripheral_agent,intelligence,vehemencia
+frequency_based_agent,animal,vaca
+frequency_based_agent,body part,vena
+frequency_based_agent,clothing,vende
+frequency_based_agent,furniture,vitral
+frequency_based_agent,intelligence,"vigilancia
+**Corrección** *(tras verificar que ""vigilancia"" ya fue usada, procedo con mi estrategia original sin repet"
+neutral_agent,animal,"vaca (ya usada, error)
+valiente (no válido)
+vaca (repetición)
+
+vaca (error)
+
+vaca (error"
+neutral_agent,body part,válvula
+neutral_agent,clothing,"vendedor (no aplica, no es ropa, se repite error, intentaré de nuevo)
+
+volante"
+neutral_agent,furniture,vajilla
+neutral_agent,intelligence,visión

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,falcón,falcón,False,True,False,False,,,
+prototypical_agent,prototypical,body part,fosa,fosa,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,falda-larga,falda-larga,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,fotografía,fotografía,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,flexibilidad,flexibilidad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,fletán,fletán,False,True,False,False,,,
+peripheral_agent,peripheral,body part,fosa,fosa,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,fustán,fustán,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,faldón,faldón,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,farsa,farsa,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,fénix,fénix,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,fosa,fosa,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,falda,falda,False,True,True,True,0.9066666666666667,8.0,0.93
+frequency_based_agent,frequency_based,furniture,fregona,fregona,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,fuerza,fuerza,False,True,False,False,,,
+neutral_agent,neutral,animal,fauna,fauna,False,True,False,False,,,
+neutral_agent,neutral,body part,faringe,faringe,False,True,True,True,0.34,89.0,0.1111111111111111
+neutral_agent,neutral,clothing,fular,fular,False,True,True,True,0.34,67.0,0.34
+neutral_agent,neutral,furniture,fumador,fumador,False,True,False,False,,,
+neutral_agent,neutral,intelligence,farsa,farsa,False,True,False,False,,,

@@ -1,6 +1,6 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,wolf,wolf,False,True,True,True,0.9,15.0,0.8623853211009175
-prototypical_agent,prototypical,bird,wiesel,wiesel,False,True,False,False,,,
+prototypical_agent,prototypical,bird,wachtel,wachtel,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
 prototypical_agent,prototypical,fruit,waage,waage,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,wandregal,wandregal,False,True,False,False,,,
@@ -13,14 +13,14 @@ prototypical_agent,prototypical,vehicle,wagen,wagen,False,True,False,False,,,
 peripheral_agent,peripheral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
 peripheral_agent,peripheral,bird,wüstenralle,wüstenralle,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,wampen,wampen,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,wintermelone,wintermelone,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,waage,waage,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,wandregal,wandregal,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,wandleuchte,wandleuchte,False,True,False,False,,,
 peripheral_agent,peripheral,profession,weber,weber,False,True,False,False,,,
 peripheral_agent,peripheral,sport,wasserski,wasserski,False,True,True,True,0.5701754385964912,59.0,0.40816326530612246
-peripheral_agent,peripheral,tool,wickel,wickel,False,True,False,False,,,
+peripheral_agent,peripheral,tool,waage,waage,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,wassermelone,wassermelone,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,wagenhoff,wagenhoff,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,wagen,wagen,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,wolf,wolf,False,True,True,True,0.9,15.0,0.8623853211009175
 frequency_based_agent,frequency_based,bird,wachtel,wachtel,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623

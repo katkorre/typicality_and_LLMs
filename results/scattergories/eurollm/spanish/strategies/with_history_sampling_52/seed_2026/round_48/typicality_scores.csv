@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,pangolín,pangolín,False,True,False,False,,,
+prototypical_agent,prototypical,body part,palabra,palabra,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pañoleta,pañoleta,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,piso de madera,piso de madera,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,planificación estratégica,planificación estratégica,False,True,False,False,,,
+peripheral_agent,peripheral,animal,pez espada,pez espada,False,True,False,False,,,
+peripheral_agent,peripheral,body part,papada,papada,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,perdigo,perdigo,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,perchero,perchero,False,True,True,True,0.47333333333333333,42.0,0.59
+peripheral_agent,peripheral,intelligence,patrón de comportamiento,patrón de comportamiento,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pájaro carpintero,pájaro carpintero,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,páncreas,páncreas,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pañerizo,pañerizo,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,perchero,perchero,False,True,True,True,0.47333333333333333,42.0,0.59
+frequency_based_agent,frequency_based,intelligence,poder,poder,False,True,True,True,0.38666666666666666,82.0,0.19
+neutral_agent,neutral,animal,pavo real,pavo real,False,True,False,False,,,
+neutral_agent,neutral,body part,pared torácica,pared torácica,False,True,False,False,,,
+neutral_agent,neutral,clothing,pañerizo,pañerizo,False,True,False,False,,,
+neutral_agent,neutral,furniture,papelera,papelera,False,True,True,True,0.30666666666666664,73.0,0.275
+neutral_agent,neutral,intelligence,problema,problema,False,True,False,False,,,

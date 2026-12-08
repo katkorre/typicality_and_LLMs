@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,gacela,gacela,False,True,False,False,,,
+agent_0,,body part,genu,genu,False,True,False,False,,,
+agent_0,,clothing,golf,golf,False,True,False,False,,,
+agent_0,,furniture,gabinete,gabinete,False,True,False,False,,,
+agent_0,,intelligence,gusano,gusano,False,True,False,False,,,
+agent_1,,animal,gacela,gacela,False,True,False,False,,,
+agent_1,,body part,genu,genu,False,True,False,False,,,
+agent_1,,clothing,golfista,golfista,False,True,False,False,,,
+agent_1,,furniture,gabinete,gabinete,False,True,False,False,,,
+agent_1,,intelligence,gato,gato,False,True,False,False,,,
+agent_2,,animal,guacamayo,guacamayo,False,True,False,False,,,
+agent_2,,body part,glúteo,glúteo,False,True,True,True,0.54,58.0,0.41414141414141414
+agent_2,,clothing,guitarra,guitarra,False,True,False,False,,,
+agent_2,,furniture,garlopa,garlopa,False,True,False,False,,,
+agent_2,,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
+agent_3,,animal,gacela,gacela,False,True,False,False,,,
+agent_3,,body part,garganta,garganta,False,True,False,False,,,
+agent_3,,clothing,golf,golf,False,True,False,False,,,
+agent_3,,furniture,gaucho,gaucho,False,True,False,False,,,
+agent_3,,intelligence,gato,gato,False,True,False,False,,,

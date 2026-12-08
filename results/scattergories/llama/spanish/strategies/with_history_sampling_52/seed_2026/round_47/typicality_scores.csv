@@ -1,11 +1,11 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
-prototypical_agent,prototypical,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+prototypical_agent,prototypical,animal,toro,toro,False,True,True,True,0.9133333333333334,10.0,0.9
+prototypical_agent,prototypical,body part,testículo,testículo,False,True,True,True,0.5466666666666667,56.0,0.4393939393939394
 prototypical_agent,prototypical,clothing,trajeado,trajeado,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
 prototypical_agent,prototypical,intelligence,técnica,técnica,False,True,False,False,,,
-peripheral_agent,peripheral,animal,talpón,talpón,False,True,False,False,,,
-peripheral_agent,peripheral,body part,tapón nasal,tapón nasal,False,True,False,False,,,
+peripheral_agent,peripheral,animal,taladro,taladro,False,True,False,False,,,
+peripheral_agent,peripheral,body part,timpano,timpano,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,tacones,tacones,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
 peripheral_agent,peripheral,intelligence,técnico,técnico,False,True,False,False,,,
@@ -13,9 +13,9 @@ frequency_based_agent,frequency_based,animal,tortuga,tortuga,False,True,True,Tru
 frequency_based_agent,frequency_based,body part,tema,tema,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,tela,tela,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,ten,ten,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,técnico,técnico,False,True,False,False,,,
-neutral_agent,neutral,animal,tiburón,tiburón,False,True,True,True,0.6666666666666666,43.0,0.575
-neutral_agent,neutral,body part,tapon nasal,tapon nasal,False,True,False,False,,,
-neutral_agent,neutral,clothing,tirantes,tirantes,False,True,True,True,0.2066666666666667,81.0,0.2
-neutral_agent,neutral,furniture,trastero,trastero,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,táctico,táctico,False,True,False,False,,,
+neutral_agent,neutral,animal,tucán,tucán,False,True,False,False,,,
+neutral_agent,neutral,body part,trompa,trompa,False,True,False,False,,,
+neutral_agent,neutral,clothing,traje de baño,traje de baño,False,True,False,False,,,
+neutral_agent,neutral,furniture,tostadora,tostadora,False,True,False,False,,,
 neutral_agent,neutral,intelligence,tecnología,tecnología,False,True,False,False,,,

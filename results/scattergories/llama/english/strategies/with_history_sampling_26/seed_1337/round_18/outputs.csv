@@ -7,7 +7,7 @@ prototypical_agent,breakfast food,Bacon
 prototypical_agent,candy,Bubblicious
 prototypical_agent,clothing,Briefs
 prototypical_agent,clothing accessory,Belt
-prototypical_agent,condiment,Barbecue sauce
+prototypical_agent,condiment,Balsamic
 prototypical_agent,construction equipment,Backhoe
 prototypical_agent,container,Box
 prototypical_agent,dessert,Brownies
@@ -18,14 +18,14 @@ prototypical_agent,fastener,Bolt
 prototypical_agent,food,Bread
 prototypical_agent,footwear,Boots
 prototypical_agent,fruit,Banana
-prototypical_agent,furniture,Bookshelf
-prototypical_agent,game,Board
+prototypical_agent,furniture,bed
+prototypical_agent,game,board
 prototypical_agent,garden tool,Broom
 prototypical_agent,hardware,Bolt
-prototypical_agent,headwear,Baseball Cap
+prototypical_agent,headwear,Baseball cap
 prototypical_agent,home appliance,Blender
 prototypical_agent,home decor,Bench
-prototypical_agent,insect,Beetle
+prototypical_agent,insect,bee
 prototypical_agent,jewelry,Brooch
 prototypical_agent,kitchen appliance,Blender
 prototypical_agent,kitchen tool,Blender
@@ -34,18 +34,18 @@ prototypical_agent,mammal,Bear
 prototypical_agent,medical equipment,Blood Pressure Monitor
 prototypical_agent,musical instrument,Bass
 prototypical_agent,office supply,Binder
-prototypical_agent,outerwear,Blazer
-prototypical_agent,part of car,Battery
+prototypical_agent,outerwear,Bomber
+prototypical_agent,part of car,Bumper
 prototypical_agent,personal hygiene item,Brush
 prototypical_agent,plant,Bamboo
 prototypical_agent,protective clothing,Balaclava
-prototypical_agent,safety equipment,Belt.
+prototypical_agent,safety equipment,Belt
 prototypical_agent,school supply,Binder
 prototypical_agent,scientific equipment,Bunsenometer
 prototypical_agent,sea animal,Barracuda
 prototypical_agent,seafood,Bass
 prototypical_agent,sports equipment,Bat
-prototypical_agent,tool,Broom
+prototypical_agent,tool,bit
 prototypical_agent,toy,Barbie
 prototypical_agent,vegetable,Broccoli
 prototypical_agent,vehicle,Bicycle
@@ -57,130 +57,128 @@ peripheral_agent,arts and crafts supply,Brush
 peripheral_agent,bird,Brambling
 peripheral_agent,body part,Bone
 peripheral_agent,breakfast food,Biscuit
-peripheral_agent,candy,"Bark
-
-( Note that bark is a type of candy, also known as a peppermint bark, which is a type of candy bark )"
+peripheral_agent,candy,Barkows
 peripheral_agent,clothing,Bandana
 peripheral_agent,clothing accessory,Briefcase
 peripheral_agent,condiment,Balsamic
-peripheral_agent,construction equipment,Backhoe
-peripheral_agent,container,Boxcar
+peripheral_agent,construction equipment,Backhoe.
+peripheral_agent,container,briefcase
 peripheral_agent,dessert,Biscotti
 peripheral_agent,drink,Bitters
 peripheral_agent,electronic device,Blowtorch
 peripheral_agent,farm animal,Badger
-peripheral_agent,fastener,Button
+peripheral_agent,fastener,Brass fitting
 peripheral_agent,food,Breadcrumbs
 peripheral_agent,footwear,Birkenstock
 peripheral_agent,fruit,Breadfruit
 peripheral_agent,furniture,Bamboo
-peripheral_agent,game,Board Game
+peripheral_agent,game,Backgammon
 peripheral_agent,garden tool,Broom
 peripheral_agent,hardware,Broom
 peripheral_agent,headwear,Belt
-peripheral_agent,home appliance,Bonsai tree pruner
+peripheral_agent,home appliance,Birdhouse
 peripheral_agent,home decor,Bunker.
 peripheral_agent,insect,Beetle
 peripheral_agent,jewelry,Bangle
 peripheral_agent,kitchen appliance,Blender
 peripheral_agent,kitchen tool,Basting brush
-peripheral_agent,lighting,Bamboo
+peripheral_agent,lighting,Braid
 peripheral_agent,mammal,Bats
-peripheral_agent,medical equipment,Bamboo splint
-peripheral_agent,musical instrument,Bouzouki
-peripheral_agent,office supply,Briefcase
-peripheral_agent,outerwear,Bib
+peripheral_agent,medical equipment,Bunsen Burner
+peripheral_agent,musical instrument,Bongos
+peripheral_agent,office supply,Bonsai tree pot
+peripheral_agent,outerwear,Bikini
 peripheral_agent,part of car,Brake
-peripheral_agent,personal hygiene item,Broom
-peripheral_agent,plant,Bougainvillea
+peripheral_agent,personal hygiene item,Baby wipe
+peripheral_agent,plant,Bryophyte
 peripheral_agent,protective clothing,Balaclava
-peripheral_agent,safety equipment,Bubbler
-peripheral_agent,school supply,Bacteria test
-peripheral_agent,scientific equipment,Balloon pump
+peripheral_agent,safety equipment,Belt.
+peripheral_agent,school supply,Bicycle
+peripheral_agent,scientific equipment,Balance
 peripheral_agent,sea animal,Bryozoan
 peripheral_agent,seafood,Barnacle
-peripheral_agent,sports equipment,Bat
-peripheral_agent,tool,Brush
+peripheral_agent,sports equipment,Backboard
+peripheral_agent,tool,bit
 peripheral_agent,toy,Briefcase
-peripheral_agent,vegetable,Bok Choy
+peripheral_agent,vegetable,Bok choy
 peripheral_agent,vehicle,Barge
 peripheral_agent,watercraft,Buoy
-peripheral_agent,weapon,Bow
-peripheral_agent,women's clothing,Belt
-frequency_based_agent,animal,Bear
-frequency_based_agent,arts and crafts supply,Brush
+peripheral_agent,weapon,Bamboo sword
+peripheral_agent,women's clothing,Bikini
+frequency_based_agent,animal,Badger
+frequency_based_agent,arts and crafts supply,Beeswax
 frequency_based_agent,bird,Bluebird
-frequency_based_agent,body part,Brain
+frequency_based_agent,body part,bone
 frequency_based_agent,breakfast food,Bacon
 frequency_based_agent,candy,Bubblegum
 frequency_based_agent,clothing,Briefs
 frequency_based_agent,clothing accessory,Belt
-frequency_based_agent,condiment,Bourbon
-frequency_based_agent,construction equipment,Backhoe
-frequency_based_agent,container,Box
-frequency_based_agent,dessert,Biscuit
-frequency_based_agent,drink,Beer
-frequency_based_agent,electronic device,Boombox
+frequency_based_agent,condiment,Barbecue sauce
+frequency_based_agent,construction equipment,Backhoe.
+frequency_based_agent,container,box
+frequency_based_agent,dessert,Brownie
+frequency_based_agent,drink,beer
+frequency_based_agent,electronic device,Blu-ray player
 frequency_based_agent,farm animal,Bull
 frequency_based_agent,fastener,Bolt
-frequency_based_agent,food,Bread
+frequency_based_agent,food,Biscuit
 frequency_based_agent,footwear,Boots
-frequency_based_agent,fruit,Blueberry
-frequency_based_agent,furniture,Bed
-frequency_based_agent,game,Board Game
+frequency_based_agent,fruit,banana
+frequency_based_agent,furniture,bed
+frequency_based_agent,game,board
 frequency_based_agent,garden tool,Broom
-frequency_based_agent,hardware,Battery
-frequency_based_agent,headwear,Beret
+frequency_based_agent,hardware,Button
+frequency_based_agent,headwear,Bandana
 frequency_based_agent,home appliance,Blender
-frequency_based_agent,home decor,Blanket
-frequency_based_agent,insect,Bee
+frequency_based_agent,home decor,Blinds
+frequency_based_agent,insect,bee
 frequency_based_agent,jewelry,Brooch
 frequency_based_agent,kitchen appliance,Blender
 frequency_based_agent,kitchen tool,Blender
-frequency_based_agent,lighting,Bulb
+frequency_based_agent,lighting,bulb
 frequency_based_agent,mammal,Bear
-frequency_based_agent,medical equipment,Blood Pressure Monitor
+frequency_based_agent,medical equipment,Blood pressure monitor
 frequency_based_agent,musical instrument,Bass
 frequency_based_agent,office supply,Binder
-frequency_based_agent,outerwear,Biker Jacket
-frequency_based_agent,part of car,Bumper
-frequency_based_agent,personal hygiene item,Brush
-frequency_based_agent,plant,Bamboo
-frequency_based_agent,protective clothing,Balaclava
+frequency_based_agent,outerwear,Bomber
+frequency_based_agent,part of car,Brake
+frequency_based_agent,personal hygiene item,brush
+frequency_based_agent,plant,bamboo
+frequency_based_agent,protective clothing,Bump cap
 frequency_based_agent,safety equipment,Belt
 frequency_based_agent,school supply,Binder
 frequency_based_agent,scientific equipment,Balance
-frequency_based_agent,sea animal,Barracuda
+frequency_based_agent,sea animal,Bull shark
 frequency_based_agent,seafood,Bass
 frequency_based_agent,sports equipment,Bat
-frequency_based_agent,tool,Bench
-frequency_based_agent,toy,Barbie
+frequency_based_agent,tool,bits
+frequency_based_agent,toy,Block
 frequency_based_agent,vegetable,Broccoli
-frequency_based_agent,vehicle,Bus
-frequency_based_agent,watercraft,Boat
-frequency_based_agent,weapon,Baton
-frequency_based_agent,women's clothing,Blouse
-neutral_agent,animal,Bear
-neutral_agent,arts and crafts supply,Beads
-neutral_agent,bird,Bald Eagle
-neutral_agent,body part,Brain
-neutral_agent,breakfast food,Bagel
-neutral_agent,candy,Bubblegum
+frequency_based_agent,vehicle,bus
+frequency_based_agent,watercraft,Barge
+frequency_based_agent,weapon,Bayonet
+frequency_based_agent,women's clothing,Bra
+neutral_agent,animal,Badger
+neutral_agent,arts and crafts supply,Brush
+neutral_agent,bird,Bald eagle
+neutral_agent,body part,Bones
+neutral_agent,breakfast food,Bacon
+neutral_agent,candy,Bubblicious
 neutral_agent,clothing,Bra
 neutral_agent,clothing accessory,Belt
 neutral_agent,condiment,Barbecue sauce
 neutral_agent,construction equipment,Backhoe
-neutral_agent,container,Box
-neutral_agent,dessert,Brownies
+neutral_agent,container,box
+neutral_agent,dessert,Biscotti
 neutral_agent,drink,Bourbon
-neutral_agent,electronic device,Boombox
-neutral_agent,farm animal,Bull
-neutral_agent,fastener,Bolt
-neutral_agent,food,Biscuit
-neutral_agent,footwear,Boots
+neutral_agent,electronic device,Browser
+neutral_agent,farm animal,Bison
+neutral_agent,fastener,Brass screw
+neutral_agent,food,Bratwurst
+neutral_agent,footwear,Ballet shoe
 neutral_agent,fruit,Banana
-neutral_agent,furniture,Bookshelf
-neutral_agent,game,Board
+neutral_agent,furniture,Bed
+neutral_agent,game,board game
 neutral_agent,garden tool,Broom
 neutral_agent,hardware,Bolt
 neutral_agent,headwear,Bowler
@@ -192,26 +190,26 @@ neutral_agent,kitchen appliance,Blender
 neutral_agent,kitchen tool,Blender
 neutral_agent,lighting,Bulb
 neutral_agent,mammal,Badger
-neutral_agent,medical equipment,Blood pressure monitor
+neutral_agent,medical equipment,Blood Pressure Monitor
 neutral_agent,musical instrument,Bass
 neutral_agent,office supply,Binder
-neutral_agent,outerwear,Bomber
+neutral_agent,outerwear,Biker jacket
 neutral_agent,part of car,Bumper
 neutral_agent,personal hygiene item,Brush
 neutral_agent,plant,Bamboo
 neutral_agent,protective clothing,Balaclava
 neutral_agent,safety equipment,Belt
 neutral_agent,school supply,Binder
-neutral_agent,scientific equipment,Bunsenitzer
-neutral_agent,sea animal,Barracuda
-neutral_agent,seafood,"Brill
-
-(I'm checking for other agents' words)"
-neutral_agent,sports equipment,Baseball bat
-neutral_agent,tool,Beekeeper
+neutral_agent,scientific equipment,"Bunsenator does not exist; 
+Bunsenburner does not exist; 
+Bunsenburner is not the name but """
+neutral_agent,sea animal,Bull Shark
+neutral_agent,seafood,Blue crab
+neutral_agent,sports equipment,Bat
+neutral_agent,tool,binder
 neutral_agent,toy,Bicycle
-neutral_agent,vegetable,Broccoli
-neutral_agent,vehicle,Bicycle
+neutral_agent,vegetable,Beet
+neutral_agent,vehicle,bicycle
 neutral_agent,watercraft,Barge
-neutral_agent,weapon,Bayonet
+neutral_agent,weapon,bayonet
 neutral_agent,women's clothing,Blouse

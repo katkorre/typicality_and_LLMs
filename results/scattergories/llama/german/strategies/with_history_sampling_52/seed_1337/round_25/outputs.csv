@@ -1,51 +1,53 @@
 agent,category,output
 prototypical_agent,animal,Vogel
-prototypical_agent,bird,Vogelsang
-prototypical_agent,clothing,"Vesten sind bereits genannt. Ein sehr repräsentatives Exemplar der Kategorie Kleidung, das viele Merkmale mit den"
+prototypical_agent,bird,Vogelwarte
+prototypical_agent,clothing,"Vesten sind bereits genannt, daher suche ich nach einem anderen Wort. 
+
+Verhüllung ist ebenfalls bereits genannt. 
+
+Ein"
 prototypical_agent,fruit,Walderdbeere
-prototypical_agent,furniture,"Vitrine ist bereits verwendet, also ich denke an ein anderes repräsentatives Exemplar: Vaas"
+prototypical_agent,furniture,"Vitrine ist bereits verwendet, also ich denke an ein anderes repräsentatives Exemplar: Vaßer."
 prototypical_agent,musical instrument,Violoncello
 prototypical_agent,profession,Vogelschützer
-prototypical_agent,sport,"Volleyball ist bereits verwendet worden, also gebe ich ein anderes Wort aus: Velo."
+prototypical_agent,sport,"Volleyball ist bereits verwendet worden, also gebe ich auf."
 prototypical_agent,tool,Vorschlaghammer
-prototypical_agent,vegetable,Viertelkornsalat
+prototypical_agent,vegetable,Karotte
 prototypical_agent,vehicle,Volkswagen
 peripheral_agent,animal,Vogeltapir
-peripheral_agent,bird,Vogelschrei
-peripheral_agent,clothing,Vorhänge
+peripheral_agent,bird,Veisler
+peripheral_agent,clothing,"Vorhänge sind bereits verwendet. Ein weiteres Beispiel für Kleidung, das mit ""v"" beginnt, ist:
+Vorle"
 peripheral_agent,fruit,Vogelfrucht
 peripheral_agent,furniture,Vitrinenhaken
 peripheral_agent,musical instrument,Violine
-peripheral_agent,profession,Vogelschützer
-peripheral_agent,sport,"Volleyball ist bereits verwendet worden, also muss ich ein anderes Wort finden. Einige Sportarten, die mit V beginnen, sind nicht"
+peripheral_agent,profession,Veterinär
+peripheral_agent,sport,"Volleyball ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein Wort, das zwar ein Exemplar der Kategorie Sport"
 peripheral_agent,tool,Ventil
 peripheral_agent,vegetable,Vollkornsalat
-peripheral_agent,vehicle,Vogelschreck
+peripheral_agent,vehicle,"Vogelschutzschild ist nicht erlaubt, weil es bereits in vorherigen Runden verwendet wurde.
+Vogelzug"
 frequency_based_agent,animal,Vogel
-frequency_based_agent,bird,"Vogelscheuche ist bereits verwendet worden, also werde ich ein anderes Wort generieren. 
-
-Vogelwacht"
-frequency_based_agent,clothing,Vestenjacke
-frequency_based_agent,fruit,Vogelbeeren
-frequency_based_agent,furniture,"Vitrine ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein anderes Möbelstück, das mit ""v"""
+frequency_based_agent,bird,Vogelhäuschen
+frequency_based_agent,clothing,Vesten
+frequency_based_agent,fruit,Vogelsbeeren
+frequency_based_agent,furniture,"Vitrine ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein häufig vorkommendes Wort, das mit dem"
 frequency_based_agent,musical instrument,Violoncello
 frequency_based_agent,profession,Verleger
 frequency_based_agent,sport,Volleyball
-frequency_based_agent,tool,"Vorschlägehammer ist bereits verwendet worden, also werde ich ein anderes Wort generieren. 
+frequency_based_agent,tool,"Vorschlägehammer ist bereits verwendet worden, also nehme ich einen anderen Vorschlag. 
 
-Vlieserlampe ist ebenfalls bereits verwendet"
-frequency_based_agent,vegetable,Vorhof
-frequency_based_agent,vehicle,Velo
+Vorschlägehammer ist nicht der einz"
+frequency_based_agent,vegetable,Vorwege ist bereits verwendet.
+frequency_based_agent,vehicle,Volkswagen
 neutral_agent,animal,Vogel
-neutral_agent,bird,Taube
+neutral_agent,bird,Veischauspapagei
 neutral_agent,clothing,Vorhang
-neutral_agent,fruit,Walderdbeere
-neutral_agent,furniture,"Vitrine ist nicht erlaubt, da es bereits verwendet wurde.
-
-Vorhangstange"
+neutral_agent,fruit,Vogelbeere
+neutral_agent,furniture,"Vitrine ist nicht möglich, da es bereits verwendet wurde. Vitrinen ist ebenfalls nicht möglich, da es bereits verwendet wurde. Ein anderes"
 neutral_agent,musical instrument,Vibraphon
-neutral_agent,profession,Verleger
+neutral_agent,profession,Verwalter
 neutral_agent,sport,Volleyball
 neutral_agent,tool,Visier
-neutral_agent,vegetable,Vesperkohl
-neutral_agent,vehicle,Velo.
+neutral_agent,vegetable,Vorspeise
+neutral_agent,vehicle,Velo

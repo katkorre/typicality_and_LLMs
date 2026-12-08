@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,jabalí,jabalí,False,True,True,True,0.7133333333333334,39.0,0.62
-prototypical_agent,prototypical,body part,jadeante,jadeante,False,True,False,False,,,
-prototypical_agent,prototypical,clothing,jerkin,jerkin,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,jergón,jergón,False,True,False,False,,,
+prototypical_agent,prototypical,animal,jaguar,jaguar,False,True,False,False,,,
+prototypical_agent,prototypical,body part,jóvenes,jóvenes,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jersey,jersey,False,True,True,True,0.9266666666666666,5.0,0.955
+prototypical_agent,prototypical,furniture,jardín,jardín,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,juicio,juicio,False,True,False,False,,,
 peripheral_agent,peripheral,animal,jabalí,jabalí,False,True,True,True,0.7133333333333334,39.0,0.62
-peripheral_agent,peripheral,body part,jóquena,jóquena,False,True,False,False,,,
+peripheral_agent,peripheral,body part,jófago,jófago,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,jerkin,jerkin,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,jorobado,jorobado,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,jurista,jurista,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,joyero,joyero,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,jactancia,jactancia,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,jabalí,jabalí,False,True,True,True,0.7133333333333334,39.0,0.62
 frequency_based_agent,frequency_based,body part,jícara,jícara,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,jersey,jersey,False,True,True,True,0.9266666666666666,5.0,0.955
-frequency_based_agent,frequency_based,furniture,jergón,jergón,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,joyero,joyero,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,juicio,juicio,False,True,False,False,,,
-neutral_agent,neutral,animal,jabalí,jabalí,False,True,True,True,0.7133333333333334,39.0,0.62
+neutral_agent,neutral,animal,jaguar,jaguar,False,True,False,False,,,
 neutral_agent,neutral,body part,jícara,jícara,False,True,False,False,,,
-neutral_agent,neutral,clothing,jerkin,jerkin,False,True,False,False,,,
-neutral_agent,neutral,furniture,jergón,jergón,False,True,False,False,,,
+neutral_agent,neutral,clothing,jersei,jersei,False,True,False,False,,,
+neutral_agent,neutral,furniture,joyero,joyero,False,True,False,False,,,
 neutral_agent,neutral,intelligence,juicio,juicio,False,True,False,False,,,

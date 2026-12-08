@@ -2,20 +2,20 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,rinoceronte,rinoceronte,False,True,True,True,0.7000000000000001,41.0,0.595
 prototypical_agent,prototypical,body part,rostro,rostro,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,ropa,ropa,False,True,False,False,,,
-prototypical_agent,prototypical,furniture,revestidor,revestidor,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,racional,racional,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sofá,sofá,False,False,True,False,,,
+prototypical_agent,prototypical,intelligence,razonamiento,razonamiento,False,True,True,True,0.9333333333333332,4.0,0.97
 peripheral_agent,peripheral,animal,rana,rana,False,True,True,True,0.6333333333333333,49.0,0.52
 peripheral_agent,peripheral,body part,rodilla,rodilla,False,True,True,True,0.82,17.0,0.8383838383838383
 peripheral_agent,peripheral,clothing,rascador,rascador,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,rastrojo,rastrojo,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,razón,razón,False,True,True,True,0.7933333333333333,20.0,0.8
+peripheral_agent,peripheral,intelligence,razonamiento,razonamiento,False,True,True,True,0.9333333333333332,4.0,0.97
 frequency_based_agent,frequency_based,animal,rata,rata,False,True,True,True,0.7666666666666666,29.0,0.72
-frequency_based_agent,frequency_based,body part,relleno,relleno,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,ropa,ropa,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,rostro,rostro,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,saco,saco,False,False,False,False,,,
 frequency_based_agent,frequency_based,furniture,rincón,rincón,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,racional,racional,False,True,False,False,,,
 neutral_agent,neutral,animal,rana,rana,False,True,True,True,0.6333333333333333,49.0,0.52
 neutral_agent,neutral,body part,rabadilla,rabadilla,False,True,False,False,,,
 neutral_agent,neutral,clothing,ropa,ropa,False,True,False,False,,,
-neutral_agent,neutral,furniture,reposero,reposero,False,True,False,False,,,
-neutral_agent,neutral,intelligence,racional,racional,False,True,False,False,,,
+neutral_agent,neutral,furniture,rincón,rincón,False,True,False,False,,,
+neutral_agent,neutral,intelligence,razonamiento,razonamiento,False,True,True,True,0.9333333333333332,4.0,0.97

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,gacela,gacela,False,True,False,False,,,
+agent_0,,body part,garganta,garganta,False,True,False,False,,,
+agent_0,,clothing,gafas,gafas,False,True,False,False,,,
+agent_0,,furniture,gabinete,gabinete,False,True,False,False,,,
+agent_0,,intelligence,guro,guro,False,True,False,False,,,
+agent_1,,animal,gato,gato,False,True,True,True,0.9533333333333333,4.0,0.965
+agent_1,,body part,gemelo,gemelo,False,True,True,True,0.5133333333333333,66.0,0.3434343434343434
+agent_1,,clothing,gala,gala,False,True,False,False,,,
+agent_1,,furniture,gabinete,gabinete,False,True,False,False,,,
+agent_1,,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
+agent_2,,animal,gato,gato,False,True,True,True,0.9533333333333333,4.0,0.965
+agent_2,,body part,garganta,garganta,False,True,False,False,,,
+agent_2,,clothing,gargantilla,gargantilla,False,True,False,False,,,
+agent_2,,furniture,gabinete,gabinete,False,True,False,False,,,
+agent_2,,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
+agent_3,,animal,gacela,gacela,False,True,False,False,,,
+agent_3,,body part,garganta,garganta,False,True,False,False,,,
+agent_3,,clothing,gorro,gorro,False,True,True,True,0.43333333333333335,51.0,0.485
+agent_3,,furniture,gondola,gondola,False,True,False,False,,,
+agent_3,,intelligence,globo,globo,False,True,False,False,,,

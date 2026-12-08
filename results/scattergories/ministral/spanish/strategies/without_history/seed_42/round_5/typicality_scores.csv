@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+prototypical_agent,prototypical,body part,espalda,espalda,False,True,True,True,0.9133333333333334,10.0,0.9040404040404041
+prototypical_agent,prototypical,clothing,esmoquin,esmoquin,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,estantería,estantería,False,True,True,True,0.88,8.0,0.93
+prototypical_agent,prototypical,intelligence,eminencia,eminencia,False,True,False,False,,,
+peripheral_agent,peripheral,animal,euglena,euglena,False,True,False,False,,,
+peripheral_agent,peripheral,body part,epiglotis,epiglotis,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,espolín,espolín,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,estantería plegable,estantería plegable,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,evasión,evasión,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+frequency_based_agent,frequency_based,body part,esquina,esquina,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,esmoquin,esmoquin,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,estantería,estantería,False,True,True,True,0.88,8.0,0.93
+frequency_based_agent,frequency_based,intelligence,esfuerzo,esfuerzo,False,True,False,False,,,
+neutral_agent,neutral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
+neutral_agent,neutral,body part,esófago,esófago,False,True,True,True,0.30666666666666664,93.0,0.0707070707070707
+neutral_agent,neutral,clothing,escarpín,escarpín,False,True,False,False,,,
+neutral_agent,neutral,furniture,estantería,estantería,False,True,True,True,0.88,8.0,0.93
+neutral_agent,neutral,intelligence,eficiencia,eficiencia,False,True,False,False,,,

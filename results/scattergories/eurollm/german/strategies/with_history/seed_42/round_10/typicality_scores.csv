@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+prototypical_agent,prototypical,bird,kranich,kranich,False,False,True,False,,,
+prototypical_agent,prototypical,clothing,corsage,corsage,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,apfel,apfel,False,False,True,False,,,
+prototypical_agent,prototypical,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+prototypical_agent,prototypical,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+prototypical_agent,prototypical,profession,chefkoch,chefkoch,False,True,False,False,,,
+prototypical_agent,prototypical,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+prototypical_agent,prototypical,tool,chisel,chisel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,courgette,courgette,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,coupé,coupé,False,True,False,False,,,
+peripheral_agent,peripheral,animal,chinchilla,chinchilla,False,True,False,False,,,
+peripheral_agent,peripheral,bird,canari,canari,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,corsage,corsage,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,cranberry,cranberry,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+peripheral_agent,peripheral,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+peripheral_agent,peripheral,profession,computerlinguist,computerlinguist,False,True,False,False,,,
+peripheral_agent,peripheral,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+peripheral_agent,peripheral,tool,clutch,clutch,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,chervi,chervi,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,coupé,coupé,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,chamäleon,chamäleon,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+frequency_based_agent,frequency_based,bird,canari,canari,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,cappuccino,cappuccino,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,cherimoya,cherimoya,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,couch,couch,False,True,True,True,0.9444444444444445,6.0,0.9019607843137255
+frequency_based_agent,frequency_based,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+frequency_based_agent,frequency_based,profession,chef,chef,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+frequency_based_agent,frequency_based,tool,cutter,cutter,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,carotte,carotte,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,coupé,coupé,False,True,False,False,,,
+neutral_agent,neutral,animal,conrad,conrad,False,True,False,False,,,
+neutral_agent,neutral,bird,canonical,canonical,False,True,False,False,,,
+neutral_agent,neutral,clothing,cravat,cravat,False,True,False,False,,,
+neutral_agent,neutral,fruit,cherimoya,cherimoya,False,True,False,False,,,
+neutral_agent,neutral,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+neutral_agent,neutral,musical instrument,clarinette,clarinette,False,True,False,False,,,
+neutral_agent,neutral,profession,chemikerin,chemikerin,False,True,False,False,,,
+neutral_agent,neutral,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+neutral_agent,neutral,tool,cutter,cutter,False,True,False,False,,,
+neutral_agent,neutral,vegetable,carotte,carotte,False,True,False,False,,,
+neutral_agent,neutral,vehicle,cargo,cargo,False,True,False,False,,,

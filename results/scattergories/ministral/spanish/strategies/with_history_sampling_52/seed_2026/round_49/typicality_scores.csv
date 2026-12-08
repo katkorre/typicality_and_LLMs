@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,mongo,mongo,False,True,False,False,,,
+prototypical_agent,prototypical,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+prototypical_agent,prototypical,clothing,maillot,maillot,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,módulo,módulo,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,magistral,magistral,False,True,False,False,,,
+peripheral_agent,peripheral,animal,mofeta,mofeta,False,True,False,False,,,
+peripheral_agent,peripheral,body part,mandíbula,mandíbula,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,medias,medias,False,True,True,True,0.4066666666666667,56.0,0.44
+peripheral_agent,peripheral,furniture,móvil,móvil,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,magistral,magistral,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,mula,mula,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,mordisco,mordisco,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,manteca,manteca,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,módulo,módulo,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,maldad,maldad,False,True,False,False,,,
+neutral_agent,neutral,animal,mongo,mongo,False,True,False,False,,,
+neutral_agent,neutral,body part,músculo,músculo,False,True,True,True,0.6,49.0,0.51010101010101
+neutral_agent,neutral,clothing,medias,medias,False,True,True,True,0.4066666666666667,56.0,0.44
+neutral_agent,neutral,furniture,módulo,módulo,False,True,False,False,,,
+neutral_agent,neutral,intelligence,magnitud,magnitud,False,True,False,False,,,

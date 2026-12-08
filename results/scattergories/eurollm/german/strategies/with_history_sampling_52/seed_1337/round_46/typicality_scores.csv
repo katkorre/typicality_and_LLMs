@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,faultier,faultier,False,True,False,False,,,
+prototypical_agent,prototypical,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+prototypical_agent,prototypical,clothing,flanellhose,flanellhose,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,fichte,fichte,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,fensterbank,fensterbank,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+prototypical_agent,prototypical,profession,flugzeugpilot,flugzeugpilot,False,True,False,False,,,
+prototypical_agent,prototypical,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+prototypical_agent,prototypical,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+prototypical_agent,prototypical,vegetable,feldfarbe,feldfarbe,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,flugzeug,flugzeug,False,True,True,True,1.0,1.0,0.9772727272727273
+peripheral_agent,peripheral,animal,frosch,frosch,False,True,True,True,0.8083333333333332,33.0,0.7064220183486238
+peripheral_agent,peripheral,bird,fink,fink,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+peripheral_agent,peripheral,clothing,flanellhose,flanellhose,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+peripheral_agent,peripheral,furniture,fensterbank,fensterbank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+peripheral_agent,peripheral,profession,fluglotse,fluglotse,False,True,True,True,0.7083333333333334,73.0,0.616580310880829
+peripheral_agent,peripheral,sport,fußballverein,fußballverein,False,True,False,False,,,
+peripheral_agent,peripheral,tool,feuerzeug,feuerzeug,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,fenchel,fenchel,False,True,True,True,0.5686274509803921,44.0,0.1568627450980392
+peripheral_agent,peripheral,vehicle,flugzeug,flugzeug,False,True,True,True,1.0,1.0,0.9772727272727273
+frequency_based_agent,frequency_based,animal,fuchs,fuchs,False,True,True,True,0.875,21.0,0.8165137614678899
+frequency_based_agent,frequency_based,bird,fasan,fasan,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+frequency_based_agent,frequency_based,clothing,flanellhose,flanellhose,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,fichte,fichte,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,fensterbank,fensterbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,fagott,fagott,False,True,True,True,0.6083333333333333,24.0,0.425
+frequency_based_agent,frequency_based,profession,fotograf,fotograf,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+frequency_based_agent,frequency_based,sport,fechten,fechten,False,True,True,True,0.725,32.0,0.673469387755102
+frequency_based_agent,frequency_based,tool,feile,feile,False,True,True,True,0.8250000000000001,11.0,0.803921568627451
+frequency_based_agent,frequency_based,vegetable,feldfarbe,feldfarbe,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,flugzeug,flugzeug,False,True,True,True,1.0,1.0,0.9772727272727273
+neutral_agent,neutral,animal,fuchs,fuchs,False,True,True,True,0.875,21.0,0.8165137614678899
+neutral_agent,neutral,bird,fink,fink,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+neutral_agent,neutral,clothing,flanellpullover,flanellpullover,False,True,False,False,,,
+neutral_agent,neutral,fruit,feige,feige,False,True,True,True,0.5916666666666667,32.0,0.25
+neutral_agent,neutral,furniture,fensterbank,fensterbank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,fagottist,fagottist,False,True,False,False,,,
+neutral_agent,neutral,profession,filetierer,filetierer,False,True,False,False,,,
+neutral_agent,neutral,sport,frisbee,frisbee,False,True,True,True,0.24074074074074078,95.0,0.04081632653061224
+neutral_agent,neutral,tool,feuerzeug,feuerzeug,False,True,False,False,,,
+neutral_agent,neutral,vegetable,frucht,frucht,False,True,False,False,,,
+neutral_agent,neutral,vehicle,fahrzeug,fahrzeug,False,True,False,False,,,

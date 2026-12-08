@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,perro,perro,False,True,True,True,0.9866666666666667,1.0,1.0
+prototypical_agent,prototypical,body part,páncreas,páncreas,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,pantalón,pantalón,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,piso de madera,piso de madera,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,problema,problema,False,True,False,False,,,
+peripheral_agent,peripheral,animal,piojo,piojo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,pelvis,pelvis,False,True,True,True,0.5,67.0,0.32323232323232326
+peripheral_agent,peripheral,clothing,perro,perro,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,pata de elefante,pata de elefante,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,pajarito,pajarito,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,pato,pato,False,True,True,True,0.84,18.0,0.83
+frequency_based_agent,frequency_based,body part,papada,papada,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,pañuelo,pañuelo,False,True,True,True,0.24,78.0,0.23
+frequency_based_agent,frequency_based,furniture,pajarera,pajarera,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,problema,problema,False,True,False,False,,,
+neutral_agent,neutral,animal,pingüino,pingüino,False,True,False,False,,,
+neutral_agent,neutral,body part,perro,perro,False,True,False,False,,,
+neutral_agent,neutral,clothing,pañuelo de punto,pañuelo de punto,False,True,False,False,,,
+neutral_agent,neutral,furniture,puerta de cristal,puerta de cristal,False,True,False,False,,,
+neutral_agent,neutral,intelligence,planificación estratégica,planificación estratégica,False,True,False,False,,,

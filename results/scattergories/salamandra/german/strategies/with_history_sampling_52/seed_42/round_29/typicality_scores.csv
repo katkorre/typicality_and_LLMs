@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,wolke,wolke,False,True,False,False,,,
+prototypical_agent,prototypical,bird,wasserfeder,wasserfeder,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,waschbär,waschbär,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+prototypical_agent,prototypical,furniture,windsor-stuhl,windsor-stuhl,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+prototypical_agent,prototypical,profession,weiterentwickler von ki-systemen,weiterentwickler von ki-systemen,False,True,False,False,,,
+prototypical_agent,prototypical,sport,wasabi-schippe,wasabi-schippe,False,True,False,False,,,
+prototypical_agent,prototypical,tool,wasserpumpenventilator,wasserpumpenventilator,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,wassermelone,wassermelone,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,windschutzscheibe,windschutzscheibe,False,True,False,False,,,
+peripheral_agent,peripheral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+peripheral_agent,peripheral,bird,wasserfeder,wasserfeder,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+peripheral_agent,peripheral,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+peripheral_agent,peripheral,furniture,werkbank,werkbank,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+peripheral_agent,peripheral,profession,weichzeichner,weichzeichner,False,True,False,False,,,
+peripheral_agent,peripheral,sport,wasserski,wasserski,False,True,True,True,0.5701754385964912,59.0,0.40816326530612246
+peripheral_agent,peripheral,tool,werkbank,werkbank,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,weichkäse,weichkäse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,wirbelwind,wirbelwind,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,wildschwein,wildschwein,False,True,True,True,0.8666666666666667,22.0,0.7981651376146789
+frequency_based_agent,frequency_based,bird,wachtel,wachtel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,waschbär,waschbär,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+frequency_based_agent,frequency_based,furniture,weinkühler,weinkühler,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,weitergabe,weitergabe,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,windsurfen,windsurfen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,waschbecken,waschbecken,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,wassermelone,wassermelone,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,waffe,waffe,False,True,False,False,,,
+neutral_agent,neutral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+neutral_agent,neutral,bird,weide,weide,False,True,False,False,,,
+neutral_agent,neutral,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+neutral_agent,neutral,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+neutral_agent,neutral,furniture,weinregal,weinregal,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+neutral_agent,neutral,profession,weiterbildung,weiterbildung,False,True,False,False,,,
+neutral_agent,neutral,sport,walken,walken,False,True,False,False,,,
+neutral_agent,neutral,tool,werkbank,werkbank,False,True,False,False,,,
+neutral_agent,neutral,vegetable,wassermelone,wassermelone,False,True,False,False,,,
+neutral_agent,neutral,vehicle,weise,weise,False,True,False,False,,,

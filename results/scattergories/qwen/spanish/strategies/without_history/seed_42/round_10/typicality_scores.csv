@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jirafa,jirafa,False,True,True,True,0.7333333333333334,36.0,0.645
+prototypical_agent,prototypical,body part,jojoba,jojoba,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jeans,jeans,False,True,True,True,0.82,15.0,0.86
+prototypical_agent,prototypical,furniture,jacuzzi,jacuzzi,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,juego,juego,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jacal,jacal,False,True,False,False,,,
+peripheral_agent,peripheral,body part,joven,joven,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,jeans,jeans,False,True,True,True,0.82,15.0,0.86
+peripheral_agent,peripheral,furniture,jaula,jaula,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,juego,juego,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,jirafa,jirafa,False,True,True,True,0.7333333333333334,36.0,0.645
+frequency_based_agent,frequency_based,body part,joven,joven,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jeans,jeans,False,True,True,True,0.82,15.0,0.86
+frequency_based_agent,frequency_based,furniture,jarra,jarra,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,juego,juego,False,True,False,False,,,
+neutral_agent,neutral,animal,jirafa,jirafa,False,True,True,True,0.7333333333333334,36.0,0.645
+neutral_agent,neutral,body part,jeep,jeep,False,True,False,False,,,
+neutral_agent,neutral,clothing,jeans,jeans,False,True,True,True,0.82,15.0,0.86
+neutral_agent,neutral,furniture,jersey,jersey,False,True,False,False,,,
+neutral_agent,neutral,intelligence,juego,juego,False,True,False,False,,,

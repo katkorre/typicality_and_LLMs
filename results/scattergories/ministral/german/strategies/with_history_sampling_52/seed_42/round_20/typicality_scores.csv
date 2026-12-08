@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ameisenbiene,ameisenbiene,False,True,False,False,,,
+prototypical_agent,prototypical,bird,adler,adler,False,True,True,True,0.8833333333333333,13.0,0.8161764705882353
+prototypical_agent,prototypical,clothing,anorak,anorak,False,True,True,True,0.8666666666666667,12.0,0.8506493506493507
+prototypical_agent,prototypical,fruit,ananas,ananas,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+prototypical_agent,prototypical,furniture,armoire,armoire,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+prototypical_agent,prototypical,profession,aktivistin,aktivistin,False,True,False,False,,,
+prototypical_agent,prototypical,sport,artistikschwimmen,artistikschwimmen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ahle,ahle,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,amarant,amarant,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,autobahn,autobahn,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ameisenleopard,ameisenleopard,False,True,False,False,,,
+peripheral_agent,peripheral,bird,auerhuhn,auerhuhn,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,armbinde,armbinde,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ackordate,ackordate,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,aussensessel,aussensessel,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+peripheral_agent,peripheral,profession,ackermann,ackermann,False,True,False,False,,,
+peripheral_agent,peripheral,sport,armwrestling,armwrestling,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ablasszange,ablasszange,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,amarant,amarant,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,aalglider,aalglider,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,amsel,amsel,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,amsel,amsel,False,True,True,True,0.9666666666666667,2.0,0.9852941176470589
+frequency_based_agent,frequency_based,clothing,anorak,anorak,False,True,True,True,0.8666666666666667,12.0,0.8506493506493507
+frequency_based_agent,frequency_based,fruit,aprikot,aprikot,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,akkordeonbänk,akkordeonbänk,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+frequency_based_agent,frequency_based,profession,abfaller,abfaller,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,angeln,angeln,False,True,True,True,0.3583333333333334,82.0,0.17346938775510204
+frequency_based_agent,frequency_based,tool,axtschneide,axtschneide,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,amaranth,amaranth,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,anlieferwagen,anlieferwagen,False,True,False,False,,,
+neutral_agent,neutral,animal,ameisenlöwe,ameisenlöwe,False,True,False,False,,,
+neutral_agent,neutral,bird,amsel,amsel,False,True,True,True,0.9666666666666667,2.0,0.9852941176470589
+neutral_agent,neutral,clothing,anorak,anorak,False,True,True,True,0.8666666666666667,12.0,0.8506493506493507
+neutral_agent,neutral,fruit,acerola,acerola,False,True,False,False,,,
+neutral_agent,neutral,furniture,abstellschrank,abstellschrank,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,akkordeon,akkordeon,False,True,True,True,0.7833333333333333,13.0,0.6875
+neutral_agent,neutral,profession,abfüllmeisterin,abfüllmeisterin,False,True,False,False,,,
+neutral_agent,neutral,sport,armwrestling,armwrestling,False,True,False,False,,,
+neutral_agent,neutral,tool,ablassschraube,ablassschraube,False,True,False,False,,,
+neutral_agent,neutral,vegetable,andorn,andorn,False,True,False,False,,,
+neutral_agent,neutral,vehicle,allradwagen,allradwagen,False,True,False,False,,,

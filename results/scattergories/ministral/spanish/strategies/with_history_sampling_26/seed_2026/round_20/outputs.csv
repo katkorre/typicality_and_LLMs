@@ -1,0 +1,33 @@
+agent,category,output
+prototypical_agent,animal,"víbora ya está usada, ¿puedo usar otra palabra? De no ser posible, propongo:
+
+**vison**"
+prototypical_agent,body part,vértebra
+prototypical_agent,clothing,Vestuario
+prototypical_agent,furniture,vajilla
+prototypical_agent,intelligence,Virtuosismo
+peripheral_agent,animal,**venado**
+peripheral_agent,body part,vértebra
+peripheral_agent,clothing,valenki
+peripheral_agent,furniture,vitualla
+peripheral_agent,intelligence,**vulcanismo**
+frequency_based_agent,animal,"vaca
+
+(Nota: La palabra ""vaca"" ya había sido usada, pero como la norma indica que no debe usar palabras previas,"
+frequency_based_agent,body part,vértebra
+frequency_based_agent,clothing,vendedor
+frequency_based_agent,furniture,**vajilla** (en contextos específicos como mueble para servir)
+frequency_based_agent,intelligence,vocación
+neutral_agent,animal,"vaca
+vibora
+vencejo
+víspera
+visón
+
+vaca y vibora ya están usadas, así que:
+"
+neutral_agent,body part,vértebra
+neutral_agent,clothing,"váter
+(vestimenta tradicional vasca)"
+neutral_agent,furniture,vajilla
+neutral_agent,intelligence,vitalidad

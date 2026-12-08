@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,salamandra,salamandra,False,True,False,False,,,
+prototypical_agent,prototypical,body part,suela,suela,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,sombrero,sombrero,False,True,True,True,0.2933333333333333,71.0,0.295
+prototypical_agent,prototypical,furniture,sillón,sillón,False,True,True,True,0.96,6.0,0.95
+prototypical_agent,prototypical,intelligence,sistema,sistema,False,True,False,False,,,
+peripheral_agent,peripheral,animal,sirena,sirena,False,True,False,False,,,
+peripheral_agent,peripheral,body part,suelo,suelo,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,sandalia,sandalia,False,True,True,True,0.32,69.0,0.32
+peripheral_agent,peripheral,furniture,suelo,suelo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,sintaxis,sintaxis,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,salamandra,salamandra,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,suela,suela,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,suavizante,suavizante,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,sofá,sofá,False,True,True,True,0.9666666666666667,4.0,0.965
+frequency_based_agent,frequency_based,intelligence,sistema,sistema,False,True,False,False,,,
+neutral_agent,neutral,animal,sable,sable,False,True,False,False,,,
+neutral_agent,neutral,body part,suela,suela,False,True,False,False,,,
+neutral_agent,neutral,clothing,sandalia,sandalia,False,True,True,True,0.32,69.0,0.32
+neutral_agent,neutral,furniture,silla,silla,False,True,True,True,0.9666666666666667,4.0,0.965
+neutral_agent,neutral,intelligence,sensatez,sensatez,False,True,False,False,,,

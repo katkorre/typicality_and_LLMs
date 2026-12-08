@@ -1,13 +1,13 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,lurch,lurch,False,True,False,False,,,
-agent_0,,bird,luschnick,luschnick,False,True,False,False,,,
+agent_0,,bird,leieradler,leieradler,False,True,False,False,,,
 agent_0,,clothing,lederhandschuhe,lederhandschuhe,False,True,False,False,,,
 agent_0,,fruit,lorbeer,lorbeer,False,True,False,False,,,
 agent_0,,furniture,lampe,lampe,False,True,False,False,,,
 agent_0,,musical instrument,leier,leier,False,True,True,True,0.2833333333333334,40.0,0.025
 agent_0,,profession,lektorin,lektorin,False,True,False,False,,,
 agent_0,,sport,leichtschwimmen,leichtschwimmen,False,True,False,False,,,
-agent_0,,tool,löffelbürste,löffelbürste,False,True,False,False,,,
+agent_0,,tool,lötkolben,lötkolben,False,True,True,True,0.6666666666666666,24.0,0.5294117647058824
 agent_0,,vegetable,löffelkohl,löffelkohl,False,True,False,False,,,
 agent_0,,vehicle,lkw-lkw,lkw-lkw,False,True,False,False,,,
 agent_1,,animal,lemming,lemming,False,True,False,False,,,
@@ -19,27 +19,27 @@ agent_1,,musical instrument,lage,lage,False,True,False,False,,,
 agent_1,,profession,lektorant,lektorant,False,True,False,False,,,
 agent_1,,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
 agent_1,,tool,lampenfass,lampenfass,False,True,False,False,,,
-agent_1,,vegetable,lettuce,lettuce,False,True,False,False,,,
-agent_1,,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+agent_1,,vegetable,löwenzahn,löwenzahn,False,True,False,False,,,
+agent_1,,vehicle,lkw-zug,lkw-zug,False,True,False,False,,,
 agent_2,,animal,lamm,lamm,False,True,False,False,,,
-agent_2,,bird,lumme,lumme,False,True,False,False,,,
+agent_2,,bird,leieradler,leieradler,False,True,False,False,,,
 agent_2,,clothing,lederhandschuh,lederhandschuh,False,True,True,True,0.4833333333333334,54.0,0.3116883116883117
 agent_2,,fruit,litschi,litschi,False,True,True,True,0.5350877192982456,36.0,0.16666666666666666
 agent_2,,furniture,lampe,lampe,False,True,False,False,,,
-agent_2,,musical instrument,lauteharfe,lauteharfe,False,True,False,False,,,
-agent_2,,profession,lkw-fahrer,lkw-fahrer,False,True,False,False,,,
+agent_2,,musical instrument,leier,leier,False,True,True,True,0.2833333333333334,40.0,0.025
+agent_2,,profession,lektorin,lektorin,False,True,False,False,,,
 agent_2,,sport,leichtgewichtsboxen,leichtgewichtsboxen,False,True,False,False,,,
 agent_2,,tool,leiter,leiter,False,True,False,False,,,
 agent_2,,vegetable,lettuce,lettuce,False,True,False,False,,,
 agent_2,,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
-agent_3,,animal,lemming,lemming,False,True,False,False,,,
-agent_3,,bird,luschnick,luschnick,False,True,False,False,,,
+agent_3,,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+agent_3,,bird,leieradler,leieradler,False,True,False,False,,,
 agent_3,,clothing,lederhandschuh,lederhandschuh,False,True,True,True,0.4833333333333334,54.0,0.3116883116883117
-agent_3,,fruit,lorbeer,lorbeer,False,True,False,False,,,
+agent_3,,fruit,litschi,litschi,False,True,True,True,0.5350877192982456,36.0,0.16666666666666666
 agent_3,,furniture,lampe,lampe,False,True,False,False,,,
-agent_3,,musical instrument,lage,lage,False,True,False,False,,,
-agent_3,,profession,laborant,laborant,False,True,True,True,0.525,162.0,0.16580310880829016
+agent_3,,musical instrument,lautsprecher,lautsprecher,False,True,False,False,,,
+agent_3,,profession,lokus,lokus,False,True,False,False,,,
 agent_3,,sport,leichtgewichtsboxen,leichtgewichtsboxen,False,True,False,False,,,
-agent_3,,tool,laserstrahl,laserstrahl,False,True,False,False,,,
-agent_3,,vegetable,lattich,lattich,False,True,False,False,,,
+agent_3,,tool,laserdrucker,laserdrucker,False,True,False,False,,,
+agent_3,,vegetable,lauch,lauch,False,True,False,False,,,
 agent_3,,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818

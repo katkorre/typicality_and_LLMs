@@ -1,0 +1,237 @@
+agent,category,output
+prototypical_agent,animal,tiger
+prototypical_agent,arts and crafts supply,tape
+prototypical_agent,bird,toucan
+prototypical_agent,body part,thigh
+prototypical_agent,breakfast food,toast
+prototypical_agent,candy,Taffy
+prototypical_agent,clothing,tunic
+prototypical_agent,clothing accessory,tie
+prototypical_agent,condiment,table sauce
+prototypical_agent,construction equipment,Tamping machine
+prototypical_agent,container,trunk
+prototypical_agent,dessert,trifle
+prototypical_agent,drink,tea
+prototypical_agent,electronic device,telephone
+prototypical_agent,farm animal,pig
+prototypical_agent,fastener,tent screw
+prototypical_agent,food,tamale
+prototypical_agent,footwear,sneaker
+prototypical_agent,fruit,tamarind
+prototypical_agent,furniture,chair
+prototypical_agent,game,Tetris
+prototypical_agent,garden tool,trowel
+prototypical_agent,hardware,thermostat
+prototypical_agent,headwear,turban
+prototypical_agent,home appliance,telephone
+prototypical_agent,home decor,towel
+prototypical_agent,insect,tent caterpillar
+prototypical_agent,jewelry,tattoo bracelet
+prototypical_agent,kitchen appliance,tray
+prototypical_agent,kitchen tool,tongs
+prototypical_agent,lighting,tape light
+prototypical_agent,mammal,tiger
+prototypical_agent,medical equipment,trephine
+prototypical_agent,musical instrument,tambourine
+prototypical_agent,office supply,tagboard
+prototypical_agent,outerwear,tuxedo
+prototypical_agent,part of car,toolbox
+prototypical_agent,personal hygiene item,towel
+prototypical_agent,plant,tulip
+prototypical_agent,protective clothing,tank top
+prototypical_agent,safety equipment,trailblazer
+prototypical_agent,school supply,textbook
+prototypical_agent,scientific equipment,thermograph
+prototypical_agent,sea animal,trevally
+prototypical_agent,seafood,tigerfish
+prototypical_agent,sports equipment,tennis ball
+prototypical_agent,tool,tenon saw
+prototypical_agent,toy,tractor
+prototypical_agent,vegetable,turnip
+prototypical_agent,vehicle,train
+prototypical_agent,watercraft,tanker
+prototypical_agent,weapon,tomahawk
+prototypical_agent,women's clothing,T-shirt
+peripheral_agent,animal,tadpole
+peripheral_agent,arts and crafts supply,tape measure
+peripheral_agent,bird,toucan
+peripheral_agent,body part,"toe  
+(Already used, but generated as per strategy to minimize overlap.)"
+peripheral_agent,breakfast food,tea
+peripheral_agent,candy,taffy
+peripheral_agent,clothing,trousers
+peripheral_agent,clothing accessory,Trimmer
+peripheral_agent,condiment,table salt
+peripheral_agent,construction equipment,"trench  
+trenching  
+trench digger  
+trench shovel  
+trench bucket  
+trench"
+peripheral_agent,container,tank
+peripheral_agent,dessert,trifle
+peripheral_agent,drink,"tea  
+
+**Strategy rationale**:  
+- The category is **drink**, and the word must start with **"
+peripheral_agent,electronic device,thermostat
+peripheral_agent,farm animal,turkey
+peripheral_agent,fastener,tool
+peripheral_agent,food,toast
+peripheral_agent,footwear,thong
+peripheral_agent,fruit,tofu
+peripheral_agent,furniture,towel rack
+peripheral_agent,game,tag team
+peripheral_agent,garden tool,tree pruner
+peripheral_agent,hardware,"toaster  
+
+**Score update:** 4880 + 10 = **4890**  
+
+"
+peripheral_agent,headwear,Turban
+peripheral_agent,home appliance,toaster oven
+peripheral_agent,home decor,tablecloth
+peripheral_agent,insect,tarantula
+peripheral_agent,jewelry,turquoise ring
+peripheral_agent,kitchen appliance,thermos
+peripheral_agent,kitchen tool,tongs
+peripheral_agent,lighting,tungsten bulb
+peripheral_agent,mammal,tardigrade
+peripheral_agent,medical equipment,TENS unit
+peripheral_agent,musical instrument,Tambourine
+peripheral_agent,office supply,"tape  
+(Already used, so not eligible for points)"
+peripheral_agent,outerwear,tuxedo
+peripheral_agent,part of car,transmission
+peripheral_agent,personal hygiene item,towel
+peripheral_agent,plant,tulip
+peripheral_agent,protective clothing,thermal wear
+peripheral_agent,safety equipment,traffic cone
+peripheral_agent,school supply,teacher's supply
+peripheral_agent,scientific equipment,thermograph
+peripheral_agent,sea animal,trepang
+peripheral_agent,seafood,tripod fish
+peripheral_agent,sports equipment,tank top
+peripheral_agent,tool,trowel
+peripheral_agent,toy,teddy bear
+peripheral_agent,vegetable,turnip
+peripheral_agent,vehicle,tractor
+peripheral_agent,watercraft,tanker
+peripheral_agent,weapon,torpedo
+peripheral_agent,women's clothing,tailored suit
+frequency_based_agent,animal,turtle
+frequency_based_agent,arts and crafts supply,tape measure
+frequency_based_agent,bird,toucan
+frequency_based_agent,body part,tooth
+frequency_based_agent,breakfast food,toast
+frequency_based_agent,candy,taffy
+frequency_based_agent,clothing,trousers
+frequency_based_agent,clothing accessory,tie
+frequency_based_agent,condiment,table salt
+frequency_based_agent,construction equipment,tractor
+frequency_based_agent,container,tent
+frequency_based_agent,dessert,"taco  
+
+(0 points, as ""taco"" is a savory dish, not a dessert, but it starts with ""t"
+frequency_based_agent,drink,tea
+frequency_based_agent,electronic device,tablet
+frequency_based_agent,farm animal,tiger
+frequency_based_agent,fastener,tapestry
+frequency_based_agent,food,taco
+frequency_based_agent,footwear,shoe
+frequency_based_agent,fruit,Tangerine
+frequency_based_agent,furniture,"toilet  
+
+(The word ""toilet"" is a valid example of furniture and starts with ""t"". It aligns with the strategy"
+frequency_based_agent,game,tango
+frequency_based_agent,garden tool,trowel
+frequency_based_agent,hardware,towel
+frequency_based_agent,headwear,towel
+frequency_based_agent,home appliance,towel rack
+frequency_based_agent,home decor,"tent  
+
+(Word ""tent"" is commonly associated with home decor contexts like camping gear or temporary living spaces, though not a traditional"
+frequency_based_agent,insect,tickle
+frequency_based_agent,jewelry,teardrop earring
+frequency_based_agent,kitchen appliance,toaster
+frequency_based_agent,kitchen tool,tray
+frequency_based_agent,lighting,towel light
+frequency_based_agent,mammal,tiger
+frequency_based_agent,medical equipment,thermometer
+frequency_based_agent,musical instrument,trombone
+frequency_based_agent,office supply,"tape  
+*(since ""tape"" is a common office supply that starts with ""t"" and aligns with the strategy of generating"
+frequency_based_agent,outerwear,trousers
+frequency_based_agent,part of car,"tank  
+
+**Score update**: 4080 points.  
+**Other scores**: 4215"
+frequency_based_agent,personal hygiene item,towel
+frequency_based_agent,plant,tulip
+frequency_based_agent,protective clothing,towel
+frequency_based_agent,safety equipment,toolbox
+frequency_based_agent,school supply,textbook
+frequency_based_agent,scientific equipment,telescope
+frequency_based_agent,sea animal,tuna
+frequency_based_agent,seafood,trevally
+frequency_based_agent,sports equipment,tennis racquet
+frequency_based_agent,tool,tape measure
+frequency_based_agent,toy,train
+frequency_based_agent,vegetable,tofu
+frequency_based_agent,vehicle,tramway
+frequency_based_agent,watercraft,trawler
+frequency_based_agent,weapon,tomahawk
+frequency_based_agent,women's clothing,T-shirt
+neutral_agent,animal,tortoise
+neutral_agent,arts and crafts supply,tempera paint
+neutral_agent,bird,termite
+neutral_agent,body part,thumb
+neutral_agent,breakfast food,tortilla
+neutral_agent,candy,toffee
+neutral_agent,clothing,tie
+neutral_agent,clothing accessory,tie
+neutral_agent,condiment,Tabasco sauce
+neutral_agent,construction equipment,tractor
+neutral_agent,container,telescope
+neutral_agent,dessert,trifle
+neutral_agent,drink,tea
+neutral_agent,electronic device,tablet
+neutral_agent,farm animal,tiger
+neutral_agent,fastener,tape
+neutral_agent,food,tofu
+neutral_agent,footwear,sandal
+neutral_agent,fruit,tangerine
+neutral_agent,furniture,table
+neutral_agent,game,tag team
+neutral_agent,garden tool,trowel
+neutral_agent,hardware,torque wrench
+neutral_agent,headwear,top hat
+neutral_agent,home appliance,trash can
+neutral_agent,home decor,towel
+neutral_agent,insect,tiger moth
+neutral_agent,jewelry,tiara
+neutral_agent,kitchen appliance,toaster oven
+neutral_agent,kitchen tool,toaster oven
+neutral_agent,lighting,tent light
+neutral_agent,mammal,tadpole
+neutral_agent,medical equipment,Tetanus vaccine.
+neutral_agent,musical instrument,timpani
+neutral_agent,office supply,table
+neutral_agent,outerwear,trench coat
+neutral_agent,part of car,transmission
+neutral_agent,personal hygiene item,towel
+neutral_agent,plant,tulip
+neutral_agent,protective clothing,thermal suit
+neutral_agent,safety equipment,traffic cone
+neutral_agent,school supply,teacher's guide
+neutral_agent,scientific equipment,thermograph
+neutral_agent,sea animal,triton
+neutral_agent,seafood,trevally
+neutral_agent,sports equipment,track shoe
+neutral_agent,tool,torch
+neutral_agent,toy,teddy bear
+neutral_agent,vegetable,tomato
+neutral_agent,vehicle,tanker
+neutral_agent,watercraft,tanker
+neutral_agent,weapon,tomahawk
+neutral_agent,women's clothing,tank top

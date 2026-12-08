@@ -2,20 +2,20 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
 prototypical_agent,prototypical,body part,esómago,esómago,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,abrigo,abrigo,False,False,True,False,,,
-prototypical_agent,prototypical,furniture,escritorio,escritorio,False,True,False,False,,,
-prototypical_agent,prototypical,intelligence,empirismo,empirismo,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,estantería,estantería,False,True,True,True,0.88,8.0,0.93
+prototypical_agent,prototypical,intelligence,erudición,erudición,False,True,False,False,,,
 peripheral_agent,peripheral,animal,escarabajo,escarabajo,False,True,False,False,,,
 peripheral_agent,peripheral,body part,esófago,esófago,False,True,True,True,0.30666666666666664,93.0,0.0707070707070707
-peripheral_agent,peripheral,clothing,eslabón,eslabón,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,esmoquin,esmoquin,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,esterilla,esterilla,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,elocuencia,elocuencia,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,empatía,empatía,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
-frequency_based_agent,frequency_based,body part,eje,eje,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,oreja,oreja,False,False,True,False,,,
 frequency_based_agent,frequency_based,clothing,abrigo,abrigo,False,False,True,False,,,
 frequency_based_agent,frequency_based,furniture,escritorio,escritorio,False,True,False,False,,,
 frequency_based_agent,frequency_based,intelligence,estudio,estudio,False,True,False,False,,,
 neutral_agent,neutral,animal,elefante,elefante,False,True,True,True,0.8866666666666667,14.0,0.87
 neutral_agent,neutral,body part,esófago,esófago,False,True,True,True,0.30666666666666664,93.0,0.0707070707070707
 neutral_agent,neutral,clothing,abrigo,abrigo,False,False,True,False,,,
-neutral_agent,neutral,furniture,escritorio,escritorio,False,True,False,False,,,
-neutral_agent,neutral,intelligence,empatía,empatía,False,True,False,False,,,
+neutral_agent,neutral,furniture,espejo,espejo,False,True,True,True,0.5933333333333333,29.0,0.715
+neutral_agent,neutral,intelligence,entrenamiento,entrenamiento,False,True,False,False,,,

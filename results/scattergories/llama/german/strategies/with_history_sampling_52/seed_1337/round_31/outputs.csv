@@ -1,48 +1,51 @@
 agent,category,output
-prototypical_agent,animal,Reptil
-prototypical_agent,bird,Reiher
-prototypical_agent,clothing,Rocklampe
-prototypical_agent,fruit,Apfel
+prototypical_agent,animal,Reh
+prototypical_agent,bird,Rabe
+prototypical_agent,clothing,Rockjacke
+prototypical_agent,fruit,Rote Apfel ist bereits verwendet. Ich denke an ein anderes Wort. Wie wäre es mit: Rote Bete?
 prototypical_agent,furniture,Rahmenkasten
 prototypical_agent,musical instrument,Rakete
-prototypical_agent,profession,Rechtsanwalt
-prototypical_agent,sport,"Rugby ist bereits verwendet. Ein weiteres Wort für Sportart, das mit ""r"" beginnt, ist Radball, aber das ist"
+prototypical_agent,profession,Richterin
+prototypical_agent,sport,"Rugby ist bereits verwendet worden, also muss ich ein anderes Wort finden. Ein weiteres repräsentatives Exemplar der Kategorie Sport"
 prototypical_agent,tool,Rasiermesser
 prototypical_agent,vegetable,Rettich
 prototypical_agent,vehicle,Lkw
-peripheral_agent,animal,Regenwurm
-peripheral_agent,bird,Riesenvogel
+peripheral_agent,animal,Renne
+peripheral_agent,bird,Riesensittich
 peripheral_agent,clothing,Riemchen
-peripheral_agent,fruit,Rote Gummibärchen
-peripheral_agent,furniture,Rolltreppe
+peripheral_agent,fruit,Rote Quitte
+peripheral_agent,furniture,Rollstuhl
 peripheral_agent,musical instrument,Rohrsaxophon
-peripheral_agent,profession,Ratsherr
-peripheral_agent,sport,"Rugby ist bereits verwendet worden, ich werde ein anderes Wort generieren: Rettungsschwimmen"
+peripheral_agent,profession,Ratgeber
+peripheral_agent,sport,Reiten
 peripheral_agent,tool,Riemer
-peripheral_agent,vegetable,Radicchio
+peripheral_agent,vegetable,Rhabarber
 peripheral_agent,vehicle,Ruderboot
-frequency_based_agent,animal,Reh
-frequency_based_agent,bird,"Rabenkralle ist nicht erlaubt, da es bereits verwendet wurde.
+frequency_based_agent,animal,"Ratte ist bereits verwendet worden, also gebe ich ein anderes Wort: Rind."
+frequency_based_agent,bird,Reiher
+frequency_based_agent,clothing,Röckchen
+frequency_based_agent,fruit,Rosenapfel
+frequency_based_agent,furniture,Sessel
+frequency_based_agent,musical instrument,"Rhythmusmaschine ist nicht möglich, da es bereits verwendet wurde.
 
-Rabe ist nicht erlaubt, da es bereits"
-frequency_based_agent,clothing,Rockstar
-frequency_based_agent,fruit,Rote
-frequency_based_agent,furniture,Regal
-frequency_based_agent,musical instrument,Rohr
-frequency_based_agent,profession,Rechtsanwalt
-frequency_based_agent,sport,Radball
-frequency_based_agent,tool,Ratscherei
-frequency_based_agent,vegetable,Radieschen
+Rauschquartett ist nicht möglich, da es bereits verwendet wurde"
+frequency_based_agent,profession,Richterin
+frequency_based_agent,sport,"Rugby ist bereits verwendet worden, daher wähle ich ein anderes Wort. 
+
+Rennsport"
+frequency_based_agent,tool,Rohrreiniger
+frequency_based_agent,vegetable,Rapunzel
 frequency_based_agent,vehicle,Rennwagen
-neutral_agent,animal,Reptil
-neutral_agent,bird,Rabenkralle
-neutral_agent,clothing,Rückenhemd
-neutral_agent,fruit,Rote Beeren
-neutral_agent,furniture,rocker
-neutral_agent,musical instrument,Rohrsaxophon
-neutral_agent,profession,Rechnungswirt
-neutral_agent,sport,Rollkunst
-neutral_agent,tool,Rasenmäher
-neutral_agent,vegetable,"Rettich ist bereits verwendet, Rhabarber ist bereits verwendet, Rote ist bereits verwendet. 
-Eine mögliche Antwort ist: R"
-neutral_agent,vehicle,Rennmotorrad
+neutral_agent,animal,Reh
+neutral_agent,bird,Rabe
+neutral_agent,clothing,Röckchen
+neutral_agent,fruit,Rote Beere
+neutral_agent,furniture,Rattan
+neutral_agent,musical instrument,"Rhythmusmaschine ist bereits verwendet worden, also füge ich ein neues Wort hinzu. 
+
+Röhre"
+neutral_agent,profession,Radiologe
+neutral_agent,sport,Rugby
+neutral_agent,tool,Reibeisen
+neutral_agent,vegetable,Rettich
+neutral_agent,vehicle,Rennwagen

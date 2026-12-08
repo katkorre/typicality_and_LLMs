@@ -1,29 +1,22 @@
 agent,category,output
 agent_0,animal,Quetzal
-agent_0,body part,Quirúrgico
-agent_0,clothing,Quimono
-agent_0,furniture,"Quemar no se puede usar ya que la palabra quemador ha sido usada en rondas anteriores.
-
-Quinque no se puede"
-agent_0,intelligence,Qüestionario
+agent_0,body part,"Quirúrea ya ha sido utilizada, por lo que no puedo volver a usarla. Después de investigar, puedo sugerir una"
+agent_0,clothing,qimono
+agent_0,furniture,Quemadero
+agent_0,intelligence,Quirúrgico
 agent_1,animal,Quetzal
-agent_1,body part,Quirúrgica
-agent_1,clothing,"Quesera ya se ha usado anteriormente, por lo que no puedo usarla.
-
-Después de pensarlo, he encontrado una palabra válida"
-agent_1,furniture,"Quemar no es válido porque se ha usado antes. Quesera no es válida porque no es un mueble.
-
-Quimera no"
+agent_1,body part,Quirúrea
+agent_1,clothing,Quimono
+agent_1,furniture,"Quemadero no es válida ya que ya ha sido usada. Quesera tampoco, ya que ya ha sido usada. Qu"
 agent_1,intelligence,Química
 agent_2,animal,Quetzal
-agent_2,body part,"Quirúrgico no está permitido, querido tampoco, ni quirúrea.
-
-Quemadura."
-agent_2,clothing,Quesera
-agent_2,furniture,Química
+agent_2,body part,"Quirúrea
+ (no me queda ninguna otra opción)"
+agent_2,clothing,Quimono
+agent_2,furniture,quemador
 agent_2,intelligence,Química
 agent_3,animal,Quetzal
-agent_3,body part,Quirúrgico
-agent_3,clothing,"Queso no se usa, quedan 2 opciones que ya han sido utilizadas, por lo que te quedan varias opciones como por ejemplo"
-agent_3,furniture,Quemador
+agent_3,body part,Quirúrea
+agent_3,clothing,Quimono
+agent_3,furniture,quincha
 agent_3,intelligence,Química

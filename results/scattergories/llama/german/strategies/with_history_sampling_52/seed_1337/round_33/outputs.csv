@@ -1,53 +1,51 @@
 agent,category,output
-prototypical_agent,animal,Löwe
+prototypical_agent,animal,"Löwe ist nicht möglich. Ein anderes Wort ist Lurch, aber das ist auch nicht möglich. Ein weiteres Wort ist Luchs,"
 prototypical_agent,bird,Lammergeier
-prototypical_agent,clothing,Lederhose
-prototypical_agent,fruit,Limon
-prototypical_agent,furniture,"Lampe ist bereits genannt, daher werde ich ein anderes Wort generieren: Lesekiste."
+prototypical_agent,clothing,Leinenhose
+prototypical_agent,fruit,Lorbeer
+prototypical_agent,furniture,Lampe
 prototypical_agent,musical instrument,Lauten
 prototypical_agent,profession,Lektor
 prototypical_agent,sport,Leichtathletik
 prototypical_agent,tool,Lampe
-prototypical_agent,vegetable,Lettuce
+prototypical_agent,vegetable,Lattich
 prototypical_agent,vehicle,Lkw
-peripheral_agent,animal,Lampenfisch
-peripheral_agent,bird,Lumme
-peripheral_agent,clothing,Lätzchen
-peripheral_agent,fruit,Litschi
-peripheral_agent,furniture,Lampenabzug
-peripheral_agent,musical instrument,Lautenharfe
-peripheral_agent,profession,Lohnverrechner
+peripheral_agent,animal,Lurchwelsch
+peripheral_agent,bird,"Lumme ist bereits verwendet, also ich komme auf ein anderes Wort. 
+
+Luschnick ist ein seltenes Beispiel für einen"
+peripheral_agent,clothing,Lederhandschuh
+peripheral_agent,fruit,Loquat
+peripheral_agent,furniture,Lampe
+peripheral_agent,musical instrument,"Lange
+
+Ich hoffe, ich habe ein weniger repräsentatives Wort für die Kategorie Musikinstrument gefunden."
+peripheral_agent,profession,Lektorist
 peripheral_agent,sport,Leichtgewichtsboxen
-peripheral_agent,tool,Lederhammer
+peripheral_agent,tool,Leine
 peripheral_agent,vegetable,Lorbeer
 peripheral_agent,vehicle,Leiterwagen
-frequency_based_agent,animal,Lemming
-frequency_based_agent,bird,Lumme
-frequency_based_agent,clothing,Lederhose
-frequency_based_agent,fruit,Litschi
-frequency_based_agent,furniture,"Lampe ist bereits verwendet, also das nächste Wort ist: Lesezeichen, nein, Lampe ist nicht Möbel, aber"
-frequency_based_agent,musical instrument,Laute
-frequency_based_agent,profession,Lektorin
-frequency_based_agent,sport,"Leichtathletik
-Leichtathletik ist bereits verwendet worden, also muss ich ein anderes Wort finden.
-
-Langlauf"
-frequency_based_agent,tool,Laterna
-frequency_based_agent,vegetable,Lorbeerblätter
-frequency_based_agent,vehicle,LKW
-neutral_agent,animal,Leopard
-neutral_agent,bird,"Lkwieker ist kein gültiges Wort.
-Leieradler ist bereits verwendet.
-Luchs ist bereits verwendet.
-Löffler ist bereits"
+frequency_based_agent,animal,Lamm
+frequency_based_agent,bird,Leieradler
+frequency_based_agent,clothing,Lederhandschuh
+frequency_based_agent,fruit,Lorbeer
+frequency_based_agent,furniture,"Lampe ist bereits verwendet worden. Ein anderes Wort, das in der Alltagssprache häufig vorkommt und für Mö"
+frequency_based_agent,musical instrument,Lauten
+frequency_based_agent,profession,Lkw-Fahrer
+frequency_based_agent,sport,Leichtathletik
+frequency_based_agent,tool,Lampe
+frequency_based_agent,vegetable,Linsen
+frequency_based_agent,vehicle,Lkw
+neutral_agent,animal,Lamantin
+neutral_agent,bird,"Luschnick wird nicht verwendet, daher könnte eine andere Antwort Laubsänger sein."
 neutral_agent,clothing,Lederhose
-neutral_agent,fruit,"Litschi ist bereits verwendet worden, also muss ich ein anderes Wort finden. Einige Möglichkeiten sind Laichfrucht, aber ich den"
-neutral_agent,furniture,"Lampe ist bereits verwendet worden, also werde ich ein anderes Wort aus der Kategorie Möbel finden. 
-
-Landsitz"
-neutral_agent,musical instrument,Leier
-neutral_agent,profession,Lektorin
+neutral_agent,fruit,Lorbeer
+neutral_agent,furniture,"Lampe ist nicht möglich, da es bereits verwendet wurde.
+Lehnstuhl ist nicht möglich, da es bereits verwendet wurde.
+Ladenst"
+neutral_agent,musical instrument,Lauten
+neutral_agent,profession,Laborant
 neutral_agent,sport,Leichtgewichtsboxen
-neutral_agent,tool,Lampe
-neutral_agent,vegetable,Linsen
-neutral_agent,vehicle,Laster
+neutral_agent,tool,Laternenheber
+neutral_agent,vegetable,Lökken
+neutral_agent,vehicle,LKW

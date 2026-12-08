@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283
+prototypical_agent,prototypical,clothing,calcetín,calcetín,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,cofre,cofre,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,cinturón,cinturón,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ciervo,ciervo,False,True,True,True,0.6533333333333333,45.0,0.555
+peripheral_agent,peripheral,body part,coxis,coxis,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,corbatín,corbatín,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,comodín,comodín,False,True,True,True,0.42,50.0,0.505
+peripheral_agent,peripheral,intelligence,código,código,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+frequency_based_agent,frequency_based,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283
+frequency_based_agent,frequency_based,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+frequency_based_agent,frequency_based,furniture,cortina,cortina,False,True,True,True,0.4466666666666667,46.0,0.545
+frequency_based_agent,frequency_based,intelligence,creatividad,creatividad,False,True,False,False,,,
+neutral_agent,neutral,animal,cobra,cobra,False,True,False,False,,,
+neutral_agent,neutral,body part,cuello,cuello,False,True,True,True,0.8133333333333334,18.0,0.8282828282828283
+neutral_agent,neutral,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+neutral_agent,neutral,furniture,cofre,cofre,False,True,False,False,,,
+neutral_agent,neutral,intelligence,coleccionista,coleccionista,False,True,False,False,,,

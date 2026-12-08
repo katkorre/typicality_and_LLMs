@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,ochse,ochse,False,True,False,False,,,
+prototypical_agent,prototypical,bird,ochsenfrosch,ochsenfrosch,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,ofenrock,ofenrock,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,orange,orange,False,True,True,True,0.9333333333333332,8.0,0.8214285714285714
+prototypical_agent,prototypical,furniture,ofen,ofen,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+prototypical_agent,prototypical,profession,obersetzer,obersetzer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,olympische spiele,olympische spiele,False,True,False,False,,,
+prototypical_agent,prototypical,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,okra,okra,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727
+peripheral_agent,peripheral,animal,opossum,opossum,False,True,False,False,,,
+peripheral_agent,peripheral,bird,orakelkauz,orakelkauz,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ofenhandschuh,ofenhandschuh,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,obstbaum,obstbaum,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,sofa,sofa,False,False,True,False,,,
+peripheral_agent,peripheral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+peripheral_agent,peripheral,profession,optiker,optiker,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+peripheral_agent,peripheral,sport,orientierungslauf,orientierungslauf,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,olive,olive,False,True,True,True,0.6018518518518519,42.0,0.18627450980392157
+peripheral_agent,peripheral,vehicle,oldtimer,oldtimer,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,ochse,ochse,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,ochsenfrosch,ochsenfrosch,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,ofenrohr,ofenrohr,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,apfel,apfel,False,False,True,False,,,
+frequency_based_agent,frequency_based,furniture,schrank,schrank,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+frequency_based_agent,frequency_based,profession,ombudsmann,ombudsmann,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,fußball,fußball,False,False,True,False,,,
+frequency_based_agent,frequency_based,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,obst,obst,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,opel,opel,False,True,False,False,,,
+neutral_agent,neutral,animal,orang-utan,orang-utan,False,True,False,False,,,
+neutral_agent,neutral,bird,opaxilore,opaxilore,False,True,False,False,,,
+neutral_agent,neutral,clothing,oberhemd,oberhemd,False,True,False,False,,,
+neutral_agent,neutral,fruit,obst,obst,False,True,False,False,,,
+neutral_agent,neutral,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+neutral_agent,neutral,musical instrument,oboe,oboe,False,True,True,True,0.725,17.0,0.5875
+neutral_agent,neutral,profession,optiker,optiker,False,True,True,True,0.7166666666666667,67.0,0.6476683937823834
+neutral_agent,neutral,sport,ozeanrennen,ozeanrennen,False,True,False,False,,,
+neutral_agent,neutral,tool,ofenrohr,ofenrohr,False,True,False,False,,,
+neutral_agent,neutral,vegetable,olive,olive,False,True,True,True,0.6018518518518519,42.0,0.18627450980392157
+neutral_agent,neutral,vehicle,omnibus,omnibus,False,True,True,True,0.9083333333333333,11.0,0.7727272727272727

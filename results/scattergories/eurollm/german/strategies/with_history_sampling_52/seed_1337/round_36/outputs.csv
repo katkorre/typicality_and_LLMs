@@ -1,0 +1,56 @@
+agent,category,output
+prototypical_agent,animal,Bär
+prototypical_agent,bird,Blaurabe
+prototypical_agent,clothing,Bluse
+prototypical_agent,fruit,Birne
+prototypical_agent,furniture,Bücherregal
+prototypical_agent,musical instrument,Blumenstock
+prototypical_agent,profession,Bäcker
+prototypical_agent,sport,Bogenschießen
+prototypical_agent,tool,bohrer
+prototypical_agent,vegetable,Bärenklau
+prototypical_agent,vehicle,Bullis.
+peripheral_agent,animal,"Bär  
+
+**Begründung**:  
+- Das Wort *Bär* beginnt mit „b“ und ist ein Tier.  "
+peripheral_agent,bird,Bartgeier
+peripheral_agent,clothing,Blusenjacke
+peripheral_agent,fruit,Brombeere
+peripheral_agent,furniture,Bettgestell
+peripheral_agent,musical instrument,blockflöte
+peripheral_agent,profession,Banker
+peripheral_agent,sport,Basketball.
+peripheral_agent,tool,Bügel.
+peripheral_agent,vegetable,Blumenkohl
+peripheral_agent,vehicle,Buggy
+frequency_based_agent,animal,"Bär  
+
+**Begründung:**  
+- Das Wort beginnt mit ""b"" und ist ein reales Beispiel für die Kategorie Tier."
+frequency_based_agent,bird,Bussard
+frequency_based_agent,clothing,Blazer
+frequency_based_agent,fruit,Birne
+frequency_based_agent,furniture,"Büro  
+
+**Begründung:**  
+Das Wort „Büro“ ist ein weit verbreitetes Möbelstück, das"
+frequency_based_agent,musical instrument,Bassgeige
+frequency_based_agent,profession,Bauunternehmer
+frequency_based_agent,sport,Basketball
+frequency_based_agent,tool,bohrer
+frequency_based_agent,vegetable,Blumenkohl
+frequency_based_agent,vehicle,bus
+neutral_agent,animal,Bär.
+neutral_agent,bird,Birkhahn
+neutral_agent,clothing,Blazer
+neutral_agent,fruit,Bananenbaum
+neutral_agent,furniture,"Büro  
+
+(Punkte: 10, da es das erste gültige Wort für Möbel mit ""b"" ist.)"
+neutral_agent,musical instrument,bratsche
+neutral_agent,profession,Buchhalterin
+neutral_agent,sport,Badminton
+neutral_agent,tool,Bohrer
+neutral_agent,vegetable,Bohne
+neutral_agent,vehicle,Bus

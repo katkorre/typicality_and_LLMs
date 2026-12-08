@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,buey,buey,False,True,True,True,0.5666666666666668,56.0,0.45
+prototypical_agent,prototypical,body part,bóhdo,bóhdo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,botín,botín,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,bandera,bandera,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,brote,brote,False,True,False,False,,,
+peripheral_agent,peripheral,animal,búfalo,búfalo,False,True,False,False,,,
+peripheral_agent,peripheral,body part,bóhrio,bóhrio,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,botín,botín,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,bufé,bufé,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,bajointeligencia,bajointeligencia,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,buey,buey,False,True,True,True,0.5666666666666668,56.0,0.45
+frequency_based_agent,frequency_based,body part,bola de billar,bola de billar,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,botín,botín,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,bandeja,bandeja,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,basado,basado,False,True,False,False,,,
+neutral_agent,neutral,animal,buitre,buitre,False,True,True,True,0.43333333333333335,84.0,0.165
+neutral_agent,neutral,body part,boca,boca,False,True,True,True,0.9733333333333333,4.0,0.9696969696969697
+neutral_agent,neutral,clothing,broche,broche,False,True,False,False,,,
+neutral_agent,neutral,furniture,bandera,bandera,False,True,False,False,,,
+neutral_agent,neutral,intelligence,broche,broche,False,True,False,False,,,

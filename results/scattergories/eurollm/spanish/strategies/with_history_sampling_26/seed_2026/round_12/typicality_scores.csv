@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+prototypical_agent,prototypical,body part,tarso,tarso,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+prototypical_agent,prototypical,furniture,teléfono,teléfono,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,teléfono inteligente,teléfono inteligente,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tardigrado,tardigrado,False,True,False,False,,,
+peripheral_agent,peripheral,body part,tarso,tarso,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,tafetán,tafetán,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,tiradera,tiradera,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,tela,tela,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,toro,toro,False,True,True,True,0.9133333333333334,10.0,0.9
+frequency_based_agent,frequency_based,body part,tórax,tórax,False,True,True,True,0.5866666666666666,51.0,0.4898989898989899
+frequency_based_agent,frequency_based,clothing,toalla,toalla,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+frequency_based_agent,frequency_based,intelligence,telaje,telaje,False,True,False,False,,,
+neutral_agent,neutral,animal,tapir,tapir,False,True,False,False,,,
+neutral_agent,neutral,body part,tendón,tendón,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
+neutral_agent,neutral,clothing,túnica,túnica,False,True,False,False,,,
+neutral_agent,neutral,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+neutral_agent,neutral,intelligence,tecnología,tecnología,False,True,False,False,,,

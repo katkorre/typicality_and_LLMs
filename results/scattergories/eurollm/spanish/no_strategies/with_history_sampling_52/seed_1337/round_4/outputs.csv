@@ -1,0 +1,29 @@
+agent,category,output
+agent_0,animal,perro
+agent_0,body part,pulgar
+agent_0,clothing,pañuelo
+agent_0,furniture,paredón
+agent_0,intelligence,"papel  
+
+Puntuación: 20 puntos (única palabra válida)."
+agent_1,animal,pavo real
+agent_1,body part,peroné
+agent_1,clothing,"pañuelo  
+(Obtendría 10 puntos por ser una palabra válida y única para la categoría ropa)"
+agent_1,furniture,poltrona
+agent_1,intelligence,"papel  
+**Puntuación: 10 puntos**"
+agent_2,animal,panda
+agent_2,body part,palma
+agent_2,clothing,pañuelo
+agent_2,furniture,"pared  
+piso  
+puerta  
+perchero  
+papelera"
+agent_2,intelligence,proceso
+agent_3,animal,perro
+agent_3,body part,pezon
+agent_3,clothing,pañuelo
+agent_3,furniture,parqueadero
+agent_3,intelligence,píxel

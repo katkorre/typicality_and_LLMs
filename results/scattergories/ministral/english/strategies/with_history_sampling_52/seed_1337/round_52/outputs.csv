@@ -1,0 +1,241 @@
+agent,category,output
+prototypical_agent,animal,urial
+prototypical_agent,arts and crafts supply,utility clamp
+prototypical_agent,bird,unicorn bird of paradise
+prototypical_agent,body part,"ulceration is already used. Here is a new word:
+
+unicornuate"
+prototypical_agent,breakfast food,waffle
+prototypical_agent,candy,unwrapped chocolate
+prototypical_agent,clothing,undergarment
+prototypical_agent,clothing accessory,utility apron
+prototypical_agent,condiment,umeboshi jam
+prototypical_agent,construction equipment,utility jackhammer
+prototypical_agent,container,upcycle bin
+prototypical_agent,dessert,umeboshi parfait
+prototypical_agent,drink,unicorn mocha
+prototypical_agent,electronic device,"uninterruptible power supply is already used, so i'll go with **uav** is already used too, so here's my answer:
+
+"
+prototypical_agent,farm animal,ull
+prototypical_agent,fastener,u-locking mechanism
+prototypical_agent,food,uffizi
+prototypical_agent,footwear,unstructured sandals
+prototypical_agent,fruit,unbiquo
+prototypical_agent,furniture,utensil organizer
+prototypical_agent,game,underwater dodgeball
+prototypical_agent,garden tool,utility fork
+prototypical_agent,hardware,utility wrench
+prototypical_agent,headwear,unicorn headpiece
+prototypical_agent,home appliance,under-counter oven
+prototypical_agent,home decor,unicorn rug
+prototypical_agent,insect,ulcerous
+prototypical_agent,jewelry,utensil earring
+prototypical_agent,kitchen appliance,utensil holder
+prototypical_agent,kitchen tool,utensil knife block
+prototypical_agent,lighting,uv lighting
+prototypical_agent,mammal,aardvark
+prototypical_agent,medical equipment,ultrascalpel
+prototypical_agent,musical instrument,ultrasaw
+prototypical_agent,office supply,usb printer
+prototypical_agent,outerwear,umbrella coat
+prototypical_agent,part of car,upshift lever
+prototypical_agent,personal hygiene item,uv sanitizer
+prototypical_agent,plant,unicorn flower
+prototypical_agent,protective clothing,underwear vest
+prototypical_agent,safety equipment,uv goggles
+prototypical_agent,school supply,urinary specimen cup
+prototypical_agent,scientific equipment,uv spectrometer
+prototypical_agent,sea animal,udwala
+prototypical_agent,seafood,unagi
+prototypical_agent,sports equipment,utensil rack (for fitness/resistance bands)
+prototypical_agent,tool,utility clamp
+prototypical_agent,toy,Unit block
+prototypical_agent,vegetable,utah spinach
+prototypical_agent,vehicle,upward elevator
+prototypical_agent,watercraft,utube
+prototypical_agent,weapon,upana
+prototypical_agent,women's clothing,unbuttoned blouse
+peripheral_agent,animal,utethya
+peripheral_agent,arts and crafts supply,undercoating pen
+peripheral_agent,bird,"urial is already used. Try another one.
+
+bird: unconfined"
+peripheral_agent,body part,ulcerative
+peripheral_agent,breakfast food,"umeboshi (already used)
+urundus (already used)
+**unagi** (grilled eel)"
+peripheral_agent,candy,underwood
+peripheral_agent,clothing,ugly sweater
+peripheral_agent,clothing accessory,utensil holder belt
+peripheral_agent,condiment,umeboshi relish
+peripheral_agent,construction equipment,ultrasonic concrete tester
+peripheral_agent,container,ulcer pouch
+peripheral_agent,dessert,umeboshi tortelet
+peripheral_agent,drink,unfiltered sake
+peripheral_agent,electronic device,ultrasonic soldering iron
+peripheral_agent,farm animal,ustrutsfugl
+peripheral_agent,fastener,uniball pen click mechanism
+peripheral_agent,food,ugli fruit
+peripheral_agent,footwear,umiak boots
+peripheral_agent,fruit,utazi
+peripheral_agent,furniture,urchin table
+peripheral_agent,game,udon
+peripheral_agent,garden tool,unweeder
+peripheral_agent,hardware,unbrako fittings
+peripheral_agent,headwear,uterq
+peripheral_agent,home appliance,ultrasonic toothbrush cleaner
+peripheral_agent,home decor,utensil organizer for spice rack
+peripheral_agent,insect,unio
+peripheral_agent,jewelry,ubiquitous charm
+peripheral_agent,kitchen appliance,updraft ventilator
+peripheral_agent,kitchen tool,ultrasonic food mill
+peripheral_agent,lighting,ultramarine illumination
+peripheral_agent,mammal,usukh
+peripheral_agent,medical equipment,uvulometer
+peripheral_agent,musical instrument,ultrasaw
+peripheral_agent,office supply,uncrater
+peripheral_agent,outerwear,utahpuka
+peripheral_agent,part of car,underseal
+peripheral_agent,personal hygiene item,utensil sanitizing glove
+peripheral_agent,plant,uvularia
+peripheral_agent,protective clothing,ulnar splint
+peripheral_agent,safety equipment,ulnar padding bracelet
+peripheral_agent,school supply,ungraded assignment booklet
+peripheral_agent,scientific equipment,Uranium enrichment centrifuge
+peripheral_agent,sea animal,unau
+peripheral_agent,seafood,"unagi eels (but since unagi is already used, and to respect the ""poorly representative"" strategy while avoiding duplicates)
+ulva is"
+peripheral_agent,sports equipment,urinary drainage bag (used in aquatic sports for buoyancy training)
+peripheral_agent,tool,uphill plow
+peripheral_agent,toy,undersheriff action figure
+peripheral_agent,vegetable,**upland buttercup**
+peripheral_agent,vehicle,ulcerated transport cart
+peripheral_agent,watercraft,umiak (variant already used) -> blank
+peripheral_agent,weapon,unventilated tear gas canister
+peripheral_agent,women's clothing,"unmentionables is already used.
+
+umbrella top"
+frequency_based_agent,animal,uganda kob
+frequency_based_agent,arts and crafts supply,underglaze
+frequency_based_agent,bird,unicorn starling
+frequency_based_agent,body part,"unicorn (not valid, so blank) → **blank**
+
+*(Note: No valid, everyday ""body part"" word starts with ""u"""
+frequency_based_agent,breakfast food,waffle
+frequency_based_agent,candy,umami chips
+frequency_based_agent,clothing,updoo
+frequency_based_agent,clothing accessory,umbrella
+frequency_based_agent,condiment,umeboshi jam
+frequency_based_agent,construction equipment,"utility
+(Note: If ""utility"" variations were already used, I would have chosen **umpire truck** as a fallback, but since it"
+frequency_based_agent,container,ugly mug
+frequency_based_agent,dessert,umbrella cake
+frequency_based_agent,drink,udder milkshake
+frequency_based_agent,electronic device,USB hub
+frequency_based_agent,farm animal,urchin
+frequency_based_agent,fastener,utility tie
+frequency_based_agent,food,union sandwich
+frequency_based_agent,footwear,uphill boots
+frequency_based_agent,fruit,utaberry
+frequency_based_agent,furniture,utility
+frequency_based_agent,game,"unicorn
+(Note: Since ""unicorn"" was already used in a previous round for this category, I must select a different word based on"
+frequency_based_agent,garden tool,weeder
+frequency_based_agent,hardware,universal joint
+frequency_based_agent,headwear,unicorn hatband
+frequency_based_agent,home appliance,under-counter refrigerator
+frequency_based_agent,home decor,rug
+frequency_based_agent,insect,"urchin beetle (already used, 0 points)
+
+unexpected (not an insect, 0 points)
+
+unidentifiable (not an insect"
+frequency_based_agent,jewelry,urn pendant
+frequency_based_agent,kitchen appliance,utensil holder
+frequency_based_agent,kitchen tool,utensil stand
+frequency_based_agent,lighting,uplighted
+frequency_based_agent,mammal,"urial
+(Note: Actually already used, so here is my valid submission)
+
+umbrellabird
+(Also invalid as used—correct"
+frequency_based_agent,medical equipment,urinary catheter
+frequency_based_agent,musical instrument,ukulele
+frequency_based_agent,office supply,unicase folder
+frequency_based_agent,outerwear,upholstered vest
+frequency_based_agent,part of car,unused part
+frequency_based_agent,personal hygiene item,unitsol
+frequency_based_agent,plant,usnea
+frequency_based_agent,protective clothing,undergarments
+frequency_based_agent,safety equipment,underwear (protective work gear)
+frequency_based_agent,school supply,underwear organizer
+frequency_based_agent,scientific equipment,uv spectrometer
+frequency_based_agent,sea animal,umbrella fish
+frequency_based_agent,seafood,une
+frequency_based_agent,sports equipment,utensil holder
+frequency_based_agent,tool,utility belt
+frequency_based_agent,toy,upcycle kit
+frequency_based_agent,vegetable,udon
+frequency_based_agent,vehicle,unloaded
+frequency_based_agent,watercraft,ullage
+frequency_based_agent,weapon,utility knife
+frequency_based_agent,women's clothing,uniform
+neutral_agent,animal,utaka
+neutral_agent,arts and crafts supply,uvac
+neutral_agent,bird,"urogallus was already used, so I'll go with:
+utah"
+neutral_agent,body part,"ulceration (already used, so invalid—trying again)
+
+**ulnar nerve**"
+neutral_agent,breakfast food,upoma
+neutral_agent,candy,u-bees
+neutral_agent,clothing,"uvula dress (not valid, so passing as no valid word fits the remaining constraints)"
+neutral_agent,clothing accessory,utique necklace
+neutral_agent,condiment,umeboshi plum relish
+neutral_agent,construction equipment,ultrasonic concrete tester
+neutral_agent,container,urine vial
+neutral_agent,dessert,ufrutti gelato
+neutral_agent,drink,utis
+neutral_agent,electronic device,uninterruptible power system
+neutral_agent,farm animal,ustul
+neutral_agent,fastener,u-hanger
+neutral_agent,food,utensil soup
+neutral_agent,footwear,unibrow shoes
+neutral_agent,fruit,unique pear
+neutral_agent,furniture,utensil organizer
+neutral_agent,game,utopia
+neutral_agent,garden tool,uprooter
+neutral_agent,hardware,upvc door handle
+neutral_agent,headwear,ugly hat
+neutral_agent,home appliance,updraft range hood
+neutral_agent,home decor,urn
+neutral_agent,insect,ustulate
+neutral_agent,jewelry,unisex ring
+neutral_agent,kitchen appliance,under-cabinet warmer
+neutral_agent,kitchen tool,utensil sharpener
+neutral_agent,lighting,upstage lighting
+neutral_agent,mammal,udder
+neutral_agent,medical equipment,urotometer
+neutral_agent,musical instrument,uilleann pipes (already used) - blank
+neutral_agent,office supply,utensil holder
+neutral_agent,outerwear,utah parka
+neutral_agent,part of car,user interface
+neutral_agent,personal hygiene item,upholstery cleaner
+neutral_agent,plant,upland cotton
+neutral_agent,protective clothing,urine collection gown
+neutral_agent,safety equipment,utilization monitor
+neutral_agent,school supply,urine test strips
+neutral_agent,scientific equipment,ultrasonic flowmeter
+neutral_agent,sea animal,"unicornfish was already used, so here is another word:
+
+unau"
+neutral_agent,seafood,ulvae
+neutral_agent,sports equipment,uppercut glove
+neutral_agent,tool,upright vise
+neutral_agent,toy,upcycled train set
+neutral_agent,vegetable,ulluco
+neutral_agent,vehicle,ultralight
+neutral_agent,watercraft,upuma
+neutral_agent,weapon,unilateral ax
+neutral_agent,women's clothing,upstairs gown

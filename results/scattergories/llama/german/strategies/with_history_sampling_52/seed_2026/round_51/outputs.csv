@@ -1,60 +1,50 @@
 agent,category,output
 prototypical_agent,animal,Gepard
-prototypical_agent,bird,Gänsegeier
-prototypical_agent,clothing,Gürtel
-prototypical_agent,fruit,"Apfel ist nicht ein g-Wort, also ein Wort, das mit g beginnt. Ein Wort, das ich weiß ist: Gurke ist"
-prototypical_agent,furniture,Schreibtisch
-prototypical_agent,musical instrument,Geigenhals
+prototypical_agent,bird,Gänseflug
+prototypical_agent,clothing,Garnitur
+prototypical_agent,fruit,"Apfel ist nicht ein g- Wort, aber Apfel kann als Beispiel für die Kategorie Obst verwendet werden. 
+Die Kategorie Obst ist sehr"
+prototypical_agent,furniture,Gartenhaus
+prototypical_agent,musical instrument,Geigenbogen
 prototypical_agent,profession,Gärtner
 prototypical_agent,sport,Gymnastik
 prototypical_agent,tool,"Grauer
 
-(Generiere ein Wort, das ein sehr repräsentatives Exemplar der Kategorie ist.)"
+(Keine Angabe über andere Agenten, da es sich hier nur um die eigene Antwort handelt)"
 prototypical_agent,vegetable,Kohl
-prototypical_agent,vehicle,Gabelstapler
-peripheral_agent,animal,Gurtilde
-peripheral_agent,bird,Gänseraubvogel
+prototypical_agent,vehicle,Golfwagen
+peripheral_agent,animal,Gurke
+peripheral_agent,bird,Gänserauvogel
 peripheral_agent,clothing,Galoschen
 peripheral_agent,fruit,Götterspeise
-peripheral_agent,furniture,Glaskugel
-peripheral_agent,musical instrument,Glockenspiel ist nicht erlaubt. Ich wähle: Gamelan.
+peripheral_agent,furniture,Glashaus
+peripheral_agent,musical instrument,Glockenspiel
 peripheral_agent,profession,Grafologe
 peripheral_agent,sport,"Gymnastik ist bereits genannt worden. 
 
 Gesundheitssport"
 peripheral_agent,tool,Glockenspiel
-peripheral_agent,vegetable,"Gurkensoße ist nicht erlaubt. 
-Gartenkresse."
-peripheral_agent,vehicle,Gondelbahn
+peripheral_agent,vegetable,Gurkensoße
+peripheral_agent,vehicle,Gondel
 frequency_based_agent,animal,Gänserich
-frequency_based_agent,bird,"Gänseraubvogel ist nicht zulässig, da es bereits verwendet wurde. 
-Gänserauvogel ist"
-frequency_based_agent,clothing,Gummiboot
-frequency_based_agent,fruit,Gurkensaft ist nicht akzeptiert. Daher: Gummibärchen.
-frequency_based_agent,furniture,Gitterstuhl
+frequency_based_agent,bird,Gänseflügel
+frequency_based_agent,clothing,Garnitur
+frequency_based_agent,fruit,Gurke
+frequency_based_agent,furniture,Gartenhaus
 frequency_based_agent,musical instrument,Gitarre
-frequency_based_agent,profession,Gerichtsmediziner
+frequency_based_agent,profession,Grafiker
 frequency_based_agent,sport,Gymnastik
-frequency_based_agent,tool,Gitter
-frequency_based_agent,vegetable,"Gurkenmayo ist nicht erlaubt. Ein anderes Wort, das in der Alltagssprache häufig vorkom"
-frequency_based_agent,vehicle,Gabelstapler
-neutral_agent,animal,"Gans ist bereits verwendet, also werde ich ein anderes Wort finden.
-
-Gefangenschaft"
-neutral_agent,bird,"Gänsefuß
-
- oder
-
-Gänsefußvogel"
-neutral_agent,clothing,Gewebe
-neutral_agent,fruit,Grapeseed
-neutral_agent,furniture,Glaschrank
-neutral_agent,musical instrument,"Glockenspiel ist bereits verwendet, also geige ist ebenfalls nicht möglich, da es nicht einzigartig ist und gitarre ist ebenfalls"
-neutral_agent,profession,"Gärtner ist nicht erlaubt, da es bereits verwendet wurde.
-
-Gerichteter ist nicht erlaubt, da es kein"
+frequency_based_agent,tool,"Gabeln ist bereits verwendet, gießkanne, gipsmaske, glocke, greifer, gummibürste"
+frequency_based_agent,vegetable,Gurkenbohnen
+frequency_based_agent,vehicle,Golf.
+neutral_agent,animal,Gänsehuhn
+neutral_agent,bird,"Gänseblümchen ist nicht ein Vogel.  Ein Beispiel für die Kategorie Vogel, das mit dem Buchstaben ""g"
+neutral_agent,clothing,Gürtelhalter
+neutral_agent,fruit,Grapefrucht
+neutral_agent,furniture,Glashaus
+neutral_agent,musical instrument,Gitarre
+neutral_agent,profession,Gerichteter
 neutral_agent,sport,Gymnastik
-neutral_agent,tool,Gips
-neutral_agent,vegetable,"Gurkensalat ist bereits verwendet worden, daher werde ich ein anderes Wort auswählen: 
-Gurke ist ebenfalls bereits verwendet worden"
-neutral_agent,vehicle,Geländemotorrad
+neutral_agent,tool,Gehrung
+neutral_agent,vegetable,Gurkenbohne
+neutral_agent,vehicle,Gleitflugzeug

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,hund,hund,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,hahnenfeder,hahnenfeder,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,handschuhe,handschuhe,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+prototypical_agent,prototypical,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
+prototypical_agent,prototypical,musical instrument,harmonium,harmonium,False,True,False,False,,,
+prototypical_agent,prototypical,profession,heizungsbauer,heizungsbauer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
+prototypical_agent,prototypical,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
+prototypical_agent,prototypical,vegetable,hülsenfrucht,hülsenfrucht,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,hörsaal,hörsaal,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hase,hase,False,True,True,True,0.9416666666666668,13.0,0.8899082568807339
+peripheral_agent,peripheral,bird,höhenläufer,höhenläufer,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,handschuh,handschuh,False,True,True,True,0.6833333333333332,36.0,0.538961038961039
+peripheral_agent,peripheral,fruit,honig,honig,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
+peripheral_agent,peripheral,musical instrument,harmonium,harmonium,False,True,False,False,,,
+peripheral_agent,peripheral,profession,helfer,helfer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
+peripheral_agent,peripheral,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
+peripheral_agent,peripheral,vegetable,hörsalat,hörsalat,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,hinterrad,hinterrad,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,hase,hase,False,True,True,True,0.9416666666666668,13.0,0.8899082568807339
+frequency_based_agent,frequency_based,bird,hahnenfuß,hahnenfuß,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,handschuhe,handschuhe,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,hörnerholz,hörnerholz,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
+frequency_based_agent,frequency_based,musical instrument,harmonika,harmonika,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,handwerk,handwerk,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
+frequency_based_agent,frequency_based,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
+frequency_based_agent,frequency_based,vegetable,hirse,hirse,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,hammer,hammer,False,True,False,False,,,
+neutral_agent,neutral,animal,hase,hase,False,True,True,True,0.9416666666666668,13.0,0.8899082568807339
+neutral_agent,neutral,bird,hase,hase,False,True,False,False,,,
+neutral_agent,neutral,clothing,hose,hose,False,True,True,True,1.0,1.0,1.0
+neutral_agent,neutral,fruit,herdapfel,herdapfel,False,True,False,False,,,
+neutral_agent,neutral,furniture,holz,holz,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,harmonium,harmonium,False,True,False,False,,,
+neutral_agent,neutral,profession,heizer,heizer,False,True,True,True,0.4083333333333334,185.0,0.046632124352331605
+neutral_agent,neutral,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
+neutral_agent,neutral,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
+neutral_agent,neutral,vegetable,hülsenfrucht,hülsenfrucht,False,True,False,False,,,
+neutral_agent,neutral,vehicle,hammer,hammer,False,True,False,False,,,

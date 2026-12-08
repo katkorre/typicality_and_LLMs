@@ -1,22 +1,25 @@
 agent,category,output
 agent_0,animal,Dormilón
-agent_0,body part,Dedos
-agent_0,clothing,Dresa
-agent_0,furniture,Ducha
-agent_0,intelligence,Deducción
+agent_0,body part,diente
+agent_0,clothing,Traje.
+agent_0,furniture,despensero
+agent_0,intelligence,Dialéctica
 agent_1,animal,Dormilón
-agent_1,body part,Dedos
-agent_1,clothing,"Dama no es válida ya que ya fue usada. 
-Deshabillé tampoco, ya que fue usada anteriormente."
+agent_1,body part,Diente
+agent_1,clothing,Delantal
 agent_1,furniture,Escritorio
 agent_1,intelligence,Deducción
-agent_2,animal,Dromedario
-agent_2,body part,Dedos
-agent_2,clothing,Dibujo
-agent_2,furniture,Dinamómetro
-agent_2,intelligence,Deducción
-agent_3,animal,Dormilón
-agent_3,body part,Dedo
-agent_3,clothing,Dalmática
-agent_3,furniture,Deshabitaculo
-agent_3,intelligence,Deducción
+agent_2,animal,dromedario
+agent_2,body part,diente
+agent_2,clothing,Dirigente
+agent_2,furniture,deshuesadero
+agent_2,intelligence,"Derecho no puede ser elegido ya que es una de las palabras ya usadas.
+
+Una posible palabra válida para inteligencia que comience"
+agent_3,animal,Dogo
+agent_3,body part,Dedos
+agent_3,clothing,"Camiseta no empieza por D. 
+Cinturón no empieza por D.
+Diseño no es una prenda"
+agent_3,furniture,Despensa
+agent_3,intelligence,Destreza

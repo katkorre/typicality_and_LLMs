@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,natter,natter,False,True,False,False,,,
+prototypical_agent,prototypical,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+prototypical_agent,prototypical,clothing,nadel,nadel,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+prototypical_agent,prototypical,furniture,nachtisch,nachtisch,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,nein,nein,False,True,False,False,,,
+prototypical_agent,prototypical,profession,neffe,neffe,False,True,False,False,,,
+prototypical_agent,prototypical,sport,nageln,nageln,False,True,False,False,,,
+prototypical_agent,prototypical,tool,nagel,nagel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,nudel,nudel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,nasen,nasen,False,True,False,False,,,
+peripheral_agent,peripheral,animal,natter,natter,False,True,False,False,,,
+peripheral_agent,peripheral,bird,neunknaut,neunknaut,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,nadel,nadel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+peripheral_agent,peripheral,furniture,nachtstuhl,nachtstuhl,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,nagel,nagel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,neurologe,neurologe,False,True,False,False,,,
+peripheral_agent,peripheral,sport,nahen,nahen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,nagel,nagel,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,nuss,nuss,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,nieselregen,nieselregen,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,nadelohrschwan,nadelohrschwan,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+frequency_based_agent,frequency_based,clothing,nadel,nadel,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+frequency_based_agent,frequency_based,furniture,nachtisch,nachtisch,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,nagel,nagel,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,nagel,nagel,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,narben,narben,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,nagel,nagel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,nuss,nuss,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,nutzfahrzeug,nutzfahrzeug,False,True,False,False,,,
+neutral_agent,neutral,animal,natter,natter,False,True,False,False,,,
+neutral_agent,neutral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+neutral_agent,neutral,clothing,nagel,nagel,False,True,False,False,,,
+neutral_agent,neutral,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+neutral_agent,neutral,furniture,nachttisch,nachttisch,False,True,True,True,0.775,18.0,0.6568627450980392
+neutral_agent,neutral,musical instrument,nagel,nagel,False,True,False,False,,,
+neutral_agent,neutral,profession,neu,neu,False,True,False,False,,,
+neutral_agent,neutral,sport,nahen,nahen,False,True,False,False,,,
+neutral_agent,neutral,tool,nagel,nagel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,nudeln,nudeln,False,True,False,False,,,
+neutral_agent,neutral,vehicle,nase,nase,False,True,False,False,,,

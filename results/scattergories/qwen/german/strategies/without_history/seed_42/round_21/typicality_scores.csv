@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,uhu,uhu,False,True,False,False,,,
+prototypical_agent,prototypical,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+prototypical_agent,prototypical,clothing,u-boot,u-boot,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,ume,ume,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,uhr,uhr,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,ukelele,ukelele,False,True,False,False,,,
+prototypical_agent,prototypical,profession,unfallhilfe,unfallhilfe,False,True,False,False,,,
+prototypical_agent,prototypical,sport,umrudern,umrudern,False,True,False,False,,,
+prototypical_agent,prototypical,tool,uhr,uhr,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,ungar,ungar,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+peripheral_agent,peripheral,animal,uhu,uhu,False,True,False,False,,,
+peripheral_agent,peripheral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+peripheral_agent,peripheral,clothing,uhrjacke,uhrjacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ugni,ugni,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,uhr,uhr,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,ukelele,ukelele,False,True,False,False,,,
+peripheral_agent,peripheral,profession,umweltfreund,umweltfreund,False,True,False,False,,,
+peripheral_agent,peripheral,sport,u23-fußball,u23-fußball,False,True,False,False,,,
+peripheral_agent,peripheral,tool,uhr,uhr,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,ungaru,ungaru,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456
+frequency_based_agent,frequency_based,animal,uhu,uhu,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+frequency_based_agent,frequency_based,clothing,unterwäsche,unterwäsche,False,True,True,True,0.85,14.0,0.8311688311688312
+frequency_based_agent,frequency_based,fruit,ugli,ugli,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,uhr,uhr,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,ukulele,ukulele,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,uhrmacher,uhrmacher,False,True,True,True,0.7416666666666667,54.0,0.7253886010362695
+frequency_based_agent,frequency_based,sport,umbau,umbau,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,uhr,uhr,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,ungarn,ungarn,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,u-bahn,u-bahn,False,True,True,True,0.9583333333333334,7.0,0.8636363636363636
+neutral_agent,neutral,animal,uhu,uhu,False,True,False,False,,,
+neutral_agent,neutral,bird,uhu,uhu,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
+neutral_agent,neutral,clothing,uhr,uhr,False,True,False,False,,,
+neutral_agent,neutral,fruit,umbu,umbu,False,True,False,False,,,
+neutral_agent,neutral,furniture,uhr,uhr,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,ukelele,ukelele,False,True,False,False,,,
+neutral_agent,neutral,profession,umwelt,umwelt,False,True,False,False,,,
+neutral_agent,neutral,sport,u,u,False,True,False,False,,,
+neutral_agent,neutral,tool,umhängetasche,umhängetasche,False,True,False,False,,,
+neutral_agent,neutral,vegetable,ungarische paprika,ungarische paprika,False,True,False,False,,,
+neutral_agent,neutral,vehicle,u-boot,u-boot,False,True,True,True,0.21052631578947376,43.0,0.045454545454545456

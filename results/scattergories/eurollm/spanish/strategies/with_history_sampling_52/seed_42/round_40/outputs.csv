@@ -1,0 +1,31 @@
+agent,category,output
+prototypical_agent,animal,"perro pastor  
+**Puntuación: 10 puntos**  
+
+(La palabra es un miembro representativo de la categoría,"
+prototypical_agent,body part,paladar
+prototypical_agent,clothing,"pañuelo  
+**Puntuación: 20 puntos**  
+(Única palabra válida para ropa que empieza por ""p"
+prototypical_agent,furniture,papelera
+prototypical_agent,intelligence,paradigma
+peripheral_agent,animal,polilla
+peripheral_agent,body part,pecho
+peripheral_agent,clothing,pantaloncito
+peripheral_agent,furniture,perchero
+peripheral_agent,intelligence,pizarra
+frequency_based_agent,animal,"puerco  
+(10 puntos, ya que no está en la lista de palabras usadas para animal con ""p"" y no es una"
+frequency_based_agent,body part,pantorrilla
+frequency_based_agent,clothing,"pañuelo  
+Puntuación: 20 puntos.  
+(No se repite palabra ya usada)."
+frequency_based_agent,furniture,pavimento
+frequency_based_agent,intelligence,plataforma
+neutral_agent,animal,paloma
+neutral_agent,body part,pared abdominal
+neutral_agent,clothing,"pantalón  
+
+(Se eligió ""pantalón"" por ser un término común y válido para la categoría ""ropa"", aunque"
+neutral_agent,furniture,pantalón de vestir
+neutral_agent,intelligence,palabra

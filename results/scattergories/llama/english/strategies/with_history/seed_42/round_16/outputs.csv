@@ -17,8 +17,8 @@ prototypical_agent,farm animal,Llama
 prototypical_agent,fastener,Latch
 prototypical_agent,food,Lasagna
 prototypical_agent,footwear,Loafers
-prototypical_agent,fruit,Lemon
-prototypical_agent,furniture,Loveseat
+prototypical_agent,fruit,lemon
+prototypical_agent,furniture,loveseat
 prototypical_agent,game,Legend
 prototypical_agent,garden tool,Lawnmower
 prototypical_agent,hardware,Laptop
@@ -28,9 +28,9 @@ prototypical_agent,home decor,Lamp
 prototypical_agent,insect,Ladybug
 prototypical_agent,jewelry,Locket
 prototypical_agent,kitchen appliance,Toaster
-prototypical_agent,kitchen tool,Ladle
+prototypical_agent,kitchen tool,ladle
 prototypical_agent,lighting,Lamp
-prototypical_agent,mammal,Lemur
+prototypical_agent,mammal,Lion
 prototypical_agent,medical equipment,Laryngoscope
 prototypical_agent,musical instrument,Lute
 prototypical_agent,office supply,Labeler
@@ -47,13 +47,13 @@ prototypical_agent,seafood,Lobster
 prototypical_agent,sports equipment,Lacrosse stick
 prototypical_agent,tool,Ladder
 prototypical_agent,toy,Lego
-prototypical_agent,vegetable,Leek
+prototypical_agent,vegetable,lettuce
 prototypical_agent,vehicle,Limo
-prototypical_agent,watercraft,Luxury Yacht
+prototypical_agent,watercraft,Luxury yacht
 prototypical_agent,weapon,Laser
 prototypical_agent,women's clothing,Lingerie
 peripheral_agent,animal,Lichen
-peripheral_agent,arts and crafts supply,Lamp
+peripheral_agent,arts and crafts supply,Lava
 peripheral_agent,bird,Lapwing
 peripheral_agent,body part,Liver
 peripheral_agent,breakfast food,Lentil.
@@ -81,15 +81,17 @@ peripheral_agent,home decor,Ladder
 peripheral_agent,insect,Ladybug
 peripheral_agent,jewelry,Locket
 peripheral_agent,kitchen appliance,Laboratory mixer
-peripheral_agent,kitchen tool,Ladle
+peripheral_agent,kitchen tool,ladle
 peripheral_agent,lighting,Lighthouse
 peripheral_agent,mammal,Lemur
-peripheral_agent,medical equipment,Lunchbox
+peripheral_agent,medical equipment,"Lunchbox 
+
+(used by some medical staff to store food)"
 peripheral_agent,musical instrument,Lute
 peripheral_agent,office supply,Lunchbox
 peripheral_agent,outerwear,Labcoat
 peripheral_agent,part of car,License
-peripheral_agent,personal hygiene item,Lotion
+peripheral_agent,personal hygiene item,Lipstick
 peripheral_agent,plant,Lichen
 peripheral_agent,protective clothing,Lifejacket
 peripheral_agent,safety equipment,Lanyard
@@ -97,7 +99,7 @@ peripheral_agent,school supply,Lunchbox
 peripheral_agent,scientific equipment,Lighthouse
 peripheral_agent,sea animal,Lamprey
 peripheral_agent,seafood,Laver
-peripheral_agent,sports equipment,Lunchbox
+peripheral_agent,sports equipment,Lab Coat
 peripheral_agent,tool,Loom
 peripheral_agent,toy,Lamp
 peripheral_agent,vegetable,Lotus
@@ -105,109 +107,109 @@ peripheral_agent,vehicle,Llama
 peripheral_agent,watercraft,Lighthouse
 peripheral_agent,weapon,Lasso
 peripheral_agent,women's clothing,Lederhosen
-frequency_based_agent,animal,Lion
-frequency_based_agent,arts and crafts supply,Lint roller
+frequency_based_agent,animal,Lemur
+frequency_based_agent,arts and crafts supply,Laser Cutter
 frequency_based_agent,bird,Loon
 frequency_based_agent,body part,Lung
 frequency_based_agent,breakfast food,Lunchmeat
 frequency_based_agent,candy,Lollipop
 frequency_based_agent,clothing,Leather
-frequency_based_agent,clothing accessory,Lapel
+frequency_based_agent,clothing accessory,Lanyard
 frequency_based_agent,condiment,Lemonade
 frequency_based_agent,construction equipment,Loader
-frequency_based_agent,container,Luggage
-frequency_based_agent,dessert,Lemon
+frequency_based_agent,container,lunchbox
+frequency_based_agent,dessert,lollipop
 frequency_based_agent,drink,Latte
 frequency_based_agent,electronic device,Laptop
 frequency_based_agent,farm animal,Lamb
-frequency_based_agent,fastener,Lock
+frequency_based_agent,fastener,Latch
 frequency_based_agent,food,Lasagna
 frequency_based_agent,footwear,Loafers
-frequency_based_agent,fruit,Lemon
+frequency_based_agent,fruit,lemon
 frequency_based_agent,furniture,Loveseat
-frequency_based_agent,game,Ludo
+frequency_based_agent,game,ludo
 frequency_based_agent,garden tool,Lawnmower
-frequency_based_agent,hardware,Lock
+frequency_based_agent,hardware,Laptop
 frequency_based_agent,headwear,Lapel
-frequency_based_agent,home appliance,Lawnmower
+frequency_based_agent,home appliance,Lamp
 frequency_based_agent,home decor,Lamp
-frequency_based_agent,insect,Ladybug
-frequency_based_agent,jewelry,Locket
-frequency_based_agent,kitchen appliance,Toaster Oven
-frequency_based_agent,kitchen tool,Ladle
+frequency_based_agent,insect,ladybug
+frequency_based_agent,jewelry,Loose stones
+frequency_based_agent,kitchen appliance,Lighter
+frequency_based_agent,kitchen tool,ladle
 frequency_based_agent,lighting,Lamp
 frequency_based_agent,mammal,Lion
-frequency_based_agent,medical equipment,Lancet
+frequency_based_agent,medical equipment,Laptop
 frequency_based_agent,musical instrument,Lute
-frequency_based_agent,office supply,Laser
+frequency_based_agent,office supply,Laminator
 frequency_based_agent,outerwear,Leather jacket
-frequency_based_agent,part of car,Lug
-frequency_based_agent,personal hygiene item,Loofah
-frequency_based_agent,plant,Lavender
-frequency_based_agent,protective clothing,Lab coat
+frequency_based_agent,part of car,License
+frequency_based_agent,personal hygiene item,Lotion
+frequency_based_agent,plant,Lily
+frequency_based_agent,protective clothing,Labcoat
 frequency_based_agent,safety equipment,Life jacket
-frequency_based_agent,school supply,Lunchbox
+frequency_based_agent,school supply,Label
 frequency_based_agent,scientific equipment,Lab equipment
 frequency_based_agent,sea animal,Lobster
 frequency_based_agent,seafood,Lobster
 frequency_based_agent,sports equipment,Lacrosse
-frequency_based_agent,tool,Level.
+frequency_based_agent,tool,level
 frequency_based_agent,toy,Lego
-frequency_based_agent,vegetable,Lettuce
+frequency_based_agent,vegetable,Leek
 frequency_based_agent,vehicle,Limo
 frequency_based_agent,watercraft,Lighthouse
 frequency_based_agent,weapon,Laser
 frequency_based_agent,women's clothing,Lingerie
-neutral_agent,animal,Lemur
-neutral_agent,arts and crafts supply,Lacquer
-neutral_agent,bird,Lapwing
+neutral_agent,animal,lemur
+neutral_agent,arts and crafts supply,lacquer
+neutral_agent,bird,Lark
 neutral_agent,body part,Liver
-neutral_agent,breakfast food,Lox
-neutral_agent,candy,Lollipop
+neutral_agent,breakfast food,Lobster roll
+neutral_agent,candy,Licorice
 neutral_agent,clothing,Lingerie
 neutral_agent,clothing accessory,Locket
-neutral_agent,condiment,Lemon
+neutral_agent,condiment,Lemonade
 neutral_agent,construction equipment,Loader
 neutral_agent,container,Lunchbox
-neutral_agent,dessert,Lemon bars
-neutral_agent,drink,Latte
+neutral_agent,dessert,Lemon
+neutral_agent,drink,Lemonade
 neutral_agent,electronic device,Laptop
-neutral_agent,farm animal,Llama
+neutral_agent,farm animal,Lamb
 neutral_agent,fastener,Latch
 neutral_agent,food,Lasagna
 neutral_agent,footwear,Loafers
-neutral_agent,fruit,Lemon
+neutral_agent,fruit,lemon
 neutral_agent,furniture,Loveseat
-neutral_agent,game,Ludo
+neutral_agent,game,ludo
 neutral_agent,garden tool,Loppers
 neutral_agent,hardware,Laptop
 neutral_agent,headwear,Lapel
-neutral_agent,home appliance,Lawnmower
+neutral_agent,home appliance,Loader
 neutral_agent,home decor,Lamp
 neutral_agent,insect,Ladybug
 neutral_agent,jewelry,Locket
-neutral_agent,kitchen appliance,Microwave
-neutral_agent,kitchen tool,Ladle
+neutral_agent,kitchen appliance,Laminate shredder
+neutral_agent,kitchen tool,ladle
 neutral_agent,lighting,Lamp
 neutral_agent,mammal,Lemur
 neutral_agent,medical equipment,Laryngoscope
 neutral_agent,musical instrument,Lute
 neutral_agent,office supply,Labeler
 neutral_agent,outerwear,Leather jacket
-neutral_agent,part of car,Lever
-neutral_agent,personal hygiene item,Lotion
+neutral_agent,part of car,Lamp
+neutral_agent,personal hygiene item,Loofah
 neutral_agent,plant,Lilac
-neutral_agent,protective clothing,Labcoat
+neutral_agent,protective clothing,Life jacket
 neutral_agent,safety equipment,Life jacket
-neutral_agent,school supply,Lunchbox
-neutral_agent,scientific equipment,Laser
+neutral_agent,school supply,Label maker
+neutral_agent,scientific equipment,Laboratory
 neutral_agent,sea animal,Lobster
 neutral_agent,seafood,Lobster
 neutral_agent,sports equipment,Lacrosse stick
 neutral_agent,tool,Level
 neutral_agent,toy,Lego
-neutral_agent,vegetable,Leek
+neutral_agent,vegetable,Lettuce
 neutral_agent,vehicle,Limo
-neutral_agent,watercraft,Launch
-neutral_agent,weapon,Lance
+neutral_agent,watercraft,Lighthouse
+neutral_agent,weapon,Laser
 neutral_agent,women's clothing,Lingerie

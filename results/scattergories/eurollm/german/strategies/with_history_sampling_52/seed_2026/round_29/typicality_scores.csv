@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+prototypical_agent,prototypical,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+prototypical_agent,prototypical,clothing,nadelstrickjacke,nadelstrickjacke,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,nektar,nektar,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,nähmaschine,nähmaschine,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,notenblätter,notenblätter,False,True,False,False,,,
+prototypical_agent,prototypical,profession,notar,notar,False,True,True,True,0.725,63.0,0.6709844559585493
+prototypical_agent,prototypical,sport,nebelschwimmen,nebelschwimmen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,nähmaschine,nähmaschine,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,nussgurke,nussgurke,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,nutzfahrzeug,nutzfahrzeug,False,True,False,False,,,
+peripheral_agent,peripheral,animal,nein,nein,False,True,False,False,,,
+peripheral_agent,peripheral,bird,nandu,nandu,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,nadelstrickjacke,nadelstrickjacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+peripheral_agent,peripheral,furniture,nähmaschine,nähmaschine,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,notenpulver,notenpulver,False,True,False,False,,,
+peripheral_agent,peripheral,profession,notar,notar,False,True,True,True,0.725,63.0,0.6709844559585493
+peripheral_agent,peripheral,sport,nudeln,nudeln,False,True,False,False,,,
+peripheral_agent,peripheral,tool,nähmaschine,nähmaschine,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,narzisse,narzisse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,nutzfahrzeug,nutzfahrzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,nashorn,nashorn,False,True,True,True,0.7999999999999999,34.0,0.6834862385321101
+frequency_based_agent,frequency_based,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+frequency_based_agent,frequency_based,clothing,nappalederjacke,nappalederjacke,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,nussbeere,nussbeere,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,nachttisch,nachttisch,False,True,True,True,0.775,18.0,0.6568627450980392
+frequency_based_agent,frequency_based,musical instrument,notenbank,notenbank,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,näherein,näherein,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,nudelspringen,nudelspringen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,nagelbohrer,nagelbohrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,narzisse,narzisse,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,nudelmaschine,nudelmaschine,False,True,False,False,,,
+neutral_agent,neutral,animal,nein,nein,False,True,False,False,,,
+neutral_agent,neutral,bird,nachtigall,nachtigall,False,True,True,True,0.9249999999999999,8.0,0.8970588235294118
+neutral_agent,neutral,clothing,nähmaschine,nähmaschine,False,True,False,False,,,
+neutral_agent,neutral,fruit,nektarine,nektarine,False,True,True,True,0.8166666666666668,19.0,0.5357142857142857
+neutral_agent,neutral,furniture,nähmaschine,nähmaschine,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,nimbusflöte,nimbusflöte,False,True,False,False,,,
+neutral_agent,neutral,profession,notar,notar,False,True,True,True,0.725,63.0,0.6709844559585493
+neutral_agent,neutral,sport,nein,nein,False,True,False,False,,,
+neutral_agent,neutral,tool,nussknacker,nussknacker,False,True,False,False,,,
+neutral_agent,neutral,vegetable,nektarine,nektarine,False,True,False,False,,,
+neutral_agent,neutral,vehicle,nebelkammer,nebelkammer,False,True,False,False,,,

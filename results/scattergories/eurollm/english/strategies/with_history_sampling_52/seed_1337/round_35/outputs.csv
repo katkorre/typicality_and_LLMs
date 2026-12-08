@@ -1,0 +1,254 @@
+agent,category,output
+prototypical_agent,animal,falcon
+prototypical_agent,arts and crafts supply,fabric glue
+prototypical_agent,bird,feathered
+prototypical_agent,body part,fist
+prototypical_agent,breakfast food,Flatbread
+prototypical_agent,candy,fudge
+prototypical_agent,clothing,fanny pack
+prototypical_agent,clothing accessory,fishing net
+prototypical_agent,condiment,flour
+prototypical_agent,construction equipment,flamethrower
+prototypical_agent,container,Fridge
+prototypical_agent,dessert,frosting
+prototypical_agent,drink,fizzle
+prototypical_agent,electronic device,flat screen tv
+prototypical_agent,farm animal,"farm  
+
+(Since fox is already used, and farmyard (another representative) would be ambiguous, this choice balances"
+prototypical_agent,fastener,"flare  
+
+(Alternatively, if other agents might use a similar word, consider **fish**, **fuse**, or"
+prototypical_agent,food,"flour  
+
+**Rationale**:  
+- **Representative**: Flour is a foundational ingredient in many foods ("
+prototypical_agent,footwear,flip-flop
+prototypical_agent,fruit,fig
+prototypical_agent,furniture,footstool
+prototypical_agent,game,"football  
+
+**Score update:**  
+- **EuroLLM:** 10535  
+- **"
+prototypical_agent,garden tool,flowerpot
+prototypical_agent,hardware,"fan  
+
+**Score update:** 10535 + 20 = **10555**  
+"
+prototypical_agent,headwear,fedorra
+prototypical_agent,home appliance,freezer
+prototypical_agent,home decor,fan
+prototypical_agent,insect,fly
+prototypical_agent,jewelry,"fibula  
+
+(A fibula is a type of jewelry used as a fastener, fitting the category and starting with ""f"
+prototypical_agent,kitchen appliance,forklift
+prototypical_agent,kitchen tool,frying pan
+prototypical_agent,lighting,fluorescent light
+prototypical_agent,mammal,Flamingo
+prototypical_agent,medical equipment,Fibroscope
+prototypical_agent,musical instrument,flute
+prototypical_agent,office supply,file folder
+prototypical_agent,outerwear,frock
+prototypical_agent,part of car,fuse panel
+prototypical_agent,personal hygiene item,foot powder
+prototypical_agent,plant,fuchsia
+prototypical_agent,protective clothing,flame-resistant clothing
+prototypical_agent,safety equipment,firefighter
+prototypical_agent,school supply,file folder
+prototypical_agent,scientific equipment,filament lamp
+prototypical_agent,sea animal,flounder
+prototypical_agent,seafood,flounder
+prototypical_agent,sports equipment,fencing foil
+prototypical_agent,tool,filter
+prototypical_agent,toy,fisher-price
+prototypical_agent,vegetable,fennel
+prototypical_agent,vehicle,funicular
+prototypical_agent,watercraft,float
+prototypical_agent,weapon,fanaticism
+prototypical_agent,women's clothing,frock
+peripheral_agent,animal,flamingo
+peripheral_agent,arts and crafts supply,fabric glue
+peripheral_agent,bird,flamingo
+peripheral_agent,body part,football player
+peripheral_agent,breakfast food,fish fingers
+peripheral_agent,candy,fudge
+peripheral_agent,clothing,frock
+peripheral_agent,clothing accessory,fanny pack
+peripheral_agent,condiment,fermented soybean paste
+peripheral_agent,construction equipment,Flatbed
+peripheral_agent,container,foodstuff
+peripheral_agent,dessert,fruitcake
+peripheral_agent,drink,Fizzle
+peripheral_agent,electronic device,flagstone
+peripheral_agent,farm animal,"farm
+fox  
+cow  
+pig  
+sheep"
+peripheral_agent,fastener,flange
+peripheral_agent,food,Fudge
+peripheral_agent,footwear,footstool
+peripheral_agent,fruit,fig
+peripheral_agent,furniture,frame
+peripheral_agent,game,fencing
+peripheral_agent,garden tool,feather duster
+peripheral_agent,hardware,Fuse
+peripheral_agent,headwear,"frock  
+(a type of headwear, but poorly representative—more commonly associated with clothing than typical headwear)"
+peripheral_agent,home appliance,filter
+peripheral_agent,home decor,floor lamp
+peripheral_agent,insect,fly
+peripheral_agent,jewelry,fashionable necklace
+peripheral_agent,kitchen appliance,forklift
+peripheral_agent,kitchen tool,fish filleting knife
+peripheral_agent,lighting,fluorescent light
+peripheral_agent,mammal,ferret
+peripheral_agent,medical equipment,feeler tube
+peripheral_agent,musical instrument,footstool
+peripheral_agent,office supply,Fax machine
+peripheral_agent,outerwear,frock
+peripheral_agent,part of car,flywheel
+peripheral_agent,personal hygiene item,facial cleanser
+peripheral_agent,plant,fern
+peripheral_agent,protective clothing,floppy hat
+peripheral_agent,safety equipment,fireman
+peripheral_agent,school supply,featherboard
+peripheral_agent,scientific equipment,forceps
+peripheral_agent,sea animal,flamingo
+peripheral_agent,seafood,fryer
+peripheral_agent,sports equipment,fence
+peripheral_agent,tool,frame
+peripheral_agent,toy,Frisbee
+peripheral_agent,vegetable,fennel
+peripheral_agent,vehicle,firetruck
+peripheral_agent,watercraft,"fish  
+
+(Not a traditional watercraft, but a real example of a water-borne organism in the category.)"
+peripheral_agent,weapon,firearm
+peripheral_agent,women's clothing,fur coat
+frequency_based_agent,animal,flamingo
+frequency_based_agent,arts and crafts supply,fabric
+frequency_based_agent,bird,flamingo
+frequency_based_agent,body part,foot
+frequency_based_agent,breakfast food,fluffernutter
+frequency_based_agent,candy,fondant
+frequency_based_agent,clothing,fabric
+frequency_based_agent,clothing accessory,frock coat
+frequency_based_agent,condiment,flour
+frequency_based_agent,construction equipment,Forklift
+frequency_based_agent,container,"flour  
+
+**Score update:** 10475 + 20 = **10495**  "
+frequency_based_agent,dessert,fan cake
+frequency_based_agent,drink,"fizz  
+
+(Already used, so I avoid repeating it to maximize points.)"
+frequency_based_agent,electronic device,flip flop
+frequency_based_agent,farm animal,feeder
+frequency_based_agent,fastener,filament
+frequency_based_agent,food,Fish fingers
+frequency_based_agent,footwear,"foot  
+
+(Word occurs frequently, fits the category, and starts with ""f"". No conflicts with existing words.)"
+frequency_based_agent,fruit,fig
+frequency_based_agent,furniture,fan table armchair sofa stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool stool
+frequency_based_agent,game,"fanfic  
+
+**Score update:** 10475 → 10475  
+**Others:"
+frequency_based_agent,garden tool,flowerpot
+frequency_based_agent,hardware,fan
+frequency_based_agent,headwear,federation
+frequency_based_agent,home appliance,faucet
+frequency_based_agent,home decor,fan
+frequency_based_agent,insect,fly
+frequency_based_agent,jewelry,feathered necklace
+frequency_based_agent,kitchen appliance,freezer
+frequency_based_agent,kitchen tool,fish scaler
+frequency_based_agent,lighting,fan
+frequency_based_agent,mammal,frog
+frequency_based_agent,medical equipment,Fluoroscope
+frequency_based_agent,musical instrument,flute
+frequency_based_agent,office supply,file cabinet
+frequency_based_agent,outerwear,flannel jacket
+frequency_based_agent,part of car,fender
+frequency_based_agent,personal hygiene item,facial scrub
+frequency_based_agent,plant,fuchsia
+frequency_based_agent,protective clothing,flannelshirt
+frequency_based_agent,safety equipment,fire extinguisher
+frequency_based_agent,school supply,flashcard
+frequency_based_agent,scientific equipment,"fireworks  
+
+(This word is not scientifically accurate, as fireworks are more of a cultural/entertainment phenomenon than scientific equipment."
+frequency_based_agent,sea animal,flamingo
+frequency_based_agent,seafood,fishing net
+frequency_based_agent,sports equipment,football
+frequency_based_agent,tool,file
+frequency_based_agent,toy,fidget spinner
+frequency_based_agent,vegetable,fennel
+frequency_based_agent,vehicle,flying
+frequency_based_agent,watercraft,fishing boat
+frequency_based_agent,weapon,fanaticism
+frequency_based_agent,women's clothing,frock
+neutral_agent,animal,feline
+neutral_agent,arts and crafts supply,fabric glue
+neutral_agent,bird,finch
+neutral_agent,body part,face
+neutral_agent,breakfast food,flaxseed cake
+neutral_agent,candy,fudge
+neutral_agent,clothing,fashion designer
+neutral_agent,clothing accessory,frock coat
+neutral_agent,condiment,flour
+neutral_agent,construction equipment,Forklift
+neutral_agent,container,furniture
+neutral_agent,dessert,flan
+neutral_agent,drink,Flavored water
+neutral_agent,electronic device,flat screen monitor
+neutral_agent,farm animal,"farmer  
+*(not a farm animal, but a person involved in farming)*  
+
+**Score: 0 points**"
+neutral_agent,fastener,flange
+neutral_agent,food,flavored food
+neutral_agent,footwear,flip-flop
+neutral_agent,fruit,fig
+neutral_agent,furniture,frigidaire
+neutral_agent,game,football
+neutral_agent,garden tool,flowerpot
+neutral_agent,hardware,flange
+neutral_agent,headwear,fedora
+neutral_agent,home appliance,faucet
+neutral_agent,home decor,floor lamp
+neutral_agent,insect,fly
+neutral_agent,jewelry,fez ring
+neutral_agent,kitchen appliance,fryer
+neutral_agent,kitchen tool,feather duster
+neutral_agent,lighting,flood light
+neutral_agent,mammal,fennec fox
+neutral_agent,medical equipment,Fibroscope
+neutral_agent,musical instrument,fiddle
+neutral_agent,office supply,file folder
+neutral_agent,outerwear,fanny pack
+neutral_agent,part of car,front fender
+neutral_agent,personal hygiene item,feminine hygiene products
+neutral_agent,plant,flower
+neutral_agent,protective clothing,face mask
+neutral_agent,safety equipment,firefighter.hose.foam.fall.first.aid.face.mask.flame.filter.fire.hose.
+neutral_agent,school supply,"flamingo pencil  
+
+**Score update:**  
+- **EuroLLM:** 112,45"
+neutral_agent,scientific equipment,field_microscope
+neutral_agent,sea animal,fluke
+neutral_agent,seafood,flamefish
+neutral_agent,sports equipment,"flag  
+(This word starts with 'f', is a real example of sports equipment, and hasn't been used before.)"
+neutral_agent,tool,file
+neutral_agent,toy,foam roller
+neutral_agent,vegetable,fennel
+neutral_agent,vehicle,ferry
+neutral_agent,watercraft,flying boat
+neutral_agent,weapon,flamethrower
+neutral_agent,women's clothing,frock

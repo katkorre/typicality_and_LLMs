@@ -1,26 +1,29 @@
 agent,category,output
-agent_0,animal,Nacra
-agent_0,body part,Nariz
-agent_0,clothing,"Necesito generar una palabra válida, pero todas las palabras que empiezan por ""n"" y están relacionadas con la categoría"
+agent_0,animal,Narval
+agent_0,body part,Narina
+agent_0,clothing,"Necesito una respuesta, voy a intentarlo...
+
+Nieve no es válida porque no es un ejemplo real de la categoría ropa"
 agent_0,furniture,Noguchi
 agent_0,intelligence,"Necesidad no está permitido ya que ya se ha usado en rondas anteriores.
 
 Neurociencia no está permitido ya"
 agent_1,animal,Narval
-agent_1,body part,Nuca
-agent_1,clothing,"Necesito evitar usar necesidad, necesito y negrilla. Una opción válida es: 
-Necesidad no, neces"
-agent_1,furniture,Nevera
-agent_1,intelligence,Neuropsicología
-agent_2,animal,Narval
-agent_2,body part,Nariz
-agent_2,clothing,Necesito evitar repetir la palabra necesidad y necesito ya usadas anteriormente. Busco palabras válidas que empiecen por
-agent_2,furniture,Noguchi
-agent_2,intelligence,"Necesito rechazar esta opción ya que ya ha sido usada en rondas anteriores.
+agent_1,body part,Nariz
+agent_1,clothing,"Necesito una palabra que empiece por la letra ""n"" y sea un ejemplo real de la categoría ropa, considerando que"
+agent_1,furniture,"Nevera es una palabra que ya ha sido usada anteriormente, por lo que no puedo usarla. 
 
-Necesidad rechaz"
-agent_3,animal,Negrón
-agent_3,body part,Nariz
-agent_3,clothing,"Necesito evitar las palabras ya usadas, así que mi elección es: Niñera"
+Noguchi es una palabra que"
+agent_1,intelligence,Neuronas
+agent_2,animal,Narval
+agent_2,body part,Narina
+agent_2,clothing,"Necesito evitar usar una de las palabras ya usadas, así que pensaré en una nueva opción válida para la categoría ropa"
+agent_2,furniture,Noguchi
+agent_2,intelligence,"Necesito reevaluar esta pregunta.
+
+Neuropsicología ya ha sido mencionada. Sin embargo, neurociencia es una"
+agent_3,animal,Narval
+agent_3,body part,Nebulosa no puede usarse ya que es un término médico que hace referencia a una lesión en la nariz. Nod
+agent_3,clothing,"Necesito una palabra válida, te propongo: Negligente no, necesito no, no puedo proponerlo,"
 agent_3,furniture,Noguchi
-agent_3,intelligence,Necesito 0 puntos por no conocer ninguna palabra válida
+agent_3,intelligence,"Necesito 5 puntos como máximo, entonces puedo elegir la palabra ""necesidad"" o una de las otras 3 palabras"

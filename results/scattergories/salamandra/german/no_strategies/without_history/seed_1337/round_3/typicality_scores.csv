@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,cocodrilos,cocodrilos,False,True,False,False,,,
+agent_0,,bird,colibri,colibri,False,True,False,False,,,
+agent_0,,clothing,cape,cape,False,True,False,False,,,
+agent_0,,fruit,cocos,cocos,False,True,False,False,,,
+agent_0,,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+agent_0,,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+agent_0,,profession,computerprogrammierer,computerprogrammierer,False,True,False,False,,,
+agent_0,,sport,canasta,canasta,False,True,False,False,,,
+agent_0,,tool,cutter,cutter,False,True,False,False,,,
+agent_0,,vegetable,carpel,carpel,False,True,False,False,,,
+agent_0,,vehicle,camion,camion,False,True,False,False,,,
+agent_1,,animal,coral,coral,False,True,False,False,,,
+agent_1,,bird,cuckoo,cuckoo,False,True,False,False,,,
+agent_1,,clothing,cape,cape,False,True,False,False,,,
+agent_1,,fruit,carpel,carpel,False,True,False,False,,,
+agent_1,,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+agent_1,,musical instrument,clarinetten-korpus,clarinetten-korpus,False,True,False,False,,,
+agent_1,,profession,consultant,consultant,False,True,False,False,,,
+agent_1,,sport,cricket,cricket,False,True,True,True,0.3333333333333333,84.0,0.14795918367346939
+agent_1,,tool,cutter,cutter,False,True,False,False,,,
+agent_1,,vegetable,kartoffel,kartoffel,False,False,True,False,,,
+agent_1,,vehicle,cockpit,cockpit,False,True,False,False,,,
+agent_2,,animal,cocodrilos,cocodrilos,False,True,False,False,,,
+agent_2,,bird,cuckoo,cuckoo,False,True,False,False,,,
+agent_2,,clothing,cape,cape,False,True,False,False,,,
+agent_2,,fruit,cocos,cocos,False,True,False,False,,,
+agent_2,,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+agent_2,,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+agent_2,,profession,controller,controller,False,True,False,False,,,
+agent_2,,sport,canasta,canasta,False,True,False,False,,,
+agent_2,,tool,cutter,cutter,False,True,False,False,,,
+agent_2,,vegetable,carrot,carrot,False,True,False,False,,,
+agent_2,,vehicle,carabus colosseus,carabus colosseus,False,True,False,False,,,
+agent_3,,animal,känguru,känguru,False,False,True,False,,,
+agent_3,,bird,conure,conure,False,True,False,False,,,
+agent_3,,clothing,corsage,corsage,False,True,False,False,,,
+agent_3,,fruit,coconut,coconut,False,True,False,False,,,
+agent_3,,furniture,couchtisch,couchtisch,False,True,True,True,0.875,12.0,0.7843137254901961
+agent_3,,musical instrument,cello,cello,False,True,True,True,0.7833333333333333,13.0,0.6875
+agent_3,,profession,computerprogrammer,computerprogrammer,False,True,False,False,,,
+agent_3,,sport,corrida,corrida,False,True,False,False,,,
+agent_3,,tool,christmas,christmas,False,True,False,False,,,
+agent_3,,vegetable,carrot,carrot,False,True,False,False,,,
+agent_3,,vehicle,container,container,False,True,False,False,,,

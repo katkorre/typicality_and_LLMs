@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+prototypical_agent,prototypical,body part,trapecio,trapecio,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,trabajable,trabajable,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,trona,trona,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,teorema,teorema,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tiburón,tiburón,False,True,True,True,0.6666666666666666,43.0,0.575
+peripheral_agent,peripheral,body part,tejido,tejido,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+peripheral_agent,peripheral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+peripheral_agent,peripheral,intelligence,testosterona,testosterona,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+frequency_based_agent,frequency_based,body part,tendón,tendón,False,True,True,True,0.3933333333333333,82.0,0.16161616161616163
+frequency_based_agent,frequency_based,clothing,top manta,top manta,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,taza,taza,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,tejer,tejer,False,True,False,False,,,
+neutral_agent,neutral,animal,tiburón,tiburón,False,True,True,True,0.6666666666666666,43.0,0.575
+neutral_agent,neutral,body part,tejido muscular,tejido muscular,False,True,False,False,,,
+neutral_agent,neutral,clothing,traje,traje,False,True,True,True,0.9333333333333332,4.0,0.97
+neutral_agent,neutral,furniture,tamborelo,tamborelo,False,True,False,False,,,
+neutral_agent,neutral,intelligence,test,test,False,True,True,True,0.5066666666666667,63.0,0.38

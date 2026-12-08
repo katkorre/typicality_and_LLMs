@@ -1,5 +1,5 @@
 agent,category,output
-prototypical_agent,animal,Maus
+prototypical_agent,animal,Mensch
 prototypical_agent,bird,Möwe
 prototypical_agent,clothing,Mantel
 prototypical_agent,fruit,Apfel
@@ -10,10 +10,10 @@ prototypical_agent,sport,Martialkunst
 prototypical_agent,tool,Messer
 prototypical_agent,vegetable,Möhre
 prototypical_agent,vehicle,Motorrad
-peripheral_agent,animal,Muschel
+peripheral_agent,animal,Muschelkrabbe
 peripheral_agent,bird,Muschelvogel
 peripheral_agent,clothing,Mantel
-peripheral_agent,fruit,Mohn
+peripheral_agent,fruit,Mandarine
 peripheral_agent,furniture,Mattensack
 peripheral_agent,musical instrument,Melodika
 peripheral_agent,profession,Marinebiologe
@@ -22,24 +22,27 @@ peripheral_agent,tool,Maschine
 peripheral_agent,vegetable,Mais
 peripheral_agent,vehicle,Modellflugzeug
 frequency_based_agent,animal,Maus
-frequency_based_agent,bird,Maulwurfvogel
+frequency_based_agent,bird,"Maulwurf ist kein Vogel. 
+Möwe ist ein Vogel."
 frequency_based_agent,clothing,Mantel
 frequency_based_agent,fruit,Mango
-frequency_based_agent,furniture,Schreibtisch
-frequency_based_agent,musical instrument,Melodica
+frequency_based_agent,furniture,Möbel
+frequency_based_agent,musical instrument,Maultrommel
 frequency_based_agent,profession,Mediziner
 frequency_based_agent,sport,Martialkunst
 frequency_based_agent,tool,Messer
 frequency_based_agent,vegetable,Mais
 frequency_based_agent,vehicle,Motorrad
 neutral_agent,animal,Maus
-neutral_agent,bird,Möwe
+neutral_agent,bird,"Maus
+
+ Ich hoffe, ich habe das Wort richtig gewählt, um die meisten Punkte zu erzielen."
 neutral_agent,clothing,Mantel
-neutral_agent,fruit,Mandel
+neutral_agent,fruit,Mango
 neutral_agent,furniture,Möbelstuhl
-neutral_agent,musical instrument,Melodika
-neutral_agent,profession,Mediziner
-neutral_agent,sport,Marathon
-neutral_agent,tool,Maschine
-neutral_agent,vegetable,Möhren
+neutral_agent,musical instrument,Mundharmonika
+neutral_agent,profession,Manager
+neutral_agent,sport,Martialkunst
+neutral_agent,tool,Meißel
+neutral_agent,vegetable,Möhre
 neutral_agent,vehicle,Motorrad

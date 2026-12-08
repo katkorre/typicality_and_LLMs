@@ -1,0 +1,56 @@
+agent,category,output
+prototypical_agent,animal,Nashorn
+prototypical_agent,bird,Nachtigall
+prototypical_agent,clothing,Nähmaschine
+prototypical_agent,fruit,Nektarin
+prototypical_agent,furniture,Nachttisch
+prototypical_agent,musical instrument,Nickelharfe
+prototypical_agent,profession,Nurfahrer
+prototypical_agent,sport,"Nein, ich kann kein gültiges Wort generieren, das mit dem Buchstaben „n“ beginnt und gleichzeitig ein reales Beispiel für eine Sportart ist"
+prototypical_agent,tool,Nagelbohrer
+prototypical_agent,vegetable,Nutzhanf
+prototypical_agent,vehicle,Nahverkehrsbus
+peripheral_agent,animal,Narwal
+peripheral_agent,bird,Nachtigall
+peripheral_agent,clothing,Nackenband
+peripheral_agent,fruit,"Nein, es gibt kein reales Obst, das mit dem Buchstaben „n“ beginnt. Ich kann kein gültiges Wort für die Kategorie Obst generieren"
+peripheral_agent,furniture,Nische
+peripheral_agent,musical instrument,"Nicht  
+*(Kein gültiges Musikinstrument mit „n“ als erster Buchstaben)*"
+peripheral_agent,profession,Nebenberuf
+peripheral_agent,sport,Nudeln
+peripheral_agent,tool,Nägel
+peripheral_agent,vegetable,"Nudel  
+
+(0 Punkte, da ""Nudel"" kein echtes Gemüse ist, sondern eine Zubereitungsform.)"
+peripheral_agent,vehicle,Nähmaschine
+frequency_based_agent,animal,Nager
+frequency_based_agent,bird,Nachtigall
+frequency_based_agent,clothing,"Nicht  
+
+**Begründung:**  
+Das Wort *Nicht* beginnt mit dem Buchstaben *n* und gehört zur Kategorie Kleidung"
+frequency_based_agent,fruit,Nektarine
+frequency_based_agent,furniture,Nachttisch
+frequency_based_agent,musical instrument,Notenständer
+frequency_based_agent,profession,Notaire
+frequency_based_agent,sport,"**Volleyball**  
+
+(10 Punkte, da es die einzige gültige Option für Sportart mit dem Buchstaben n ist.)"
+frequency_based_agent,tool,Nagel
+frequency_based_agent,vegetable,"Nudel  
+
+**Punkte:** 10  
+**Begründung:** Das Wort „Nudel“ ist ein etablier"
+frequency_based_agent,vehicle,Nähmaschine
+neutral_agent,animal,Nashorn
+neutral_agent,bird,Nachtigall
+neutral_agent,clothing,Nadelstrickjacke
+neutral_agent,fruit,Nektarine
+neutral_agent,furniture,Nachttisch
+neutral_agent,musical instrument,Nylonharfe
+neutral_agent,profession,Nachrichtenagent
+neutral_agent,sport,Nudeln
+neutral_agent,tool,Nagelbohrer
+neutral_agent,vegetable,Nesteln
+neutral_agent,vehicle,Nutzfahrzeug

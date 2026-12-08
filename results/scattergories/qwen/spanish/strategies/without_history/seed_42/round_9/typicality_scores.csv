@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,i,i,False,True,False,False,,,
+prototypical_agent,prototypical,body part,inmediato,inmediato,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,iglesia,iglesia,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,isla,isla,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
+peripheral_agent,peripheral,animal,ibis,ibis,False,True,False,False,,,
+peripheral_agent,peripheral,body part,hueso,hueso,False,False,True,False,,,
+peripheral_agent,peripheral,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
+peripheral_agent,peripheral,furniture,iglu,iglu,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,inquisición,inquisición,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,iguaná,iguaná,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,índice,índice,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
+frequency_based_agent,frequency_based,furniture,i,i,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,inteligencia,inteligencia,False,True,True,True,1.0,1.0,1.0
+neutral_agent,neutral,animal,iguala,iguala,False,True,False,False,,,
+neutral_agent,neutral,body part,índice,índice,False,True,False,False,,,
+neutral_agent,neutral,clothing,irlanda,irlanda,False,True,False,False,,,
+neutral_agent,neutral,furniture,igloo,igloo,False,True,False,False,,,
+neutral_agent,neutral,intelligence,inteligencia,inteligencia,False,True,True,True,1.0,1.0,1.0

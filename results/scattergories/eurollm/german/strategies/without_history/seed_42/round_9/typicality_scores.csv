@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,ibis,ibis,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,hose,hose,False,False,True,False,,,
+prototypical_agent,prototypical,fruit,ibisskirsche,ibisskirsche,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,imbusschlüssel,imbusschlüssel,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,idiophon,idiophon,False,True,False,False,,,
+prototypical_agent,prototypical,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+prototypical_agent,prototypical,sport,inline skating,inline skating,False,True,False,False,,,
+prototypical_agent,prototypical,tool,imbusschlüssel,imbusschlüssel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,ingenieur,ingenieur,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,igel,igel,False,True,False,False,,,
+peripheral_agent,peripheral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+peripheral_agent,peripheral,bird,ibisse,ibisse,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,igeljacke,igeljacke,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ibisch,ibisch,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,invalid,invalid,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,idiophon,idiophon,False,True,False,False,,,
+peripheral_agent,peripheral,profession,immobilienmakler,immobilienmakler,False,True,False,False,,,
+peripheral_agent,peripheral,sport,inline-skating,inline-skating,False,True,False,False,,,
+peripheral_agent,peripheral,tool,inbusschlüssel,inbusschlüssel,False,True,True,True,0.6759259259259259,23.0,0.5686274509803921
+peripheral_agent,peripheral,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+peripheral_agent,peripheral,vehicle,inlineskates,inlineskates,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+frequency_based_agent,frequency_based,bird,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jeans,jeans,False,False,True,False,,,
+frequency_based_agent,frequency_based,fruit,inkabi 10 punkte,inkabi 10 punkte,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,stuhl,stuhl,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,igelitophone,igelitophone,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+frequency_based_agent,frequency_based,sport,inline-skating,inline-skating,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,instrument,instrument,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,ihre,ihre,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,igel,igel,False,True,False,False,,,
+neutral_agent,neutral,animal,insekten,insekten,False,True,False,False,,,
+neutral_agent,neutral,bird,ibisse,ibisse,False,True,False,False,,,
+neutral_agent,neutral,clothing,iris,iris,False,True,False,False,,,
+neutral_agent,neutral,fruit,ingwer,ingwer,False,True,False,False,,,
+neutral_agent,neutral,furniture,imbissstand,imbissstand,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,instrument,instrument,False,True,False,False,,,
+neutral_agent,neutral,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+neutral_agent,neutral,sport,inline-skating,inline-skating,False,True,False,False,,,
+neutral_agent,neutral,tool,iglusackel,iglusackel,False,True,False,False,,,
+neutral_agent,neutral,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+neutral_agent,neutral,vehicle,igel,igel,False,True,False,False,,,

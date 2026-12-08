@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+prototypical_agent,prototypical,bird,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,hemdchen,hemdchen,False,False,False,False,,,
+prototypical_agent,prototypical,fruit,igelbeer,igelbeer,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,sessel,sessel,False,False,True,False,,,
+prototypical_agent,prototypical,musical instrument,idiophon,idiophon,False,True,False,False,,,
+prototypical_agent,prototypical,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+prototypical_agent,prototypical,sport,inline-skating,inline-skating,False,True,False,False,,,
+prototypical_agent,prototypical,tool,igel,igel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,iris,iris,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,igel,igel,False,True,False,False,,,
+peripheral_agent,peripheral,animal,insektenkäfer,insektenkäfer,False,True,False,False,,,
+peripheral_agent,peripheral,bird,ibis,ibis,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,ich,ich,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,ingwer,ingwer,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schreibtisch,schreibtisch,False,False,True,False,,,
+peripheral_agent,peripheral,musical instrument,idiophon,idiophon,False,True,False,False,,,
+peripheral_agent,peripheral,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+peripheral_agent,peripheral,sport,inline skating,inline skating,False,True,False,False,,,
+peripheral_agent,peripheral,tool,igelzahnbürste,igelzahnbürste,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,iberischer-spargel,iberischer-spargel,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,ingenieurfahrzeug,ingenieurfahrzeug,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+frequency_based_agent,frequency_based,bird,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jeans,jeans,False,False,True,False,,,
+frequency_based_agent,frequency_based,fruit,inkagurke,inkagurke,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,schrank,schrank,False,False,True,False,,,
+frequency_based_agent,frequency_based,musical instrument,idiophon,idiophon,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+frequency_based_agent,frequency_based,sport,icehockey,icehockey,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,igel,igel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,iris,iris,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,igel,igel,False,True,False,False,,,
+neutral_agent,neutral,animal,igel,igel,False,True,True,True,0.8416666666666667,29.0,0.7385321100917431
+neutral_agent,neutral,bird,inkubator,inkubator,False,True,False,False,,,
+neutral_agent,neutral,clothing,ineinander,ineinander,False,True,False,False,,,
+neutral_agent,neutral,fruit,inbegriff,inbegriff,False,True,False,False,,,
+neutral_agent,neutral,furniture,imbissstube,imbissstube,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,idiophon,idiophon,False,True,False,False,,,
+neutral_agent,neutral,profession,ingenieur,ingenieur,False,True,True,True,0.8083333333333332,33.0,0.8290155440414507
+neutral_agent,neutral,sport,inline-skating,inline-skating,False,True,False,False,,,
+neutral_agent,neutral,tool,imbussschraubendreher,imbussschraubendreher,False,True,False,False,,,
+neutral_agent,neutral,vegetable,ingwer,ingwer,False,True,True,True,0.5098039215686274,46.0,0.11764705882352941
+neutral_agent,neutral,vehicle,igelwagen,igelwagen,False,True,False,False,,,

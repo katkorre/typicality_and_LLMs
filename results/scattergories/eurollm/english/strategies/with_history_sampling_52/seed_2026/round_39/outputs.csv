@@ -1,0 +1,230 @@
+agent,category,output
+prototypical_agent,animal,sloth
+prototypical_agent,arts and crafts supply,sponge
+prototypical_agent,bird,starling
+prototypical_agent,body part,socket
+prototypical_agent,breakfast food,strawberry syrup
+prototypical_agent,candy,snickers
+prototypical_agent,clothing,socks
+prototypical_agent,clothing accessory,sash
+prototypical_agent,condiment,sambal
+prototypical_agent,construction equipment,skidsteer
+prototypical_agent,container,soda can
+prototypical_agent,dessert,sponge cake
+prototypical_agent,drink,soda
+prototypical_agent,electronic device,solar panel
+prototypical_agent,farm animal,sheep
+prototypical_agent,fastener,snapper
+prototypical_agent,food,sauce
+prototypical_agent,footwear,shoe
+prototypical_agent,fruit,sapodilla
+prototypical_agent,furniture,sofa
+prototypical_agent,game,strategy
+prototypical_agent,garden tool,spade
+prototypical_agent,hardware,server
+prototypical_agent,headwear,snood
+prototypical_agent,home appliance,stove
+prototypical_agent,home decor,sink
+prototypical_agent,insect,scarab
+prototypical_agent,jewelry,signet ring
+prototypical_agent,kitchen appliance,salt shaker
+prototypical_agent,kitchen tool,shovel
+prototypical_agent,lighting,shine
+prototypical_agent,mammal,sloth
+prototypical_agent,medical equipment,sonde
+prototypical_agent,musical instrument,saxophone
+prototypical_agent,office supply,sponge
+prototypical_agent,outerwear,sweater
+prototypical_agent,part of car,shaft
+prototypical_agent,personal hygiene item,shaving foam
+prototypical_agent,plant,shrubbery
+prototypical_agent,protective clothing,"suitcase  
+*(No other words starting with 's' in this category yet.)*"
+prototypical_agent,safety equipment,smoke alarm
+prototypical_agent,school supply,stamp
+prototypical_agent,scientific equipment,scope
+prototypical_agent,sea animal,shark
+prototypical_agent,seafood,sardine
+prototypical_agent,sports equipment,soccer ball
+prototypical_agent,tool,stapler
+prototypical_agent,toy,stuffed toy
+prototypical_agent,vegetable,squash
+prototypical_agent,vehicle,suv
+prototypical_agent,watercraft,seaplane
+prototypical_agent,weapon,spear
+prototypical_agent,women's clothing,slip
+peripheral_agent,animal,starfish
+peripheral_agent,arts and crafts supply,Stuffed animal kit
+peripheral_agent,bird,"shag  
+
+**Score Update:**  
+- **EuroLLM:** 14840  
+- **"
+peripheral_agent,body part,spine
+peripheral_agent,breakfast food,scones
+peripheral_agent,candy,salted caramel bar
+peripheral_agent,clothing,socks
+peripheral_agent,clothing accessory,sash
+peripheral_agent,condiment,sambal
+peripheral_agent,construction equipment,scaffold
+peripheral_agent,container,sausage casing
+peripheral_agent,dessert,strawberry shortcake
+peripheral_agent,drink,sherbet
+peripheral_agent,electronic device,server
+peripheral_agent,farm animal,sparrow
+peripheral_agent,fastener,snapper
+peripheral_agent,food,sushi
+peripheral_agent,footwear,sock
+peripheral_agent,fruit,sapodilla
+peripheral_agent,furniture,shelf
+peripheral_agent,game,strategy
+peripheral_agent,garden tool,sprocket
+peripheral_agent,hardware,safety gear
+peripheral_agent,headwear,skullcap
+peripheral_agent,home appliance,scale
+peripheral_agent,home decor,smoke detector
+peripheral_agent,insect,slug
+peripheral_agent,jewelry,student ring
+peripheral_agent,kitchen appliance,sealer
+peripheral_agent,kitchen tool,sieve
+peripheral_agent,lighting,sunbeam
+peripheral_agent,mammal,starfish
+peripheral_agent,medical equipment,syringe
+peripheral_agent,musical instrument,sitar
+peripheral_agent,office supply,sandpaper
+peripheral_agent,outerwear,"slipper  
+
+(This word starts with ""s"" and is a type of outerwear, but it's a poorly representative example"
+peripheral_agent,part of car,sleeve bearing
+peripheral_agent,personal hygiene item,sunscreen lotion
+peripheral_agent,plant,sapling
+peripheral_agent,protective clothing,safari shirt
+peripheral_agent,safety equipment,smoke shroud
+peripheral_agent,school supply,sundial
+peripheral_agent,scientific equipment,seismograph
+peripheral_agent,sea animal,squid
+peripheral_agent,seafood,seagull
+peripheral_agent,sports equipment,soccer ball
+peripheral_agent,tool,spudger
+peripheral_agent,toy,stuffed toy
+peripheral_agent,vegetable,salsa
+peripheral_agent,vehicle,slingshot
+peripheral_agent,watercraft,skiff
+peripheral_agent,weapon,stake
+peripheral_agent,women's clothing,shawl
+frequency_based_agent,animal,snake
+frequency_based_agent,arts and crafts supply,"stain  
+
+**Reasoning**: ""Stain"" is a common arts and crafts supply used in painting and dyeing techniques"
+frequency_based_agent,bird,sparow
+frequency_based_agent,body part,sole
+frequency_based_agent,breakfast food,smoothie
+frequency_based_agent,candy,soda
+frequency_based_agent,clothing,socks
+frequency_based_agent,clothing accessory,"sandal  
+**score: 0 points**"
+frequency_based_agent,condiment,sauce
+frequency_based_agent,construction equipment,screwdriver
+frequency_based_agent,container,salt shaker
+frequency_based_agent,dessert,sundae
+frequency_based_agent,drink,soda
+frequency_based_agent,electronic device,smartphone
+frequency_based_agent,farm animal,sheep
+frequency_based_agent,fastener,snapper
+frequency_based_agent,food,sandwich
+frequency_based_agent,footwear,sock
+frequency_based_agent,fruit,sapodilla
+frequency_based_agent,furniture,screen
+frequency_based_agent,game,soccer
+frequency_based_agent,garden tool,spade
+frequency_based_agent,hardware,spanner
+frequency_based_agent,headwear,skullcap
+frequency_based_agent,home appliance,safe
+frequency_based_agent,home decor,stool
+frequency_based_agent,insect,silkworm
+frequency_based_agent,jewelry,student ring
+frequency_based_agent,kitchen appliance,stove
+frequency_based_agent,kitchen tool,spatula
+frequency_based_agent,lighting,shade
+frequency_based_agent,mammal,shark
+frequency_based_agent,medical equipment,stent
+frequency_based_agent,musical instrument,saxophone
+frequency_based_agent,office supply,screen saver
+frequency_based_agent,outerwear,shawl
+frequency_based_agent,part of car,shaft
+frequency_based_agent,personal hygiene item,sunscreen
+frequency_based_agent,plant,sponge
+frequency_based_agent,protective clothing,shirt.
+frequency_based_agent,safety equipment,"safety pad  
+
+(Generated a word that is commonly associated with safety equipment, even if not the most specific example. Avo"
+frequency_based_agent,school supply,shark
+frequency_based_agent,scientific equipment,scale
+frequency_based_agent,sea animal,squid
+frequency_based_agent,seafood,shellfish
+frequency_based_agent,sports equipment,sneaker
+frequency_based_agent,tool,sawbuck
+frequency_based_agent,toy,stuffed toy
+frequency_based_agent,vegetable,sprout
+frequency_based_agent,vehicle,sailboat
+frequency_based_agent,watercraft,skiff
+frequency_based_agent,weapon,slingshot
+frequency_based_agent,women's clothing,shawl
+neutral_agent,animal,sloth
+neutral_agent,arts and crafts supply,salt blocks
+neutral_agent,bird,stork
+neutral_agent,body part,socket
+neutral_agent,breakfast food,Smoothie
+neutral_agent,candy,snickers
+neutral_agent,clothing,sandal
+neutral_agent,clothing accessory,scarf
+neutral_agent,condiment,sambal
+neutral_agent,construction equipment,skip loader
+neutral_agent,container,sausage casing
+neutral_agent,dessert,sundae
+neutral_agent,drink,soda
+neutral_agent,electronic device,server
+neutral_agent,farm animal,sheep
+neutral_agent,fastener,snapper
+neutral_agent,food,soup
+neutral_agent,footwear,sock
+neutral_agent,fruit,sapodilla
+neutral_agent,furniture,sink
+neutral_agent,game,sport
+neutral_agent,garden tool,spade
+neutral_agent,hardware,solder.
+neutral_agent,headwear,scarf
+neutral_agent,home appliance,sculptor
+neutral_agent,home decor,statue
+neutral_agent,insect,silkworm
+neutral_agent,jewelry,signet ring
+neutral_agent,kitchen appliance,scale
+neutral_agent,kitchen tool,spatula
+neutral_agent,lighting,stage light
+neutral_agent,mammal,"siren  
+
+(No other agents have used ""siren"" as a mammal in previous rounds. My score remains at 12"
+neutral_agent,medical equipment,suction device
+neutral_agent,musical instrument,sabakudu
+neutral_agent,office supply,spiral notebook
+neutral_agent,outerwear,sweater
+neutral_agent,part of car,shaft
+neutral_agent,personal hygiene item,sandalwood oil
+neutral_agent,plant,sprout
+neutral_agent,protective clothing,safety suit
+neutral_agent,safety equipment,smoke screen
+neutral_agent,school supply,"shoe  
+
+**Score: 10 points**  
+(No duplicates or overlaps with existing words for this category.)"
+neutral_agent,scientific equipment,scale
+neutral_agent,sea animal,salmon
+neutral_agent,seafood,scallop
+neutral_agent,sports equipment,snowboard
+neutral_agent,tool,sawbuck
+neutral_agent,toy,sticker
+neutral_agent,vegetable,squash
+neutral_agent,vehicle,single-seat vehicle
+neutral_agent,watercraft,skiff
+neutral_agent,weapon,sabre
+neutral_agent,women's clothing,slip-on

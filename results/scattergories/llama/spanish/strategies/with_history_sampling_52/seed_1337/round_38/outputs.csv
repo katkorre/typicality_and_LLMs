@@ -1,22 +1,26 @@
 agent,category,output
 prototypical_agent,animal,Quetzal
-prototypical_agent,body part,Quirúbra
-prototypical_agent,clothing,Quimono
+prototypical_agent,body part,Quirúrgico
+prototypical_agent,clothing,quimono
 prototypical_agent,furniture,"Quemar es incorrecto porque ya fue usado, quesera también lo es. 
-Quimera tampoco es correcta porque fue usada"
+Quemadero ya fue usado en rondas anteriores"
 prototypical_agent,intelligence,Química
 peripheral_agent,animal,Quetzal
-peripheral_agent,body part,Quiste
-peripheral_agent,clothing,Qüepa
-peripheral_agent,furniture,"Quemadero no está disponible, por lo que necesito encontrar una palabra que sea un mueble y empiece con la letra ""q"" pero"
+peripheral_agent,body part,"Quirúrgico no es una parte del cuerpo, por lo que no puedo elegirlo. 
+
+Quirúrea no es una parte"
+peripheral_agent,clothing,qüepa
+peripheral_agent,furniture,"Quemadero no está disponible ya que está en la lista de palabras ya usadas.
+
+Quesera no está disponible ya que está en la lista"
 peripheral_agent,intelligence,Química
 frequency_based_agent,animal,Quokka
-frequency_based_agent,body part,Quirúbra
+frequency_based_agent,body part,"Quirúrea no está permitida porque ya fue usada en rondas anteriores, así que la próxima opción sería quirúrico"
 frequency_based_agent,clothing,Quimono
 frequency_based_agent,furniture,Quemadero
 frequency_based_agent,intelligence,Quizas
 neutral_agent,animal,Quetzal
-neutral_agent,body part,Quirúrea
-neutral_agent,clothing,Quimera
-neutral_agent,furniture,Quemadero no está permitido ya que ya ha sido usado. Quesera tampoco es una palabra válida para mueble. Ques
-neutral_agent,intelligence,Química
+neutral_agent,body part,"Quirúrgico no está permitido ya que fue usado antes, así que la palabra es: Quiste"
+neutral_agent,clothing,Qüepa
+neutral_agent,furniture,Quemadero
+neutral_agent,intelligence,Quirúrgico

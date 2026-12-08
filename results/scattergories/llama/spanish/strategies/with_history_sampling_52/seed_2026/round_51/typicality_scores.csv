@@ -2,20 +2,20 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,gallinaza,gallinaza,False,True,False,False,,,
 prototypical_agent,prototypical,body part,garganta,garganta,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,gorra,gorra,False,True,True,True,0.44,50.0,0.51
-prototypical_agent,prototypical,furniture,girador,girador,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,galería,galería,False,True,False,False,,,
 prototypical_agent,prototypical,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
 peripheral_agent,peripheral,animal,gusanillo de seda,gusanillo de seda,False,True,False,False,,,
-peripheral_agent,peripheral,body part,germen,germen,False,True,False,False,,,
+peripheral_agent,peripheral,body part,glosa,glosa,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,gorra,gorra,False,True,True,True,0.44,50.0,0.51
-peripheral_agent,peripheral,furniture,gabinete,gabinete,False,True,False,False,,,
-peripheral_agent,peripheral,intelligence,glosolalia,glosolalia,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,gorrión,gorrión,False,True,True,True,0.48666666666666664,72.0,0.27
+peripheral_agent,peripheral,furniture,geniecillo,geniecillo,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,gödel,gödel,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,gusano,gusano,False,True,True,True,0.35333333333333333,92.0,0.085
 frequency_based_agent,frequency_based,body part,garganta,garganta,False,True,False,False,,,
 frequency_based_agent,frequency_based,clothing,gorra,gorra,False,True,True,True,0.44,50.0,0.51
-frequency_based_agent,frequency_based,furniture,gorrofa,gorrofa,False,True,False,False,,,
-frequency_based_agent,frequency_based,intelligence,gente,gente,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,galería,galería,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
 neutral_agent,neutral,animal,gacela,gacela,False,True,False,False,,,
-neutral_agent,neutral,body part,genitalla,genitalla,False,True,False,False,,,
-neutral_agent,neutral,clothing,gorra,gorra,False,True,True,True,0.44,50.0,0.51
-neutral_agent,neutral,furniture,galerina,galerina,False,True,False,False,,,
-neutral_agent,neutral,intelligence,gnosia,gnosia,False,True,False,False,,,
+neutral_agent,neutral,body part,garganta,garganta,False,True,False,False,,,
+neutral_agent,neutral,clothing,guante,guante,False,True,True,True,0.37999999999999995,61.0,0.395
+neutral_agent,neutral,furniture,galería,galería,False,True,False,False,,,
+neutral_agent,neutral,intelligence,génico,génico,False,True,False,False,,,

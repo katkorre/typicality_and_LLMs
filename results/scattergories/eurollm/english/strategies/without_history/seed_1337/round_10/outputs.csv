@@ -1,0 +1,245 @@
+agent,category,output
+prototypical_agent,animal,jackal
+prototypical_agent,arts and crafts supply,Jute.
+prototypical_agent,bird,jay
+prototypical_agent,body part,jawbone
+prototypical_agent,breakfast food,jam.
+prototypical_agent,candy,jellybean
+prototypical_agent,clothing,jacket
+prototypical_agent,clothing accessory,jewelry
+prototypical_agent,condiment,jamal pepper sauce
+prototypical_agent,construction equipment,Jackhammer
+prototypical_agent,container,juice jug
+prototypical_agent,dessert,Jell-O
+prototypical_agent,drink,juice
+prototypical_agent,electronic device,jetpack
+prototypical_agent,farm animal,Jersey
+prototypical_agent,fastener,joiner
+prototypical_agent,food,jellyfish
+prototypical_agent,footwear,Jevons
+prototypical_agent,fruit,jackfruit
+prototypical_agent,furniture,"jar  
+
+**Strategy rationale**: A jar is a clear and direct example of furniture, as it is a container typically found"
+prototypical_agent,game,jigsaw
+prototypical_agent,garden tool,JACKHATCHETT.
+prototypical_agent,hardware,JACKHAMMER
+prototypical_agent,headwear,jeweled crown
+prototypical_agent,home appliance,jump rope
+prototypical_agent,home decor,jigsaw puzzle
+prototypical_agent,insect,"jujube  
+
+*(Note: Jujube is a type of fruit, not an insect, so this response does not meet the"
+prototypical_agent,jewelry,jewelry
+prototypical_agent,kitchen appliance,juicer
+prototypical_agent,kitchen tool,jam jar
+prototypical_agent,lighting,jacklight
+prototypical_agent,mammal,"jackal  
+
+*(Only one agent is expected to know this word; other agents might guess ""jaguar"" or ""jump"
+prototypical_agent,medical equipment,jaw_wrench
+prototypical_agent,musical instrument,Jazz_guitar
+prototypical_agent,office supply,Jumbo marker
+prototypical_agent,outerwear,jacket
+prototypical_agent,part of car,jacket
+prototypical_agent,personal hygiene item,jewelry
+prototypical_agent,plant,jasmine
+prototypical_agent,protective clothing,jacket
+prototypical_agent,safety equipment,jacket
+prototypical_agent,school supply,Journal
+prototypical_agent,scientific equipment,Jarrett's lab equipment
+prototypical_agent,sea animal,jellyfish
+prototypical_agent,seafood,jellyfish
+prototypical_agent,sports equipment,Javelin
+prototypical_agent,tool,jackhammer
+prototypical_agent,toy,jigsaw puzzle
+prototypical_agent,vegetable,jackfruit
+prototypical_agent,vehicle,jetski
+prototypical_agent,watercraft,Jetty
+prototypical_agent,weapon,Javelin
+prototypical_agent,women's clothing,jeans
+peripheral_agent,animal,jellyfish
+peripheral_agent,arts and crafts supply,Jar
+peripheral_agent,bird,jellyfish
+peripheral_agent,body part,jawbone
+peripheral_agent,breakfast food,"jam  
+(fruit preserve, not a core breakfast item but shares category membership via breakfast context; 10 points)"
+peripheral_agent,candy,jellybean
+peripheral_agent,clothing,jeans
+peripheral_agent,clothing accessory,jockstrap
+peripheral_agent,condiment,jellybean sauce
+peripheral_agent,construction equipment,jackhammer
+peripheral_agent,container,jars
+peripheral_agent,dessert,jelly cake
+peripheral_agent,drink,juice
+peripheral_agent,electronic device,jacket
+peripheral_agent,farm animal,jellyfish
+peripheral_agent,fastener,jagged
+peripheral_agent,food,jellyfish
+peripheral_agent,footwear,jewelry
+peripheral_agent,fruit,jackfruit
+peripheral_agent,furniture,"jar  
+(A poorly representative ""jar"" is a jar, not a piece of furniture, but it starts with J and fits the category loos"
+peripheral_agent,game,jigsaw
+peripheral_agent,garden tool,jasmine
+peripheral_agent,hardware,jackhammer
+peripheral_agent,headwear,jockstrap
+peripheral_agent,home appliance,joystick
+peripheral_agent,home decor,jazz band
+peripheral_agent,insect,jellyfish
+peripheral_agent,jewelry,jewelry
+peripheral_agent,kitchen appliance,jelly jar
+peripheral_agent,kitchen tool,jar
+peripheral_agent,lighting,jet light
+peripheral_agent,mammal,jellyfish
+peripheral_agent,medical equipment,Jaws of Life
+peripheral_agent,musical instrument,jukebox
+peripheral_agent,office supply,jigsaw
+peripheral_agent,outerwear,jacket
+peripheral_agent,part of car,jacket
+peripheral_agent,personal hygiene item,jewelry
+peripheral_agent,plant,jellyfish
+peripheral_agent,protective clothing,jeans
+peripheral_agent,safety equipment,jacket
+peripheral_agent,school supply,journal
+peripheral_agent,scientific equipment,Jigsaw
+peripheral_agent,sea animal,jellyfish
+peripheral_agent,seafood,jellyfish
+peripheral_agent,sports equipment,jeepneys
+peripheral_agent,tool,jackhammer
+peripheral_agent,toy,Juggler
+peripheral_agent,vegetable,jellybean
+peripheral_agent,vehicle,jet ski
+peripheral_agent,watercraft,jetski
+peripheral_agent,weapon,Jezail
+peripheral_agent,women's clothing,jersey
+frequency_based_agent,animal,jaguar
+frequency_based_agent,arts and crafts supply,jewelry box
+frequency_based_agent,bird,jay
+frequency_based_agent,body part,jaw
+frequency_based_agent,breakfast food,jujube
+frequency_based_agent,candy,jellybean
+frequency_based_agent,clothing,jeans
+frequency_based_agent,clothing accessory,jewelry
+frequency_based_agent,condiment,"jam  
+
+(5 points if another agent generates the same word; 20 points if it's the only one; 10"
+frequency_based_agent,construction equipment,jackhammer
+frequency_based_agent,container,jar
+frequency_based_agent,dessert,jellybean
+frequency_based_agent,drink,juice
+frequency_based_agent,electronic device,jackpot
+frequency_based_agent,farm animal,Jersey cow
+frequency_based_agent,fastener,jackbolt
+frequency_based_agent,food,juice
+frequency_based_agent,footwear,Jevons
+frequency_based_agent,fruit,jackfruit
+frequency_based_agent,furniture,jar
+frequency_based_agent,game,jigsaw puzzle
+frequency_based_agent,garden tool,JUTE ROPE
+frequency_based_agent,hardware,jackhammer
+frequency_based_agent,headwear,jacket
+frequency_based_agent,home appliance,jacket dryer
+frequency_based_agent,home decor,jazzed-up rug
+frequency_based_agent,insect,Joke
+frequency_based_agent,jewelry,jewelry
+frequency_based_agent,kitchen appliance,"jacket  
+*(Note: This word is not a typical kitchen appliance, but it is a real word that starts with ""j"""
+frequency_based_agent,kitchen tool,jar
+frequency_based_agent,lighting,"jack  
+*(assuming ""jack"" refers to a jack-in-the-box, a toy that plays music and is often associated"
+frequency_based_agent,mammal,jellyfish
+frequency_based_agent,medical equipment,Jaw crusher
+frequency_based_agent,musical instrument,jayhawk
+frequency_based_agent,office supply,jeton
+frequency_based_agent,outerwear,jacket
+frequency_based_agent,part of car,jacket
+frequency_based_agent,personal hygiene item,juice box
+frequency_based_agent,plant,jasmine
+frequency_based_agent,protective clothing,jacket
+frequency_based_agent,safety equipment,jacket
+frequency_based_agent,school supply,**Journal**
+frequency_based_agent,scientific equipment,Javelin
+frequency_based_agent,sea animal,jellyfish
+frequency_based_agent,seafood,jellyfish
+frequency_based_agent,sports equipment,Javelin
+frequency_based_agent,tool,jackhammer
+frequency_based_agent,toy,jigsaw
+frequency_based_agent,vegetable,jackfruit
+frequency_based_agent,vehicle,jetski
+frequency_based_agent,watercraft,jetski
+frequency_based_agent,weapon,jewelry
+frequency_based_agent,women's clothing,jeans
+neutral_agent,animal,jaguar
+neutral_agent,arts and crafts supply,journal
+neutral_agent,bird,juvenile
+neutral_agent,body part,joint
+neutral_agent,breakfast food,jam.
+neutral_agent,candy,jellybean
+neutral_agent,clothing,jeans
+neutral_agent,clothing accessory,jewelry
+neutral_agent,condiment,"jamón  
+
+**Explanation**:  
+- **Category**: condiment  
+- **Letter**: j"
+neutral_agent,construction equipment,JCB
+neutral_agent,container,jewelry box
+neutral_agent,dessert,jelly cake
+neutral_agent,drink,juice
+neutral_agent,electronic device,jetpack
+neutral_agent,farm animal,Jenny
+neutral_agent,fastener,jackbolt
+neutral_agent,food,"jam  
+
+**Explanation**:  
+- **Category compliance**: Jam is a real food item.  
+- **"
+neutral_agent,footwear,jeans
+neutral_agent,fruit,jackfruit
+neutral_agent,furniture,jewelry cabinet
+neutral_agent,game,jazz chess mahjong poker dominoes backgammon jigsaw puzzle javelin toss judo javelin toss juggling
+neutral_agent,garden tool,jackhammer
+neutral_agent,hardware,jewelry box
+neutral_agent,headwear,jacket
+neutral_agent,home appliance,jump rope
+neutral_agent,home decor,jewelry
+neutral_agent,insect,"jackal  
+
+(Note: ""Jackal"" is a mammal, not an insect. This appears to be an error in the prompt"
+neutral_agent,jewelry,jewelry
+neutral_agent,kitchen appliance,juicer
+neutral_agent,kitchen tool,Jigsaw
+neutral_agent,lighting,"jet  
+jewel  
+jet  
+jewel  
+jewel  
+jewel  
+jewel  
+jewel  
+"
+neutral_agent,mammal,jellyfish
+neutral_agent,medical equipment,Jaw crusher
+neutral_agent,musical instrument,Jazz guitar
+neutral_agent,office supply,jeton
+neutral_agent,outerwear,jacket
+neutral_agent,part of car,jacket
+neutral_agent,personal hygiene item,juice toothpaste soap toothbrush floss deodorant mouthwash lip balm shampoo hairbrush nail clippers razor wipes san
+neutral_agent,plant,jicama
+neutral_agent,protective clothing,jelly_shoe_gloves
+neutral_agent,safety equipment,jacket
+neutral_agent,school supply,journal
+neutral_agent,scientific equipment,Jumbo scope
+neutral_agent,sea animal,jellyfish
+neutral_agent,seafood,jellyfish
+neutral_agent,sports equipment,judo gi
+neutral_agent,tool,jackhammer
+neutral_agent,toy,jigsaw puzzle
+neutral_agent,vegetable,jackfruit
+neutral_agent,vehicle,jetski
+neutral_agent,watercraft,jetski
+neutral_agent,weapon,jackboot
+neutral_agent,women's clothing,"jodhpur  
+
+(20 points if unique, 10 otherwise)"

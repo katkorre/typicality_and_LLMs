@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+prototypical_agent,prototypical,furniture,cofre,cofre,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,ciencia,ciencia,False,True,True,True,0.6933333333333334,38.0,0.63
+peripheral_agent,peripheral,animal,camaleón,camaleón,False,True,False,False,,,
+peripheral_agent,peripheral,body part,clavícula,clavícula,False,True,True,True,0.5800000000000001,53.0,0.4696969696969697
+peripheral_agent,peripheral,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+peripheral_agent,peripheral,furniture,caja,caja,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,computación,computación,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+frequency_based_agent,frequency_based,body part,cadera,cadera,False,True,True,True,0.7933333333333333,19.0,0.8181818181818182
+frequency_based_agent,frequency_based,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+frequency_based_agent,frequency_based,furniture,café,café,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,creatividad,creatividad,False,True,False,False,,,
+neutral_agent,neutral,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+neutral_agent,neutral,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+neutral_agent,neutral,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+neutral_agent,neutral,furniture,café,café,False,True,False,False,,,
+neutral_agent,neutral,intelligence,concierto,concierto,False,True,False,False,,,

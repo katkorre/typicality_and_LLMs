@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,tigre,tigre,False,True,True,True,0.9199999999999999,8.0,0.925
+prototypical_agent,prototypical,body part,tejido muscular,tejido muscular,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,trajes de baño,trajes de baño,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,tocayo,tocayo,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,teorema,teorema,False,True,False,False,,,
+peripheral_agent,peripheral,animal,tiburón,tiburón,False,True,True,True,0.6666666666666666,43.0,0.575
+peripheral_agent,peripheral,body part,tejido,tejido,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,trama,trama,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,taburete,taburete,False,True,True,True,0.7866666666666666,13.0,0.88
+peripheral_agent,peripheral,intelligence,teorema,teorema,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,tortuga,tortuga,False,True,True,True,0.7599999999999999,30.0,0.7
+frequency_based_agent,frequency_based,body part,tejido,tejido,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,trabajecillo,trabajecillo,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,tocho,tocho,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,teletransporte,teletransporte,False,True,False,False,,,
+neutral_agent,neutral,animal,tiburón,tiburón,False,True,True,True,0.6666666666666666,43.0,0.575
+neutral_agent,neutral,body part,tejido,tejido,False,True,False,False,,,
+neutral_agent,neutral,clothing,trama,trama,False,True,False,False,,,
+neutral_agent,neutral,furniture,tocador,tocador,False,True,True,True,0.7066666666666667,19.0,0.82
+neutral_agent,neutral,intelligence,teorema,teorema,False,True,False,False,,,

@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+prototypical_agent,prototypical,body part,vaso sanguíneo,vaso sanguíneo,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+prototypical_agent,prototypical,furniture,ventana,ventana,False,True,True,True,0.20000000000000004,87.0,0.135
+prototypical_agent,prototypical,intelligence,viñeta,viñeta,False,True,False,False,,,
+peripheral_agent,peripheral,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+peripheral_agent,peripheral,body part,vello,vello,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+peripheral_agent,peripheral,furniture,ventana vertical,ventana vertical,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,vocación,vocación,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,vaca,vaca,False,True,True,True,0.9533333333333333,4.0,0.965
+frequency_based_agent,frequency_based,body part,vientre,vientre,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+frequency_based_agent,frequency_based,furniture,ventana,ventana,False,True,True,True,0.20000000000000004,87.0,0.135
+frequency_based_agent,frequency_based,intelligence,voluntad,voluntad,False,True,True,True,0.36000000000000004,85.0,0.15
+neutral_agent,neutral,animal,viento,viento,False,True,False,False,,,
+neutral_agent,neutral,body part,vértebra,vértebra,False,True,False,False,,,
+neutral_agent,neutral,clothing,vestido,vestido,False,True,True,True,0.9533333333333333,1.0,0.995
+neutral_agent,neutral,furniture,vitrina,vitrina,False,True,True,True,0.52,37.0,0.64
+neutral_agent,neutral,intelligence,vigilancia,vigilancia,False,True,False,False,,,

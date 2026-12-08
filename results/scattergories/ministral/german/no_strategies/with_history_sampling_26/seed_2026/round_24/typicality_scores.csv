@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,gänsegeier,gänsegeier,False,True,False,False,,,
+agent_0,,bird,gabelmeise,gabelmeise,False,True,False,False,,,
+agent_0,,clothing,gamasche,gamasche,False,True,False,False,,,
+agent_0,,fruit,guave,guave,False,True,False,False,,,
+agent_0,,furniture,gobelin,gobelin,False,True,False,False,,,
+agent_0,,musical instrument,glockenspiel,glockenspiel,False,True,False,False,,,
+agent_0,,profession,gärtnermeister,gärtnermeister,False,True,False,False,,,
+agent_0,,sport,geländetourenradsport,geländetourenradsport,False,True,False,False,,,
+agent_0,,tool,gabel,gabel,False,True,False,False,,,
+agent_0,,vegetable,gartenbohne,gartenbohne,False,True,False,False,,,
+agent_0,,vehicle,gelenkwagen,gelenkwagen,False,True,False,False,,,
+agent_1,,animal,gnu,gnu,False,True,False,False,,,
+agent_1,,bird,gänsegeier,gänsegeier,False,True,False,False,,,
+agent_1,,clothing,gamasche,gamasche,False,True,False,False,,,
+agent_1,,fruit,goji,goji,False,True,False,False,,,
+agent_1,,furniture,garniturtisch,garniturtisch,False,True,False,False,,,
+agent_1,,musical instrument,glockenspiel,glockenspiel,False,True,False,False,,,
+agent_1,,profession,gynäkologe,gynäkologe,False,True,True,True,0.75,49.0,0.7409326424870466
+agent_1,,sport,gymnastik,gymnastik,False,True,True,True,0.7333333333333334,30.0,0.6989795918367347
+agent_1,,tool,gabelschlüssel,gabelschlüssel,False,True,False,False,,,
+agent_1,,vegetable,garnelle,garnelle,False,True,False,False,,,
+agent_1,,vehicle,gondel,gondel,False,True,False,False,,,
+agent_2,,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+agent_2,,bird,goldfisch,goldfisch,False,True,False,False,,,
+agent_2,,clothing,gamasche,gamasche,False,True,False,False,,,
+agent_2,,fruit,goji,goji,False,True,False,False,,,
+agent_2,,furniture,gitterbett,gitterbett,False,True,False,False,,,
+agent_2,,musical instrument,glockenspiel,glockenspiel,False,True,False,False,,,
+agent_2,,profession,gynäkologe,gynäkologe,False,True,True,True,0.75,49.0,0.7409326424870466
+agent_2,,sport,geländefahren,geländefahren,False,True,False,False,,,
+agent_2,,tool,gabelschlüssel,gabelschlüssel,False,True,False,False,,,
+agent_2,,vegetable,grünkohl,grünkohl,False,True,True,True,0.8416666666666667,16.0,0.7058823529411765
+agent_2,,vehicle,gabelzug,gabelzug,False,True,False,False,,,
+agent_3,,animal,gans,gans,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+agent_3,,bird,greifvogel,greifvogel,False,True,False,False,,,
+agent_3,,clothing,gamasche,gamasche,False,True,False,False,,,
+agent_3,,fruit,galgenbeere,galgenbeere,False,True,False,False,,,
+agent_3,,furniture,gästebett,gästebett,False,True,False,False,,,
+agent_3,,musical instrument,glockenspiel,glockenspiel,False,True,False,False,,,
+agent_3,,profession,geologe,geologe,False,True,True,True,0.6083333333333333,124.0,0.3549222797927461
+agent_3,,sport,gewichtheben,gewichtheben,False,True,True,True,0.65,43.0,0.5714285714285714
+agent_3,,tool,gießkanne,gießkanne,False,True,False,False,,,
+agent_3,,vegetable,garnelenbohne,garnelenbohne,False,True,False,False,,,
+agent_3,,vehicle,gabelzug,gabelzug,False,True,False,False,,,

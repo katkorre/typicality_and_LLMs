@@ -9,16 +9,16 @@ prototypical_agent,clothing,Coat
 prototypical_agent,clothing accessory,Choker
 prototypical_agent,condiment,Cumin
 prototypical_agent,construction equipment,Caterpillar
-prototypical_agent,container,Crates
+prototypical_agent,container,crate
 prototypical_agent,dessert,Cake
 prototypical_agent,drink,Coca-Cola
 prototypical_agent,electronic device,Computer
 prototypical_agent,farm animal,Cow
-prototypical_agent,fastener,Chain
+prototypical_agent,fastener,clip
 prototypical_agent,food,Cereal
 prototypical_agent,footwear,Converse
 prototypical_agent,fruit,Cherry
-prototypical_agent,furniture,Couch
+prototypical_agent,furniture,chair
 prototypical_agent,game,Chess.
 prototypical_agent,garden tool,Cultivator
 prototypical_agent,hardware,Circuit
@@ -35,26 +35,26 @@ prototypical_agent,medical equipment,CAT SCAN
 prototypical_agent,musical instrument,Cello
 prototypical_agent,office supply,Calculator
 prototypical_agent,outerwear,Coat
-prototypical_agent,part of car,Console
+prototypical_agent,part of car,Coupe
 prototypical_agent,personal hygiene item,Shampoo
 prototypical_agent,plant,Cactus
-prototypical_agent,protective clothing,Coveralls
+prototypical_agent,protective clothing,Hard hat
 prototypical_agent,safety equipment,Hard hat
 prototypical_agent,school supply,Crayon
 prototypical_agent,scientific equipment,Centrifuge
-prototypical_agent,sea animal,Cod
+prototypical_agent,sea animal,clownfish
 prototypical_agent,seafood,Crab
 prototypical_agent,sports equipment,Cleats
-prototypical_agent,tool,Chain saw
+prototypical_agent,tool,chain
 prototypical_agent,toy,Crayon
 prototypical_agent,vegetable,Carrot
 prototypical_agent,vehicle,Car
 prototypical_agent,watercraft,Cruiser
 prototypical_agent,weapon,Cannon
 prototypical_agent,women's clothing,Couture
-peripheral_agent,animal,Cheetah
+peripheral_agent,animal,coral
 peripheral_agent,arts and crafts supply,Canvas
-peripheral_agent,bird,Cuckoo
+peripheral_agent,bird,Casuarius
 peripheral_agent,body part,Cranium
 peripheral_agent,breakfast food,Cereal
 peripheral_agent,candy,Cloudberry.
@@ -62,37 +62,33 @@ peripheral_agent,clothing,Cone
 peripheral_agent,clothing accessory,Chalk
 peripheral_agent,condiment,Chutney
 peripheral_agent,construction equipment,Calculator
-peripheral_agent,container,Coin purse
+peripheral_agent,container,crate
 peripheral_agent,dessert,Custard
-peripheral_agent,drink,Clam Juice
+peripheral_agent,drink,Clam juice
 peripheral_agent,electronic device,Calculator
 peripheral_agent,farm animal,Catfish
-peripheral_agent,fastener,Cork.
+peripheral_agent,fastener,C-clamp
 peripheral_agent,food,Caviar
 peripheral_agent,footwear,Chaps
 peripheral_agent,fruit,Coconut
-peripheral_agent,furniture,Couch
-peripheral_agent,game,Controller
+peripheral_agent,furniture,chandelier
+peripheral_agent,game,controller
 peripheral_agent,garden tool,Cultivator
 peripheral_agent,hardware,Clock
 peripheral_agent,headwear,Casquette
 peripheral_agent,home appliance,Clarifier
 peripheral_agent,home decor,Couch
 peripheral_agent,insect,Caddisfly
-peripheral_agent,jewelry,"Comb
-
-or 
-
-Chain"
+peripheral_agent,jewelry,Chain.
 peripheral_agent,kitchen appliance,"Cart
 
-( I still have 9130 points )"
+( I still have 9255 points )"
 peripheral_agent,kitchen tool,Colander
 peripheral_agent,lighting,Cathode
 peripheral_agent,mammal,Cetacean
 peripheral_agent,medical equipment,Calendar
 peripheral_agent,musical instrument,Castanets
-peripheral_agent,office supply,Cemetery
+peripheral_agent,office supply,Calculator
 peripheral_agent,outerwear,Cloak
 peripheral_agent,part of car,Club
 peripheral_agent,personal hygiene item,Comb.
@@ -100,10 +96,10 @@ peripheral_agent,plant,Coral
 peripheral_agent,protective clothing,Canteen
 peripheral_agent,safety equipment,Crampon
 peripheral_agent,school supply,Calendar
-peripheral_agent,scientific equipment,Calculator
+peripheral_agent,scientific equipment,Clinometer
 peripheral_agent,sea animal,Crab
 peripheral_agent,seafood,Calamari
-peripheral_agent,sports equipment,Coach's whistle
+peripheral_agent,sports equipment,Coach
 peripheral_agent,tool,Chain saw
 peripheral_agent,toy,Computer
 peripheral_agent,vegetable,Cardoon
@@ -111,38 +107,38 @@ peripheral_agent,vehicle,Chariot
 peripheral_agent,watercraft,Canoes
 peripheral_agent,weapon,Cane
 peripheral_agent,women's clothing,Crinoline
-frequency_based_agent,animal,Cat
-frequency_based_agent,arts and crafts supply,Cardboard
+frequency_based_agent,animal,cat
+frequency_based_agent,arts and crafts supply,cardboard
 frequency_based_agent,bird,Crow
-frequency_based_agent,body part,Collarbone
+frequency_based_agent,body part,chest
 frequency_based_agent,breakfast food,Cereal
 frequency_based_agent,candy,Caramello
-frequency_based_agent,clothing,Casual
+frequency_based_agent,clothing,coat
 frequency_based_agent,clothing accessory,Chains.
-frequency_based_agent,condiment,Cumin
-frequency_based_agent,construction equipment,Crane
-frequency_based_agent,container,Carton
+frequency_based_agent,condiment,Catsup
+frequency_based_agent,construction equipment,Caterpillar
+frequency_based_agent,container,crate
 frequency_based_agent,dessert,Cheesecake
-frequency_based_agent,drink,Coffee
+frequency_based_agent,drink,coffee
 frequency_based_agent,electronic device,Computer
 frequency_based_agent,farm animal,Cow
-frequency_based_agent,fastener,Clip.
+frequency_based_agent,fastener,clip
 frequency_based_agent,food,Cereal
-frequency_based_agent,footwear,Clogs
+frequency_based_agent,footwear,Sneakers
 frequency_based_agent,fruit,Cherry
-frequency_based_agent,furniture,Chair
-frequency_based_agent,game,Card
+frequency_based_agent,furniture,chair
+frequency_based_agent,game,console
 frequency_based_agent,garden tool,Cultivator
 frequency_based_agent,hardware,Computer
-frequency_based_agent,headwear,Cap
-frequency_based_agent,home appliance,Chest freezer
+frequency_based_agent,headwear,Cap.
+frequency_based_agent,home appliance,Cleaner
 frequency_based_agent,home decor,Curtain
 frequency_based_agent,insect,Cockroach
 frequency_based_agent,jewelry,Chain.
 frequency_based_agent,kitchen appliance,Coffee maker
-frequency_based_agent,kitchen tool,Can opener
+frequency_based_agent,kitchen tool,Canister
 frequency_based_agent,lighting,Candle
-frequency_based_agent,mammal,Cat
+frequency_based_agent,mammal,cat
 frequency_based_agent,medical equipment,Catheter
 frequency_based_agent,musical instrument,Cello
 frequency_based_agent,office supply,Calculator
@@ -156,13 +152,13 @@ frequency_based_agent,protective clothing,Coveralls
 frequency_based_agent,safety equipment,Helmet
 frequency_based_agent,school supply,Calculator
 frequency_based_agent,scientific equipment,Centrifuge
-frequency_based_agent,sea animal,Crab
-frequency_based_agent,seafood,Crab
+frequency_based_agent,sea animal,clownfish
+frequency_based_agent,seafood,crab
 frequency_based_agent,sports equipment,Cricket Bat
-frequency_based_agent,tool,Chain
+frequency_based_agent,tool,chainsaw
 frequency_based_agent,toy,Crayon
 frequency_based_agent,vegetable,Carrot
-frequency_based_agent,vehicle,Car
+frequency_based_agent,vehicle,car
 frequency_based_agent,watercraft,Canoe
 frequency_based_agent,weapon,Claymore
 frequency_based_agent,women's clothing,Coat
@@ -171,21 +167,21 @@ neutral_agent,arts and crafts supply,Chalk
 neutral_agent,bird,Crow
 neutral_agent,body part,Collarbone
 neutral_agent,breakfast food,Cereal
-neutral_agent,candy,Caramello
+neutral_agent,candy,caramels
 neutral_agent,clothing,Cardigan
-neutral_agent,clothing accessory,Cufflink
-neutral_agent,condiment,Cumin
+neutral_agent,clothing accessory,Cufflinks
+neutral_agent,condiment,Cayenne
 neutral_agent,construction equipment,Caterpillar
-neutral_agent,container,Crate
+neutral_agent,container,crate
 neutral_agent,dessert,Cheesecake
 neutral_agent,drink,Coffee
 neutral_agent,electronic device,Calculator
-neutral_agent,farm animal,Cow
-neutral_agent,fastener,Clip
-neutral_agent,food,Caviar
-neutral_agent,footwear,Clog
-neutral_agent,fruit,Cranberry
-neutral_agent,furniture,Couch
+neutral_agent,farm animal,cow
+neutral_agent,fastener,clip
+neutral_agent,food,caviar
+neutral_agent,footwear,Chelsea Boot
+neutral_agent,fruit,Cherry
+neutral_agent,furniture,chair
 neutral_agent,game,Chess
 neutral_agent,garden tool,Cultivator
 neutral_agent,hardware,Circuit.
@@ -197,25 +193,25 @@ neutral_agent,jewelry,Cufflink
 neutral_agent,kitchen appliance,Coffee maker
 neutral_agent,kitchen tool,Colander
 neutral_agent,lighting,Candle
-neutral_agent,mammal,Cheetah
-neutral_agent,medical equipment,Catheter
+neutral_agent,mammal,cat
+neutral_agent,medical equipment,Defibrillator
 neutral_agent,musical instrument,Cello
-neutral_agent,office supply,Crayon
+neutral_agent,office supply,Calculator
 neutral_agent,outerwear,Coat
-neutral_agent,part of car,Clutch
-neutral_agent,personal hygiene item,Conditioner
+neutral_agent,part of car,clutch
+neutral_agent,personal hygiene item,conditioner
 neutral_agent,plant,Carnation
-neutral_agent,protective clothing,Coverall
+neutral_agent,protective clothing,Coveralls
 neutral_agent,safety equipment,Helmet
-neutral_agent,school supply,Calculator
+neutral_agent,school supply,calculator
 neutral_agent,scientific equipment,Centrifuge
-neutral_agent,sea animal,Crab
+neutral_agent,sea animal,clownfish
 neutral_agent,seafood,Crab
 neutral_agent,sports equipment,Cricket bat
-neutral_agent,tool,Chain saw
+neutral_agent,tool,circular saw
 neutral_agent,toy,Castle
 neutral_agent,vegetable,Carrot
-neutral_agent,vehicle,Car
+neutral_agent,vehicle,Cruiser
 neutral_agent,watercraft,Canoe
 neutral_agent,weapon,Cannon
 neutral_agent,women's clothing,Coat

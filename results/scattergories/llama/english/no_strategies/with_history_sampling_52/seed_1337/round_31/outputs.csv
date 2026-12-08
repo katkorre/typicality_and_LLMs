@@ -1,71 +1,77 @@
 agent,category,output
 agent_0,animal,Rabbit
-agent_0,arts and crafts supply,"Ribbon is already taken, so I will choose Ruler is already taken. 
-I will choose Ruler is already taken. 
-I will choose"
+agent_0,arts and crafts supply,"Ribbonboard is already used, ruler is already used, and so is ribbon. 
+Ruler was a valid option but is already used. 
+"
 agent_0,bird,Ringneck Pheasant
-agent_0,body part,Rectum
-agent_0,breakfast food,Raspberries
-agent_0,candy,Roloos
-agent_0,clothing,Ruffled Shirt
-agent_0,clothing accessory,"Ribbon is already used, so I will try another word. 
-Ring"
+agent_0,body part,Rotator cuff
+agent_0,breakfast food,Rye toast
+agent_0,candy,Rolo
+agent_0,clothing,Ruffled shirt
+agent_0,clothing accessory,"Ribbon is already used, rucksack is also already used. I have a word that fits the category clothing accessory and starts with the letter r"
 agent_0,condiment,Rutabaga
 agent_0,construction equipment,Remote Operated Vehicle
-agent_0,container,Rain barrel
-agent_0,dessert,Rice pudding
-agent_0,drink,Rum punch
+agent_0,container,Rucksack
+agent_0,dessert,Raspberry sorbet
+agent_0,drink,rocket fuel
 agent_0,electronic device,Repeater
-agent_0,farm animal,Reindeer
+agent_0,farm animal,Ram
 agent_0,fastener,Rig
-agent_0,food,Rhubarb
-agent_0,footwear,Rugby boots
-agent_0,fruit,Rambutan
-agent_0,furniture,Refrigerator is not allowed. I need to think of a new word. Rocking is already used. I'll think of another one...
-agent_0,game,"Roulette is already used, so I will think of another one. 
-
-Robot game."
+agent_0,food,Ratatouille
+agent_0,footwear,Ridgerunner
+agent_0,fruit,Raisin
+agent_0,furniture,rowing bench
+agent_0,game,Rifts
 agent_0,garden tool,Ratchet
-agent_0,hardware,Router
-agent_0,headwear,Ranger Hat
-agent_0,home appliance,RoboVac
-agent_0,home decor,Rocker.
-agent_0,insect,Rove beetle
-agent_0,jewelry,Rattleback
-agent_0,kitchen appliance,Rice Cooker
+agent_0,hardware,"Router is already used. 
+Relay is already used. 
+Ratchet"
+agent_0,headwear,"Ribbonband is already used, so I'll think of another word. 
+
+Rugby helmet"
+agent_0,home appliance,Robo vacuum
+agent_0,home decor,Rattan
+agent_0,insect,Rhipicephalus
+agent_0,jewelry,Rutilated quartz
+agent_0,kitchen appliance,Rotisserie
 agent_0,kitchen tool,Router
-agent_0,lighting,Remote control
+agent_0,lighting,Reading
 agent_0,mammal,Raccoon dog
 agent_0,medical equipment,Rebreather
-agent_0,musical instrument,"Rhapsody has been used previously, I will give a different answer. 
-Recorder"
-agent_0,office supply,Ribbonclips
-agent_0,outerwear,Rain jacket
+agent_0,musical instrument,Rodeo drum
+agent_0,office supply,Rulerpen
+agent_0,outerwear,Parka
 agent_0,part of car,Rearview mirror
-agent_0,personal hygiene item,Razorblade
-agent_0,plant,Raspberries
-agent_0,protective clothing,Ranger helmet
-agent_0,safety equipment,Radiator
-agent_0,school supply,"Rulerpen is already used, ruler is already used too. 
-Ribbon"
-agent_0,scientific equipment,Rheoscope
-agent_0,sea animal,Rudderfish
-agent_0,seafood,Rays
+agent_0,personal hygiene item,"rubber
+
+or
+
+shaving brush"
+agent_0,plant,Rose
+agent_0,protective clothing,Radiation suit
+agent_0,safety equipment,Radiator guard
+agent_0,school supply,Ribbon
+agent_0,scientific equipment, Rheoscope
+agent_0,sea animal,Razorfish
+agent_0,seafood,Rudderfish
 agent_0,sports equipment,Rifle
-agent_0,tool,Rivet
-agent_0,toy,Razor
+agent_0,tool,router
+agent_0,toy,Remote control helicopter
 agent_0,vegetable,"Radish is already used, I need a different word.
-Another agent might use radicchio or rutabaga.
-If no one uses these words"
-agent_0,vehicle,Ranger
-agent_0,watercraft,Rigeller
-agent_0,weapon,Rapier
+Beetroot is a real example of a vegetable, starting with the letter ""r""."
+agent_0,vehicle,Recruiter was previously used so I will choose: Railroad car
+agent_0,watercraft,RIB
+agent_0,weapon,Rocket launcher
 agent_0,women's clothing,Raglan
 agent_1,animal,Rabbit
-agent_1,arts and crafts supply,Ribbon is already used so I will choose Ruler is already used so I will choose Raffia
+agent_1,arts and crafts supply,"Ribbonboard is not allowed. 
+Ruler is not allowed. 
+Ribbon is not allowed. 
+
+Rag"
 agent_1,bird,Raptor
 agent_1,body part,Ribs
-agent_1,breakfast food,Rogale
+agent_1,breakfast food,Rye bread
 agent_1,candy,Red Hots
 agent_1,clothing,Rugby shirt
 agent_1,clothing accessory,Ring.
@@ -75,194 +81,181 @@ agent_1,container,Rucksack
 agent_1,dessert,Raspberry
 agent_1,drink,Rum punch
 agent_1,electronic device,Rechargeable
-agent_1,farm animal,Robin
-agent_1,fastener,Roller
+agent_1,farm animal,ram
+agent_1,fastener,reinforced
 agent_1,food,Ramen
-agent_1,footwear,Rugby boot
-agent_1,fruit,Rambutan
-agent_1,furniture,Rocker
-agent_1,game,RetrovideoGames
-agent_1,garden tool,Rowerel
-agent_1,hardware,Repeater
+agent_1,footwear,Rugby shoes
+agent_1,fruit,Raisin
+agent_1,furniture,reclining sofa
+agent_1,game,Rogue
+agent_1,garden tool,Rower
+agent_1,hardware,"Router is already taken, I will think of another hardware that starts with R. 
+Radial arm saw"
 agent_1,headwear,Ribbonband
-agent_1,home appliance,RoboVac
+agent_1,home appliance,Robo vacuum
 agent_1,home decor,Refrigerator
 agent_1,insect,Ruby tiger moth
-agent_1,jewelry,Ring
-agent_1,kitchen appliance,Rice Cooker
-agent_1,kitchen tool,Ravioli cutter
-agent_1,lighting,Range
+agent_1,jewelry,"Ribbon is already used, so I will choose 
+Radium."
+agent_1,kitchen appliance,Slow cooker
+agent_1,kitchen tool,Rack
+agent_1,lighting,Range hood
 agent_1,mammal,Rattlesnake
-agent_1,medical equipment,Refrigerator for laboratory use
-agent_1,musical instrument,Rickenbacker
-agent_1,office supply,Rollerball
-agent_1,outerwear,Rovercoat
+agent_1,medical equipment,Rebreather
+agent_1,musical instrument,"Rhapsody is already used, so I'll choose Rhapsody's close relative, 
+Rhapsody is not it, I'll think about"
+agent_1,office supply,Rulerpen
+agent_1,outerwear,Raglan
 agent_1,part of car,Rearview mirror
-agent_1,personal hygiene item,Soap
-agent_1,plant,Raspberry
-agent_1,protective clothing,"Rig
+agent_1,personal hygiene item,"Razor is already used. I also need a new word. 
+Rinse is already used. 
+I need another word.
+I need a"
+agent_1,plant,Rue
+agent_1,protective clothing,"Respirator is already used. 
 
-or 
-
-Roadworker's vest"
-agent_1,safety equipment,Ratchet
-agent_1,school supply,Rulerpen
-agent_1,scientific equipment,Radiometer
-agent_1,sea animal,Rockfish
-agent_1,seafood,Razorback eel
-agent_1,sports equipment,"Racquetball is not valid because ""racketball"" is the same word without the ""c"". So, I have to choose another word"
+Rifleman's helmet"
+agent_1,safety equipment,Rifle harness
+agent_1,school supply,"Rulerpen case is not available, so I'll choose 
+Ruler"
+agent_1,scientific equipment,Rotavapor
+agent_1,sea animal,Rattlesnake eel
+agent_1,seafood,Rabbitfish
+agent_1,sports equipment,Resistance Band
 agent_1,tool,Router
-agent_1,toy,"Remote
-
-(Not used in previous rounds)"
-agent_1,vegetable,Romano
-agent_1,vehicle,Ranger
-agent_1,watercraft,Rigell
-agent_1,weapon,Rapiers
-agent_1,women's clothing,Rouge
+agent_1,toy,Rugby ball
+agent_1,vegetable,"Radish beet is not the same as radish, so i will choose  radish is not an option. 
+I will choose root beet is"
+agent_1,vehicle,Reliant
+agent_1,watercraft,Runabout
+agent_1,weapon,Riot gun
+agent_1,women's clothing,Rompers
 agent_2,animal,Rabbit
-agent_2,arts and crafts supply,"Ribbon is already used. 
-
-Ruler is already used.
-
-Raffia"
-agent_2,bird,"Rouen
-
-If not accepted I will change to: rail"
-agent_2,body part,Ribs
-agent_2,breakfast food,Rice Cakes
-agent_2,candy,Raisinets
-agent_2,clothing,Rugby jersey
-agent_2,clothing accessory,Ribbon
-agent_2,condiment,Red pepper
-agent_2,construction equipment,Rake
-agent_2,container,Restaurant
-agent_2,dessert,Raspberry
-agent_2,drink,Red wine
-agent_2,electronic device,Repeater
-agent_2,farm animal,Rhinoceros
-agent_2,fastener,Rubberband
-agent_2,food,Rhubarb
-agent_2,footwear,Rifle Boot
-agent_2,fruit,Rambutan
-agent_2,furniture,Refractory
-agent_2,game,"Roulette is not allowed as it has been used before, 
-Rummy."
-agent_2,garden tool,Rowerel
-agent_2,hardware,Robot
-agent_2,headwear,"Ribbonband is not allowed, but I have another option, a Ranger hat."
-agent_2,home appliance,Rotary clothes dryer
-agent_2,home decor,Roman Shades
+agent_2,arts and crafts supply,"Ribbonboard is already used, ruler is already used, so I'll choose Ruler's edge."
+agent_2,bird,Roadrunner
+agent_2,body part,rectum
+agent_2,breakfast food,Rolls
+agent_2,candy,Rolo
+agent_2,clothing,Rompers
+agent_2,clothing accessory,"Ribbon is already used, so I will choose another word. 
+Ribbon is already used so I will choose another word. 
+Ribbon is"
+agent_2,condiment,Remoulade
+agent_2,construction equipment,rebar cutter
+agent_2,container,Rucksack
+agent_2,dessert,Raisin cake
+agent_2,drink,root beer
+agent_2,electronic device,Rechargeable
+agent_2,farm animal,ram
+agent_2,fastener,Ring Shank
+agent_2,food,Risotto
+agent_2,footwear,Robes
+agent_2,fruit,rambutan
+agent_2,furniture,reclining sofa
+agent_2,game,RuneScape II
+agent_2,garden tool,Rower
+agent_2,hardware,Resistor
+agent_2,headwear,Ribbonband
+agent_2,home appliance,Robot Vacuum
+agent_2,home decor,Radiator
 agent_2,insect,Red ant
-agent_2,jewelry,"Ransom is already used, so I will try to find another word. 
-Ransom, ribbon, ring, ruby are already used.
-
-Ratt"
-agent_2,kitchen appliance,Rice Cooker
-agent_2,kitchen tool,Ravioler
-agent_2,lighting,Reflective
-agent_2,mammal,"Raccoon is already used so I will choose another word for category mammal that starts with the letter ""r"", and I will choose: R"
-agent_2,medical equipment,Refrigerator
-agent_2,musical instrument,"Rhapsody is already taken, but we can use another word starting with R. 
-
-Rhapsody was taken by another agent, another r word"
-agent_2,office supply,"Ribbon is already used, so I will think of another word. 
-Ruler is also used, so I will think of another word. 
+agent_2,jewelry,"Rugrat is not a common type of jewelry, so I will choose another word, ruby is already used, ring is also already used, so"
+agent_2,kitchen appliance,Rotisserie
+agent_2,kitchen tool,ravioli cutter
+agent_2,lighting,relay
+agent_2,mammal,"Rattlesnake is not a mammal it is a reptile, so that is not a valid answer. 
+Rat."
+agent_2,medical equipment,Remote Patient Monitoring Device
+agent_2,musical instrument,"Rhapsody has been used, Rickenbacker has been used, Ragtime piano has been used, Rhythmicon has been used. 
 "
-agent_2,outerwear,Robe
-agent_2,part of car,Rearviewmirror
-agent_2,personal hygiene item,"Razor is already used, so I'll choose: 
-Rinse
- 
-Wait, Rinse is also already used. 
-So, I"
-agent_2,plant,Raspberry
-agent_2,protective clothing,Reflective Vest
-agent_2,safety equipment,Rope
-agent_2,school supply,"Rulerpen is already used. 
-Ruler is already used.
-Rubber eraser"
-agent_2,scientific equipment,Refractometer
-agent_2,sea animal,Roughshark
-agent_2,seafood,Rabbitfish
-agent_2,sports equipment,"Racket is already used, so I will try another word. 
+agent_2,office supply,Ratchet
+agent_2,outerwear,Rochas
+agent_2,part of car,rearview mirror
+agent_2,personal hygiene item,"Razor is already used, so I'll choose 
+Rinse is already used, so I'll choose 
+Razorblade is already used,"
+agent_2,plant,Rue
+agent_2,protective clothing,Rain suit
+agent_2,safety equipment,"Respirator is already used, so I'll try to come up with another word. 
 
-Rower"
-agent_2,tool,Rivet
-agent_2,toy,Riderbike
-agent_2,vegetable,Rhubarb
-agent_2,vehicle,Rallycar
-agent_2,watercraft,Runabout
-agent_2,weapon,Rapier
-agent_2,women's clothing,Rack.
-agent_3,animal,Roadrunner
-agent_3,arts and crafts supply,"Ribbon is already used, ruler is already used, so the word is: Ruler is used, then: Ruler is used, then I"
-agent_3,bird,Ringneck Parakeet
-agent_3,body part,"Ribs are already used, so I will choose another word. 
+Rearview mirror"
+agent_2,school supply,"Ruler pencil case is already used, and we cannot use ruler and rulerpen. 
+A valid word is required. 
 
-Rugosa"
-agent_3,breakfast food,Roghan
-agent_3,candy,Rice Krispies
-agent_3,clothing,Rugby shirt
-agent_3,clothing accessory,"Ribbon (you cannot use this word as it has been used before)
- 
-Ruff."
-agent_3,condiment,Relish
-agent_3,construction equipment,Rubble Crusher
-agent_3,container,Radio
-agent_3,dessert,Raspberry
-agent_3,drink,Rum Punch
-agent_3,electronic device,Repeater
-agent_3,farm animal,rooster
-agent_3,fastener,Rig
-agent_3,food,Rhubarb
-agent_3,footwear,Rocking
-agent_3,fruit,Rambutan
-agent_3,furniture,Refrigerator is not allowed.
-agent_3,game,"Roulette is already used. 
+A valid word starting with"
+agent_2,scientific equipment,Rutherford meter
+agent_2,sea animal,Razorfish
+agent_2,seafood,Rudd.
+agent_2,sports equipment,Rebounder
+agent_2,tool,radial arm saw
+agent_2,toy,Roly-poly
+agent_2,vegetable,radish
+agent_2,vehicle,Recreational vehicle
+agent_2,watercraft,Rigging machine
+agent_2,weapon,Rays
+agent_2,women's clothing,Rompers
+agent_3,animal,roadrunner
+agent_3,arts and crafts supply,Rosin
+agent_3,bird,"Roadrunner is already used. Other options are being considered... 
+Rhea"
+agent_3,body part,retina
+agent_3,breakfast food,Rye toast
+agent_3,candy,Rolo
+agent_3,clothing,Rompers
+agent_3,clothing accessory,"Ribbon is already used, rucksack is already used. 
+Rugby scarf."
+agent_3,condiment,Red pepper sauce
+agent_3,construction equipment,Road grader
+agent_3,container,radiator
+agent_3,dessert,Rum truffle
+agent_3,drink,Rum punch
+agent_3,electronic device,Rechargeable
+agent_3,farm animal,"Rhea is already used. 
 
-Rummy"
-agent_3,garden tool,Rototiller
-agent_3,hardware,Remote
-agent_3,headwear,"Ribbonband is already taken, we need to think of another word that starts with ""r"" for headwear. 
-A word that fits is"
-agent_3,home appliance,Robot Vacuum
-agent_3,home decor,Rockingchair
-agent_3,insect,Rove beetle
-agent_3,jewelry,Rhinestone
-agent_3,kitchen appliance,Rice Cooker
-agent_3,kitchen tool,Router
-agent_3,lighting,Remote
+The word is: ram"
+agent_3,fastener,Ring Shank
+agent_3,food,Rotisserie
+agent_3,footwear,"Riding boot is already used. 
+Riding boots is already used. 
+Rockingchair is not footwear. 
+Rugby boot is already"
+agent_3,fruit,Raisin
+agent_3,furniture,Radiator
+agent_3,game,Risk
+agent_3,garden tool,Rotary cutter
+agent_3,hardware,Resistor
+agent_3,headwear,Turban
+agent_3,home appliance,Radio
+agent_3,home decor,Rocker
+agent_3,insect,Rocky mountain bee fly
+agent_3,jewelry,Rubiola is not a real example of the category. Rondelle
+agent_3,kitchen appliance,Rotisserie
+agent_3,kitchen tool,Roller
+agent_3,lighting,Reflector
 agent_3,mammal,Rattlesnake
-agent_3,medical equipment,Rhinoscope
-agent_3,musical instrument,"Rhapsody is already used, so I have to choose another word. I will choose 
-Rhapsody is already used, so I have to"
-agent_3,office supply,"Ribbon is already used, so I'll choose Ruler as it is also used so I will choose Ruler's alternative. Rubber is a common"
-agent_3,outerwear,Rochas
-agent_3,part of car,Rearview
-agent_3,personal hygiene item,Razorblade
-agent_3,plant,Raspberry
-agent_3,protective clothing,"Rider
-
-Is anyone else saying this?"
-agent_3,safety equipment,"Respirator is already used, so I'll think of another one. 
-
- Rescue Vest"
-agent_3,school supply,"Rulerpen is already used, so I will choose another word. 
-Ruler is also already used, so I will choose another word. 
-"
-agent_3,scientific equipment,Rotameter
-agent_3,sea animal,Rudd
+agent_3,medical equipment,Refrigerator
+agent_3,musical instrument,Recorder
+agent_3,office supply,rechargeable battery
+agent_3,outerwear,Riding jacket
+agent_3,part of car,Rearview mirror
+agent_3,personal hygiene item,Rinser
+agent_3,plant,Rye
+agent_3,protective clothing,Radiation suit
+agent_3,safety equipment,Rearview mirror
+agent_3,school supply,Ruler
+agent_3,scientific equipment,Radiometer
+agent_3,sea animal,Rudderfish
 agent_3,seafood,Rock lobster
-agent_3,sports equipment,Running shoes
-agent_3,tool,Rig
-agent_3,toy,Rugbyball
-agent_3,vegetable,Romaine
-agent_3,vehicle,"Recreational vehicle does not count due to word already being used. 
+agent_3,sports equipment,Roller skate
+agent_3,tool,reciprocating saw
+agent_3,toy,"Remote control robot isn't valid as it is in the list. 
 
-Ranger is not a type of vehicle.
+Robot isn't valid as it is in the list.
 
-Ranger is used in some"
+Rocking horse isn't"
+agent_3,vegetable,"radish is already used, rutabaga is already used, radicchio is already used, 
+I have to choose a different vegetable word starting"
+agent_3,vehicle,Recreational Vehicle
 agent_3,watercraft,Runabout
-agent_3,weapon,Rapier
-agent_3,women's clothing,Ruching
+agent_3,weapon,Racket
+agent_3,women's clothing,Romper

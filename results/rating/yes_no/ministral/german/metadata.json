@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "german",
+    "limit": null,
+    "setting": "yes_no",
+    "answers": {
+      "yes": [
+        "Ja"
+      ],
+      "no": [
+        "Nein"
+      ]
+    },
+    "model": "ministral",
+    "seeded": true,
+    "model_name": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForImageTextToText",
+    "tokenizer_options": {
+      "fix_mistral_regex": true
+    },
+    "chat_template_options": {},
+    "fixed_date": "2025-12-01",
+    "prompt": "Sie nehmen an einem psychologischen Experiment teil.\n\nIst „{member}“ ein prototypisches Beispiel für die Kategorie „{category}“?\nAntworten Sie NUR mit einem Wort: Ja oder Nein.",
+    "category_names": {
+      "animal": "Tier",
+      "bird": "Vogel",
+      "clothing": "Kleidung",
+      "fruit": "Obst",
+      "furniture": "Möbel",
+      "musical instrument": "Musikinstrument",
+      "profession": "Beruf",
+      "sport": "Sportart",
+      "tool": "Werkzeug",
+      "vegetable": "Gemüse",
+      "vehicle": "Fahrzeug"
+    },
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-05T12:29:54+00:00",
+      "overwrite": false
+    }
+  ]
+}

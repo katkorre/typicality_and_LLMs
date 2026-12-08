@@ -1,7 +1,7 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,krokodil,krokodil,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
 agent_0,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
-agent_0,,clothing,kappe,kappe,False,True,False,False,,,
+agent_0,,clothing,korsett,korsett,False,True,True,True,0.375,61.0,0.22077922077922077
 agent_0,,fruit,kumquat,kumquat,False,True,False,False,,,
 agent_0,,furniture,koffer,koffer,False,True,False,False,,,
 agent_0,,musical instrument,kontrabass,kontrabass,False,True,True,True,0.6916666666666668,19.0,0.55
@@ -21,25 +21,25 @@ agent_1,,sport,kajak,kajak,False,True,False,False,,,
 agent_1,,tool,klammer,klammer,False,True,False,False,,,
 agent_1,,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
 agent_1,,vehicle,kastenwagen,kastenwagen,False,True,False,False,,,
-agent_2,,animal,krokodil,krokodil,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
+agent_2,,animal,koala,koala,False,True,False,False,,,
 agent_2,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
 agent_2,,clothing,kappe,kappe,False,True,False,False,,,
-agent_2,,fruit,kaktusfeige,kaktusfeige,False,True,False,False,,,
+agent_2,,fruit,kumquat,kumquat,False,True,False,False,,,
 agent_2,,furniture,kastanie,kastanie,False,True,False,False,,,
 agent_2,,musical instrument,kontrabass,kontrabass,False,True,True,True,0.6916666666666668,19.0,0.55
 agent_2,,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
-agent_2,,sport,kanufahren,kanufahren,False,True,True,True,0.5666666666666667,60.0,0.3979591836734694
-agent_2,,tool,klammer,klammer,False,True,False,False,,,
+agent_2,,sport,kanoe,kanoe,False,True,False,False,,,
+agent_2,,tool,klinge,klinge,False,True,False,False,,,
 agent_2,,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
 agent_2,,vehicle,kastenwagen,kastenwagen,False,True,False,False,,,
 agent_3,,animal,krokodil,krokodil,False,True,True,True,0.7583333333333333,44.0,0.6009174311926605
 agent_3,,bird,kranich,kranich,False,True,True,True,0.6749999999999999,49.0,0.27941176470588236
-agent_3,,clothing,kappe,kappe,False,True,False,False,,,
-agent_3,,fruit,kumquat,kumquat,False,True,False,False,,,
+agent_3,,clothing,kittel,kittel,False,True,False,False,,,
+agent_3,,fruit,kaktusfeige,kaktusfeige,False,True,False,False,,,
 agent_3,,furniture,koffer,koffer,False,True,False,False,,,
 agent_3,,musical instrument,kontrabass,kontrabass,False,True,True,True,0.6916666666666668,19.0,0.55
-agent_3,,profession,kaufmann,kaufmann,False,True,True,True,0.6666666666666666,94.0,0.5103626943005182
+agent_3,,profession,konditor,konditor,False,True,True,True,0.75,49.0,0.7409326424870466
 agent_3,,sport,kanufahren,kanufahren,False,True,True,True,0.5666666666666667,60.0,0.3979591836734694
-agent_3,,tool,klinge,klinge,False,True,False,False,,,
+agent_3,,tool,klammer,klammer,False,True,False,False,,,
 agent_3,,vegetable,kürbis,kürbis,False,True,True,True,0.7105263157894738,33.0,0.3627450980392157
 agent_3,,vehicle,kastenwagen,kastenwagen,False,True,False,False,,,

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+prototypical_agent,prototypical,bird,wasserfeder,wasserfeder,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,waldpilgerin,waldpilgerin,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+prototypical_agent,prototypical,furniture,werkbank,werkbank,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,walzerklavier,walzerklavier,False,True,False,False,,,
+prototypical_agent,prototypical,profession,weiblicher arzt,weiblicher arzt,False,True,False,False,,,
+prototypical_agent,prototypical,sport,weite,weite,False,True,False,False,,,
+prototypical_agent,prototypical,tool,waage,waage,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,weintraube,weintraube,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,wechselstrommotor,wechselstrommotor,False,True,False,False,,,
+peripheral_agent,peripheral,animal,wampier,wampier,False,True,False,False,,,
+peripheral_agent,peripheral,bird,webcam,webcam,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,western-hose,western-hose,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+peripheral_agent,peripheral,furniture,weinkühler,weinkühler,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+peripheral_agent,peripheral,profession,webentwickler,webentwickler,False,True,False,False,,,
+peripheral_agent,peripheral,sport,weitsprung,weitsprung,False,True,True,True,0.7916666666666666,20.0,0.8010204081632653
+peripheral_agent,peripheral,tool,werkbank,werkbank,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,weichkäse,weichkäse,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,wechselstromgenerator,wechselstromgenerator,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+frequency_based_agent,frequency_based,bird,woodpecker,woodpecker,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+frequency_based_agent,frequency_based,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+frequency_based_agent,frequency_based,furniture,weinkühler,weinkühler,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,waldhorn,waldhorn,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,waage,waage,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,windsurfen,windsurfen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,waschmaschine,waschmaschine,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,spargel,spargel,False,False,True,False,,,
+frequency_based_agent,frequency_based,vehicle,wagen,wagen,False,True,False,False,,,
+neutral_agent,neutral,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+neutral_agent,neutral,bird,weide,weide,False,True,False,False,,,
+neutral_agent,neutral,clothing,waschmaschine,waschmaschine,False,True,False,False,,,
+neutral_agent,neutral,fruit,weintraube,weintraube,False,True,True,True,0.9666666666666667,3.0,0.9404761904761905
+neutral_agent,neutral,furniture,waschbecken,waschbecken,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,walze,walze,False,True,False,False,,,
+neutral_agent,neutral,profession,webentwickler,webentwickler,False,True,False,False,,,
+neutral_agent,neutral,sport,wasserspringen,wasserspringen,False,True,True,True,0.4215686274509804,76.0,0.23469387755102042
+neutral_agent,neutral,tool,waschbecken,waschbecken,False,True,False,False,,,
+neutral_agent,neutral,vegetable,wasabi,wasabi,False,True,False,False,,,
+neutral_agent,neutral,vehicle,wechselstromgenerator,wechselstromgenerator,False,True,False,False,,,

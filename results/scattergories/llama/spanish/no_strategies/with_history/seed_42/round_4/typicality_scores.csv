@@ -1,21 +1,21 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 agent_0,,animal,ibex,ibex,False,True,False,False,,,
 agent_0,,body part,ictéris,ictéris,False,True,False,False,,,
-agent_0,,clothing,izada,izada,False,True,False,False,,,
+agent_0,,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
 agent_0,,furniture,izquierda,izquierda,False,True,False,False,,,
-agent_0,,intelligence,intelectual,intelectual,False,True,False,False,,,
+agent_0,,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
 agent_1,,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
-agent_1,,body part,izquierda,izquierda,False,True,False,False,,,
-agent_1,,clothing,ilustrado,ilustrado,False,True,False,False,,,
-agent_1,,furniture,isla,isla,False,True,False,False,,,
-agent_1,,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
-agent_2,,animal,igualar,igualar,False,True,False,False,,,
-agent_2,,body part,ictéris,ictéris,False,True,False,False,,,
+agent_1,,body part,índice,índice,False,True,False,False,,,
+agent_1,,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
+agent_1,,furniture,invernadero,invernadero,False,True,False,False,,,
+agent_1,,intelligence,intelecto,intelecto,False,True,False,False,,,
+agent_2,,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
+agent_2,,body part,ictocele,ictocele,False,True,False,False,,,
 agent_2,,clothing,impermeable,impermeable,False,True,True,True,0.4466666666666667,49.0,0.52
-agent_2,,furniture,invernadero,invernadero,False,True,False,False,,,
-agent_2,,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
+agent_2,,furniture,idioma,idioma,False,True,False,False,,,
+agent_2,,intelligence,ingenio,ingenio,False,True,False,False,,,
 agent_3,,animal,iguana,iguana,False,True,True,True,0.45333333333333337,80.0,0.21
-agent_3,,body part,ictus,ictus,False,True,False,False,,,
-agent_3,,clothing,invernada,invernada,False,True,False,False,,,
+agent_3,,body part,hueso,hueso,False,False,True,False,,,
+agent_3,,clothing,invernal,invernal,False,True,False,False,,,
 agent_3,,furniture,invernadero,invernadero,False,True,False,False,,,
-agent_3,,intelligence,inteligencia artificial,inteligencia artificial,False,True,False,False,,,
+agent_3,,intelligence,intelecto,intelecto,False,True,False,False,,,

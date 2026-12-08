@@ -2,7 +2,7 @@ agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_c
 prototypical_agent,prototypical,animal,rabbit,rabbit,False,True,True,True,0.8070097604259094,17.0,0.9096045197740112
 prototypical_agent,prototypical,arts and crafts supply,ribbon,ribbon,False,True,True,True,0.6071428571428571,13.0,0.7272727272727273
 prototypical_agent,prototypical,bird,robin,robin,False,True,False,False,,,
-prototypical_agent,prototypical,body part,ribs,ribs,False,True,False,False,,,
+prototypical_agent,prototypical,body part,rib,rib,False,True,False,False,,,
 prototypical_agent,prototypical,breakfast food,raspberries,raspberries,False,True,False,False,,,
 prototypical_agent,prototypical,candy,rock candy,rock candy,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,robe,robe,False,True,True,True,0.5747469719595156,42.0,0.6203703703703703
@@ -10,15 +10,15 @@ prototypical_agent,prototypical,clothing accessory,ring,ring,False,True,False,Fa
 prototypical_agent,prototypical,condiment,relish,relish,False,True,False,False,,,
 prototypical_agent,prototypical,construction equipment,roller,roller,False,True,False,False,,,
 prototypical_agent,prototypical,container,refrigerator,refrigerator,False,True,False,False,,,
-prototypical_agent,prototypical,dessert,rice pudding,rice pudding,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,raspberry,raspberry,False,True,False,False,,,
 prototypical_agent,prototypical,drink,root beer,root beer,False,True,False,False,,,
 prototypical_agent,prototypical,electronic device,radio,radio,False,True,True,True,0.7457382953181273,8.0,0.9054054054054054
 prototypical_agent,prototypical,farm animal,rooster,rooster,False,True,True,True,0.6665927240461401,4.0,0.8333333333333334
-prototypical_agent,prototypical,fastener,rivets,rivets,False,True,False,False,,,
-prototypical_agent,prototypical,food,rice,rice,False,True,True,True,0.8472827333180464,11.0,0.9661016949152542
+prototypical_agent,prototypical,fastener,rivet,rivet,False,True,False,False,,,
+prototypical_agent,prototypical,food,rice,rice,False,True,True,True,0.8472827333180464,11.0,0.9659863945578231
 prototypical_agent,prototypical,footwear,running shoes,running shoes,False,True,False,False,,,
 prototypical_agent,prototypical,fruit,raspberry,raspberry,False,True,True,True,0.5179344465058751,15.0,0.5882352941176471
-prototypical_agent,prototypical,furniture,recliner,recliner,False,True,True,True,0.738643844634628,8.0,0.8205128205128205
+prototypical_agent,prototypical,furniture,recliner,recliner,False,True,True,True,0.738643844634628,8.0,0.8157894736842105
 prototypical_agent,prototypical,game,roulette,roulette,False,True,False,False,,,
 prototypical_agent,prototypical,garden tool,rake,rake,False,True,True,True,0.748299319727891,2.0,0.9411764705882353
 prototypical_agent,prototypical,hardware,router,router,False,True,False,False,,,
@@ -29,22 +29,22 @@ prototypical_agent,prototypical,insect,roach,roach,False,True,False,False,,,
 prototypical_agent,prototypical,jewelry,ring,ring,False,True,True,True,0.834245893479343,2.0,0.9333333333333333
 prototypical_agent,prototypical,kitchen appliance,refrigerator,refrigerator,False,True,True,True,0.8455284552845528,1.0,1.0
 prototypical_agent,prototypical,kitchen tool,rolling pin,rolling pin,False,True,True,True,0.6237695078031213,9.0,0.7037037037037037
-prototypical_agent,prototypical,lighting,recessed,recessed,False,True,False,False,,,
+prototypical_agent,prototypical,lighting,radiator,radiator,False,True,False,False,,,
 prototypical_agent,prototypical,mammal,rabbit,rabbit,False,True,True,True,0.7332185886402753,13.0,0.8636363636363636
 prototypical_agent,prototypical,medical equipment,radiology,radiology,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,recorder,recorder,False,True,True,True,0.3465213358070501,24.0,0.30303030303030304
-prototypical_agent,prototypical,office supply,rubberband,rubberband,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,rubber band,rubber band,False,True,True,True,0.3707482993197279,20.0,0.24
 prototypical_agent,prototypical,outerwear,raincoat,raincoat,False,True,True,True,0.7629737609329447,3.0,0.875
 prototypical_agent,prototypical,part of car,radiator,radiator,False,True,False,False,,,
 prototypical_agent,prototypical,personal hygiene item,razor,razor,False,True,True,True,0.6483696927046679,9.0,0.7419354838709677
 prototypical_agent,prototypical,plant,rose,rose,False,True,True,True,0.8331751305173232,3.0,0.9574468085106383
 prototypical_agent,prototypical,protective clothing,raincoat,raincoat,False,True,True,True,0.5522069292833413,7.0,0.625
-prototypical_agent,prototypical,safety equipment,retainer,retainer,False,True,False,False,,,
+prototypical_agent,prototypical,safety equipment,retractor,retractor,False,True,False,False,,,
 prototypical_agent,prototypical,school supply,ruler,ruler,False,True,True,True,0.5073891625615763,12.0,0.5769230769230769
-prototypical_agent,prototypical,scientific equipment,refractometer,refractometer,False,True,False,False,,,
+prototypical_agent,prototypical,scientific equipment,radiometer,radiometer,False,True,False,False,,,
 prototypical_agent,prototypical,sea animal,ray,ray,False,True,False,False,,,
-prototypical_agent,prototypical,seafood,rockfish,rockfish,False,True,False,False,,,
-prototypical_agent,prototypical,sports equipment,racket,racket,False,True,True,True,0.673240082549874,16.0,0.765625
+prototypical_agent,prototypical,seafood,lobster,lobster,False,False,True,False,,,
+prototypical_agent,prototypical,sports equipment,racket,racket,False,True,True,True,0.673240082549874,16.0,0.7619047619047619
 prototypical_agent,prototypical,tool,wrench,wrench,False,False,True,False,,,
 prototypical_agent,prototypical,toy,robot,robot,False,True,True,True,0.5151723610792632,17.0,0.5294117647058824
 prototypical_agent,prototypical,vegetable,radish,radish,False,True,True,True,0.42857142857142855,25.0,0.42857142857142855
@@ -52,28 +52,28 @@ prototypical_agent,prototypical,vehicle,racecar,racecar,False,True,False,False,,
 prototypical_agent,prototypical,watercraft,rowboat,rowboat,False,True,False,False,,,
 prototypical_agent,prototypical,weapon,rifle,rifle,False,True,True,True,0.8895297249334515,2.0,0.9791666666666666
 prototypical_agent,prototypical,women's clothing,robe,robe,False,True,False,False,,,
-peripheral_agent,peripheral,animal,raccoon,raccoon,False,True,True,True,0.7682753101240495,22.0,0.8813559322033898
+peripheral_agent,peripheral,animal,rat,rat,False,True,True,True,0.6816326530612244,38.0,0.7909604519774012
 peripheral_agent,peripheral,arts and crafts supply,resin,resin,False,True,False,False,,,
-peripheral_agent,peripheral,bird,rhea,rhea,False,True,False,False,,,
+peripheral_agent,peripheral,bird,robin,robin,False,True,False,False,,,
 peripheral_agent,peripheral,body part,radius,radius,False,True,False,False,,,
 peripheral_agent,peripheral,breakfast food,risotto,risotto,False,True,False,False,,,
 peripheral_agent,peripheral,candy,rock candy,rock candy,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,robe,robe,False,True,True,True,0.5747469719595156,42.0,0.6203703703703703
-peripheral_agent,peripheral,clothing accessory,ribbon,ribbon,False,True,False,False,,,
+peripheral_agent,peripheral,clothing accessory,ring,ring,False,True,False,False,,,
 peripheral_agent,peripheral,condiment,relish,relish,False,True,False,False,,,
 peripheral_agent,peripheral,construction equipment,ram,ram,False,True,False,False,,,
-peripheral_agent,peripheral,container,refrigerator,refrigerator,False,True,False,False,,,
+peripheral_agent,peripheral,container,reservoir,reservoir,False,True,False,False,,,
 peripheral_agent,peripheral,dessert,rice pudding,rice pudding,False,True,False,False,,,
 peripheral_agent,peripheral,drink,root beer,root beer,False,True,False,False,,,
-peripheral_agent,peripheral,electronic device,recorder,recorder,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,radiorecorder,radiorecorder,False,True,False,False,,,
 peripheral_agent,peripheral,farm animal,rat,rat,False,True,False,False,,,
 peripheral_agent,peripheral,fastener,rivet,rivet,False,True,False,False,,,
-peripheral_agent,peripheral,food,roe,roe,False,True,False,False,,,
-peripheral_agent,peripheral,footwear,rainboots,rainboots,False,True,False,False,,,
-peripheral_agent,peripheral,fruit,rosehip,rosehip,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,roomba,roomba,False,True,False,False,,,
+peripheral_agent,peripheral,food,radish,radish,False,True,True,True,0.3742991702175375,198.0,0.3299319727891156
+peripheral_agent,peripheral,footwear,riding boots,riding boots,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,rambutan,rambutan,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,recliner,recliner,False,True,True,True,0.738643844634628,8.0,0.8157894736842105
 peripheral_agent,peripheral,game,roulette,roulette,False,True,False,False,,,
-peripheral_agent,peripheral,garden tool,rake,rake,False,True,True,True,0.748299319727891,2.0,0.9411764705882353
+peripheral_agent,peripheral,garden tool,raker,raker,False,True,False,False,,,
 peripheral_agent,peripheral,hardware,router,router,False,True,False,False,,,
 peripheral_agent,peripheral,headwear,riding hood,riding hood,False,True,False,False,,,
 peripheral_agent,peripheral,home appliance,refrigerator,refrigerator,False,True,True,True,0.8744186046511627,1.0,1.0
@@ -81,30 +81,30 @@ peripheral_agent,peripheral,home decor,rug,rug,False,True,True,True,0.8434285714
 peripheral_agent,peripheral,insect,roach,roach,False,True,False,False,,,
 peripheral_agent,peripheral,jewelry,ring,ring,False,True,True,True,0.834245893479343,2.0,0.9333333333333333
 peripheral_agent,peripheral,kitchen appliance,refrigerator,refrigerator,False,True,True,True,0.8455284552845528,1.0,1.0
-peripheral_agent,peripheral,kitchen tool,rasp,rasp,False,True,False,False,,,
-peripheral_agent,peripheral,lighting,radiator,radiator,False,True,False,False,,,
-peripheral_agent,peripheral,mammal,raccoon,raccoon,False,True,True,True,0.5945092322643343,29.0,0.6818181818181818
+peripheral_agent,peripheral,kitchen tool,reamer,reamer,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,reflector,reflector,False,True,False,False,,,
+peripheral_agent,peripheral,mammal,rat,rat,False,True,True,True,0.4621848739495798,50.0,0.4431818181818182
 peripheral_agent,peripheral,medical equipment,radiograph,radiograph,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,recorder,recorder,False,True,True,True,0.3465213358070501,24.0,0.30303030303030304
 peripheral_agent,peripheral,office supply,rubberband,rubberband,False,True,False,False,,,
 peripheral_agent,peripheral,outerwear,raincoat,raincoat,False,True,True,True,0.7629737609329447,3.0,0.875
 peripheral_agent,peripheral,part of car,radiator,radiator,False,True,False,False,,,
 peripheral_agent,peripheral,personal hygiene item,razor,razor,False,True,True,True,0.6483696927046679,9.0,0.7419354838709677
-peripheral_agent,peripheral,plant,rhubarb,rhubarb,False,True,False,False,,,
+peripheral_agent,peripheral,plant,ragweed,ragweed,False,True,False,False,,,
 peripheral_agent,peripheral,protective clothing,raincoat,raincoat,False,True,True,True,0.5522069292833413,7.0,0.625
-peripheral_agent,peripheral,safety equipment,retainer,retainer,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,retractor,retractor,False,True,False,False,,,
 peripheral_agent,peripheral,school supply,ruler,ruler,False,True,True,True,0.5073891625615763,12.0,0.5769230769230769
-peripheral_agent,peripheral,scientific equipment,ruler,ruler,False,True,True,True,0.4500323939099448,20.0,0.45714285714285713
+peripheral_agent,peripheral,scientific equipment,radiometer,radiometer,False,True,False,False,,,
 peripheral_agent,peripheral,sea animal,ray,ray,False,True,False,False,,,
 peripheral_agent,peripheral,seafood,ray,ray,False,True,False,False,,,
-peripheral_agent,peripheral,sports equipment,racket,racket,False,True,True,True,0.673240082549874,16.0,0.765625
-peripheral_agent,peripheral,tool,rasp,rasp,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,racket,racket,False,True,True,True,0.673240082549874,16.0,0.7619047619047619
+peripheral_agent,peripheral,tool,reamer,reamer,False,True,False,False,,,
 peripheral_agent,peripheral,toy,robot,robot,False,True,True,True,0.5151723610792632,17.0,0.5294117647058824
-peripheral_agent,peripheral,vegetable,radish,radish,False,True,True,True,0.42857142857142855,25.0,0.42857142857142855
-peripheral_agent,peripheral,vehicle,rover,rover,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,rutabaga,rutabaga,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,rickshaw,rickshaw,False,True,True,True,0.20891514500537053,67.0,0.05714285714285714
 peripheral_agent,peripheral,watercraft,raft,raft,False,True,True,True,0.5438696408796077,9.0,0.5789473684210527
-peripheral_agent,peripheral,weapon,rope,rope,False,True,False,False,,,
-peripheral_agent,peripheral,women's clothing,robes,robes,False,True,False,False,,,
+peripheral_agent,peripheral,weapon,rapier,rapier,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,robe,robe,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,rabbit,rabbit,False,True,True,True,0.8070097604259094,17.0,0.9096045197740112
 frequency_based_agent,frequency_based,arts and crafts supply,ribbon,ribbon,False,True,True,True,0.6071428571428571,13.0,0.7272727272727273
 frequency_based_agent,frequency_based,bird,robin,robin,False,True,False,False,,,
@@ -116,16 +116,16 @@ frequency_based_agent,frequency_based,clothing accessory,ring,ring,False,True,Fa
 frequency_based_agent,frequency_based,condiment,relish,relish,False,True,False,False,,,
 frequency_based_agent,frequency_based,construction equipment,roller,roller,False,True,False,False,,,
 frequency_based_agent,frequency_based,container,refrigerator,refrigerator,False,True,False,False,,,
-frequency_based_agent,frequency_based,dessert,rice pudding,rice pudding,False,True,False,False,,,
+frequency_based_agent,frequency_based,dessert,raspberry,raspberry,False,True,False,False,,,
 frequency_based_agent,frequency_based,drink,rootbeer,rootbeer,False,True,False,False,,,
 frequency_based_agent,frequency_based,electronic device,radio,radio,False,True,True,True,0.7457382953181273,8.0,0.9054054054054054
 frequency_based_agent,frequency_based,farm animal,rooster,rooster,False,True,True,True,0.6665927240461401,4.0,0.8333333333333334
-frequency_based_agent,frequency_based,fastener,rivets,rivets,False,True,False,False,,,
-frequency_based_agent,frequency_based,food,rice,rice,False,True,True,True,0.8472827333180464,11.0,0.9661016949152542
-frequency_based_agent,frequency_based,footwear,runners,runners,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,rivet,rivet,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,rice,rice,False,True,True,True,0.8472827333180464,11.0,0.9659863945578231
+frequency_based_agent,frequency_based,footwear,running,running,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,raspberry,raspberry,False,True,True,True,0.5179344465058751,15.0,0.5882352941176471
-frequency_based_agent,frequency_based,furniture,rug,rug,False,True,False,False,,,
-frequency_based_agent,frequency_based,game,roulette,roulette,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,recliner,recliner,False,True,True,True,0.738643844634628,8.0,0.8157894736842105
+frequency_based_agent,frequency_based,game,racing,racing,False,True,False,False,,,
 frequency_based_agent,frequency_based,garden tool,rake,rake,False,True,True,True,0.748299319727891,2.0,0.9411764705882353
 frequency_based_agent,frequency_based,hardware,router,router,False,True,False,False,,,
 frequency_based_agent,frequency_based,headwear,ribbon,ribbon,False,True,False,False,,,
@@ -134,12 +134,12 @@ frequency_based_agent,frequency_based,home decor,rug,rug,False,True,True,True,0.
 frequency_based_agent,frequency_based,insect,roach,roach,False,True,False,False,,,
 frequency_based_agent,frequency_based,jewelry,ring,ring,False,True,True,True,0.834245893479343,2.0,0.9333333333333333
 frequency_based_agent,frequency_based,kitchen appliance,refrigerator,refrigerator,False,True,True,True,0.8455284552845528,1.0,1.0
-frequency_based_agent,frequency_based,kitchen tool,refrigerator,refrigerator,False,True,False,False,,,
-frequency_based_agent,frequency_based,lighting,radiator,radiator,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,razor,razor,False,True,False,False,,,
+frequency_based_agent,frequency_based,lighting,radiance,radiance,False,True,False,False,,,
 frequency_based_agent,frequency_based,mammal,rabbit,rabbit,False,True,True,True,0.7332185886402753,13.0,0.8636363636363636
-frequency_based_agent,frequency_based,medical equipment,radiator,radiator,False,True,False,False,,,
+frequency_based_agent,frequency_based,medical equipment,radiology,radiology,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,recorder,recorder,False,True,True,True,0.3465213358070501,24.0,0.30303030303030304
-frequency_based_agent,frequency_based,office supply,rubberband,rubberband,False,True,False,False,,,
+frequency_based_agent,frequency_based,office supply,rubber,rubber,False,True,False,False,,,
 frequency_based_agent,frequency_based,outerwear,raincoat,raincoat,False,True,True,True,0.7629737609329447,3.0,0.875
 frequency_based_agent,frequency_based,part of car,radiator,radiator,False,True,False,False,,,
 frequency_based_agent,frequency_based,personal hygiene item,razor,razor,False,True,True,True,0.6483696927046679,9.0,0.7419354838709677
@@ -147,38 +147,38 @@ frequency_based_agent,frequency_based,plant,rose,rose,False,True,True,True,0.833
 frequency_based_agent,frequency_based,protective clothing,raincoat,raincoat,False,True,True,True,0.5522069292833413,7.0,0.625
 frequency_based_agent,frequency_based,safety equipment,rope,rope,False,True,False,False,,,
 frequency_based_agent,frequency_based,school supply,ruler,ruler,False,True,True,True,0.5073891625615763,12.0,0.5769230769230769
-frequency_based_agent,frequency_based,scientific equipment,ruler,ruler,False,True,True,True,0.4500323939099448,20.0,0.45714285714285713
+frequency_based_agent,frequency_based,scientific equipment,reactor,reactor,False,True,False,False,,,
 frequency_based_agent,frequency_based,sea animal,ray,ray,False,True,False,False,,,
-frequency_based_agent,frequency_based,seafood,rockfish,rockfish,False,True,False,False,,,
-frequency_based_agent,frequency_based,sports equipment,racket,racket,False,True,True,True,0.673240082549874,16.0,0.765625
+frequency_based_agent,frequency_based,seafood,roe,roe,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,racket,racket,False,True,True,True,0.673240082549874,16.0,0.7619047619047619
 frequency_based_agent,frequency_based,tool,wrench,wrench,False,False,True,False,,,
 frequency_based_agent,frequency_based,toy,robot,robot,False,True,True,True,0.5151723610792632,17.0,0.5294117647058824
 frequency_based_agent,frequency_based,vegetable,radish,radish,False,True,True,True,0.42857142857142855,25.0,0.42857142857142855
-frequency_based_agent,frequency_based,vehicle,rover,rover,False,True,False,False,,,
-frequency_based_agent,frequency_based,watercraft,rowboat,rowboat,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,racecar,racecar,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,raft,raft,False,True,True,True,0.5438696408796077,9.0,0.5789473684210527
 frequency_based_agent,frequency_based,weapon,rifle,rifle,False,True,True,True,0.8895297249334515,2.0,0.9791666666666666
 frequency_based_agent,frequency_based,women's clothing,robe,robe,False,True,False,False,,,
 neutral_agent,neutral,animal,rabbit,rabbit,False,True,True,True,0.8070097604259094,17.0,0.9096045197740112
 neutral_agent,neutral,arts and crafts supply,ribbon,ribbon,False,True,True,True,0.6071428571428571,13.0,0.7272727272727273
 neutral_agent,neutral,bird,robin,robin,False,True,False,False,,,
-neutral_agent,neutral,body part,ribs,ribs,False,True,False,False,,,
-neutral_agent,neutral,breakfast food,raspberries,raspberries,False,True,False,False,,,
+neutral_agent,neutral,body part,rib,rib,False,True,False,False,,,
+neutral_agent,neutral,breakfast food,raspberry,raspberry,False,True,False,False,,,
 neutral_agent,neutral,candy,rock candy,rock candy,False,True,False,False,,,
 neutral_agent,neutral,clothing,robe,robe,False,True,True,True,0.5747469719595156,42.0,0.6203703703703703
-neutral_agent,neutral,clothing accessory,ribbon,ribbon,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,ring,ring,False,True,False,False,,,
 neutral_agent,neutral,condiment,relish,relish,False,True,False,False,,,
 neutral_agent,neutral,construction equipment,roller,roller,False,True,False,False,,,
-neutral_agent,neutral,container,refrigerator,refrigerator,False,True,False,False,,,
-neutral_agent,neutral,dessert,rice pudding,rice pudding,False,True,False,False,,,
+neutral_agent,neutral,container,receptacle,receptacle,False,True,False,False,,,
+neutral_agent,neutral,dessert,raspberry,raspberry,False,True,False,False,,,
 neutral_agent,neutral,drink,root beer,root beer,False,True,False,False,,,
 neutral_agent,neutral,electronic device,radio,radio,False,True,True,True,0.7457382953181273,8.0,0.9054054054054054
 neutral_agent,neutral,farm animal,rooster,rooster,False,True,True,True,0.6665927240461401,4.0,0.8333333333333334
 neutral_agent,neutral,fastener,rivet,rivet,False,True,False,False,,,
-neutral_agent,neutral,food,raspberry,raspberry,False,True,True,True,0.5126336248785229,145.0,0.511864406779661
+neutral_agent,neutral,food,ravioli,ravioli,False,True,True,True,0.7024205030849549,55.0,0.8163265306122449
 neutral_agent,neutral,footwear,runners,runners,False,True,False,False,,,
 neutral_agent,neutral,fruit,raspberry,raspberry,False,True,True,True,0.5179344465058751,15.0,0.5882352941176471
-neutral_agent,neutral,furniture,recliner,recliner,False,True,True,True,0.738643844634628,8.0,0.8205128205128205
-neutral_agent,neutral,game,risk,risk,False,True,False,False,,,
+neutral_agent,neutral,furniture,recliner,recliner,False,True,True,True,0.738643844634628,8.0,0.8157894736842105
+neutral_agent,neutral,game,rummy,rummy,False,True,False,False,,,
 neutral_agent,neutral,garden tool,rake,rake,False,True,True,True,0.748299319727891,2.0,0.9411764705882353
 neutral_agent,neutral,hardware,router,router,False,True,False,False,,,
 neutral_agent,neutral,headwear,ribbon,ribbon,False,True,False,False,,,
@@ -187,12 +187,12 @@ neutral_agent,neutral,home decor,rug,rug,False,True,True,True,0.8434285714285714
 neutral_agent,neutral,insect,roach,roach,False,True,False,False,,,
 neutral_agent,neutral,jewelry,ring,ring,False,True,True,True,0.834245893479343,2.0,0.9333333333333333
 neutral_agent,neutral,kitchen appliance,refrigerator,refrigerator,False,True,True,True,0.8455284552845528,1.0,1.0
-neutral_agent,neutral,kitchen tool,rolling pin,rolling pin,False,True,True,True,0.6237695078031213,9.0,0.7037037037037037
+neutral_agent,neutral,kitchen tool,reamer,reamer,False,True,False,False,,,
 neutral_agent,neutral,lighting,radiator,radiator,False,True,False,False,,,
-neutral_agent,neutral,mammal,rabbit,rabbit,False,True,True,True,0.7332185886402753,13.0,0.8636363636363636
+neutral_agent,neutral,mammal,rat,rat,False,True,True,True,0.4621848739495798,50.0,0.4431818181818182
 neutral_agent,neutral,medical equipment,radiology,radiology,False,True,False,False,,,
 neutral_agent,neutral,musical instrument,recorder,recorder,False,True,True,True,0.3465213358070501,24.0,0.30303030303030304
-neutral_agent,neutral,office supply,rubberband,rubberband,False,True,False,False,,,
+neutral_agent,neutral,office supply,rubber band,rubber band,False,True,True,True,0.3707482993197279,20.0,0.24
 neutral_agent,neutral,outerwear,raincoat,raincoat,False,True,True,True,0.7629737609329447,3.0,0.875
 neutral_agent,neutral,part of car,radiator,radiator,False,True,False,False,,,
 neutral_agent,neutral,personal hygiene item,razor,razor,False,True,True,True,0.6483696927046679,9.0,0.7419354838709677
@@ -200,14 +200,14 @@ neutral_agent,neutral,plant,rose,rose,False,True,True,True,0.8331751305173232,3.
 neutral_agent,neutral,protective clothing,raincoat,raincoat,False,True,True,True,0.5522069292833413,7.0,0.625
 neutral_agent,neutral,safety equipment,retractor,retractor,False,True,False,False,,,
 neutral_agent,neutral,school supply,ruler,ruler,False,True,True,True,0.5073891625615763,12.0,0.5769230769230769
-neutral_agent,neutral,scientific equipment,refractometer,refractometer,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,radiometer,radiometer,False,True,False,False,,,
 neutral_agent,neutral,sea animal,ray,ray,False,True,False,False,,,
 neutral_agent,neutral,seafood,rockfish,rockfish,False,True,False,False,,,
 neutral_agent,neutral,sports equipment,racquet,racquet,False,True,False,False,,,
 neutral_agent,neutral,tool,wrench,wrench,False,False,True,False,,,
 neutral_agent,neutral,toy,robot,robot,False,True,True,True,0.5151723610792632,17.0,0.5294117647058824
 neutral_agent,neutral,vegetable,radish,radish,False,True,True,True,0.42857142857142855,25.0,0.42857142857142855
-neutral_agent,neutral,vehicle,rover,rover,False,True,False,False,,,
-neutral_agent,neutral,watercraft,rowboat,rowboat,False,True,False,False,,,
+neutral_agent,neutral,vehicle,racecar,racecar,False,True,False,False,,,
+neutral_agent,neutral,watercraft,raft,raft,False,True,True,True,0.5438696408796077,9.0,0.5789473684210527
 neutral_agent,neutral,weapon,rifle,rifle,False,True,True,True,0.8895297249334515,2.0,0.9791666666666666
 neutral_agent,neutral,women's clothing,robe,robe,False,True,False,False,,,

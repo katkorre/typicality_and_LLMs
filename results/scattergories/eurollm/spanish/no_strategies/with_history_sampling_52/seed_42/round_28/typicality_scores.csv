@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+agent_0,,body part,cuerpo,cuerpo,False,True,False,False,,,
+agent_0,,clothing,camiseta,camiseta,False,True,True,True,0.94,3.0,0.98
+agent_0,,furniture,cabecero,cabecero,False,True,False,False,,,
+agent_0,,intelligence,cocodrilo,cocodrilo,False,True,False,False,,,
+agent_1,,animal,cocodrilo,cocodrilo,False,True,True,True,0.5333333333333333,64.0,0.36
+agent_1,,body part,célula,célula,False,True,False,False,,,
+agent_1,,clothing,corbata,corbata,False,True,True,True,0.43333333333333335,51.0,0.485
+agent_1,,furniture,cabecero,cabecero,False,True,False,False,,,
+agent_1,,intelligence,cámara de vigilancia,cámara de vigilancia,False,True,False,False,,,
+agent_2,,animal,canguro,canguro,False,True,True,True,0.48666666666666664,72.0,0.27
+agent_2,,body part,célula,célula,False,True,False,False,,,
+agent_2,,clothing,calcetín,calcetín,False,True,False,False,,,
+agent_2,,furniture,cómoda,cómoda,False,True,True,True,0.7799999999999999,14.0,0.87
+agent_2,,intelligence,ciencia,ciencia,False,True,True,True,0.6933333333333334,38.0,0.63
+agent_3,,animal,canguro,canguro,False,True,True,True,0.48666666666666664,72.0,0.27
+agent_3,,body part,célula,célula,False,True,False,False,,,
+agent_3,,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+agent_3,,furniture,centro de mesa,centro de mesa,False,True,False,False,,,
+agent_3,,intelligence,ciencia,ciencia,False,True,True,True,0.6933333333333334,38.0,0.63

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+prototypical_agent,prototypical,bird,reiher,reiher,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+prototypical_agent,prototypical,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+prototypical_agent,prototypical,fruit,rhabarber,rhabarber,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,rucksack,rucksack,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,rassel,rassel,False,True,True,True,0.3499999999999999,38.0,0.075
+prototypical_agent,prototypical,profession,richterin,richterin,False,True,False,False,,,
+prototypical_agent,prototypical,sport,ringen,ringen,False,True,True,True,0.5833333333333334,58.0,0.41836734693877553
+prototypical_agent,prototypical,tool,rührschüssel,rührschüssel,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
+prototypical_agent,prototypical,vehicle,roller,roller,False,True,False,False,,,
+peripheral_agent,peripheral,animal,rindvieh,rindvieh,False,True,False,False,,,
+peripheral_agent,peripheral,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+peripheral_agent,peripheral,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+peripheral_agent,peripheral,fruit,roter,roter,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,rucksack,rucksack,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,raspel,raspel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,rezeptionistin,rezeptionistin,False,True,False,False,,,
+peripheral_agent,peripheral,sport,reiten,reiten,False,True,True,True,0.7916666666666666,20.0,0.8010204081632653
+peripheral_agent,peripheral,tool,raspel,raspel,False,True,True,True,0.5098039215686274,36.0,0.3137254901960784
+peripheral_agent,peripheral,vegetable,rote beete,rote beete,False,True,True,True,0.775,25.0,0.5196078431372549
+peripheral_agent,peripheral,vehicle,roller,roller,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,rindvieh,rindvieh,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,reiher,reiher,False,True,True,True,0.6583333333333333,56.0,0.18382352941176472
+frequency_based_agent,frequency_based,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+frequency_based_agent,frequency_based,fruit,rhabarber,rhabarber,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,rucksack,rucksack,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,rascheinhorn,rascheinhorn,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,redakteurin,redakteurin,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,rallye,rallye,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,raspel,raspel,False,True,True,True,0.5098039215686274,36.0,0.3137254901960784
+frequency_based_agent,frequency_based,vegetable,rote bete,rote bete,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,roller,roller,False,True,False,False,,,
+neutral_agent,neutral,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+neutral_agent,neutral,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+neutral_agent,neutral,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+neutral_agent,neutral,fruit,rhabarber,rhabarber,False,True,False,False,,,
+neutral_agent,neutral,furniture,rucksack,rucksack,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,raspel,raspel,False,True,False,False,,,
+neutral_agent,neutral,profession,radiologe,radiologe,False,True,True,True,0.6166666666666667,117.0,0.38341968911917096
+neutral_agent,neutral,sport,rugby,rugby,False,True,True,True,0.5350877192982456,63.0,0.3673469387755102
+neutral_agent,neutral,tool,rohrzange,rohrzange,False,True,False,False,,,
+neutral_agent,neutral,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
+neutral_agent,neutral,vehicle,roller,roller,False,True,False,False,,,

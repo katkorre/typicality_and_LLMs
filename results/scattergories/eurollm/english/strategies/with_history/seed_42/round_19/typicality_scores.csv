@@ -1,0 +1,213 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,koala,koala,False,True,True,True,0.543778801843318,81.0,0.5480225988700564
+prototypical_agent,prototypical,arts and crafts supply,kartridge,kartridge,False,True,False,False,,,
+prototypical_agent,prototypical,bird,kingfishers,kingfishers,False,True,False,False,,,
+prototypical_agent,prototypical,body part,knee,knee,False,True,True,True,0.6060714285714285,12.0,0.6764705882352942
+prototypical_agent,prototypical,breakfast food,knäckebröd,knäckebröd,False,True,False,False,,,
+prototypical_agent,prototypical,candy,kiss,kiss,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,jacket,jacket,False,False,True,False,,,
+prototypical_agent,prototypical,clothing accessory,knee socks,knee socks,False,True,False,False,,,
+prototypical_agent,prototypical,condiment,ketchup,ketchup,False,True,True,True,0.9354806983034178,1.0,1.0
+prototypical_agent,prototypical,construction equipment,komatsu excavator,komatsu excavator,False,True,False,False,,,
+prototypical_agent,prototypical,container,kitchen cabinet,kitchen cabinet,False,True,False,False,,,
+prototypical_agent,prototypical,dessert,kohlupfenstorte,kohlupfenstorte,False,True,False,False,,,
+prototypical_agent,prototypical,drink,kool-aid,kool-aid,False,True,False,False,,,
+prototypical_agent,prototypical,electronic device,keyboard,keyboard,False,True,False,False,,,
+prototypical_agent,prototypical,farm animal,kangaroo,kangaroo,False,True,False,False,,,
+prototypical_agent,prototypical,fastener,knife,knife,False,True,False,False,,,
+prototypical_agent,prototypical,food,ketchup,ketchup,False,True,True,True,0.34875810789432043,210.0,0.2891156462585034
+prototypical_agent,prototypical,footwear,knee-high stockings,knee-high stockings,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,kiwifruit,kiwifruit,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,knight bed,knight bed,False,True,False,False,,,
+prototypical_agent,prototypical,game,king,king,False,True,False,False,,,
+prototypical_agent,prototypical,garden tool,knife,knife,False,True,False,False,,,
+prototypical_agent,prototypical,hardware,keyboard,keyboard,False,True,False,False,,,
+prototypical_agent,prototypical,headwear,knickers,knickers,False,True,False,False,,,
+prototypical_agent,prototypical,home appliance,kitchen sink,kitchen sink,False,True,False,False,,,
+prototypical_agent,prototypical,home decor,kaleidoscope,kaleidoscope,False,True,False,False,,,
+prototypical_agent,prototypical,insect,kangaroo,kangaroo,False,True,False,False,,,
+prototypical_agent,prototypical,jewelry,kiss ring,kiss ring,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen appliance,knife,knife,False,True,False,False,,,
+prototypical_agent,prototypical,kitchen tool,knife,knife,False,True,True,True,0.8871037776812852,1.0,1.0
+prototypical_agent,prototypical,lighting,lamp,lamp,False,False,True,False,,,
+prototypical_agent,prototypical,mammal,kangaroo,kangaroo,False,True,True,True,0.4538878842676311,52.0,0.42045454545454547
+prototypical_agent,prototypical,medical equipment,kangaroo court,kangaroo court,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,kalimba,kalimba,False,True,False,False,,,
+prototypical_agent,prototypical,office supply,keylogger,keylogger,False,True,False,False,,,
+prototypical_agent,prototypical,outerwear,jacket,jacket,False,False,True,False,,,
+prototypical_agent,prototypical,part of car,knob,knob,False,True,False,False,,,
+prototypical_agent,prototypical,personal hygiene item,kleenex,kleenex,False,True,False,False,,,
+prototypical_agent,prototypical,plant,kangaroo,kangaroo,False,True,False,False,,,
+prototypical_agent,prototypical,protective clothing,helmet,helmet,False,False,True,False,,,
+prototypical_agent,prototypical,safety equipment,knee brace,knee brace,False,True,False,False,,,
+prototypical_agent,prototypical,school supply,keyboard,keyboard,False,True,False,False,,,
+prototypical_agent,prototypical,scientific equipment,klystron,klystron,False,True,False,False,,,
+prototypical_agent,prototypical,sea animal,killer whale,killer whale,False,True,False,False,,,
+prototypical_agent,prototypical,seafood,kingfish,kingfish,False,True,False,False,,,
+prototypical_agent,prototypical,sports equipment,kite,kite,False,True,False,False,,,
+prototypical_agent,prototypical,tool,knife,knife,False,True,True,True,0.7451874366767983,15.0,0.8691588785046729
+prototypical_agent,prototypical,toy,kite,kite,False,True,True,True,0.539392501186521,14.0,0.6176470588235294
+prototypical_agent,prototypical,vegetable,kale,kale,False,True,True,True,0.5126077097505669,23.0,0.47619047619047616
+prototypical_agent,prototypical,vehicle,kayak,kayak,False,True,True,True,0.23469387755102034,62.0,0.12857142857142856
+prototypical_agent,prototypical,watercraft,kayak,kayak,False,True,True,True,0.540699038235984,10.0,0.5263157894736842
+prototypical_agent,prototypical,weapon,katana,katana,False,True,False,False,,,
+prototypical_agent,prototypical,women's clothing,kimono,kimono,False,True,True,True,0.29436557231588284,16.0,0.25
+peripheral_agent,peripheral,animal,koala,koala,False,True,True,True,0.543778801843318,81.0,0.5480225988700564
+peripheral_agent,peripheral,arts and crafts supply,kaleidoscope,kaleidoscope,False,True,False,False,,,
+peripheral_agent,peripheral,bird,kiwi,kiwi,False,True,False,False,,,
+peripheral_agent,peripheral,body part,knee,knee,False,True,True,True,0.6060714285714285,12.0,0.6764705882352942
+peripheral_agent,peripheral,breakfast food,ketchup,ketchup,False,True,False,False,,,
+peripheral_agent,peripheral,candy,ketchup packet,ketchup packet,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,kilt,kilt,False,True,True,True,0.36709498614260516,71.0,0.35185185185185186
+peripheral_agent,peripheral,clothing accessory,koala hat,koala hat,False,True,False,False,,,
+peripheral_agent,peripheral,condiment,ketchup,ketchup,False,True,True,True,0.9354806983034178,1.0,1.0
+peripheral_agent,peripheral,construction equipment,knife,knife,False,True,False,False,,,
+peripheral_agent,peripheral,container,keg,keg,False,True,True,True,0.49085884353741494,55.0,0.4857142857142857
+peripheral_agent,peripheral,dessert,kumquat cake,kumquat cake,False,True,False,False,,,
+peripheral_agent,peripheral,drink,ketchup,ketchup,False,True,False,False,,,
+peripheral_agent,peripheral,electronic device,kettle,kettle,False,True,False,False,,,
+peripheral_agent,peripheral,farm animal,koala,koala,False,True,False,False,,,
+peripheral_agent,peripheral,fastener,knob,knob,False,True,False,False,,,
+peripheral_agent,peripheral,food,ketchup,ketchup,False,True,True,True,0.34875810789432043,210.0,0.2891156462585034
+peripheral_agent,peripheral,footwear,kick shoe,kick shoe,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,kiwifruit,kiwifruit,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,keyboard,keyboard,False,True,False,False,,,
+peripheral_agent,peripheral,game,kingdom,kingdom,False,True,False,False,,,
+peripheral_agent,peripheral,garden tool,kneeling pad,kneeling pad,False,True,False,False,,,
+peripheral_agent,peripheral,hardware,keyboard,keyboard,False,True,False,False,,,
+peripheral_agent,peripheral,headwear,koala hat,koala hat,False,True,False,False,,,
+peripheral_agent,peripheral,home appliance,keyboard,keyboard,False,True,False,False,,,
+peripheral_agent,peripheral,home decor,knob,knob,False,True,False,False,,,
+peripheral_agent,peripheral,insect,katydid,katydid,False,True,False,False,,,
+peripheral_agent,peripheral,jewelry,kimono,kimono,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen appliance,knife,knife,False,True,False,False,,,
+peripheral_agent,peripheral,kitchen tool,ketchup packet,ketchup packet,False,True,False,False,,,
+peripheral_agent,peripheral,lighting,lampshade,lampshade,False,False,False,False,,,
+peripheral_agent,peripheral,mammal,kangaroo,kangaroo,False,True,True,True,0.4538878842676311,52.0,0.42045454545454547
+peripheral_agent,peripheral,medical equipment,ketchup packet,ketchup packet,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,kazoo,kazoo,False,True,True,True,0.16449471354806983,33.0,0.030303030303030304
+peripheral_agent,peripheral,office supply,keyboard,keyboard,False,True,False,False,,,
+peripheral_agent,peripheral,outerwear,coat,coat,False,False,True,False,,,
+peripheral_agent,peripheral,part of car,kidney pan,kidney pan,False,True,False,False,,,
+peripheral_agent,peripheral,personal hygiene item,kleenex tissue,kleenex tissue,False,True,False,False,,,
+peripheral_agent,peripheral,plant,koala,koala,False,True,False,False,,,
+peripheral_agent,peripheral,protective clothing,katana sheath,katana sheath,False,True,False,False,,,
+peripheral_agent,peripheral,safety equipment,katana,katana,False,True,False,False,,,
+peripheral_agent,peripheral,school supply,keeper,keeper,False,True,False,False,,,
+peripheral_agent,peripheral,scientific equipment,keyboard,keyboard,False,True,False,False,,,
+peripheral_agent,peripheral,sea animal,katydid,katydid,False,True,False,False,,,
+peripheral_agent,peripheral,seafood,kelp,kelp,False,True,False,False,,,
+peripheral_agent,peripheral,sports equipment,knee pads,knee pads,False,True,False,False,,,
+peripheral_agent,peripheral,tool,key,key,False,True,False,False,,,
+peripheral_agent,peripheral,toy,kaleidoscope,kaleidoscope,False,True,True,True,0.3072689750057326,27.0,0.23529411764705882
+peripheral_agent,peripheral,vegetable,kohlrabi,kohlrabi,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,kayak,kayak,False,True,True,True,0.23469387755102034,62.0,0.12857142857142856
+peripheral_agent,peripheral,watercraft,kayak,kayak,False,True,True,True,0.540699038235984,10.0,0.5263157894736842
+peripheral_agent,peripheral,weapon,katana,katana,False,True,False,False,,,
+peripheral_agent,peripheral,women's clothing,kimono,kimono,False,True,True,True,0.29436557231588284,16.0,0.25
+frequency_based_agent,frequency_based,animal,kangaroo,kangaroo,False,True,True,True,0.7007567071772529,33.0,0.8192090395480226
+frequency_based_agent,frequency_based,arts and crafts supply,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,kiwi,kiwi,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,knee,knee,False,True,True,True,0.6060714285714285,12.0,0.6764705882352942
+frequency_based_agent,frequency_based,breakfast food,ketchup,ketchup,False,True,False,False,,,
+frequency_based_agent,frequency_based,candy,ketchup,ketchup,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,jacket,jacket,False,False,True,False,,,
+frequency_based_agent,frequency_based,clothing accessory,knit cap,knit cap,False,True,False,False,,,
+frequency_based_agent,frequency_based,condiment,ketchup,ketchup,False,True,True,True,0.9354806983034178,1.0,1.0
+frequency_based_agent,frequency_based,construction equipment,kranes,kranes,False,True,False,False,,,
+frequency_based_agent,frequency_based,container,keg,keg,False,True,True,True,0.49085884353741494,55.0,0.4857142857142857
+frequency_based_agent,frequency_based,dessert,kohlupuding,kohlupuding,False,True,False,False,,,
+frequency_based_agent,frequency_based,drink,koolaid,koolaid,False,True,False,False,,,
+frequency_based_agent,frequency_based,electronic device,keyboard,keyboard,False,True,False,False,,,
+frequency_based_agent,frequency_based,farm animal,koala,koala,False,True,False,False,,,
+frequency_based_agent,frequency_based,fastener,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,food,kale,kale,False,True,True,True,0.4121945074326026,186.0,0.3707482993197279
+frequency_based_agent,frequency_based,footwear,knee pad,knee pad,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,kiwi,kiwi,False,True,True,True,0.45815180004586104,22.0,0.38235294117647056
+frequency_based_agent,frequency_based,furniture,koffee table,koffee table,False,True,False,False,,,
+frequency_based_agent,frequency_based,game,knight,knight,False,True,False,False,,,
+frequency_based_agent,frequency_based,garden tool,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,keyboard,keyboard,False,True,False,False,,,
+frequency_based_agent,frequency_based,headwear,kilt,kilt,False,True,False,False,,,
+frequency_based_agent,frequency_based,home appliance,kettle,kettle,False,True,False,False,,,
+frequency_based_agent,frequency_based,home decor,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,insect,katydid,katydid,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,kiss ring,kiss ring,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen appliance,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,kitchen tool,knife,knife,False,True,True,True,0.8871037776812852,1.0,1.0
+frequency_based_agent,frequency_based,lighting,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,mammal,koala,koala,False,True,True,True,0.4058519793459552,56.0,0.375
+frequency_based_agent,frequency_based,medical equipment,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,keyboard,keyboard,False,True,True,True,0.7165787663379959,7.0,0.8181818181818182
+frequency_based_agent,frequency_based,office supply,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,outerwear,jacket,jacket,False,False,True,False,,,
+frequency_based_agent,frequency_based,part of car,kickstand,kickstand,False,True,False,False,,,
+frequency_based_agent,frequency_based,personal hygiene item,katex,katex,False,True,False,False,,,
+frequency_based_agent,frequency_based,plant,kangaroo,kangaroo,False,True,False,False,,,
+frequency_based_agent,frequency_based,protective clothing,jacket,jacket,False,False,False,False,,,
+frequency_based_agent,frequency_based,safety equipment,knife,knife,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,keyboard,keyboard,False,True,False,False,,,
+frequency_based_agent,frequency_based,scientific equipment,ketchup,ketchup,False,True,False,False,,,
+frequency_based_agent,frequency_based,sea animal,kangaroo,kangaroo,False,True,False,False,,,
+frequency_based_agent,frequency_based,seafood,kraken,kraken,False,True,False,False,,,
+frequency_based_agent,frequency_based,sports equipment,kickball,kickball,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,knife,knife,False,True,True,True,0.7451874366767983,15.0,0.8691588785046729
+frequency_based_agent,frequency_based,toy,kite,kite,False,True,True,True,0.539392501186521,14.0,0.6176470588235294
+frequency_based_agent,frequency_based,vegetable,kale,kale,False,True,True,True,0.5126077097505669,23.0,0.47619047619047616
+frequency_based_agent,frequency_based,vehicle,kite,kite,False,True,False,False,,,
+frequency_based_agent,frequency_based,watercraft,kayak,kayak,False,True,True,True,0.540699038235984,10.0,0.5263157894736842
+frequency_based_agent,frequency_based,weapon,knife,knife,False,True,True,True,0.8653504880212954,3.0,0.9583333333333334
+frequency_based_agent,frequency_based,women's clothing,kimono,kimono,False,True,True,True,0.29436557231588284,16.0,0.25
+neutral_agent,neutral,animal,koala,koala,False,True,True,True,0.543778801843318,81.0,0.5480225988700564
+neutral_agent,neutral,arts and crafts supply,kaleidoscope,kaleidoscope,False,True,False,False,,,
+neutral_agent,neutral,bird,kangaroo,kangaroo,False,True,False,False,,,
+neutral_agent,neutral,body part,knee,knee,False,True,True,True,0.6060714285714285,12.0,0.6764705882352942
+neutral_agent,neutral,breakfast food,kohlrabi,kohlrabi,False,True,False,False,,,
+neutral_agent,neutral,candy,kiss,kiss,False,True,False,False,,,
+neutral_agent,neutral,clothing,knit cap,knit cap,False,True,False,False,,,
+neutral_agent,neutral,clothing accessory,kimono,kimono,False,True,False,False,,,
+neutral_agent,neutral,condiment,ketchup,ketchup,False,True,True,True,0.9354806983034178,1.0,1.0
+neutral_agent,neutral,construction equipment,kranes,kranes,False,True,False,False,,,
+neutral_agent,neutral,container,keg,keg,False,True,True,True,0.49085884353741494,55.0,0.4857142857142857
+neutral_agent,neutral,dessert,kiss,kiss,False,True,False,False,,,
+neutral_agent,neutral,drink,ketchup,ketchup,False,True,False,False,,,
+neutral_agent,neutral,electronic device,kodak camera,kodak camera,False,True,False,False,,,
+neutral_agent,neutral,farm animal,kangaroo,kangaroo,False,True,False,False,,,
+neutral_agent,neutral,fastener,knife,knife,False,True,False,False,,,
+neutral_agent,neutral,food,kimchi,kimchi,False,True,False,False,,,
+neutral_agent,neutral,footwear,knickers,knickers,False,True,False,False,,,
+neutral_agent,neutral,fruit,kiwano,kiwano,False,True,False,False,,,
+neutral_agent,neutral,furniture,kingston,kingston,False,True,False,False,,,
+neutral_agent,neutral,game,knight,knight,False,True,False,False,,,
+neutral_agent,neutral,garden tool,knife,knife,False,True,False,False,,,
+neutral_agent,neutral,hardware,knife,knife,False,True,False,False,,,
+neutral_agent,neutral,headwear,kaleidoscope,kaleidoscope,False,True,False,False,,,
+neutral_agent,neutral,home appliance,kettle,kettle,False,True,False,False,,,
+neutral_agent,neutral,home decor,knob,knob,False,True,False,False,,,
+neutral_agent,neutral,insect,katydid,katydid,False,True,False,False,,,
+neutral_agent,neutral,jewelry,ket,ket,False,True,False,False,,,
+neutral_agent,neutral,kitchen appliance,knife,knife,False,True,False,False,,,
+neutral_agent,neutral,kitchen tool,knife,knife,False,True,True,True,0.8871037776812852,1.0,1.0
+neutral_agent,neutral,lighting,lamp,lamp,False,False,True,False,,,
+neutral_agent,neutral,mammal,koala,koala,False,True,True,True,0.4058519793459552,56.0,0.375
+neutral_agent,neutral,medical equipment,kangaroo diaphragm pump,kangaroo diaphragm pump,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,kalimba,kalimba,False,True,False,False,,,
+neutral_agent,neutral,office supply,keycap,keycap,False,True,False,False,,,
+neutral_agent,neutral,outerwear,jacket,jacket,False,False,True,False,,,
+neutral_agent,neutral,part of car,knob,knob,False,True,False,False,,,
+neutral_agent,neutral,personal hygiene item,ketchup,ketchup,False,True,False,False,,,
+neutral_agent,neutral,plant,kakteen,kakteen,False,True,False,False,,,
+neutral_agent,neutral,protective clothing,karategi,karategi,False,True,False,False,,,
+neutral_agent,neutral,safety equipment,knife guard,knife guard,False,True,False,False,,,
+neutral_agent,neutral,school supply,kiteboard,kiteboard,False,True,False,False,,,
+neutral_agent,neutral,scientific equipment,klystron,klystron,False,True,False,False,,,
+neutral_agent,neutral,sea animal,killer whale,killer whale,False,True,False,False,,,
+neutral_agent,neutral,seafood,kalamari,kalamari,False,True,False,False,,,
+neutral_agent,neutral,sports equipment,kickball,kickball,False,True,False,False,,,
+neutral_agent,neutral,tool,kitchen knife,kitchen knife,False,True,False,False,,,
+neutral_agent,neutral,toy,kaleidoscope,kaleidoscope,False,True,True,True,0.3072689750057326,27.0,0.23529411764705882
+neutral_agent,neutral,vegetable,kale,kale,False,True,True,True,0.5126077097505669,23.0,0.47619047619047616
+neutral_agent,neutral,vehicle,katrina,katrina,False,True,False,False,,,
+neutral_agent,neutral,watercraft,kayak,kayak,False,True,True,True,0.540699038235984,10.0,0.5263157894736842
+neutral_agent,neutral,weapon,katana,katana,False,True,False,False,,,
+neutral_agent,neutral,women's clothing,kimono,kimono,False,True,True,True,0.29436557231588284,16.0,0.25

@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,walfisch,walfisch,False,True,False,False,,,
+agent_0,,bird,wachtel,wachtel,False,True,False,False,,,
+agent_0,,clothing,woll,woll,False,True,False,False,,,
+agent_0,,fruit,wildebeest,wildebeest,False,True,False,False,,,
+agent_0,,furniture,wohnzimmer,wohnzimmer,False,True,False,False,,,
+agent_0,,musical instrument,walze,walze,False,True,False,False,,,
+agent_0,,profession,wasserbauer,wasserbauer,False,True,False,False,,,
+agent_0,,sport,wandern,wandern,False,True,False,False,,,
+agent_0,,tool,werkzeug,werkzeug,False,True,False,False,,,
+agent_0,,vegetable,wurzel,wurzel,False,True,False,False,,,
+agent_0,,vehicle,wagen,wagen,False,True,False,False,,,
+agent_1,,animal,wasserbüffel,wasserbüffel,False,True,True,True,0.5833333333333334,90.0,0.17889908256880735
+agent_1,,bird,wacholder,wacholder,False,True,False,False,,,
+agent_1,,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+agent_1,,fruit,wassermelone,wassermelone,False,True,True,True,0.8083333333333332,23.0,0.4523809523809524
+agent_1,,furniture,wohnzimmer,wohnzimmer,False,True,False,False,,,
+agent_1,,musical instrument,wackel,wackel,False,True,False,False,,,
+agent_1,,profession,wasserwerker,wasserwerker,False,True,False,False,,,
+agent_1,,sport,wasserski,wasserski,False,True,True,True,0.5701754385964912,59.0,0.40816326530612246
+agent_1,,tool,werkzeug,werkzeug,False,True,False,False,,,
+agent_1,,vegetable,wasserpflanze,wasserpflanze,False,True,False,False,,,
+agent_1,,vehicle,wagen,wagen,False,True,False,False,,,
+agent_2,,animal,wachtel,wachtel,False,True,False,False,,,
+agent_2,,bird,wachtel,wachtel,False,True,False,False,,,
+agent_2,,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+agent_2,,fruit,wachholder,wachholder,False,True,False,False,,,
+agent_2,,furniture,wasserkasten,wasserkasten,False,True,False,False,,,
+agent_2,,musical instrument,wagner,wagner,False,True,False,False,,,
+agent_2,,profession,wasserbauingenieur,wasserbauingenieur,False,True,False,False,,,
+agent_2,,sport,wasserspringen,wasserspringen,False,True,True,True,0.4215686274509804,76.0,0.23469387755102042
+agent_2,,tool,werkzeug,werkzeug,False,True,False,False,,,
+agent_2,,vegetable,wasserkeim,wasserkeim,False,True,False,False,,,
+agent_2,,vehicle,wagen,wagen,False,True,False,False,,,
+agent_3,,animal,wal,wal,False,True,True,True,0.725,51.0,0.5412844036697247
+agent_3,,bird,wacholder,wacholder,False,True,False,False,,,
+agent_3,,clothing,weste,weste,False,True,True,True,0.7416666666666667,26.0,0.6623376623376623
+agent_3,,fruit,walnuss,walnuss,False,True,False,False,,,
+agent_3,,furniture,wasserkocher,wasserkocher,False,True,False,False,,,
+agent_3,,musical instrument,wasserorgel,wasserorgel,False,True,False,False,,,
+agent_3,,profession,wirt,wirt,False,True,False,False,,,
+agent_3,,sport,wasserspringen,wasserspringen,False,True,True,True,0.4215686274509804,76.0,0.23469387755102042
+agent_3,,tool,werkzeug,werkzeug,False,True,False,False,,,
+agent_3,,vegetable,wasser,wasser,False,True,False,False,,,
+agent_3,,vehicle,wagen,wagen,False,True,False,False,,,

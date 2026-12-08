@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,hund,hund,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+prototypical_agent,prototypical,clothing,hose,hose,False,True,True,True,1.0,1.0,1.0
+prototypical_agent,prototypical,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+prototypical_agent,prototypical,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
+prototypical_agent,prototypical,musical instrument,harfe,harfe,False,True,True,True,0.725,17.0,0.5875
+prototypical_agent,prototypical,profession,handwerker,handwerker,False,True,True,True,0.7916666666666666,38.0,0.805699481865285
+prototypical_agent,prototypical,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
+prototypical_agent,prototypical,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
+prototypical_agent,prototypical,vegetable,hokkaido-kürbis,hokkaido-kürbis,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,häcksler,häcksler,False,True,False,False,,,
+peripheral_agent,peripheral,animal,hagfish,hagfish,False,True,False,False,,,
+peripheral_agent,peripheral,bird,höhlenbrüter,höhlenbrüter,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,hutmacherkittel,hutmacherkittel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,hortensie,hortensie,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
+peripheral_agent,peripheral,musical instrument,hackbrett,hackbrett,False,True,False,False,,,
+peripheral_agent,peripheral,profession,hackerling,hackerling,False,True,False,False,,,
+peripheral_agent,peripheral,sport,handballringkampf,handballringkampf,False,True,False,False,,,
+peripheral_agent,peripheral,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
+peripheral_agent,peripheral,vegetable,hokkaido-kürbis,hokkaido-kürbis,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,hackschlitten,hackschlitten,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,hase,hase,False,True,True,True,0.9416666666666668,13.0,0.8899082568807339
+frequency_based_agent,frequency_based,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+frequency_based_agent,frequency_based,clothing,hemd,hemd,False,True,True,True,0.9333333333333332,5.0,0.922077922077922
+frequency_based_agent,frequency_based,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+frequency_based_agent,frequency_based,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
+frequency_based_agent,frequency_based,musical instrument,harmonika,harmonika,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,handwerker,handwerker,False,True,True,True,0.7916666666666666,38.0,0.805699481865285
+frequency_based_agent,frequency_based,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
+frequency_based_agent,frequency_based,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
+frequency_based_agent,frequency_based,vegetable,hackfleischkraut,hackfleischkraut,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,herdwagen,herdwagen,False,True,False,False,,,
+neutral_agent,neutral,animal,hase,hase,False,True,True,True,0.9416666666666668,13.0,0.8899082568807339
+neutral_agent,neutral,bird,huhn,huhn,False,True,True,True,0.7583333333333333,31.0,0.5367647058823529
+neutral_agent,neutral,clothing,hut,hut,False,True,False,False,,,
+neutral_agent,neutral,fruit,himbeere,himbeere,False,True,True,True,0.9,11.0,0.7619047619047619
+neutral_agent,neutral,furniture,hocker,hocker,False,True,True,True,0.7999999999999999,17.0,0.6862745098039216
+neutral_agent,neutral,musical instrument,harpune,harpune,False,True,False,False,,,
+neutral_agent,neutral,profession,hacker,hacker,False,True,False,False,,,
+neutral_agent,neutral,sport,handball,handball,False,True,True,True,0.9166666666666666,5.0,0.9591836734693877
+neutral_agent,neutral,tool,hammer,hammer,False,True,True,True,0.9916666666666667,1.0,1.0
+neutral_agent,neutral,vegetable,hirtentäschel,hirtentäschel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,heliometer,heliometer,False,True,False,False,,,

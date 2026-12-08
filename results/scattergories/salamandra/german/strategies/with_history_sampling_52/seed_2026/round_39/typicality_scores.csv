@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,schaf,schaf,False,True,True,True,0.9583333333333334,11.0,0.908256880733945
+prototypical_agent,prototypical,bird,schnabel,schnabel,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,schuh,schuh,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,salat,salat,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,schrank,schrank,False,True,True,True,0.975,1.0,0.9901960784313726
+prototypical_agent,prototypical,musical instrument,saxofon,saxofon,False,True,False,False,,,
+prototypical_agent,prototypical,profession,schreiner,schreiner,False,True,False,False,,,
+prototypical_agent,prototypical,sport,sieg,sieg,False,True,False,False,,,
+prototypical_agent,prototypical,tool,schleifer,schleifer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+prototypical_agent,prototypical,vehicle,schiff,schiff,False,True,True,True,0.9666666666666667,6.0,0.8863636363636364
+peripheral_agent,peripheral,animal,schildkröte,schildkröte,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+peripheral_agent,peripheral,bird,schreck,schreck,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,schmuck,schmuck,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,salat,salat,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+peripheral_agent,peripheral,musical instrument,schleife,schleife,False,True,False,False,,,
+peripheral_agent,peripheral,profession,schreiner,schreiner,False,True,False,False,,,
+peripheral_agent,peripheral,sport,schleuder,schleuder,False,True,False,False,,,
+peripheral_agent,peripheral,tool,schleifer,schleifer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+peripheral_agent,peripheral,vehicle,scheibenzunge,scheibenzunge,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,schreckenshase,schreckenshase,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,schrecklich,schrecklich,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,schmuck,schmuck,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,salat,salat,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,schreibtisch,schreibtisch,False,True,True,True,0.9,10.0,0.8235294117647058
+frequency_based_agent,frequency_based,musical instrument,schlauch,schlauch,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,schreiner,schreiner,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,schleuder,schleuder,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,schleifstein,schleifstein,False,True,True,True,0.5,37.0,0.29411764705882354
+frequency_based_agent,frequency_based,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+frequency_based_agent,frequency_based,vehicle,scheibe,scheibe,False,True,False,False,,,
+neutral_agent,neutral,animal,schiff,schiff,False,True,False,False,,,
+neutral_agent,neutral,bird,schlupfwort,schlupfwort,False,True,False,False,,,
+neutral_agent,neutral,clothing,schmuck,schmuck,False,True,False,False,,,
+neutral_agent,neutral,fruit,salat,salat,False,True,False,False,,,
+neutral_agent,neutral,furniture,sessel,sessel,False,True,True,True,0.9583333333333334,5.0,0.9215686274509803
+neutral_agent,neutral,musical instrument,schreie,schreie,False,True,False,False,,,
+neutral_agent,neutral,profession,schreiner,schreiner,False,True,False,False,,,
+neutral_agent,neutral,sport,schleuder,schleuder,False,True,False,False,,,
+neutral_agent,neutral,tool,schleifer,schleifer,False,True,False,False,,,
+neutral_agent,neutral,vegetable,sellerie,sellerie,False,True,True,True,0.7583333333333333,29.0,0.45098039215686275
+neutral_agent,neutral,vehicle,seilschiff,seilschiff,False,True,False,False,,,

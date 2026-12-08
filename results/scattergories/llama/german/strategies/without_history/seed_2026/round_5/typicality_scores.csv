@@ -1,6 +1,6 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
-prototypical_agent,prototypical,animal,esel,esel,False,True,False,False,,,
-prototypical_agent,prototypical,bird,eule,eule,False,True,True,True,0.7833333333333333,24.0,0.6617647058823529
+prototypical_agent,prototypical,animal,elefant,elefant,False,True,True,True,0.975,4.0,0.9724770642201835
+prototypical_agent,prototypical,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
 prototypical_agent,prototypical,clothing,hemd,hemd,False,False,True,False,,,
 prototypical_agent,prototypical,fruit,elderbe,elderbe,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,esstisch,esstisch,False,True,True,True,0.9416666666666668,7.0,0.8823529411764706
@@ -12,27 +12,27 @@ prototypical_agent,prototypical,vegetable,erdbeere,erdbeere,False,True,False,Fal
 prototypical_agent,prototypical,vehicle,elektroauto,elektroauto,False,True,False,False,,,
 peripheral_agent,peripheral,animal,elefant,elefant,False,True,True,True,0.975,4.0,0.9724770642201835
 peripheral_agent,peripheral,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
-peripheral_agent,peripheral,clothing,elefantenhaut,elefantenhaut,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,elefantenhelm,elefantenhelm,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,elderbe,elderbe,False,True,False,False,,,
 peripheral_agent,peripheral,furniture,etagere,etagere,False,True,False,False,,,
 peripheral_agent,peripheral,musical instrument,esraumgebläser,esraumgebläser,False,True,False,False,,,
 peripheral_agent,peripheral,profession,ehrenmann,ehrenmann,False,True,False,False,,,
 peripheral_agent,peripheral,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
 peripheral_agent,peripheral,tool,eisenmesser,eisenmesser,False,True,False,False,,,
-peripheral_agent,peripheral,vegetable,eingelegt,eingelegt,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,echter salat,echter salat,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,elefant,elefant,False,True,False,False,,,
-frequency_based_agent,frequency_based,animal,echse,echse,False,True,True,True,0.6166666666666667,84.0,0.21559633027522937
+frequency_based_agent,frequency_based,animal,elefant,elefant,False,True,True,True,0.975,4.0,0.9724770642201835
 frequency_based_agent,frequency_based,bird,eule,eule,False,True,True,True,0.7833333333333333,24.0,0.6617647058823529
 frequency_based_agent,frequency_based,clothing,hemd,hemd,False,False,True,False,,,
 frequency_based_agent,frequency_based,fruit,elderbe,elderbe,False,True,False,False,,,
 frequency_based_agent,frequency_based,furniture,espresso-tisch,espresso-tisch,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,e-gitarre,e-gitarre,False,True,True,True,0.775,15.0,0.6375
-frequency_based_agent,frequency_based,profession,elektroniker,elektroniker,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,elektriker,elektriker,False,True,True,True,0.8583333333333334,14.0,0.9248704663212435
 frequency_based_agent,frequency_based,sport,eishockey,eishockey,False,True,True,True,0.8833333333333333,8.0,0.9285714285714286
 frequency_based_agent,frequency_based,tool,eisenhämmer,eisenhämmer,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,erbsen,erbsen,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,elektroauto,elektroauto,False,True,False,False,,,
-neutral_agent,neutral,animal,esel,esel,False,True,False,False,,,
+neutral_agent,neutral,animal,elefant,elefant,False,True,True,True,0.975,4.0,0.9724770642201835
 neutral_agent,neutral,bird,ente,ente,False,True,True,True,0.8166666666666668,21.0,0.7058823529411765
 neutral_agent,neutral,clothing,etwas,etwas,False,True,False,False,,,
 neutral_agent,neutral,fruit,elderbe,elderbe,False,True,False,False,,,

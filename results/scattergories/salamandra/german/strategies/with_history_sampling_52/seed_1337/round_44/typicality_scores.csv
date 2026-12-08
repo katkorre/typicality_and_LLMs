@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+prototypical_agent,prototypical,bird,rohrangeragerangerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugeruger,rohrangeragerangerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugerugeruger,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+prototypical_agent,prototypical,fruit,rhabarber,rhabarber,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,raffrollo,raffrollo,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,rabe,rabe,False,True,False,False,,,
+prototypical_agent,prototypical,profession,revisor,revisor,False,True,False,False,,,
+prototypical_agent,prototypical,sport,radsport,radsport,False,True,False,False,,,
+prototypical_agent,prototypical,tool,reißer,reißer,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
+prototypical_agent,prototypical,vehicle,rad,rad,False,True,False,False,,,
+peripheral_agent,peripheral,animal,rind,rind,False,True,False,False,,,
+peripheral_agent,peripheral,bird,rabenkopf,rabenkopf,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+peripheral_agent,peripheral,fruit,rettich,rettich,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,raffrollo,raffrollo,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,rampel,rampel,False,True,False,False,,,
+peripheral_agent,peripheral,profession,revisor,revisor,False,True,False,False,,,
+peripheral_agent,peripheral,sport,rennen,rennen,False,True,False,False,,,
+peripheral_agent,peripheral,tool,reißen,reißen,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,radicchio,radicchio,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,rennrad,rennrad,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+frequency_based_agent,frequency_based,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+frequency_based_agent,frequency_based,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+frequency_based_agent,frequency_based,fruit,rettich,rettich,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,rocker,rocker,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,rabecca,rabecca,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,rechtsanwalt,rechtsanwalt,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,rennen,rennen,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,rad,rad,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,rettich,rettich,False,True,True,True,0.6916666666666668,38.0,0.27450980392156865
+frequency_based_agent,frequency_based,vehicle,rad,rad,False,True,False,False,,,
+neutral_agent,neutral,animal,reh,reh,False,True,True,True,0.8916666666666666,18.0,0.8394495412844036
+neutral_agent,neutral,bird,rabe,rabe,False,True,True,True,0.7916666666666666,22.0,0.6838235294117647
+neutral_agent,neutral,clothing,rock,rock,False,True,True,True,0.9083333333333333,11.0,0.8701298701298701
+neutral_agent,neutral,fruit,rettich,rettich,False,True,False,False,,,
+neutral_agent,neutral,furniture,rocker,rocker,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,rabecca,rabecca,False,True,False,False,,,
+neutral_agent,neutral,profession,revisor,revisor,False,True,False,False,,,
+neutral_agent,neutral,sport,radsport,radsport,False,True,False,False,,,
+neutral_agent,neutral,tool,reißverschluss,reißverschluss,False,True,False,False,,,
+neutral_agent,neutral,vegetable,radieschen,radieschen,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+neutral_agent,neutral,vehicle,rad,rad,False,True,False,False,,,

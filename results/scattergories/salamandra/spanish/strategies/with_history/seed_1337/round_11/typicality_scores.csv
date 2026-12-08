@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,jarrón,jarrón,False,True,False,False,,,
+prototypical_agent,prototypical,body part,joroba,joroba,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,joya,joya,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,jofaina,jofaina,False,True,False,False,,,
+prototypical_agent,prototypical,intelligence,joia,joia,False,True,False,False,,,
+peripheral_agent,peripheral,animal,jaguar,jaguar,False,True,False,False,,,
+peripheral_agent,peripheral,body part,juguete,juguete,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,jersey,jersey,False,True,True,True,0.9266666666666666,5.0,0.955
+peripheral_agent,peripheral,furniture,jarrón,jarrón,False,True,True,True,0.3133333333333333,69.0,0.305
+peripheral_agent,peripheral,intelligence,juego de ajedrez,juego de ajedrez,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,jaguar,jaguar,False,True,False,False,,,
+frequency_based_agent,frequency_based,body part,jarrón,jarrón,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,joya,joya,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,juguete,juguete,False,True,False,False,,,
+frequency_based_agent,frequency_based,intelligence,jerarquía,jerarquía,False,True,False,False,,,
+neutral_agent,neutral,animal,jaguar,jaguar,False,True,False,False,,,
+neutral_agent,neutral,body part,jarrón,jarrón,False,True,False,False,,,
+neutral_agent,neutral,clothing,jotapelazo,jotapelazo,False,True,False,False,,,
+neutral_agent,neutral,furniture,juguete,juguete,False,True,False,False,,,
+neutral_agent,neutral,intelligence,jugador,jugador,False,True,False,False,,,

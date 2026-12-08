@@ -3,19 +3,24 @@ agent_0,animal,Lagarto
 agent_0,body part,Lóbulo
 agent_0,clothing,Legging
 agent_0,furniture,Librería
-agent_0,intelligence,Lógica
-agent_1,animal,Lagarto
+agent_0,intelligence,Lógico
+agent_1,animal,lagarto
 agent_1,body part,Lengua
-agent_1,clothing,Lencería
-agent_1,furniture,Lámpara no es válida porque ya fue usada.
+agent_1,clothing,lencería
+agent_1,furniture,"Lámpara no es válida porque ya fue usada. Librería tampoco es válida porque también fue usada.
+
+La palabra"
 agent_1,intelligence,Lógica
-agent_2,animal,Lagarto
-agent_2,body part,Lengua
-agent_2,clothing,Librea
-agent_2,furniture,Librería
-agent_2,intelligence,Lógica
-agent_3,animal,Lagarto
-agent_3,body part,Langostas
-agent_3,clothing,Lencería
-agent_3,furniture,Lámpara
-agent_3,intelligence,Lógica
+agent_2,animal,lagarto
+agent_2,body part,Laringe
+agent_2,clothing,Llavero
+agent_2,furniture,"Lámpara no es válida porque ya se usó en rondas anteriores. 
+
+Librería no es válida porque ya"
+agent_2,intelligence,Lógico
+agent_3,animal,lagarto
+agent_3,body part,Laringe
+agent_3,clothing,"La palabra que empieza con la letra ""l"" para la categoría ropa es: luciérnaga no existe 
+ La palabra"
+agent_3,furniture,mesa lateral
+agent_3,intelligence,Lógico

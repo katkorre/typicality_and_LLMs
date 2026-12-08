@@ -1,45 +1,45 @@
 agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
 prototypical_agent,prototypical,animal,löwe,löwe,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
-prototypical_agent,prototypical,bird,luchs,luchs,False,True,False,False,,,
+prototypical_agent,prototypical,bird,leieradler,leieradler,False,True,False,False,,,
 prototypical_agent,prototypical,clothing,lederhandschuhe,lederhandschuhe,False,True,False,False,,,
-prototypical_agent,prototypical,fruit,limon,limon,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,lorbeer,lorbeer,False,True,False,False,,,
 prototypical_agent,prototypical,furniture,lampe,lampe,False,True,False,False,,,
 prototypical_agent,prototypical,musical instrument,leier,leier,False,True,True,True,0.2833333333333334,40.0,0.025
 prototypical_agent,prototypical,profession,lektorin,lektorin,False,True,False,False,,,
 prototypical_agent,prototypical,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
-prototypical_agent,prototypical,tool,leiter,leiter,False,True,False,False,,,
-prototypical_agent,prototypical,vegetable,lettuce,lettuce,False,True,False,False,,,
-prototypical_agent,prototypical,vehicle,lkw-lkw,lkw-lkw,False,True,False,False,,,
-peripheral_agent,peripheral,animal,lurch,lurch,False,True,False,False,,,
-peripheral_agent,peripheral,bird,löffler,löffler,False,True,False,False,,,
+prototypical_agent,prototypical,tool,leimzange,leimzange,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,lauchbollen,lauchbollen,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+peripheral_agent,peripheral,animal,leistikus,leistikus,False,True,False,False,,,
+peripheral_agent,peripheral,bird,lurch,lurch,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,lätzchen,lätzchen,False,True,True,True,0.3684210526315789,63.0,0.18831168831168832
-peripheral_agent,peripheral,fruit,limette,limette,False,True,True,True,0.6166666666666667,31.0,0.2857142857142857
-peripheral_agent,peripheral,furniture,lattenbett,lattenbett,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,lüra,lüra,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,lorbeer,lorbeer,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,lampe,lampe,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,leier,leier,False,True,True,True,0.2833333333333334,40.0,0.025
 peripheral_agent,peripheral,profession,landvermesser,landvermesser,False,True,False,False,,,
-peripheral_agent,peripheral,sport,leichtgewichtsboxen,leichtgewichtsboxen,False,True,False,False,,,
-peripheral_agent,peripheral,tool,lampenfass,lampenfass,False,True,False,False,,,
-peripheral_agent,peripheral,vegetable,löwenzahn,löwenzahn,False,True,False,False,,,
-peripheral_agent,peripheral,vehicle,leichter,leichter,False,True,False,False,,,
+peripheral_agent,peripheral,sport,lacrosse,lacrosse,False,True,False,False,,,
+peripheral_agent,peripheral,tool,lunte,lunte,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,lattich,lattich,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
 frequency_based_agent,frequency_based,animal,lamm,lamm,False,True,False,False,,,
-frequency_based_agent,frequency_based,bird,lumme,lumme,False,True,False,False,,,
-frequency_based_agent,frequency_based,clothing,lacet,lacet,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,lurch,lurch,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,lederweste,lederweste,False,True,False,False,,,
 frequency_based_agent,frequency_based,fruit,litschi,litschi,False,True,True,True,0.5350877192982456,36.0,0.16666666666666666
 frequency_based_agent,frequency_based,furniture,lampe,lampe,False,True,False,False,,,
-frequency_based_agent,frequency_based,musical instrument,lage,lage,False,True,False,False,,,
-frequency_based_agent,frequency_based,profession,lkw-fahrer,lkw-fahrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,lauten,lauten,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,lehrer,lehrer,False,True,True,True,0.9416666666666668,3.0,0.9870466321243523
 frequency_based_agent,frequency_based,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
-frequency_based_agent,frequency_based,tool,leimzange,leimzange,False,True,False,False,,,
-frequency_based_agent,frequency_based,vegetable,lettuce,lettuce,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,lampe,lampe,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,lattich,lattich,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
-neutral_agent,neutral,animal,luchs,luchs,False,True,True,True,0.6583333333333333,74.0,0.3211009174311927
-neutral_agent,neutral,bird,lachs,lachs,False,True,False,False,,,
+neutral_agent,neutral,animal,lemming,lemming,False,True,False,False,,,
+neutral_agent,neutral,bird,leieradler,leieradler,False,True,False,False,,,
 neutral_agent,neutral,clothing,lederhandschuh,lederhandschuh,False,True,True,True,0.4833333333333334,54.0,0.3116883116883117
 neutral_agent,neutral,fruit,lorbeer,lorbeer,False,True,False,False,,,
-neutral_agent,neutral,furniture,lampe,lampe,False,True,False,False,,,
-neutral_agent,neutral,musical instrument,lautehorn,lautehorn,False,True,False,False,,,
-neutral_agent,neutral,profession,lokalpolitiker,lokalpolitiker,False,True,False,False,,,
-neutral_agent,neutral,sport,leichtathletik,leichtathletik,False,True,True,True,0.9333333333333332,3.0,0.9795918367346939
+neutral_agent,neutral,furniture,lehnstuhl,lehnstuhl,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,leier,leier,False,True,True,True,0.2833333333333334,40.0,0.025
+neutral_agent,neutral,profession,laborant,laborant,False,True,True,True,0.525,162.0,0.16580310880829016
+neutral_agent,neutral,sport,leichtgewichtsboxen,leichtgewichtsboxen,False,True,False,False,,,
 neutral_agent,neutral,tool,leiter,leiter,False,True,False,False,,,
-neutral_agent,neutral,vegetable,lauchbollen,lauchbollen,False,True,False,False,,,
+neutral_agent,neutral,vegetable,lauchbeet,lauchbeet,False,True,False,False,,,
 neutral_agent,neutral,vehicle,lkw,lkw,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818

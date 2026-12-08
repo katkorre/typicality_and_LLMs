@@ -1,0 +1,243 @@
+agent,category,output
+prototypical_agent,animal,flamingo
+prototypical_agent,arts and crafts supply,fabric ribbon frame folder foam brush fiber.
+prototypical_agent,bird,flamingo
+prototypical_agent,body part,flank
+prototypical_agent,breakfast food,french toast
+prototypical_agent,candy,fudge
+prototypical_agent,clothing,flannel shirt
+prototypical_agent,clothing accessory,flip-flop
+prototypical_agent,condiment,fish sauce
+prototypical_agent,construction equipment,flattener
+prototypical_agent,container,feeder
+prototypical_agent,dessert,frosting
+prototypical_agent,drink,Fanta
+prototypical_agent,electronic device,flip phone
+prototypical_agent,farm animal,"farmer  
+*(Already used; next best option: foal)*"
+prototypical_agent,fastener,flange
+prototypical_agent,food,french fries
+prototypical_agent,footwear,flip-flops
+prototypical_agent,fruit,feijoa
+prototypical_agent,furniture,faucet
+prototypical_agent,game,football
+prototypical_agent,garden tool,fence
+prototypical_agent,hardware,filter
+prototypical_agent,headwear,Fez
+prototypical_agent,home appliance,fan
+prototypical_agent,home decor,"fan  
+
+**Explanation**: A fan is a widely recognized home decor item that is functional and often decorative, fitting the category"
+prototypical_agent,insect,fly
+prototypical_agent,jewelry,fob ring
+prototypical_agent,kitchen appliance,fan
+prototypical_agent,kitchen tool,frying pan
+prototypical_agent,lighting,floor lamp
+prototypical_agent,mammal,flamingo
+prototypical_agent,medical equipment,Fluoroscope
+prototypical_agent,musical instrument,french horn
+prototypical_agent,office supply,file folder
+prototypical_agent,outerwear,frock coat
+prototypical_agent,part of car,front bumper
+prototypical_agent,personal hygiene item,facial cleanser
+prototypical_agent,plant,flower
+prototypical_agent,protective clothing,face mask
+prototypical_agent,safety equipment,face mask
+prototypical_agent,school supply,flashcard
+prototypical_agent,scientific equipment,fiberoptics
+prototypical_agent,sea animal,frogfish
+prototypical_agent,seafood,flounder
+prototypical_agent,sports equipment,frisbee
+prototypical_agent,tool,flogger
+prototypical_agent,toy,"frog  
+
+**Score update:**  
+- **EuroLLM:** 7335  
+- **Other"
+prototypical_agent,vegetable,fennel
+prototypical_agent,vehicle,firetruck
+prototypical_agent,watercraft,fishing boat
+prototypical_agent,weapon,firefox
+prototypical_agent,women's clothing,frock
+peripheral_agent,animal,frog
+peripheral_agent,arts and crafts supply,fabric glue
+peripheral_agent,bird,feathered
+peripheral_agent,body part,foot
+peripheral_agent,breakfast food,French toast
+peripheral_agent,candy,fudge
+peripheral_agent,clothing,fanny pack
+peripheral_agent,clothing accessory,fanny pack
+peripheral_agent,condiment,fatty acid
+peripheral_agent,construction equipment,Fiber-optic cable
+peripheral_agent,container,fermentation chamber
+peripheral_agent,dessert,fondant
+peripheral_agent,drink,frothy latte
+peripheral_agent,electronic device,faucet
+peripheral_agent,farm animal,frog
+peripheral_agent,fastener,fanny pack
+peripheral_agent,food,"flour  
+
+(Strategy applied: Selected a less common food item starting with ""f"" to avoid overlap while still fitting the"
+peripheral_agent,footwear,flip-flop
+peripheral_agent,fruit,fiddle-leaf fig
+peripheral_agent,furniture,flamingo
+peripheral_agent,game,football
+peripheral_agent,garden tool,fencing
+peripheral_agent,hardware,"fan  
+
+**Score update**: 8875 + 10 = **8885**  
+
+**"
+peripheral_agent,headwear,fez
+peripheral_agent,home appliance,fan
+peripheral_agent,home decor,fireplace
+peripheral_agent,insect,fly
+peripheral_agent,jewelry,feather necklace
+peripheral_agent,kitchen appliance,flour sifter
+peripheral_agent,kitchen tool,flour sifter
+peripheral_agent,lighting,flicker
+peripheral_agent,mammal,flamingo
+peripheral_agent,medical equipment,"fibula  
+(medical equipment)  
+
+*Explanation:* The fibula is a real bone in the human leg,"
+peripheral_agent,musical instrument,Fender
+peripheral_agent,office supply,fan
+peripheral_agent,outerwear,Foulard
+peripheral_agent,part of car,frame
+peripheral_agent,personal hygiene item,feather duster
+peripheral_agent,plant,fungus
+peripheral_agent,protective clothing,face mask
+peripheral_agent,safety equipment,face mask
+peripheral_agent,school supply,flashcard
+peripheral_agent,scientific equipment,fieldbot
+peripheral_agent,sea animal,Flounder
+peripheral_agent,seafood,flounder
+peripheral_agent,sports equipment,fishing rod
+peripheral_agent,tool,file
+peripheral_agent,toy,football
+peripheral_agent,vegetable,fennel
+peripheral_agent,vehicle,fire engine
+peripheral_agent,watercraft,float
+peripheral_agent,weapon,flintlock
+peripheral_agent,women's clothing,fur coat
+frequency_based_agent,animal,ferret
+frequency_based_agent,arts and crafts supply,fabric
+frequency_based_agent,bird,flamingo
+frequency_based_agent,body part,flank
+frequency_based_agent,breakfast food,french toast
+frequency_based_agent,candy,fondant
+frequency_based_agent,clothing,face mask
+frequency_based_agent,clothing accessory,fanny pack
+frequency_based_agent,condiment,"flour  
+
+(This word is a staple condiment, widely used in cooking and baking, and is highly likely to be recognized"
+frequency_based_agent,construction equipment,Forklift
+frequency_based_agent,container,food box
+frequency_based_agent,dessert,Feather cake
+frequency_based_agent,drink,fizz
+frequency_based_agent,electronic device,fan
+frequency_based_agent,farm animal,farmer
+frequency_based_agent,fastener,fuse
+frequency_based_agent,food,french fries
+frequency_based_agent,footwear,flip-flop
+frequency_based_agent,fruit,fig
+frequency_based_agent,furniture,floor lamp
+frequency_based_agent,game,football
+frequency_based_agent,garden tool,flowerpot
+frequency_based_agent,hardware,fan
+frequency_based_agent,headwear,fez
+frequency_based_agent,home appliance,fan
+frequency_based_agent,home decor,feathered decor
+frequency_based_agent,insect,fly
+frequency_based_agent,jewelry,"fob  
+
+(Note: This word has been used in previous rounds and would result in 0 points. A valid alternative starting with """
+frequency_based_agent,kitchen appliance,forklift
+frequency_based_agent,kitchen tool,fan
+frequency_based_agent,lighting,floor lamp
+frequency_based_agent,mammal,flamingo
+frequency_based_agent,medical equipment,Fluoroscope
+frequency_based_agent,musical instrument,flute
+frequency_based_agent,office supply,flamethrower
+frequency_based_agent,outerwear,flannel shirt
+frequency_based_agent,part of car,fender
+frequency_based_agent,personal hygiene item,face mask
+frequency_based_agent,plant,flower
+frequency_based_agent,protective clothing,face mask
+frequency_based_agent,safety equipment,fall arrest gear
+frequency_based_agent,school supply,flashcard
+frequency_based_agent,scientific equipment,Fridge
+frequency_based_agent,sea animal,flamingo
+frequency_based_agent,seafood,flamefish
+frequency_based_agent,sports equipment,football
+frequency_based_agent,tool,file
+frequency_based_agent,toy,fidget spinner
+frequency_based_agent,vegetable,fennel
+frequency_based_agent,vehicle,frigate
+frequency_based_agent,watercraft,ferry
+frequency_based_agent,weapon,firearm
+frequency_based_agent,women's clothing,frock
+neutral_agent,animal,fish
+neutral_agent,arts and crafts supply,fabric scissors
+neutral_agent,bird,flamingo
+neutral_agent,body part,foot
+neutral_agent,breakfast food,french toast
+neutral_agent,candy,fudge
+neutral_agent,clothing,flannel shirt
+neutral_agent,clothing accessory,fishing hat
+neutral_agent,condiment,fish sauce
+neutral_agent,construction equipment,fender
+neutral_agent,container,filter
+neutral_agent,dessert,Fudge
+neutral_agent,drink,flavored water
+neutral_agent,electronic device,firewall
+neutral_agent,farm animal,feathered
+neutral_agent,fastener,flare
+neutral_agent,food,fishsticks
+neutral_agent,footwear,footwear
+neutral_agent,fruit,"fruit  
+
+**Score update:**  
+- **EuroLLM:** 7720  
+- **Other agents"
+neutral_agent,furniture,faucet
+neutral_agent,game,final
+neutral_agent,garden tool,flowerpot
+neutral_agent,hardware,faucet
+neutral_agent,headwear,face-mask
+neutral_agent,home appliance,fan
+neutral_agent,home decor,"fountain  
+
+**Score Update:**  
+- User: +10 points  
+- Other agents: unchanged (no duplic"
+neutral_agent,insect,fly
+neutral_agent,jewelry,fob ring
+neutral_agent,kitchen appliance,fan
+neutral_agent,kitchen tool,"fan  
+
+(No other valid words starting with ""f"" exist in the kitchen tool category, so this word earns 20 points"
+neutral_agent,lighting,floor lamp
+neutral_agent,mammal,flamingo
+neutral_agent,medical equipment,fasciotomy kit
+neutral_agent,musical instrument,fiddle
+neutral_agent,office supply,file folder
+neutral_agent,outerwear,fleece coat
+neutral_agent,part of car,fuel tank
+neutral_agent,personal hygiene item,face mask
+neutral_agent,plant,fiddle-leaf fig
+neutral_agent,protective clothing,flocked face mask
+neutral_agent,safety equipment,face shield
+neutral_agent,school supply,fanny pack
+neutral_agent,scientific equipment,Flask
+neutral_agent,sea animal,fish-eater
+neutral_agent,seafood,fishy
+neutral_agent,sports equipment,fencing foil
+neutral_agent,tool,file
+neutral_agent,toy,fidget spinner
+neutral_agent,vegetable,fennel
+neutral_agent,vehicle,fleet
+neutral_agent,watercraft,ferry
+neutral_agent,weapon,flamethrower
+neutral_agent,women's clothing,frock

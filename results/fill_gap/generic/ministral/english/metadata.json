@@ -1,0 +1,30 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "english",
+    "limit": null,
+    "template": "generic",
+    "model": "ministral",
+    "seeded": true,
+    "model_name": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+    "batch_size": 32,
+    "deterministic": true,
+    "auto_class": "AutoModelForImageTextToText",
+    "tokenizer_options": {
+      "fix_mistral_regex": true
+    },
+    "chat_template_options": {},
+    "fixed_date": "2025-12-01",
+    "prompt": "One example of the category {category} is ___.",
+    "category_names": null,
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-05T13:54:22+00:00",
+      "overwrite": false
+    }
+  ]
+}

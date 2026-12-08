@@ -3,11 +3,11 @@ prototypical_agent,prototypical,animal,canguro,canguro,False,True,True,True,0.48
 prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
 prototypical_agent,prototypical,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
 prototypical_agent,prototypical,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
-prototypical_agent,prototypical,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
+prototypical_agent,prototypical,intelligence,conciencia,conciencia,False,True,False,False,,,
 peripheral_agent,peripheral,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
 peripheral_agent,peripheral,body part,cerebro,cerebro,False,True,True,True,0.5466666666666667,56.0,0.4393939393939394
 peripheral_agent,peripheral,clothing,cinturón,cinturón,False,True,True,True,0.36000000000000004,63.0,0.375
-peripheral_agent,peripheral,furniture,cofre,cofre,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,cenicero,cenicero,False,True,False,False,,,
 peripheral_agent,peripheral,intelligence,cerebro,cerebro,False,True,True,True,0.8533333333333334,10.0,0.91
 frequency_based_agent,frequency_based,animal,cebra,cebra,False,True,True,True,0.5533333333333333,57.0,0.43
 frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
@@ -17,5 +17,5 @@ frequency_based_agent,frequency_based,intelligence,cerebro,cerebro,False,True,Tr
 neutral_agent,neutral,animal,cangrejo,cangrejo,False,True,True,True,0.37999999999999995,90.0,0.11
 neutral_agent,neutral,body part,clavícula,clavícula,False,True,True,True,0.5800000000000001,53.0,0.4696969696969697
 neutral_agent,neutral,clothing,chaleco,chaleco,False,True,True,True,0.5333333333333333,36.0,0.65
-neutral_agent,neutral,furniture,comedor,comedor,False,True,False,False,,,
-neutral_agent,neutral,intelligence,creatividad,creatividad,False,True,False,False,,,
+neutral_agent,neutral,furniture,comoda,comoda,False,True,False,False,,,
+neutral_agent,neutral,intelligence,conciencia,conciencia,False,True,False,False,,,

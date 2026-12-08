@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+prototypical_agent,prototypical,bird,birkenspanner,birkenspanner,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,bluse,bluse,False,True,True,True,0.9166666666666666,10.0,0.8831168831168831
+prototypical_agent,prototypical,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+prototypical_agent,prototypical,furniture,bett,bett,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+prototypical_agent,prototypical,musical instrument,blockflöte,blockflöte,False,True,False,False,,,
+prototypical_agent,prototypical,profession,buchhalterin,buchhalterin,False,True,False,False,,,
+prototypical_agent,prototypical,sport,bogenschießen,bogenschießen,False,True,False,False,,,
+prototypical_agent,prototypical,tool,bei beil,bei beil,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,brokkoli,brokkoli,False,True,True,True,0.8833333333333333,9.0,0.8431372549019608
+prototypical_agent,prototypical,vehicle,bike,bike,False,True,False,False,,,
+peripheral_agent,peripheral,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+peripheral_agent,peripheral,bird,bartkauz,bartkauz,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,bademantel,bademantel,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,bananen,bananen,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,büro,büro,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,banjo,banjo,False,True,False,False,,,
+peripheral_agent,peripheral,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+peripheral_agent,peripheral,sport,basketball,basketball,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+peripheral_agent,peripheral,tool,bohrmaschine,bohrmaschine,False,True,True,True,0.9500000000000001,5.0,0.9215686274509803
+peripheral_agent,peripheral,vegetable,bohne,bohne,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+peripheral_agent,peripheral,vehicle,bagger,bagger,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+frequency_based_agent,frequency_based,bird,birkhuhn,birkhuhn,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,blazer,blazer,False,True,True,True,0.7916666666666666,18.0,0.7662337662337663
+frequency_based_agent,frequency_based,fruit,birne,birne,False,True,True,True,0.975,2.0,0.9761904761904762
+frequency_based_agent,frequency_based,furniture,bank,bank,False,True,True,True,0.6140350877192983,32.0,0.39215686274509803
+frequency_based_agent,frequency_based,musical instrument,balalaika,balalaika,False,True,True,True,0.42105263157894735,36.0,0.125
+frequency_based_agent,frequency_based,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+frequency_based_agent,frequency_based,sport,basketball,basketball,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+frequency_based_agent,frequency_based,tool,beil,beil,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,borretsch,borretsch,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,bike,bike,False,True,False,False,,,
+neutral_agent,neutral,animal,bär,bär,False,True,True,True,0.9666666666666667,5.0,0.9403669724770642
+neutral_agent,neutral,bird,blaumeise,blaumeise,False,True,True,True,0.9473684210526315,5.0,0.9338235294117647
+neutral_agent,neutral,clothing,bausch,bausch,False,True,False,False,,,
+neutral_agent,neutral,fruit,beeren,beeren,False,True,False,False,,,
+neutral_agent,neutral,furniture,bank,bank,False,True,True,True,0.6140350877192983,32.0,0.39215686274509803
+neutral_agent,neutral,musical instrument,banjo,banjo,False,True,False,False,,,
+neutral_agent,neutral,profession,bäcker,bäcker,False,True,True,True,0.9,8.0,0.961139896373057
+neutral_agent,neutral,sport,basketball,basketball,False,True,True,True,0.8583333333333334,11.0,0.8877551020408163
+neutral_agent,neutral,tool,bleistift,bleistift,False,True,False,False,,,
+neutral_agent,neutral,vegetable,bohne,bohne,False,True,True,True,0.8083333333333332,18.0,0.6470588235294118
+neutral_agent,neutral,vehicle,bagger,bagger,False,True,False,False,,,

@@ -1,24 +1,27 @@
 agent,category,output
 prototypical_agent,animal,Iguana
-prototypical_agent,body part,Icto
+prototypical_agent,body part,"Ictena no está disponible. 
+Izquierda está disponible pero puede no ser la mejor opción.
+Ojo es una parte del cuerpo que comp"
 prototypical_agent,clothing,Indumentaria
-prototypical_agent,furniture,Izquierda
-prototypical_agent,intelligence,Instinto
-peripheral_agent,animal,Ichneumon
-peripheral_agent,body part,Inguinal
-peripheral_agent,clothing,Injerto
-peripheral_agent,furniture,"Invernadero no está permitido. Una palabra válida para la categoría mueble que empieza por la letra ""i"" es:"
-peripheral_agent,intelligence,Instrumento
-frequency_based_agent,animal,"Igloosu no es una palabra válida para la categoría animal. 
-Iguana ya ha sido usada en rondas anter"
-frequency_based_agent,body part,"Ingle
+prototypical_agent,furniture,invernadero
+prototypical_agent,intelligence,inteligencia
+peripheral_agent,animal,Ictíope
+peripheral_agent,body part,Ileocceo
+peripheral_agent,clothing,Inflador
+peripheral_agent,furniture,invernadera
+peripheral_agent,intelligence,Idioma
+frequency_based_agent,animal,Iguanodonte
+frequency_based_agent,body part,Izquierda
+frequency_based_agent,clothing,"Invernal ya se usó antes, voy a buscar otra opción.
 
-(La puntuación no se indica aquí, pero espero obtener 10 puntos si la palabra es única, o 0 puntos"
-frequency_based_agent,clothing,Izquierda
-frequency_based_agent,furniture,Izquierda
-frequency_based_agent,intelligence,Ingenio
-neutral_agent,animal,Ibis
-neutral_agent,body part,Icto
-neutral_agent,clothing,Ilustrado
-neutral_agent,furniture,Izquierda
-neutral_agent,intelligence,Inteligencia: Inteligencia artificial
+Islote no es un ejemplo real de ropa, voy a buscar otra"
+frequency_based_agent,furniture,invernadero
+frequency_based_agent,intelligence,inventiva
+neutral_agent,animal,Iguanodonte
+neutral_agent,body part,"Ictena no es válida porque ya ha sido usada en rondas anteriores. 
+
+Izquierda tampoco es válida porque"
+neutral_agent,clothing,invernada
+neutral_agent,furniture,invernadero
+neutral_agent,intelligence,Ingenio

@@ -15,10 +15,10 @@ prototypical_agent,prototypical,drink,milk,milk,False,True,True,True,0.676590636
 prototypical_agent,prototypical,electronic device,microphone,microphone,False,True,True,True,0.5897495361781075,22.0,0.7162162162162162
 prototypical_agent,prototypical,farm animal,mule,mule,False,True,False,False,,,
 prototypical_agent,prototypical,fastener,magnet,magnet,False,True,False,False,,,
-prototypical_agent,prototypical,food,macaroni,macaroni,False,True,True,True,0.80428493236375,24.0,0.9220338983050848
+prototypical_agent,prototypical,food,macaroni,macaroni,False,True,True,True,0.80428493236375,24.0,0.9217687074829932
 prototypical_agent,prototypical,footwear,moccasin,moccasin,False,True,True,True,0.41169060216679265,8.0,0.5333333333333333
 prototypical_agent,prototypical,fruit,mango,mango,False,True,True,True,0.5969009826152682,12.0,0.6764705882352942
-prototypical_agent,prototypical,furniture,mattress,mattress,False,True,True,True,0.5317335725498991,17.0,0.5897435897435898
+prototypical_agent,prototypical,furniture,mattress,mattress,False,True,True,True,0.5317335725498991,17.0,0.5789473684210527
 prototypical_agent,prototypical,game,mario,mario,False,True,False,False,,,
 prototypical_agent,prototypical,garden tool,mower,mower,False,True,False,False,,,
 prototypical_agent,prototypical,hardware,motherboard,motherboard,False,True,False,False,,,
@@ -45,23 +45,23 @@ prototypical_agent,prototypical,scientific equipment,microscope,microscope,False
 prototypical_agent,prototypical,sea animal,manatee,manatee,False,True,True,True,0.43318476816013757,18.0,0.43333333333333335
 prototypical_agent,prototypical,seafood,mussels,mussels,False,True,False,False,,,
 prototypical_agent,prototypical,sports equipment,mitt,mitt,False,True,False,False,,,
-prototypical_agent,prototypical,tool,miter,miter,False,True,False,False,,,
+prototypical_agent,prototypical,tool,mechanic,mechanic,False,True,False,False,,,
 prototypical_agent,prototypical,toy,meccano,meccano,False,True,False,False,,,
 prototypical_agent,prototypical,vegetable,mushroom,mushroom,False,True,False,False,,,
 prototypical_agent,prototypical,vehicle,motorcycle,motorcycle,False,True,True,True,0.8380952380952381,8.0,0.9
 prototypical_agent,prototypical,watercraft,motorboat,motorboat,False,True,False,False,,,
 prototypical_agent,prototypical,weapon,machine gun,machine gun,False,True,True,True,0.8453514739229027,4.0,0.9375
 prototypical_agent,prototypical,women's clothing,maxi,maxi,False,True,False,False,,,
-peripheral_agent,peripheral,animal,mole,mole,False,True,True,True,0.42667299477930704,109.0,0.3898305084745763
+peripheral_agent,peripheral,animal,manatee,manatee,False,True,True,True,0.32102728731942215,136.0,0.23728813559322035
 peripheral_agent,peripheral,arts and crafts supply,monitor,monitor,False,True,False,False,,,
 peripheral_agent,peripheral,bird,mockingbird,mockingbird,False,True,False,False,,,
 peripheral_agent,peripheral,body part,molar,molar,False,True,False,False,,,
 peripheral_agent,peripheral,breakfast food,muesli,muesli,False,True,False,False,,,
-peripheral_agent,peripheral,candy,malt,malt,False,True,False,False,,,
+peripheral_agent,peripheral,candy,malted milk balls,malted milk balls,False,True,False,False,,,
 peripheral_agent,peripheral,clothing,mitre,mitre,False,True,False,False,,,
 peripheral_agent,peripheral,clothing accessory,microphone,microphone,False,True,False,False,,,
 peripheral_agent,peripheral,condiment,mustard,mustard,False,True,True,True,0.8511054421768707,2.0,0.9333333333333333
-peripheral_agent,peripheral,construction equipment,measuring wheel,measuring wheel,False,True,False,False,,,
+peripheral_agent,peripheral,construction equipment,microtunnel,microtunnel,False,True,False,False,,,
 peripheral_agent,peripheral,container,mailbox,mailbox,False,True,True,True,0.4602155468929144,65.0,0.3904761904761905
 peripheral_agent,peripheral,dessert,marshmallow,marshmallow,False,True,False,False,,,
 peripheral_agent,peripheral,drink,malt,malt,False,True,False,False,,,
@@ -71,8 +71,8 @@ peripheral_agent,peripheral,fastener,mortise,mortise,False,True,False,False,,,
 peripheral_agent,peripheral,food,miso,miso,False,True,False,False,,,
 peripheral_agent,peripheral,footwear,mittons,mittons,False,True,False,False,,,
 peripheral_agent,peripheral,fruit,mangosteen,mangosteen,False,True,False,False,,,
-peripheral_agent,peripheral,furniture,mantel,mantel,False,True,False,False,,,
-peripheral_agent,peripheral,game,maze,maze,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,mattress,mattress,False,True,True,True,0.5317335725498991,17.0,0.5789473684210527
+peripheral_agent,peripheral,game,monopoly,monopoly,False,True,False,False,,,
 peripheral_agent,peripheral,garden tool,mortar,mortar,False,True,False,False,,,
 peripheral_agent,peripheral,hardware,microscope,microscope,False,True,False,False,,,
 peripheral_agent,peripheral,headwear,mitre,mitre,False,True,False,False,,,
@@ -85,8 +85,8 @@ peripheral_agent,peripheral,kitchen tool,measuring cup,measuring cup,False,True,
 peripheral_agent,peripheral,lighting,meteor,meteor,False,True,False,False,,,
 peripheral_agent,peripheral,mammal,manatee,manatee,False,True,True,True,0.21760797342192686,80.0,0.10227272727272728
 peripheral_agent,peripheral,medical equipment,microwave,microwave,False,True,False,False,,,
-peripheral_agent,peripheral,musical instrument,manhole cover,manhole cover,False,True,False,False,,,
-peripheral_agent,peripheral,office supply,mouse,mouse,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,megaphone,megaphone,False,True,False,False,,,
+peripheral_agent,peripheral,office supply,magnifying glass,magnifying glass,False,True,False,False,,,
 peripheral_agent,peripheral,outerwear,mittens,mittens,False,True,False,False,,,
 peripheral_agent,peripheral,part of car,motorcycle,motorcycle,False,True,False,False,,,
 peripheral_agent,peripheral,personal hygiene item,mascara,mascara,False,True,True,True,0.27173913043478254,27.0,0.16129032258064516
@@ -98,11 +98,11 @@ peripheral_agent,peripheral,scientific equipment,microscope,microscope,False,Tru
 peripheral_agent,peripheral,sea animal,manatee,manatee,False,True,True,True,0.43318476816013757,18.0,0.43333333333333335
 peripheral_agent,peripheral,seafood,mussel,mussel,False,True,True,True,0.5467980295566501,11.0,0.5833333333333334
 peripheral_agent,peripheral,sports equipment,mask,mask,False,True,False,False,,,
-peripheral_agent,peripheral,tool,micrometer,micrometer,False,True,False,False,,,
+peripheral_agent,peripheral,tool,microscope,microscope,False,True,False,False,,,
 peripheral_agent,peripheral,toy,microscope,microscope,False,True,False,False,,,
 peripheral_agent,peripheral,vegetable,mushroom,mushroom,False,True,False,False,,,
 peripheral_agent,peripheral,vehicle,moped,moped,False,True,False,False,,,
-peripheral_agent,peripheral,watercraft,mailboat,mailboat,False,True,False,False,,,
+peripheral_agent,peripheral,watercraft,monorail,monorail,False,True,False,False,,,
 peripheral_agent,peripheral,weapon,microwave,microwave,False,True,False,False,,,
 peripheral_agent,peripheral,women's clothing,mittens,mittens,False,True,False,False,,,
 frequency_based_agent,frequency_based,animal,mouse,mouse,False,True,True,True,0.7607216799763383,24.0,0.8700564971751412
@@ -118,69 +118,69 @@ frequency_based_agent,frequency_based,construction equipment,mixers,mixers,False
 frequency_based_agent,frequency_based,container,mailbox,mailbox,False,True,True,True,0.4602155468929144,65.0,0.3904761904761905
 frequency_based_agent,frequency_based,dessert,meringue,meringue,False,True,False,False,,,
 frequency_based_agent,frequency_based,drink,milk,milk,False,True,True,True,0.6765906362545018,5.0,0.7894736842105263
-frequency_based_agent,frequency_based,electronic device,microwave,microwave,False,True,True,True,0.7361626468769326,10.0,0.8783783783783784
+frequency_based_agent,frequency_based,electronic device,microphone,microphone,False,True,True,True,0.5897495361781075,22.0,0.7162162162162162
 frequency_based_agent,frequency_based,farm animal,mouse,mouse,False,True,False,False,,,
 frequency_based_agent,frequency_based,fastener,magnet,magnet,False,True,False,False,,,
-frequency_based_agent,frequency_based,food,macaroni,macaroni,False,True,True,True,0.80428493236375,24.0,0.9220338983050848
+frequency_based_agent,frequency_based,food,macaroni,macaroni,False,True,True,True,0.80428493236375,24.0,0.9217687074829932
 frequency_based_agent,frequency_based,footwear,moccasin,moccasin,False,True,True,True,0.41169060216679265,8.0,0.5333333333333333
 frequency_based_agent,frequency_based,fruit,mango,mango,False,True,True,True,0.5969009826152682,12.0,0.6764705882352942
-frequency_based_agent,frequency_based,furniture,mattress,mattress,False,True,True,True,0.5317335725498991,17.0,0.5897435897435898
+frequency_based_agent,frequency_based,furniture,mattress,mattress,False,True,True,True,0.5317335725498991,17.0,0.5789473684210527
 frequency_based_agent,frequency_based,game,mario,mario,False,True,False,False,,,
 frequency_based_agent,frequency_based,garden tool,mower,mower,False,True,False,False,,,
-frequency_based_agent,frequency_based,hardware,microwave,microwave,False,True,False,False,,,
+frequency_based_agent,frequency_based,hardware,micrometer,micrometer,False,True,False,False,,,
 frequency_based_agent,frequency_based,headwear,mask,mask,False,True,False,False,,,
 frequency_based_agent,frequency_based,home appliance,microwave,microwave,False,True,True,True,0.8398744113029828,3.0,0.9473684210526315
 frequency_based_agent,frequency_based,home decor,mirror,mirror,False,True,True,True,0.8011416060677145,4.0,0.9333333333333333
 frequency_based_agent,frequency_based,insect,moth,moth,False,True,True,True,0.3988662131519273,12.0,0.35294117647058826
-frequency_based_agent,frequency_based,jewelry,medallion,medallion,False,True,False,False,,,
+frequency_based_agent,frequency_based,jewelry,manicure,manicure,False,True,False,False,,,
 frequency_based_agent,frequency_based,kitchen appliance,microwave,microwave,False,True,True,True,0.8081134892981583,2.0,0.95
 frequency_based_agent,frequency_based,kitchen tool,mixing bowl,mixing bowl,False,True,False,False,,,
 frequency_based_agent,frequency_based,lighting,motion,motion,False,True,False,False,,,
-frequency_based_agent,frequency_based,mammal,monkey,monkey,False,True,True,True,0.8362760834670947,5.0,0.9545454545454546
+frequency_based_agent,frequency_based,mammal,mouse,mouse,False,True,True,True,0.5348837209302325,39.0,0.5681818181818182
 frequency_based_agent,frequency_based,medical equipment,monitor,monitor,False,True,False,False,,,
 frequency_based_agent,frequency_based,musical instrument,marimba,marimba,False,True,False,False,,,
 frequency_based_agent,frequency_based,office supply,marker,marker,False,True,False,False,,,
 frequency_based_agent,frequency_based,outerwear,mittens,mittens,False,True,False,False,,,
-frequency_based_agent,frequency_based,part of car,mirror,mirror,False,True,False,False,,,
+frequency_based_agent,frequency_based,part of car,muffler,muffler,False,True,False,False,,,
 frequency_based_agent,frequency_based,personal hygiene item,mouthwash,mouthwash,False,True,False,False,,,
 frequency_based_agent,frequency_based,plant,maple,maple,False,True,False,False,,,
 frequency_based_agent,frequency_based,protective clothing,mask,mask,False,True,False,False,,,
 frequency_based_agent,frequency_based,safety equipment,mask,mask,False,True,False,False,,,
-frequency_based_agent,frequency_based,school supply,markers,markers,False,True,False,False,,,
+frequency_based_agent,frequency_based,school supply,marker,marker,False,True,True,True,0.5008403361344537,13.0,0.5384615384615384
 frequency_based_agent,frequency_based,scientific equipment,microscope,microscope,False,True,True,True,0.9020899926235553,1.0,1.0
 frequency_based_agent,frequency_based,sea animal,manatee,manatee,False,True,True,True,0.43318476816013757,18.0,0.43333333333333335
 frequency_based_agent,frequency_based,seafood,mussels,mussels,False,True,False,False,,,
 frequency_based_agent,frequency_based,sports equipment,mask,mask,False,True,False,False,,,
-frequency_based_agent,frequency_based,tool,micrometer,micrometer,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,mallet,mallet,False,True,True,True,0.7091222030981068,20.0,0.822429906542056
 frequency_based_agent,frequency_based,toy,monkey,monkey,False,True,False,False,,,
 frequency_based_agent,frequency_based,vegetable,mushroom,mushroom,False,True,False,False,,,
 frequency_based_agent,frequency_based,vehicle,motorcycle,motorcycle,False,True,True,True,0.8380952380952381,8.0,0.9
 frequency_based_agent,frequency_based,watercraft,motorboat,motorboat,False,True,False,False,,,
 frequency_based_agent,frequency_based,weapon,machine gun,machine gun,False,True,True,True,0.8453514739229027,4.0,0.9375
-frequency_based_agent,frequency_based,women's clothing,maxi,maxi,False,True,False,False,,,
+frequency_based_agent,frequency_based,women's clothing,mini skirt,mini skirt,False,True,False,False,,,
 neutral_agent,neutral,animal,mouse,mouse,False,True,True,True,0.7607216799763383,24.0,0.8700564971751412
 neutral_agent,neutral,arts and crafts supply,marker,marker,False,True,True,True,0.7040816326530611,9.0,0.8181818181818182
 neutral_agent,neutral,bird,mockingbird,mockingbird,False,True,False,False,,,
-neutral_agent,neutral,body part,muscle,muscle,False,True,False,False,,,
+neutral_agent,neutral,body part,manus,manus,False,True,False,False,,,
 neutral_agent,neutral,breakfast food,muffin,muffin,False,True,True,True,0.590898428336852,12.0,0.6857142857142857
 neutral_agent,neutral,candy,mms,mms,False,True,False,False,,,
 neutral_agent,neutral,clothing,miniskirt,miniskirt,False,True,False,False,,,
 neutral_agent,neutral,clothing accessory,muffler,muffler,False,True,False,False,,,
 neutral_agent,neutral,condiment,mustard,mustard,False,True,True,True,0.8511054421768707,2.0,0.9333333333333333
 neutral_agent,neutral,construction equipment,mixing plant,mixing plant,False,True,False,False,,,
-neutral_agent,neutral,container,microwave,microwave,False,True,False,False,,,
+neutral_agent,neutral,container,mug,mug,False,True,True,True,0.5824536711236219,35.0,0.6761904761904762
 neutral_agent,neutral,dessert,mousse,mousse,False,True,True,True,0.43373493975903615,21.0,0.4594594594594595
 neutral_agent,neutral,drink,milk,milk,False,True,True,True,0.6765906362545018,5.0,0.7894736842105263
 neutral_agent,neutral,electronic device,microphone,microphone,False,True,True,True,0.5897495361781075,22.0,0.7162162162162162
 neutral_agent,neutral,farm animal,mule,mule,False,True,False,False,,,
 neutral_agent,neutral,fastener,magnet,magnet,False,True,False,False,,,
-neutral_agent,neutral,food,macaroni,macaroni,False,True,True,True,0.80428493236375,24.0,0.9220338983050848
+neutral_agent,neutral,food,macaroni,macaroni,False,True,True,True,0.80428493236375,24.0,0.9217687074829932
 neutral_agent,neutral,footwear,moccasin,moccasin,False,True,True,True,0.41169060216679265,8.0,0.5333333333333333
 neutral_agent,neutral,fruit,mango,mango,False,True,True,True,0.5969009826152682,12.0,0.6764705882352942
 neutral_agent,neutral,furniture,mirror,mirror,False,True,False,False,,,
 neutral_agent,neutral,game,maze,maze,False,True,False,False,,,
 neutral_agent,neutral,garden tool,mower,mower,False,True,False,False,,,
-neutral_agent,neutral,hardware,motor,motor,False,True,False,False,,,
+neutral_agent,neutral,hardware,microcontroller,microcontroller,False,True,False,False,,,
 neutral_agent,neutral,headwear,mitre,mitre,False,True,False,False,,,
 neutral_agent,neutral,home appliance,microwave,microwave,False,True,True,True,0.8398744113029828,3.0,0.9473684210526315
 neutral_agent,neutral,home decor,mattress,mattress,False,True,False,False,,,
@@ -199,12 +199,12 @@ neutral_agent,neutral,personal hygiene item,mouthwash,mouthwash,False,True,False
 neutral_agent,neutral,plant,maple,maple,False,True,False,False,,,
 neutral_agent,neutral,protective clothing,mask,mask,False,True,False,False,,,
 neutral_agent,neutral,safety equipment,mask,mask,False,True,False,False,,,
-neutral_agent,neutral,school supply,markers,markers,False,True,False,False,,,
+neutral_agent,neutral,school supply,marker,marker,False,True,True,True,0.5008403361344537,13.0,0.5384615384615384
 neutral_agent,neutral,scientific equipment,microscope,microscope,False,True,True,True,0.9020899926235553,1.0,1.0
 neutral_agent,neutral,sea animal,manatee,manatee,False,True,True,True,0.43318476816013757,18.0,0.43333333333333335
 neutral_agent,neutral,seafood,mussel,mussel,False,True,True,True,0.5467980295566501,11.0,0.5833333333333334
 neutral_agent,neutral,sports equipment,mask,mask,False,True,False,False,,,
-neutral_agent,neutral,tool,miter,miter,False,True,False,False,,,
+neutral_agent,neutral,tool,micrometer,micrometer,False,True,False,False,,,
 neutral_agent,neutral,toy,monopoly,monopoly,False,True,False,False,,,
 neutral_agent,neutral,vegetable,mushroom,mushroom,False,True,False,False,,,
 neutral_agent,neutral,vehicle,motorcycle,motorcycle,False,True,True,True,0.8380952380952381,8.0,0.9

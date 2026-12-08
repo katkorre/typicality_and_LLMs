@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+agent_0,,animal,gacela,gacela,False,True,False,False,,,
+agent_0,,body part,ganglio,ganglio,False,True,False,False,,,
+agent_0,,clothing,golf,golf,False,True,False,False,,,
+agent_0,,furniture,guitarra,guitarra,False,True,False,False,,,
+agent_0,,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
+agent_1,,animal,gacela,gacela,False,True,False,False,,,
+agent_1,,body part,ganglio,ganglio,False,True,False,False,,,
+agent_1,,clothing,golf,golf,False,True,False,False,,,
+agent_1,,furniture,garita,garita,False,True,False,False,,,
+agent_1,,intelligence,genio,genio,False,True,True,True,0.8733333333333334,5.0,0.95
+agent_2,,animal,guacamayo,guacamayo,False,True,False,False,,,
+agent_2,,body part,glúteo,glúteo,False,True,True,True,0.54,58.0,0.41414141414141414
+agent_2,,clothing,golf,golf,False,True,False,False,,,
+agent_2,,furniture,garage,garage,False,True,False,False,,,
+agent_2,,intelligence,gobernanza,gobernanza,False,True,False,False,,,
+agent_3,,animal,gamo,gamo,False,True,True,True,0.3466666666666667,94.0,0.065
+agent_3,,body part,glande,glande,False,True,False,False,,,
+agent_3,,clothing,gabardina,gabardina,False,True,True,True,0.6666666666666666,24.0,0.77
+agent_3,,furniture,gabinete,gabinete,False,True,False,False,,,
+agent_3,,intelligence,grano de trigo,grano de trigo,False,True,False,False,,,

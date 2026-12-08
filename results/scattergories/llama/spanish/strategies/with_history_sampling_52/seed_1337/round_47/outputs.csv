@@ -1,23 +1,25 @@
 agent,category,output
-prototypical_agent,animal,Hiena
+prototypical_agent,animal,hiena
 prototypical_agent,body part,Hígado
-prototypical_agent,clothing,Hudobro
-prototypical_agent,furniture,"Habitación no puede ser usada porque ya fue usada en rondas anteriores. La palabra ""Hornacina"" también fue"
+prototypical_agent,clothing,Habitación
+prototypical_agent,furniture,Habitación
 prototypical_agent,intelligence,Habilidad
-peripheral_agent,animal,Hipopótamo
-peripheral_agent,body part,"Huesudor 
+peripheral_agent,animal,Hidrozo.
+peripheral_agent,body part,Hueso
+peripheral_agent,clothing,Habano
+peripheral_agent,furniture,Habitación
+peripheral_agent,intelligence,Hipótesis
+frequency_based_agent,animal,Hiena
+frequency_based_agent,body part,Hombro
+frequency_based_agent,clothing,"Hudobro no es una opción válida porque ya fue usada antes.
 
-(Si se considera como una parte del cuerpo entonces es un pequeño conducto de sudor que hay en la pun"
-peripheral_agent,clothing,Huarache
-peripheral_agent,furniture,Hudoble
-peripheral_agent,intelligence,Higiene
-frequency_based_agent,animal,Hipopótamo
-frequency_based_agent,body part,Hígado
-frequency_based_agent,clothing,Hudobro
+Hay otra opción de palabra válida para ropa que empie"
 frequency_based_agent,furniture,Heladera
 frequency_based_agent,intelligence,Habilidad
-neutral_agent,animal,Hipopótamo
-neutral_agent,body part,Hígado
-neutral_agent,clothing,Hudobro
-neutral_agent,furniture,Heladera
-neutral_agent,intelligence,Habilidad
+neutral_agent,animal,Hidra
+neutral_agent,body part,Hueso
+neutral_agent,clothing,Habano
+neutral_agent,furniture,hormaleta
+neutral_agent,intelligence,"Habilidad no está disponible ya que ya se ha usado en rondas anteriores.
+
+Hay varias palabras que encajan con la categoría intelig"

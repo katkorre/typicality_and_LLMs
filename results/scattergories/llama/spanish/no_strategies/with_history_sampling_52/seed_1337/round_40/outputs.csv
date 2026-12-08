@@ -1,21 +1,23 @@
 agent,category,output
 agent_0,animal,Búho
-agent_0,body part,Brazo
+agent_0,body part,Brazuelo
 agent_0,clothing,Bolsa
-agent_0,furniture,Balcón
-agent_0,intelligence,Brillante
-agent_1,animal,Buitre
+agent_0,furniture,barco
+agent_0,intelligence,Bilogo
+agent_1,animal,Búho
 agent_1,body part,Brazo
-agent_1,clothing,Bombachón
-agent_1,furniture,Biblioteca
-agent_1,intelligence,Biblioteca
-agent_2,animal,Búho
+agent_1,clothing,Bolsa
+agent_1,furniture,baúl
+agent_1,intelligence,"Bilogo no es válido, ya que se menciona como una palabra usada en rondas anteriores.
+
+Brillante no es válido"
+agent_2,animal,Ballena no es válida ya que ya ha sido usada. Busco una palabra que cumpla con las reglas. Una posibilidad es
 agent_2,body part,Brazo
-agent_2,clothing,Bolsillo
-agent_2,furniture,Banco
-agent_2,intelligence,Biotecnología
-agent_3,animal,Búho
+agent_2,clothing,Brazo.
+agent_2,furniture,Bancal.
+agent_2,intelligence,"Bilogo no está disponible, entonces otra palabra que encaja con inteligencia y que empieza por la letra b es brillo."
+agent_3,animal,Ballesta
 agent_3,body part,Brazo
-agent_3,clothing,Bolero
-agent_3,furniture,Biblioteca
-agent_3,intelligence,Brahmastram
+agent_3,clothing,Buzo
+agent_3,furniture,"Biblioteca no está permitido ya que ya fue usada anteriormente. Otros muebles que comienzan con la letra ""b"""
+agent_3,intelligence,Bilogo
