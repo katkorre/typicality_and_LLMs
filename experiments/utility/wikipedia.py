@@ -128,11 +128,36 @@ def article(code: str, page_id: int) -> dict:
     return {"revid": page["revisions"][0]["revid"], "text": page.get("extract", "")}
 
 
+def progress(language: str, done: int, count: int, started: float, new: int) -> str:
+    """Return a progress line with a bar and the time left, estimated from the
+    ``new`` articles of this run."""
+    filled = round(20 * done / count)
+    bar = "#" * filled + "-" * (20 - filled)
+    left = (time.monotonic() - started) / new * (count - done)
+    return f"{language} [{bar}] {done}/{count}, about {left / 60:.0f} min left"
+
+
 def sample(
-    language: str, start: date, end: date, count: int, min_words: int, seed: int
+    language: str,
+    start: date,
+    end: date,
+    count: int,
+    min_words: int,
+    seed: int,
+    path: Path,
 ) -> list[dict]:
     """Return ``count`` articles of ``language`` created from ``start`` to
-    ``end``, both included, that hold at least ``min_words`` words."""
+    ``end``, both included, that hold at least ``min_words`` words.
+
+    Every article is appended to ``path`` once read, so a run that stops
+    resumes from the articles in it. The draw does not depend on them.
+    """
+    articles = []
+    if path.exists():
+        articles = [json.loads(line) for line in path.read_text().splitlines()]
+    if len(articles) >= count:
+        return articles[:count]
+    done = {item["pageid"] for item in articles}
     code = LANGUAGE_CODES[language]
     rng = random.Random(seed)
     window = [start + timedelta(days=n) for n in range((end - start).days + 1)]
@@ -141,22 +166,29 @@ def sample(
     entries = [entry for entry in entries if entry.get("pageid")]
     rng.shuffle(entries)
     logger.info(f"{language}: {len(entries)} articles created on {DAYS} days")
+    logger.info(f"{language}: {len(articles)} of {count} articles already in {path}")
     page_ids = list(dict.fromkeys(entry["pageid"] for entry in entries))
     timestamps = {entry["pageid"]: entry["timestamp"] for entry in entries}
     titles = {entry["pageid"]: entry["title"] for entry in entries}
-    articles = []
-    for start_index in range(0, len(page_ids), BATCH):
-        batch = page_ids[start_index : start_index + BATCH]
-        # ponytail: a word averages more than 4 bytes of wikitext with its
-        # space, so the size check skips pages too short to qualify. It may
-        # skip a rare page that qualifies, which only changes the draw.
-        long = long_pages(code, batch, 4 * min_words)
-        for page_id in (page_id for page_id in batch if page_id in long):
-            page = article(code, page_id)
-            if len(page["text"].split()) < min_words:
+    started = time.monotonic()
+    with path.open("a") as output:
+        for start_index in range(0, len(page_ids), BATCH):
+            batch = [
+                page_id
+                for page_id in page_ids[start_index : start_index + BATCH]
+                if page_id not in done
+            ]
+            if not batch:
                 continue
-            articles.append(
-                {
+            # ponytail: a word averages more than 4 bytes of wikitext with its
+            # space, so the size check skips pages too short to qualify. It may
+            # skip a rare page that qualifies, which only changes the draw.
+            long = long_pages(code, batch, 4 * min_words)
+            for page_id in (page_id for page_id in batch if page_id in long):
+                page = article(code, page_id)
+                if len(page["text"].split()) < min_words:
+                    continue
+                item = {
                     "pageid": page_id,
                     "revid": page["revid"],
                     "title": titles[page_id],
@@ -165,9 +197,14 @@ def sample(
                     + urllib.parse.urlencode({"oldid": page["revid"]}),
                     "text": page["text"],
                 }
-            )
-            if len(articles) == count:
-                return articles
+                output.write(json.dumps(item, ensure_ascii=False) + "\n")
+                output.flush()
+                articles.append(item)
+                new = len(articles) - len(done)
+                logger.info(f"{language}: read {item['title']!r}")
+                logger.info(progress(language, len(articles), count, started, new))
+                if len(articles) == count:
+                    return articles
     raise RuntimeError(
         f"only {len(articles)} {language} articles hold {min_words} words"
     )
@@ -192,11 +229,10 @@ def main():
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=True)
     for language in LANGUAGE_CODES:
-        articles = sample(
-            language, args.start, args.end, args.count, args.min_words, args.seed
+        path = output / f"{language}.jsonl"
+        sample(
+            language, args.start, args.end, args.count, args.min_words, args.seed, path
         )
-        lines = [json.dumps(item, ensure_ascii=False) for item in articles]
-        (output / f"{language}.jsonl").write_text("\n".join(lines) + "\n")
     settings = vars(args) | {"days": DAYS, "per_day": PER_DAY}
     settings["sampled"] = date.today()
     (output / "metadata.json").write_text(
