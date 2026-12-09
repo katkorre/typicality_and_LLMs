@@ -386,10 +386,10 @@ second between requests and longer when the API refuses one.
 ## Reproducing the paper
 
 The open models run on a Slurm cluster inside an Apptainer image. GPT runs on
-a local machine. The scripts in `experiments/cluster` request the partition
-`sbuild` for the build, the downloads and the removals, and `l40s` for the
-experiments. Another cluster needs its own names in the `#SBATCH --partition`
-line of each script.
+a local machine or on the cluster. The scripts in `experiments/cluster` request
+the partition `sbuild` for the build, the downloads and the removals, and
+`l40s` for the experiments. Another cluster needs its own names in the
+`#SBATCH --partition` line of each script.
 
 ### Setting up the cluster
 
@@ -497,6 +497,20 @@ done
 uv run python run.py scattergories --model gpt --num-rounds 26 \
     --rounds without_history with_history with_history_sampling
 uv run python run.py evaluation
+```
+
+GPT can also run on the cluster, before the copy of the results. The script
+`cluster/gpt.sbatch` runs one experiment through uv on the partition of the
+experiments, without a GPU. It reads the key from the environment of the
+submitting shell:
+
+```bash
+export OPENAI_API_KEY=...
+for experiment in rating pairwise; do
+  sbatch cluster/gpt.sbatch "$experiment"
+done
+sbatch cluster/gpt.sbatch scattergories --num-rounds 26 \
+    --rounds without_history with_history with_history_sampling
 ```
 
 ## Configuration
