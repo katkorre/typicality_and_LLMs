@@ -29,7 +29,7 @@
 #
 # A finished table or game is skipped and an unfinished one resumes, so a job
 # that hits its time limit continues when it is submitted again. The API
-# model, gpt, needs no GPU and runs outside the cluster.
+# model, gpt, needs no GPU and runs through cluster/gpt.sbatch.
 #
 # The partition has to be named: the default is `sbuild`, which has no GPU.
 

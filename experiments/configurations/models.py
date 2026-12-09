@@ -137,6 +137,12 @@ class GPTConfig(ModelConfig):
         description="Alternatives of the first answer token that the API returns "
         "for log-probabilities. 20 is the largest number it allows.",
     )
+    concurrency: int = Param(
+        16,
+        ge=1,
+        description="Requests sent at a time. The answers keep the order of the "
+        "prompts, and a request over the rate limit is retried.",
+    )
 
 
 @register_class(key=RANDOM, component="components.models.RandomModel")
