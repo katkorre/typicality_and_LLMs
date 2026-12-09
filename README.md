@@ -503,7 +503,8 @@ uv run python run.py evaluation
 
 Every experiment is registered with cinnamon in the namespace `typicality`.
 The file `configurations/models.py` registers one configuration per model.
-It sets the model name, and the batch size, deterministic mode or retries.
+It sets the model name, and the batch size, deterministic mode, retries or
+concurrent requests.
 
 An open model also names the transformers class that loads it, the options of
 its tokenizer and the variables of its chat template. Qwen answers without

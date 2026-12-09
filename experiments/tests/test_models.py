@@ -114,7 +114,7 @@ def test_openai_model_sends_the_sampling_and_reports_stops(monkeypatch, caplog):
 
     def create(**kwargs):
         requests.append(kwargs)
-        reason = "length" if len(requests) == 2 else "stop"
+        reason = "length" if kwargs["messages"][0]["content"] == "b" else "stop"
         message = SimpleNamespace(content=None if reason == "length" else "Cat")
         return SimpleNamespace(
             choices=[SimpleNamespace(finish_reason=reason, message=message)]
@@ -127,6 +127,7 @@ def test_openai_model_sends_the_sampling_and_reports_stops(monkeypatch, caplog):
         reasoning_effort="none",
         max_retries=8,
         top_logprobs=20,
+        concurrency=4,
         seeded=False,
     )
     assert created["max_retries"] == 8
@@ -144,9 +145,47 @@ def test_openai_model_sends_the_sampling_and_reports_stops(monkeypatch, caplog):
         reasoning_effort=None,
         max_retries=8,
         top_logprobs=20,
+        concurrency=4,
         seeded=False,
     ).generate(["a"], **decoding)
     assert "reasoning_effort" not in requests[0]
+
+
+def test_openai_requests_overlap_and_answers_keep_the_prompt_order(monkeypatch):
+    """GPT sends up to ``concurrency`` requests at a time, and returns the answers
+    in the order of the prompts even when later requests finish first."""
+    import threading
+    import time
+
+    lock, active, peak = threading.Lock(), [0], [0]
+
+    def create(**kwargs):
+        prompt = kwargs["messages"][0]["content"]
+        with lock:
+            active[0] += 1
+            peak[0] = max(peak[0], active[0])
+        time.sleep(0.05 / (1 + int(prompt)))
+        with lock:
+            active[0] -= 1
+        message = SimpleNamespace(content=f"answer {prompt}")
+        return SimpleNamespace(
+            choices=[SimpleNamespace(finish_reason="stop", message=message)]
+        )
+
+    fake_sdk(monkeypatch, "openai", "OpenAI", create)
+    model = models.OpenAIModel(
+        model_name="gpt",
+        base_url=None,
+        reasoning_effort="none",
+        max_retries=8,
+        top_logprobs=20,
+        concurrency=3,
+        seeded=False,
+    )
+    prompts = [str(i) for i in range(9)]
+    decoding = {"max_new_tokens": 30, "temperature": 0.0, "top_p": 1.0}
+    assert model.generate(prompts, **decoding) == [f"answer {p}" for p in prompts]
+    assert peak[0] == 3
 
 
 def test_openai_scores_answers_from_the_first_token_alternatives(monkeypatch):
@@ -169,6 +208,7 @@ def test_openai_scores_answers_from_the_first_token_alternatives(monkeypatch):
         reasoning_effort="none",
         max_retries=8,
         top_logprobs=20,
+        concurrency=4,
         seeded=False,
     )
     yes, no, nein = model.answer_logprobs("q", [["Sí", "Si"], ["No"], ["Nein"]])

@@ -18,6 +18,7 @@ import random
 import re
 from abc import ABC, abstractmethod
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 
 import pandas as pd
 
@@ -426,6 +427,7 @@ class OpenAIModel(ChatModel):
         reasoning_effort: str | None,
         max_retries: int,
         top_logprobs: int,
+        concurrency: int,
         seeded: bool,
     ):
         from openai import OpenAI
@@ -436,6 +438,7 @@ class OpenAIModel(ChatModel):
             {} if reasoning_effort is None else {"reasoning_effort": reasoning_effort}
         )
         self.top_logprobs = top_logprobs
+        self.concurrency = concurrency
 
     @staticmethod
     def report_stops(stops: Counter, expected: str):
@@ -458,15 +461,13 @@ class OpenAIModel(ChatModel):
         ).choices[0]
 
     def generate(self, prompts, max_new_tokens, temperature, top_p):
-        """Answer every prompt in turn. The token budget and the nucleus
-        threshold are not sent, as GPT received neither before."""
-        outputs, stops = [], Counter()
-        for prompt in prompts:
-            choice = self.complete(prompt, temperature)
-            stops[choice.finish_reason] += 1
-            outputs.append(choice.message.content or "")
-        self.report_stops(stops, expected="stop")
-        return outputs
+        """Answer the prompts with up to ``concurrency`` requests at a time, in
+        the order of the prompts. The token budget and the nucleus threshold
+        are not sent, as GPT received neither before."""
+        with ThreadPoolExecutor(self.concurrency) as pool:
+            choices = list(pool.map(lambda p: self.complete(p, temperature), prompts))
+        self.report_stops(Counter(c.finish_reason for c in choices), expected="stop")
+        return [choice.message.content or "" for choice in choices]
 
     def answer_logprobs(self, prompt: str, answers: list[list[str]]) -> list[float]:
         """Score every answer from the alternatives of the first answer token.
