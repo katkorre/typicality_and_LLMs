@@ -276,7 +276,7 @@ language. It reports the number of categories, the median, quartiles, minimum
 and maximum of their correlations, and the share of categories with
 `p < 0.05`.
 
-The evaluation `neurons` writes four tables into `results/neurons`. Only the
+The evaluation `neurons` writes five tables into `results/neurons`. Only the
 members with a word frequency count. The table `selection.csv` reports, per
 model, seed and language, the correlation of the selected neurons on the
 held-out half, each signed by its correlation on the selection half, against
@@ -284,7 +284,11 @@ the random sets. The table `overlap.csv` reports the neurons that the sets of
 two or three languages share, against the overlap of random sets with as
 many neurons per layer. The table `transfer.csv` correlates the neurons of
 one language with the norms of another, on all members and on the members of
-every language. The table `evaluation.csv` reports, per ablated set and
+every language. The table `confound.csv` asks whether the selected neurons
+track the norms or the rating that the model is about to give. On the
+held-out half, it correlates the neurons with the norms and with the
+reference ratings of the model, each also with the other removed, against
+the random sets. The table `evaluation.csv` reports, per ablated set and
 target language, the Spearman correlation of the ratings, its drop from the
 reference, and the z-score of that drop among the random sets. It also
 reports the perplexity of the articles, its ratio to the reference and a

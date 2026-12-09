@@ -58,6 +58,30 @@ def test_correlations_find_typicality_but_not_frequency():
     assert r[2] == 0
 
 
+def test_controls_separate_the_rating_from_the_norms():
+    """A neuron that follows only the rating of the model correlates with the
+    norms through the rating alone, so that correlation vanishes once the
+    rating is controlled, while its correlation with the rating stays."""
+    rng = np.random.default_rng(2)
+    n = 400
+    human = rng.normal(size=n)
+    rating = human + rng.normal(size=n)
+    activations = (rating + 0.05 * rng.normal(size=n))[:, None]
+    members = pd.DataFrame(
+        {
+            "concept": np.repeat(["a", "b"], n // 2),
+            "human": human,
+            "rating": rating,
+            "frequency": rng.normal(size=n),
+        }
+    )
+    rows = np.arange(n)
+    assert correlations(activations, rows, members)[0] > 0.6
+    assert abs(correlations(activations, rows, members, controls=("rating",))[0]) < 0.1
+    options = dict(target="rating", controls=("human",))
+    assert correlations(activations, rows, members, **options)[0] > 0.9
+
+
 def test_categories_split_in_two_halves_by_seed():
     """The halves are disjoint, cover every category, follow the seed, and the
     selection half takes the extra category."""
@@ -134,7 +158,7 @@ class NeuronModel(FakeModel):
 def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
     """A run records every language, selects one set per seed and language with
     its random sets, and rates and scores every condition in every language.
-    A second run does nothing, and the evaluation writes its four tables."""
+    A second run does nothing, and the evaluation writes its five tables."""
     wikipedia = tmp_path / "wikipedia"
     wikipedia.mkdir()
     for language in ("english", "spanish"):
@@ -179,11 +203,15 @@ def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
     evaluation.run()
     tables = {
         name: pd.read_csv(results / "neurons" / f"{name}.csv")
-        for name in ("selection", "overlap", "transfer", "evaluation")
+        for name in ("selection", "overlap", "transfer", "confound", "evaluation")
     }
     assert len(tables["selection"]) == 2
     assert tables["overlap"]["languages"].tolist() == ["english+spanish"]
     assert len(tables["transfer"]) == 2 * 2
+    confound = tables["confound"]
+    assert confound["language"].tolist() == ["english", "spanish"]
+    assert (confound["n_held_out"] > 0).all()
+    assert {"human_without_rating", "random_rating_without_human"} <= set(confound)
     table = tables["evaluation"]
     assert len(table) == len(conditions)
     reference = table[table["set"] == "none"]

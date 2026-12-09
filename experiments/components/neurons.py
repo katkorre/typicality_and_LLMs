@@ -68,12 +68,13 @@ def frequency(members: pd.Series, language: str) -> pd.Series:
     )
 
 
-def residualize(values: np.ndarray, groups: np.ndarray, covariate: np.ndarray):
+def residualize(values: np.ndarray, groups: np.ndarray, covariates: np.ndarray):
     """Return the columns of ``values`` without the mean of each group and
-    without the linear effect of ``covariate`` within the groups.
+    without the linear effect of ``covariates`` within the groups.
 
-    This equals the residuals of a regression on one intercept per group and
-    on the covariate.
+    ``covariates`` holds one covariate, or one per column. This equals the
+    residuals of a regression on one intercept per group and on the
+    covariates.
     """
     codes, count = pd.factorize(groups)[0], len(set(groups))
     onehot = np.zeros((len(codes), count))
@@ -84,28 +85,35 @@ def residualize(values: np.ndarray, groups: np.ndarray, covariate: np.ndarray):
         return x - means[codes]
 
     x = center(values)
-    c = center(covariate[:, None])[:, 0]
-    if c @ c == 0:
+    c = center(np.asarray(covariates, dtype=np.float64).reshape(len(codes), -1))
+    c = c[:, (c * c).sum(axis=0) > 0]
+    if not c.shape[1]:
         return x
-    return x - np.outer(c, (c @ x) / (c @ c))
+    return x - c @ np.linalg.lstsq(c, x, rcond=None)[0]
 
 
 def correlations(
-    activations: np.ndarray, rows: np.ndarray, members: pd.DataFrame
+    activations: np.ndarray,
+    rows: np.ndarray,
+    members: pd.DataFrame,
+    target: str = "human",
+    controls: tuple[str, ...] = (),
 ) -> np.ndarray:
-    """Return the Spearman correlation of every neuron with the human norms on
-    the members at ``rows``.
+    """Return the Spearman correlation of every neuron with the column
+    ``target`` of ``members``, the human norms by default, on the members at
+    ``rows``.
 
-    ``members`` holds the ``concept``, the ``human`` norm and the
-    ``frequency`` of every row of ``activations``. Both the activations and
-    the norms lose the mean of each category and the linear effect of the
-    frequency within the categories first. A neuron that does not vary has
-    correlation 0.
+    ``members`` holds the ``concept``, the ``frequency`` and the ``target`` of
+    every row of ``activations``. Both the activations and the target lose
+    the mean of each category and the linear effect of the frequency, and of
+    the columns ``controls``, within the categories first. A neuron that does
+    not vary has correlation 0.
     """
     part = members.iloc[rows]
-    groups, covariate = part["concept"].to_numpy(), part["frequency"].to_numpy()
-    human = residualize(part[["human"]].to_numpy(float), groups, covariate)[:, 0]
-    ranks = rankdata(human)
+    groups = part["concept"].to_numpy()
+    covariates = part[["frequency", *controls]].to_numpy(float)
+    values = residualize(part[[target]].to_numpy(float), groups, covariates)[:, 0]
+    ranks = rankdata(values)
     ranks -= ranks.mean()
     result = np.zeros(activations.shape[1])
     if not ranks.any():
@@ -113,7 +121,7 @@ def correlations(
     ranks /= np.linalg.norm(ranks)
     for start in range(0, activations.shape[1], CHUNK):
         x = np.asarray(activations[rows, start : start + CHUNK], dtype=np.float64)
-        x = rankdata(residualize(x, groups, covariate), axis=0)
+        x = rankdata(residualize(x, groups, covariates), axis=0)
         x -= x.mean(axis=0)
         norms = np.linalg.norm(x, axis=0)
         with np.errstate(invalid="ignore", divide="ignore"):

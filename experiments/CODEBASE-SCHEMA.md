@@ -109,14 +109,16 @@ calls the statsmodels functions `mixedlm` and `ols`, and the scipy function
 calls `selected_scores` and the scipy function `spearmanr` for every
 category.
 
-`NeuronEvaluation` subclasses `Evaluation` and writes four tables in `run`,
+`NeuronEvaluation` subclasses `Evaluation` and writes five tables in `run`,
 which calls `NeuronEvaluation.tables`. The method `tables` calls
 `components.neurons.load_recording`, and `selection_row`, `overlap_rows`,
-`transfer_rows` and `ablation_rows`. The first three call
+`transfer_rows`, `confound_row` and `ablation_rows`. The first four call
 `aligned_correlation` or `expected_overlap`, and `aligned_correlation` calls
-`components.neurons.correlations`. The method `ablation_rows` calls `reparse`
-with `components.rating.parse_rating`, the scipy function `spearmanr` and
-`bootstrap_interval`.
+`components.neurons.correlations`. The method `tables` passes
+`confound_row` the reference ratings of `reference_ratings`. Both it and
+`ablation_rows` read ratings through `ratings`, which calls `reparse` with
+`components.rating.parse_rating`. The method `ablation_rows` also calls
+the scipy function `spearmanr` and `bootstrap_interval`.
 
 `ScattergoriesEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
 `utility.dataset.load_gold` once per language, and `game_answers`,
