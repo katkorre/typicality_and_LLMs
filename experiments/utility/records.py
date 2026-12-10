@@ -49,19 +49,26 @@ def check_settings(
     settings: dict,
     overwrite: bool,
     results: str | None = "results.csv",
+    additions: tuple[str, ...] = (),
 ):
     """Raise ValueError when ``directory`` holds results of other settings,
     unless this run overwrites them.
 
     The results are the file ``results`` of the directory. With None, every
-    recorded run counts as results, as for a run that writes many files.
+    recorded run counts as results, as for a run that writes many files. The
+    settings ``additions`` came later, so results recorded without them still
+    match.
     """
     metadata = directory / "metadata.json"
     missing = results is not None and not (directory / results).exists()
     if overwrite or missing or not metadata.exists():
         return
     recorded = json.loads(metadata.read_text())["settings"]
-    if recorded != json.loads(json.dumps(settings)):
+    current = json.loads(json.dumps(settings))
+    for name in additions:
+        if name not in recorded:
+            current.pop(name, None)
+    if recorded != current:
         raise ValueError(
             f"{directory} holds results of other settings, recorded in {metadata}; "
             "overwrite them to replace them"

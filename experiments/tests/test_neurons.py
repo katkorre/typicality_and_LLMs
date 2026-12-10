@@ -107,6 +107,19 @@ def test_random_sets_match_the_layers_of_the_selection():
         assert not np.isin(neurons, selected).any()
 
 
+def test_matched_sets_skip_the_neurons_above_the_selection():
+    """A matched set draws no neuron larger than the largest selected neuron of
+    its layer."""
+    selected = np.array([0, 1, 9, 10, 15, 35])
+    magnitude = np.arange(40.0) % 10
+    sets = random_sets(selected, 10, 4, 20, np.random.default_rng(0), magnitude)
+    for neurons in sets:
+        assert np.bincount(neurons // 10, minlength=4).tolist() == [3, 2, 0, 1]
+        assert not np.isin(neurons, selected).any()
+    assert set(sets[:, 3:5].flat) <= {11, 12, 13, 14}
+    assert set(sets[:, 5]) <= {30, 31, 32, 33, 34}
+
+
 def test_expected_overlap_matches_random_draws():
     """The mean and the standard deviation of the overlap of random sets with
     the layers of two given sets match a simulation."""
@@ -140,17 +153,27 @@ class NeuronModel(FakeModel):
 
     def ffn_activations(self, prompts):
         rng = np.random.default_rng([len(p) for p in prompts])
-        return rng.normal(size=(len(prompts), 8)).astype(np.float16), np.arange(8.0)
+        return rng.normal(size=(len(prompts), 8)).astype(np.float16), MEANS
 
     @contextlib.contextmanager
-    def ablate(self, neurons, values):
-        self.ablated = (neurons.tolist(), values.tolist())
+    def ablate(self, neurons, values, first=0):
+        self.ablated = (neurons.tolist(), values.tolist(), first)
         self.ablations.append(self.ablated)
         yield
         self.ablated = None
 
     def text_nll(self, texts, tokens):
         return [(tokens * (2.0 if self.ablated else 1.0), tokens) for _ in texts]
+
+    def token_nll(self, texts, tokens):
+        loss = 1.0 + (1 - self.ablated[2] if self.ablated else 0.0)
+        rows = len(texts)
+        return np.ones((rows, tokens + 1), int), np.full((rows, tokens), loss)
+
+
+#: The means of the fake neurons, all of one magnitude, so that a matched set
+#: may draw any neuron of the layer.
+MEANS = np.array([1.0, -1.0] * 4)
 
 
 # The fake ratings are constant, so their correlations are undefined.
@@ -173,6 +196,7 @@ def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
         languages=["english", "spanish"],
         seeds=[7],
         random_sets=2,
+        matched_sets=2,
         wikipedia_dir=str(wikipedia),
         perplexity_tokens=16,
     )
@@ -184,11 +208,13 @@ def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
     assert np.load(model_dir / "english" / "means.npy").shape == (2, 4)
     found = np.load(model_dir / "selection" / "seed_7" / "english.npz")
     assert found["selected"].shape == (1,) and found["random"].shape == (2, 1)
+    matched = np.load(model_dir / "selection" / "seed_7" / "matched" / "english.npz")
+    assert matched["matched"].shape == (2, 1)
     conditions = sorted(model_dir.glob("ablation/**/perplexity.csv"))
-    assert len(conditions) == (1 + 2 * 3) * 2
+    assert len(conditions) == (1 + 2 * 5) * 2
     # The means of the target language hold the ablated neurons.
-    neurons, values = backend.model.ablations[0]
-    assert values == [float(n) for n in neurons]
+    neurons, values, _ = backend.model.ablations[0]
+    assert values == MEANS[neurons].tolist()
     ablated = pd.read_csv(
         model_dir / "ablation" / "seed_7" / "english" / "spanish" / "results.csv",
         dtype={"response": str},
@@ -219,6 +245,25 @@ def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
     selected = table[table["set"] == "selected"]
     assert selected["perplexity_ratio"].tolist() == pytest.approx([np.e] * 4)
     assert selected["nll_change_low"].tolist() == pytest.approx([1.0] * 4)
+    assert table["set"].str.startswith("matched").sum() == 2 * 2 * 2
+    assert {"drop_z", "drop_matched_z"} <= set(table)
+
+    (check,) = run.select_keys("neuron_perplexity", ["llama"], {})
+    Registry.from_key(
+        check,
+        results_dir=str(results / "neurons"),
+        languages=["english", "spanish"],
+        seeds=[7],
+        wikipedia_dir=str(wikipedia),
+        perplexity_tokens=20,
+    ).run()
+    losses = np.load(model_dir / "perplexity_check" / "seed_7" / "spanish.npz")
+    assert sorted(losses) == sorted(
+        ["tokens", "none", "english", "english_spare_first", "spanish"]
+        + ["spanish_spare_first"]
+    )
+    assert losses["tokens"].shape == (3, 21) and losses["none"].shape == (3, 20)
+    assert (losses["english"] == 2).all() and (losses["english_spare_first"] == 1).all()
 
 
 def tiny_model(architecture: str):
@@ -318,6 +363,22 @@ def test_activations_and_ablation_hold_the_neurons(architecture):
     assert not np.allclose(flat[:, later], last[:, later], atol=1e-3)
     after, _ = model.ffn_activations(prompts)
     assert np.array_equal(after, last), "the hooks leave with the block"
+
+
+def test_ablation_can_spare_the_first_position():
+    """From ``first`` on, the ablation holds the neurons, and before it they
+    keep their values."""
+    model, torch = tiny_model("llama")
+    seen = []
+    with model.ablate(np.array([3]), np.array([0.5]), first=1):
+        handle = model.ffn_layers[0].register_forward_pre_hook(
+            lambda module, args: seen.append(args[0][0, :, 3].clone())
+        )
+        with torch.inference_mode():
+            model.model.get_decoder()(torch.tensor([[1, 5, 6, 7]]))
+        handle.remove()
+    assert seen[0][0] != 0.5
+    assert torch.allclose(seen[0][1:], torch.tensor(0.5))
 
 
 @pytest.mark.parametrize("architecture", ["llama", "gemma3"])

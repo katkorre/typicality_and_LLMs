@@ -9,6 +9,7 @@ every experiment that has run.
 import functools
 import itertools
 import logging
+import re
 import warnings
 from collections.abc import Callable, Iterable
 from functools import partial
@@ -867,7 +868,8 @@ class NeuronEvaluation(Evaluation):
     norms, on all members and, for the language of the set, on its held-out
     half, with the answers of each parse status. Each correlation also
     appears as its drop from the reference without ablation, and a selected
-    set reports the z-score of its drop among the drops of its random sets.
+    set reports the z-score of its drop among the drops of its random sets,
+    and of its matched sets when they exist.
     The perplexity of the articles appears with its ratio to the reference
     and the 95% bootstrap interval, over the articles, of the mean change in
     negative log-likelihood per token.
@@ -1108,7 +1110,9 @@ class NeuronEvaluation(Evaluation):
             if target not in reference:
                 continue
             seed = int(seed_name.removeprefix("seed_"))
-            source, _, random = set_name.partition("_random_")
+            source, kind, number = re.fullmatch(
+                r"(.+?)(?:_(random|matched)_(\d+))?", set_name
+            ).groups()
             result = outcome(path.parent, target)
             base = reference[target]
             r, n = spearman(result)
@@ -1123,7 +1127,7 @@ class NeuronEvaluation(Evaluation):
                 {
                     "seed": seed,
                     "source": source,
-                    "set": f"random_{random}" if random else "selected",
+                    "set": f"{kind}_{number}" if kind else "selected",
                     "target": target,
                     "n": n,
                     "spearman_r": r,
@@ -1154,14 +1158,20 @@ class NeuronEvaluation(Evaluation):
         rows = references + rows
         table = pd.DataFrame(rows)
         if "seed" in table:
+            keys = pd.MultiIndex.from_frame(table[["seed", "source", "target"]])
             for column in ("drop", "held_out_drop"):
-                random = table[table["set"].str.startswith("random")]
-                stats = random.groupby(["seed", "source", "target"])[column].agg(
-                    ["mean", "std"]
-                )
-                keys = pd.MultiIndex.from_frame(table[["seed", "source", "target"]])
-                mean = stats["mean"].reindex(keys).to_numpy()
-                sd = stats["std"].reindex(keys).to_numpy()
-                z = (table[column].to_numpy() - mean) / sd
-                table[f"{column}_z"] = np.where(table["set"] == "selected", z, np.nan)
+                for kind, name in (
+                    ("random", f"{column}_z"),
+                    ("matched", f"{column}_matched_z"),
+                ):
+                    controls = table[table["set"].str.startswith(kind)]
+                    if controls.empty:
+                        continue
+                    stats = controls.groupby(["seed", "source", "target"])[column].agg(
+                        ["mean", "std"]
+                    )
+                    mean = stats["mean"].reindex(keys).to_numpy()
+                    sd = stats["std"].reindex(keys).to_numpy()
+                    z = (table[column].to_numpy() - mean) / sd
+                    table[name] = np.where(table["set"] == "selected", z, np.nan)
         return table.to_dict("records")
