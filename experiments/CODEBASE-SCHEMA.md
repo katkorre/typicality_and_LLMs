@@ -138,12 +138,18 @@ method of the model. `Neurons.prompt` calls `utility.prompts.category_name`.
 calls `utility.records.record_run`.
 
 The method `conditions` calls `Neurons.select`, which calls
-`load_recording`, `split_categories`, `correlations` and `random_sets`. For
+`load_recording`, `split_categories`, `correlations` and `random_sets`, and
+`Neurons.matched`, which calls `random_sets` with the magnitude of every
+neuron. For
 every condition and language, `run` calls the `ablate` method of the model,
 `Neurons.rate` and `Neurons.perplexity`. `Neurons.rate` calls the `generate`
 method of the model and `components.rating.parse_rating`.
 `Neurons.perplexity` calls `utility.wikipedia.load_articles` and the
 `text_nll` method of the model.
+
+`PerplexityCheck.run` builds the model with `Registry.from_key` and calls
+`utility.wikipedia.load_articles`, and the `token_nll` and `ablate` methods
+of the model.
 
 The function `load_recording` calls `frequency`, which calls the wordfreq
 function `zipf_frequency` and reads `utility.dataset.SPELLINGS`. The
@@ -191,7 +197,8 @@ calls `HFModel.encode`, `HFModel.answer_ids` and
 `next_token_logprobs` reads the cached property `HFModel.output_weight`.
 `HFModel.ffn_activations` and `HFModel.ablate` read the cached property
 `HFModel.ffn_layers` and hook its down projections. `ffn_activations` calls
-`HFModel.encode`. `HFModel.text_nll` reads `HFModel.output_weight`.
+`HFModel.encode`. `HFModel.text_nll` calls `HFModel.token_nll`, which reads
+`HFModel.output_weight`.
 `OpenAIModel.generate` calls `OpenAIModel.complete` and
 `OpenAIModel.report_stops`. The method `OpenAIModel.answer_logprobs` calls
 `OpenAIModel.complete` and `logsumexp`. `RandomModel` reads the dataset with
@@ -232,7 +239,8 @@ file `test_models.py` tests the models, and compares
 and Gemma 3 models when torch is
 installed. The file `test_utility.py` tests the dataset loader, the parsers,
 the records and the Wikipedia sample. The file `test_neurons.py` tests the
-selection, a run of `Neurons` with a fake model and its evaluation, and the
-neuron hooks and `HFModel.text_nll` with tiny Llama and Gemma 3 models when
+selection, a run of `Neurons` and of `PerplexityCheck` with a fake model and
+its evaluation, and the neuron hooks and `HFModel.text_nll` with tiny Llama
+and Gemma 3 models when
 torch is installed. The file `test_run.py` builds every key and calls
 `run.main`.

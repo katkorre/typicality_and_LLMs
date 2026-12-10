@@ -20,6 +20,7 @@
 #   sbatch cluster/run.sbatch rating llama --setting yes_no --overwrite
 #   sbatch cluster/run.sbatch fill_gap gemma --template generic
 #   sbatch cluster/run.sbatch neurons llama
+#   sbatch cluster/run.sbatch neuron_perplexity gemma      # after neurons
 #   sbatch cluster/run.sbatch scattergories llama --use-strategies true \
 #     --rounds with_history
 #
@@ -35,7 +36,7 @@
 
 set -euo pipefail
 
-EXPERIMENT=${1:?name an experiment: rating, pairwise, fill_gap, scattergories or neurons}
+EXPERIMENT=${1:?name an experiment: rating, pairwise, fill_gap, scattergories, neurons or neuron_perplexity}
 MODEL=${2:?name a model: llama, gemma, qwen, ministral, eurollm or salamandra}
 case "$MODEL" in
   llama|gemma|qwen|ministral|eurollm|salamandra) ;;

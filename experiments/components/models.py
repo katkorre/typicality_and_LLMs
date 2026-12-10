@@ -350,11 +350,14 @@ class HFModel(ChatModel):
         return last, (sums / tokens).flatten().numpy()
 
     @contextlib.contextmanager
-    def ablate(self, neurons, values):
-        """Hold the ``neurons`` at ``values`` at every position, inside the block.
+    def ablate(self, neurons, values, first: int = 0):
+        """Hold the ``neurons`` at ``values`` at every position from ``first``,
+        inside the block.
 
         ``neurons`` holds indices over all layers, as the columns of
-        ``ffn_activations``, and ``values`` one value per neuron.
+        ``ffn_activations``, and ``values`` one value per neuron. A ``first``
+        above 0 suits a single pass over whole texts only, since generation
+        passes one position at a time after the prompt.
         """
         import torch
 
@@ -371,7 +374,7 @@ class HFModel(ChatModel):
                 fixed = torch.as_tensor(values[chosen], device=device, dtype=dtype)
 
                 def hook(module, args, units=units, fixed=fixed):
-                    args[0][..., units] = fixed
+                    args[0][:, first:, units] = fixed
 
                 handles.append(layer.register_forward_pre_hook(hook))
             yield
@@ -381,13 +384,22 @@ class HFModel(ChatModel):
 
     def text_nll(self, texts: list[str], tokens: int) -> list[tuple[float, int]]:
         """Return the negative log-likelihood, in nats, of the first ``tokens``
-        tokens of every text, and the number of tokens it predicts.
+        tokens of every text, and the number of tokens it predicts, as summed
+        by ``token_nll``."""
+        _, losses = self.token_nll(texts, tokens)
+        return [(float(row.sum()), len(row)) for row in losses]
 
-        A text is not wrapped in the chat template. It starts after the BOS
-        token, as a document does, so every token is predicted. Without a BOS
-        token, the first token is not. Equal lengths let a batch go without
-        padding. Raise ValueError for a text with fewer tokens.
+    def token_nll(self, texts: list[str], tokens: int) -> tuple:
+        """Return the token ids of every text, one row per text, and the
+        negative log-likelihood, in nats, of every token it predicts.
+
+        A text keeps its first ``tokens`` tokens and is not wrapped in the chat
+        template. It starts after the BOS token, as a document does, so every
+        token is predicted. Without a BOS token, the first token is not. Equal
+        lengths let a batch go without padding. Raise ValueError for a text
+        with fewer tokens.
         """
+        import numpy as np
         import torch
 
         bos = self.tokenizer.bos_token_id
@@ -399,7 +411,7 @@ class HFModel(ChatModel):
             rows.append(([] if bos is None else [bos]) + ids[:tokens])
         weight = self.output_weight
         device = self.model.get_input_embeddings().weight.device
-        result = []
+        losses = []
         for start in range(0, len(rows), self.batch_size):
             batch = torch.tensor(rows[start : start + self.batch_size], device=device)
             with torch.inference_mode():
@@ -408,8 +420,8 @@ class HFModel(ChatModel):
                     logits = states[:-1].to(weight.device).float() @ weight.T
                     targets = row[1:].to(weight.device)
                     logprobs = logits.log_softmax(dim=-1)[range(len(targets)), targets]
-                    result.append((-logprobs.sum().item(), len(targets)))
-        return result
+                    losses.append(-logprobs.double().cpu().numpy())
+        return np.array(rows), np.array(losses)
 
 
 class OpenAIModel(ChatModel):

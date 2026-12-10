@@ -89,6 +89,14 @@ def test_the_record_keeps_settings_and_runs(tmp_path):
     with pytest.raises(ValueError, match="other settings"):
         check_settings(directory, {"seed": 2}, overwrite=False)
     check_settings(directory, {"seed": 2}, overwrite=True)
+    # A later setting matches results recorded without it, and only those.
+    later = {"seed": 1, "sets": 5}
+    check_settings(directory, later, overwrite=False, additions=("sets",))
+    with pytest.raises(ValueError, match="other settings"):
+        check_settings(directory, later, overwrite=False)
+    record_run(directory, later, overwrite=False)
+    with pytest.raises(ValueError, match="other settings"):
+        check_settings(directory, {"seed": 1, "sets": 4}, False, additions=("sets",))
     record_run(directory, {"seed": 1}, overwrite=False)
     record_run(directory, {"seed": 2}, overwrite=True)
     metadata = json.loads((directory / "metadata.json").read_text())

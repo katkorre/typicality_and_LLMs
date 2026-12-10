@@ -13,7 +13,10 @@ to a graded property, in three steps per model.
    Every neuron is correlated with the human norms on the selection half, by
    ``correlations``, and the ``top_share`` neurons of the largest absolute
    correlation are selected. ``random_sets`` random sets hold as many neurons
-   per layer, drawn from the neurons not selected.
+   per layer, drawn from the neurons not selected. ``matched_sets`` matched
+   sets do the same from the neurons that, in every language, hold means no
+   larger than the largest selected neuron of their layer. A few neurons
+   hold extreme means, and a random set with one of them breaks the model.
 3. Ablate. Every set of every seed and language is held at the means of the
    target language, while the model rates the members of each language again
    and scores the Wikipedia articles of ``utility.wikipedia``. A run without
@@ -24,11 +27,19 @@ to a graded property, in three steps per model.
 Under ``results_dir/<model>``, ``<language>/`` holds ``results.csv``, the
 members in the order of the rows of ``activations.npy``, and ``means.npy``.
 ``selection/seed_<seed>/<language>.npz`` holds the selected and the random
-sets with the correlation of every neuron on the selection half.
+sets with the correlation of every neuron on the selection half, and
+``selection/seed_<seed>/matched/<language>.npz`` the matched sets.
 ``ablation/<condition>/<language>/`` holds ``results.csv``, the ratings with
 their raw answers, and ``perplexity.csv``, one row per article. A condition is
-``none``, ``seed_<seed>/<source>`` or ``seed_<seed>/<source>_random_<n>``.
-Every file is final, so a run resumes the files that are missing.
+``none``, ``seed_<seed>/<source>``, ``seed_<seed>/<source>_random_<n>`` or
+``seed_<seed>/<source>_matched_<n>``. Every file is final, so a run resumes
+the files that are missing.
+
+``PerplexityCheck`` asks where the ablation changes the perplexity. It keeps
+the loss of every token of the articles, without ablation and with every
+selected set, held at every position or at every position but the first.
+``perplexity_check/seed_<seed>/<language>.npz`` holds the tokens and the
+losses of the articles of a language.
 """
 
 import logging
@@ -139,13 +150,21 @@ def split_categories(concepts, seed: int) -> tuple[list, list]:
 
 
 def random_sets(
-    selected: np.ndarray, width: int, layers: int, count: int, rng
+    selected: np.ndarray, width: int, layers: int, count: int, rng, magnitude=None
 ) -> np.ndarray:
     """Return ``count`` sets of neurons, each with as many neurons per layer as
-    ``selected`` and none of them, one set per row."""
+    ``selected`` and none of them, one set per row.
+
+    With ``magnitude``, one value per neuron, a layer draws only the neurons
+    of magnitude at most that of its largest selected neuron.
+    """
     per_layer = np.bincount(selected // width, minlength=layers)
     pools = [np.arange(layer * width, (layer + 1) * width) for layer in range(layers)]
     pools = [pool[~np.isin(pool, selected)] for pool in pools]
+    if magnitude is not None:
+        caps = np.zeros(layers)
+        np.maximum.at(caps, selected // width, magnitude[selected])
+        pools = [pool[magnitude[pool] <= cap] for pool, cap in zip(pools, caps)]
     return np.array(
         [
             np.sort(
@@ -187,6 +206,7 @@ class Neurons:
         seeds: list[int],
         top_share: float,
         random_sets: int,
+        matched_sets: int,
         wikipedia_dir: str,
         perplexity_tokens: int,
         max_new_tokens: int,
@@ -200,6 +220,7 @@ class Neurons:
         self.seeds = seeds
         self.top_share = top_share
         self.random_sets = random_sets
+        self.matched_sets = matched_sets
         self.wikipedia_dir = wikipedia_dir
         self.perplexity_tokens = perplexity_tokens
         self.max_new_tokens = max_new_tokens
@@ -215,6 +236,7 @@ class Neurons:
             "seeds": seeds,
             "top_share": top_share,
             "random_sets": random_sets,
+            "matched_sets": matched_sets,
             "wikipedia_dir": wikipedia_dir,
             "perplexity_tokens": perplexity_tokens,
             "max_new_tokens": max_new_tokens,
@@ -295,6 +317,28 @@ class Neurons:
             )
         return np.load(path)
 
+    def matched(self, seed: int, language: str, selected: np.ndarray) -> np.ndarray:
+        """Return the matched sets of ``seed`` and ``language``, one per row."""
+        path = self.directory / "selection" / f"seed_{seed}" / "matched"
+        path = path / f"{language}.npz"
+        if self.pending(path):
+            magnitude = np.max(
+                [
+                    np.abs(np.load(self.directory / other / "means.npy"))
+                    for other in self.languages
+                ],
+                axis=0,
+            )
+            layers, width = magnitude.shape
+            index = list(LANGUAGE_CODES).index(language)
+            rng = np.random.default_rng([seed, index, 1])
+            sets = random_sets(
+                selected, width, layers, self.matched_sets, rng, magnitude.reshape(-1)
+            )
+            path.parent.mkdir(parents=True, exist_ok=True)
+            np.savez(path, matched=sets)
+        return np.load(path)["matched"]
+
     def rate(self, llm, language: str) -> pd.DataFrame:
         """Return the recorded members of ``language`` with the raw answer and
         the rating of the model, rated greedily in batches."""
@@ -329,10 +373,22 @@ class Neurons:
                     (f"seed_{seed}/{source}_random_{n}", neurons)
                     for n, neurons in enumerate(sets["random"])
                 ]
+                if self.matched_sets:
+                    matched = self.matched(seed, source, sets["selected"])
+                    result += [
+                        (f"seed_{seed}/{source}_matched_{n}", neurons)
+                        for n, neurons in enumerate(matched)
+                    ]
         return result
 
     def run(self):
-        check_settings(self.directory, self.settings, self.overwrite, results=None)
+        check_settings(
+            self.directory,
+            self.settings,
+            self.overwrite,
+            results=None,
+            additions=("matched_sets",),
+        )
         for language in self.languages:
             self.record(language)
         for name, neurons in self.conditions():
@@ -356,3 +412,58 @@ class Neurons:
                     if self.pending(perplexity):
                         self.perplexity(llm, target).to_csv(perplexity)
                 logger.info(f"ablation {name} on {target} done")
+
+
+class PerplexityCheck:
+    """Keep the loss of every token of the articles, without ablation and with
+    every selected set of ``seeds``, held at every position or at every
+    position but the first, as described in the module. A finished language
+    is skipped. The neuron analysis of the model must have selected the sets.
+    """
+
+    def __init__(
+        self,
+        results_dir: str,
+        model: RegistrationKey,
+        languages: list[str],
+        seeds: list[int],
+        wikipedia_dir: str,
+        perplexity_tokens: int,
+    ):
+        self.directory = Path(results_dir) / model_tag(model)
+        self.model = model
+        self.languages = languages
+        self.seeds = seeds
+        self.wikipedia_dir = wikipedia_dir
+        self.perplexity_tokens = perplexity_tokens
+
+    def run(self):
+        llm = None
+        for seed in self.seeds:
+            for target in self.languages:
+                path = self.directory / "perplexity_check" / f"seed_{seed}"
+                path = path / f"{target}.npz"
+                if path.exists():
+                    continue
+                llm = llm or Registry.from_key(self.model)
+                texts = load_articles(self.wikipedia_dir, target)
+                means = np.load(self.directory / target / "means.npy").reshape(-1)
+                ids, base = llm.token_nll(texts, self.perplexity_tokens)
+                result = {"tokens": ids, "none": base}
+                for source in self.languages:
+                    selection = self.directory / "selection" / f"seed_{seed}"
+                    neurons = np.load(selection / f"{source}.npz")["selected"]
+                    for name, first in ((source, 0), (f"{source}_spare_first", 1)):
+                        with llm.ablate(neurons, means[neurons], first=first):
+                            _, losses = llm.token_nll(texts, self.perplexity_tokens)
+                        result[name] = losses
+                        change = (losses - base).mean(axis=0)
+                        logger.info(
+                            f"seed {seed}, {name} on {target}: loss change per "
+                            f"token {change.mean():+.4f}, at the first token "
+                            f"{change[0]:+.4f}, at the next 15 "
+                            f"{change[1:16].mean():+.4f}, after them "
+                            f"{change[16:].mean():+.4f}"
+                        )
+                path.parent.mkdir(parents=True, exist_ok=True)
+                np.savez(path, **result)

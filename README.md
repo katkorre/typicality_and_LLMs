@@ -290,7 +290,8 @@ held-out half, it correlates the neurons with the norms and with the
 reference ratings of the model, each also with the other removed, against
 the random sets. The table `evaluation.csv` reports, per ablated set and
 target language, the Spearman correlation of the ratings, its drop from the
-reference, and the z-score of that drop among the random sets. It also
+reference, and the z-score of that drop among the random sets and among the
+matched sets. It also
 reports the perplexity of the articles, its ratio to the reference and a
 bootstrap interval of the change in loss per token.
 
@@ -356,16 +357,32 @@ writes into `results/neurons/<model>`.
    effect of the word frequency, from wordfreq, within the categories. The 1
    percent of the neurons with the largest absolute Spearman correlation with
    the norms form the selected set. Five random sets hold as many neurons
-   per layer. The 52 members that wordfreq does not know take no part.
+   per layer. Five matched sets do the same, drawn only from the neurons
+   whose means, in every language, are no larger than the largest selected
+   neuron of their layer. A few neurons of Gemma hold means up to 346, while
+   the selected neurons stay below 12, and a random set that holds one of
+   them breaks the model. The 52 members that wordfreq does not know take no
+   part.
 3. Ablate. The run holds every set at the means of the target language while
    the model rates the members of each language again, greedily and in
    batches. It also scores the first 512 tokens of 200 Wikipedia articles
    per language. A run without ablation gives the reference, with the same
    batches, so it does not reuse the results of the rating experiment.
 
-A run per model holds 55 conditions in each of the three languages. The
+A run per model holds 100 conditions in each of the three languages. The
 files of every step are final, so an interrupted run resumes the missing
 ones. A sanity check uses the first 3 categories and the first 3 articles.
+
+The experiment `neuron_perplexity` asks where an ablation changes the
+perplexity. It keeps the loss of every token of the articles, without
+ablation and with each selected set of seed 42. A set is held at every
+position, or at every position but the first. It logs
+the change of the loss at the first token, at the next 15 and after them.
+It needs the selected sets of the neuron analysis:
+
+```bash
+sbatch cluster/run.sbatch neuron_perplexity gemma
+```
 
 The articles come from `data/wikipedia`, which the module `utility.wikipedia`
 samples once, with a network connection:

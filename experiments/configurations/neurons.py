@@ -1,7 +1,7 @@
 from cinnamon.configuration import Configuration, Param
 from cinnamon.registry import RegistrationKey, register_class
 
-from configurations.base import GEMMA, LLAMA, NEURONS, Language
+from configurations.base import GEMMA, LLAMA, NEURON_PERPLEXITY, NEURONS, Language
 
 
 @register_class(key=NEURONS, component="components.neurons.Neurons")
@@ -49,6 +49,13 @@ class NeuronsConfig(Configuration):
         description="Random sets of neurons per selected set, each with as many "
         "neurons per layer, ablated as controls.",
     )
+    matched_sets: int = Param(
+        5,
+        ge=0,
+        description="Matched sets of neurons per selected set, random sets drawn "
+        "only from the neurons whose means are no larger than the largest "
+        "selected neuron of their layer, ablated as controls.",
+    )
     wikipedia_dir: str = Param(
         "../data/wikipedia",
         description="Directory of the Wikipedia articles of utility.wikipedia, "
@@ -65,4 +72,36 @@ class NeuronsConfig(Configuration):
     overwrite: bool = Param(
         False,
         description="Discard the results of the model and compute every file again.",
+    )
+
+
+@register_class(key=NEURON_PERPLEXITY, component="components.neurons.PerplexityCheck")
+class PerplexityCheckConfig(Configuration):
+    results_dir: str = Param(
+        "../results/neurons",
+        description="The results of the neuron analysis. The check writes into "
+        "results_dir/<model>/perplexity_check.",
+    )
+    model: RegistrationKey = Param(
+        LLAMA,
+        variants=[GEMMA],
+        description="The model, built only when the check has work left.",
+    )
+    languages: list[Language] = Param(
+        ["english", "german", "spanish"],
+        description="The languages whose selected sets are ablated, and whose "
+        "articles are scored.",
+    )
+    seeds: list[int] = Param(
+        [42], description="The seeds of the neuron analysis whose sets are ablated."
+    )
+    wikipedia_dir: str = Param(
+        "../data/wikipedia",
+        description="Directory of the Wikipedia articles of utility.wikipedia.",
+    )
+    perplexity_tokens: int = Param(
+        512,
+        ge=2,
+        description="Tokens of every article that the check scores, its first, as "
+        "in the neuron analysis.",
     )
