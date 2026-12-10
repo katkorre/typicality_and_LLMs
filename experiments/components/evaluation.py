@@ -817,12 +817,13 @@ def expected_overlap(sets: list[np.ndarray], width: int) -> tuple[float, float]:
 
 
 def aligned_correlation(
-    activations, columns: np.ndarray, signs: np.ndarray, rows, members
+    activations, columns: np.ndarray, signs: np.ndarray, rows, members, **options
 ) -> float:
     """Return the mean correlation of the neurons ``columns`` with the norms on
-    ``rows``, each signed by its correlation where it was selected."""
+    ``rows``, each signed by its correlation where it was selected. The
+    ``options`` of ``correlations`` choose another target or controls."""
     values = np.asarray(activations[:, columns], dtype=np.float32)
-    return float(np.mean(signs * correlations(values, rows, members)))
+    return float(np.mean(signs * correlations(values, rows, members, **options)))
 
 
 def bootstrap_interval(values: np.ndarray, draws: int = 2000) -> tuple[float, float]:
@@ -834,7 +835,7 @@ def bootstrap_interval(values: np.ndarray, draws: int = 2000) -> tuple[float, fl
 
 
 class NeuronEvaluation(Evaluation):
-    """The neuron analysis of ``components.neurons``, in four tables under
+    """The neuron analysis of ``components.neurons``, in five tables under
     ``results_dir/neurons``. Only the members with a word frequency count.
 
     ``selection.csv`` holds one row per model, seed and language. It reports
@@ -851,6 +852,15 @@ class NeuronEvaluation(Evaluation):
     ``transfer.csv`` correlates the neurons selected in one language with the
     norms of another, on all its members and on the members of every
     language, signed as on the held-out half, against the random sets.
+
+    ``confound.csv`` asks whether the selected neurons track the norms or the
+    rating that the model is about to give, since the last token of the
+    prompt precedes the answer. Per model, seed and language, on the
+    held-out members with a valid reference rating, it correlates the
+    ratings with the norms, and the neurons, signed as in ``selection.csv``,
+    with the norms and with the ratings. Each correlation of the neurons
+    also appears with the other variable removed, a partial correlation, and
+    the random sets give the same means.
 
     ``evaluation.csv`` holds one row per model, ablated set and target
     language. It reports the Spearman correlation of the ratings with the
@@ -880,7 +890,13 @@ class NeuronEvaluation(Evaluation):
             logger.info(f"{path}\n{table.to_string()}")
 
     def tables(self) -> dict[str, pd.DataFrame]:
-        rows = {"selection": [], "overlap": [], "transfer": [], "evaluation": []}
+        rows = {
+            "selection": [],
+            "overlap": [],
+            "transfer": [],
+            "confound": [],
+            "evaluation": [],
+        }
         for model_dir in sorted(
             path.parent for path in self.directory.glob("*/selection")
         ):
@@ -905,6 +921,13 @@ class NeuronEvaluation(Evaluation):
                     rows["overlap"].append({"model": model, "seed": seed} | row)
                 for row in self.transfer_rows(found, recordings):
                     rows["transfer"].append({"model": model, "seed": seed} | row)
+            for (seed, language), found in sets.items():
+                ratings = self.reference_ratings(model_dir, language)
+                if ratings is not None:
+                    rows["confound"].append(
+                        {"model": model, "seed": seed, "language": language}
+                        | self.confound_row(found, *recordings[language], ratings)
+                    )
             for row in self.ablation_rows(model_dir, sets, recordings):
                 rows["evaluation"].append({"model": model} | row)
         return {name: pd.DataFrame(table) for name, table in rows.items() if table}
@@ -993,19 +1016,68 @@ class NeuronEvaluation(Evaluation):
                 )
         return rows
 
-    def ablation_rows(self, model_dir: Path, sets: dict, recordings: dict) -> list:
-        first_line = model_dir.name in self.first_line_models
+    def ratings(self, directory: Path, model: str) -> tuple[pd.Series, dict]:
+        """Return the 1 to 7 ratings of ``directory/results.csv``, parsed as in
+        the rating experiment, and the number of answers of each status."""
+        df = pd.read_csv(
+            directory / "results.csv", index_col="row", dtype={"response": str}
+        )
         parse = partial(parse_rating, setting="likert_7")
+        ratings, counts = reparse(
+            df["response"], parse, model in self.first_line_models
+        )
+        return pd.to_numeric(ratings), counts
 
+    def reference_ratings(self, model_dir: Path, language: str) -> pd.Series | None:
+        """Return the ratings of ``language`` without ablation, or None before
+        they exist."""
+        directory = model_dir / "ablation" / "none" / language
+        if not (directory / "results.csv").exists():
+            return None
+        return self.ratings(directory, model_dir.name)[0]
+
+    @staticmethod
+    def confound_row(found, members: pd.DataFrame, activations, ratings) -> dict:
+        members = members.assign(rating=ratings.reindex(members.index))
+        held_out = np.flatnonzero(
+            (members["frequency"] > 0)
+            & ~members["concept"].isin(found["selection_categories"])
+            & members["rating"].notna()
+        )
+        correlation = found["correlation"]
+        options = {
+            "human": {},
+            "rating": {"target": "rating"},
+            "human_without_rating": {"controls": ("rating",)},
+            "rating_without_human": {"target": "rating", "controls": ("human",)},
+        }
+
+        def aligned(columns):
+            signs = np.sign(correlation[columns])
+            return {
+                name: aligned_correlation(
+                    activations, columns, signs, held_out, members, **option
+                )
+                for name, option in options.items()
+            }
+
+        selected = aligned(found["selected"])
+        random = pd.DataFrame([aligned(columns) for columns in found["random"]])
+        own = members[["rating"]].to_numpy()
+        ratings_human = correlations(own, held_out, members)[0]
+        return (
+            {"n_held_out": len(held_out), "rating_human_r": float(ratings_human)}
+            | selected
+            | {f"random_{name}": float(random[name].mean()) for name in options}
+        )
+
+    def ablation_rows(self, model_dir: Path, sets: dict, recordings: dict) -> list:
         def outcome(directory: Path, language: str) -> dict:
-            df = pd.read_csv(
-                directory / "results.csv", index_col="row", dtype={"response": str}
-            )
-            ratings, counts = reparse(df["response"], parse, first_line)
+            ratings, counts = self.ratings(directory, model_dir.name)
             perplexity = pd.read_csv(directory / "perplexity.csv")
             members = recordings[language][0]
             return {
-                "ratings": pd.to_numeric(ratings),
+                "ratings": ratings,
                 "counts": counts,
                 "members": members[members["frequency"] > 0],
                 "nll": (perplexity["nll"] / perplexity["tokens"]).to_numpy(),
