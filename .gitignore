@@ -14,3 +14,8 @@ logs/
 
 # Jupyter autosaves.
 .ipynb_checkpoints/
+
+# The activations of the neuron analysis, 0.4 to 3.5 GB a language, above
+# the file limit of GitHub. The evaluation needs them, so they stay with the
+# cluster results.
+results/neurons/*/*/activations.npy
