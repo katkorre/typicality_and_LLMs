@@ -1,0 +1,931 @@
+row,concept,german,typ_de,response,rating
+3,animal,Ameise,0.7083333333333334,5,5.0
+5,animal,Antilope,0.6749999999999999,5,5.0
+6,animal,Dachs,0.6916666666666668,5,5.0
+8,animal,Fledermaus,0.7083333333333334,5,5.0
+9,animal,Bär,0.9666666666666667,5,5.0
+10,animal,Biber,0.6583333333333333,4,4.0
+11,animal,Biene,0.7719298245614036,5,5.0
+12,animal,Käfer,0.6491228070175439,4,4.0
+14,animal,Bison,0.6666666666666666,5,5.0
+18,animal,Stier,0.7583333333333333,5,5.0
+19,animal,Schmetterling,0.7999999999999999,"2
+
+Der Schmetterling ist ein In",
+21,animal,Kamel,0.85,5,5.0
+23,animal,Katze,0.9833333333333334,6,6.0
+26,animal,Gepard,0.7000000000000001,5,5.0
+28,animal,Huhn,0.8666666666666667,6,6.0
+33,animal,Kobra,0.6166666666666667,4,4.0
+38,animal,Kuh,0.9916666666666667,5,5.0
+39,animal,Kojote,0.5555555555555556,5,5.0
+40,animal,Krebs,0.6166666666666667,2,2.0
+45,animal,Hund,0.9666666666666667,5,5.0
+46,animal,Delphin,0.8833333333333333,5,5.0
+48,animal,Libelle,0.5701754385964912,4,4.0
+49,animal,Ente,0.9500000000000001,4,4.0
+53,animal,Aal,0.7017543859649124,3,3.0
+54,animal,Elefant,0.975,5,5.0
+55,animal,Frettchen,0.5350877192982456,5,5.0
+56,animal,Fisch,0.9298245614035089,4,4.0
+59,animal,Fuchs,0.875,5,5.0
+60,animal,Frosch,0.8083333333333332,4,4.0
+61,animal,Gazelle,0.65,4,4.0
+62,animal,Giraffe,0.9,5,5.0
+63,animal,Ziege,0.8583333333333334,4,4.0
+65,animal,Gans,0.9666666666666667,5,5.0
+70,animal,Meerschweinchen,0.7416666666666667,5,5.0
+71,animal,Hamster,0.85,4,4.0
+73,animal,Igel,0.8416666666666667,5,5.0
+74,animal,Nilpferd,0.7166666666666667,4,4.0
+75,animal,Pferd,0.9916666666666667,6,6.0
+78,animal,Leguan,0.5740740740740741,4,4.0
+80,animal,Känguru,0.75,5,5.0
+86,animal,Leopard,0.7999999999999999,5,5.0
+88,animal,Löwe,0.9666666666666667,5,5.0
+89,animal,Eidechse,0.6333333333333333,5,5.0
+90,animal,Lama,0.7000000000000001,4,4.0
+95,animal,Maulwurf,0.6666666666666666,5,5.0
+97,animal,Affe,0.9666666666666667,5,5.0
+101,animal,Maus,0.8416666666666667,2,2.0
+102,animal,Miesmuschel,0.3508771929824562,4,4.0
+111,animal,Papagei,0.7916666666666666,5,5.0
+114,animal,Pinguin,0.7666666666666666,5,5.0
+116,animal,Schwein,0.9666666666666667,5,5.0
+120,animal,Eisbär,0.85,5,5.0
+121,animal,Pony,0.8166666666666668,4,4.0
+132,animal,Ratte,0.7416666666666667,5,5.0
+134,animal,Rentier,0.7166666666666667,2,2.0
+135,animal,Nashorn,0.7999999999999999,"1
+
+Hintergrund: Ein Nashorn ist",
+142,animal,Seepferdchen,0.5416666666666666,4,4.0
+143,animal,Seehund,0.6833333333333332,5,5.0
+145,animal,Schaf,0.9583333333333334,5,5.0
+150,animal,Schnecke,0.7000000000000001,2,2.0
+151,animal,Schlange,0.7833333333333333,5,5.0
+152,animal,Spinne,0.75,2,2.0
+154,animal,Eichhörnchen,0.8666666666666667,5,5.0
+155,animal,Seestern,0.2916666666666667,2,2.0
+160,animal,Tarantel,0.40350877192982465,"2
+
+Die Tarantel ist ein Spinn",
+161,animal,Zecke,0.26315789473684204,4,4.0
+162,animal,Tiger,0.8916666666666666,5,5.0
+165,animal,Pute,0.7333333333333334,3,3.0
+169,animal,Warzenschwein,0.6333333333333333,4,4.0
+170,animal,Wespe,0.631578947368421,4,4.0
+172,animal,Wal,0.725,5,5.0
+173,animal,Wolf,0.9,5,5.0
+174,animal,Wurm,0.5789473684210527,3,3.0
+176,animal,Zebra,0.8166666666666668,5,5.0
+181,animal,Krokodil,0.7583333333333333,5,5.0
+185,animal,Hase,0.9416666666666668,5,5.0
+188,animal,Luchs,0.6583333333333333,5,5.0
+198,animal,Lachs,0.6578947368421052,2,2.0
+204,animal,Wildschwein,0.8666666666666667,5,5.0
+205,animal,Feuerkäfer,0.3541666666666667,4,4.0
+206,animal,Raubkatze,0.6749999999999999,5,5.0
+207,animal,Schwarzbär,0.7083333333333334,5,5.0
+208,animal,Braunbär,0.7999999999999999,5,5.0
+209,animal,Büffel,0.7000000000000001,5,5.0
+210,animal,Chamäleon,0.6166666666666667,4,4.0
+211,animal,Schimpanse,0.7833333333333333,6,6.0
+212,animal,Dromedar,0.5833333333333334,5,5.0
+213,animal,Regenwurm,0.6583333333333333,3,3.0
+214,animal,Elch,0.775,4,4.0
+215,animal,Kreuzspinne,0.425,2,2.0
+216,animal,Buckelwal,0.5666666666666667,4,4.0
+217,animal,Steinbock,0.6833333333333332,4,4.0
+218,animal,Marienkäfer,0.7166666666666667,4,4.0
+219,animal,Murmeltier,0.6166666666666667,5,5.0
+220,animal,Marder,0.6833333333333332,5,5.0
+221,animal,Milbe,0.16666666666666666,3,3.0
+222,animal,Hecht,0.631578947368421,5,5.0
+223,animal,Iltis,0.6166666666666667,4,4.0
+224,animal,Hornkäfer,0.3333333333333333,2,2.0
+225,animal,Flusspferd,0.6833333333333332,4,4.0
+226,animal,Reh,0.8916666666666666,5,5.0
+227,animal,Echse,0.6166666666666667,5,5.0
+228,animal,Schildlaus,0.23148148148148154,3,3.0
+229,animal,Muschel,0.3916666666666666,2,2.0
+230,animal,Hirsch,0.9,5,5.0
+231,animal,Stabheuschrecke,0.2708333333333333,4,4.0
+232,animal,Schildkröte,0.6833333333333332,5,5.0
+233,animal,Wasserbüffel,0.5833333333333334,2,2.0
+234,animal,Wildkatze,0.6833333333333332,6,6.0
+283,bird,Krähe,0.8583333333333334,5,5.0
+284,bird,Ente,0.8166666666666668,4,4.0
+286,bird,Adler,0.8833333333333333,5,5.0
+287,bird,Flamingo,0.6416666666666667,"5
+
+Die Flamingo ist ein spez",
+288,bird,Gans,0.775,5,5.0
+289,bird,Falke,0.7583333333333333,5,5.0
+290,bird,Kolibri,0.6666666666666666,4,4.0
+292,bird,Eule,0.7833333333333333,4,4.0
+293,bird,Papagei ,0.7666666666666666,5,5.0
+294,bird,Pfau,0.6666666666666666,5,5.0
+295,bird,Pelikan,0.6666666666666666,5,5.0
+297,bird,Fasan,0.6583333333333333,5,5.0
+301,bird,Möwe,0.9083333333333333,5,5.0
+302,bird,Schwan,0.775,4,4.0
+304,bird,Pute,0.6333333333333333,2,2.0
+305,bird,Geier,0.7368421052631579,4,4.0
+306,bird,Albatros,0.5686274509803921,"5
+
+Die Albatrosse sind eine Familie von",
+307,bird,Schwarzstorch,0.5740740740740741,5,5.0
+308,bird,Amsel,0.9666666666666667,"5
+
+Die Amsel ist ein Vogel",
+309,bird,Blaumeise,0.9473684210526315,5,5.0
+310,bird,Wellensittich,0.8583333333333334,5,5.0
+311,bird,Bussard,0.8333333333333334,4,4.0
+312,bird,Kanarienvogel,0.8250000000000001,4,4.0
+313,bird,Buchfink,0.7666666666666666,4,4.0
+314,bird,Huhn,0.7583333333333333,6,6.0
+315,bird,Nymphensittich,0.5789473684210527,"5
+
+Der Nymphensittich ist ein",
+316,bird,Mäusebussard,0.7083333333333334,4,4.0
+317,bird,Kranich,0.6749999999999999,4,4.0
+318,bird,Kuckuck,0.8250000000000001,5,5.0
+319,bird,Taube,0.8916666666666666,5,5.0
+320,bird,Uhu,0.6749999999999999,5,5.0
+321,bird,Fink,0.8833333333333333,5,5.0
+322,bird,Steinadler,0.7583333333333333,4,4.0
+323,bird,Goldkehlchen,0.7543859649122807,4,4.0
+324,bird,Stieglitz,0.7314814814814815,"2
+
+(Stieglitz ist ein Vog",
+325,bird,Habicht,0.7583333333333333,5,5.0
+326,bird,Graugans,0.6166666666666667,2,2.0
+327,bird,Haubentaucher,0.6749999999999999,5,5.0
+328,bird,Kohlmeise,0.9500000000000001,5,5.0
+329,bird,Grünspecht,0.7333333333333334,5,5.0
+330,bird,Grünfink,0.7083333333333334,5,5.0
+331,bird,Reiher,0.6583333333333333,5,5.0
+332,bird,Nebelkrähe,0.6666666666666666,3,3.0
+333,bird,Eichelhäher,0.7719298245614036,5,5.0
+334,bird,Turmfalke,0.6833333333333332,3,3.0
+335,bird,Eisvogel,0.6403508771929824,5,5.0
+336,bird,Elster,0.9473684210526315,2,2.0
+337,bird,Flugente,0.5666666666666667,2,2.0
+338,bird,Nachtigall,0.9249999999999999,5,5.0
+339,bird,Sittich,0.7416666666666667,"5
+
+Die Kategorie ""Vogel""",
+340,bird,Rabe,0.7916666666666666,5,5.0
+341,bird,Rotkehlchen,0.9083333333333333,5,5.0
+342,bird,Käuzchen,0.625,4,4.0
+343,bird,Seeadler,0.7083333333333334,4,4.0
+344,bird,Zeisig,0.7407407407407408,5,5.0
+345,bird,Spatz,0.9583333333333334,5,5.0
+346,bird,Sperber,0.7222222222222223,2,2.0
+347,bird,Buntspecht,0.9,5,5.0
+348,bird,Storch,0.7916666666666666,4,4.0
+349,bird,Mauersegler,0.7333333333333334,5,5.0
+350,bird,Drossel,0.8611111111111112,3,3.0
+351,bird,Meise,0.975,5,5.0
+352,bird,Bachstelze,0.7166666666666667,5,5.0
+353,bird,Weißstorch,0.7280701754385964,"5
+
+Der Weißstorch ist ein relativ",
+354,bird,Wildente,0.6578947368421052,5,5.0
+355,bird,Auerhahn,0.6,5,5.0
+356,bird,Specht,0.9416666666666668,4,4.0
+357,bird,Zaunkönig,0.7807017543859649,5,5.0
+521,clothing,Bikini,0.7166666666666667,5,5.0
+522,clothing,Blazer,0.7916666666666666,6,6.0
+523,clothing,Bluse,0.9166666666666666,6,6.0
+532,clothing,BH,0.7416666666666667,2,2.0
+536,clothing,Strickjacke,0.7916666666666666,6,6.0
+538,clothing,Umhang,0.29824561403508776,5,5.0
+540,clothing,Mantel,0.9333333333333332,6,6.0
+541,clothing,Korsett,0.375,4,4.0
+547,clothing,Kleid,0.9333333333333332,6,6.0
+551,clothing,Pelzmantel,0.6083333333333333,5,5.0
+553,clothing,Handschuh,0.6833333333333332,3,3.0
+555,clothing,Stirnband,0.36274509803921573,3,3.0
+557,clothing,Kopftuch,0.5083333333333333,4,4.0
+559,clothing,Jacke,0.9500000000000001,6,6.0
+560,clothing,Jeans,0.9333333333333332,6,6.0
+564,clothing,Kimono,0.35964912280701755,"5
+
+Die Kleidung in Japan, in",
+571,clothing,Fäustlinge,0.5,2,2.0
+576,clothing,Schutzanzug,0.2962962962962963,4,4.0
+582,clothing,Polo-Shirt,0.7000000000000001,6,6.0
+583,clothing,Regenjacke,0.7833333333333333,5,5.0
+586,clothing,Tuch,0.5166666666666667,6,6.0
+587,clothing,Schal,0.7833333333333333,4,4.0
+588,clothing,Hemd,0.9333333333333332,6,6.0
+590,clothing,Shorts,0.7416666666666667,6,6.0
+592,clothing,Rock,0.9083333333333333,2,2.0
+593,clothing,Pantolette,0.3684210526315789,4,4.0
+596,clothing,Socke,0.9416666666666668,5,5.0
+599,clothing,Stöckelschuh,0.28947368421052627,5,5.0
+600,clothing,Strumpf,0.8250000000000001,6,6.0
+602,clothing,Anzug,0.9333333333333332,6,6.0
+604,clothing,Pullover,0.9916666666666667,6,6.0
+606,clothing,Badeanzug,0.6416666666666667,6,6.0
+609,clothing,Krawatte,0.5833333333333334,5,5.0
+617,clothing,Unterwäsche,0.85,6,6.0
+620,clothing,Unterhemd,0.8250000000000001,6,6.0
+626,clothing,Anorak,0.8666666666666667,4,4.0
+636,clothing,Hosenträger,0.2916666666666667,4,4.0
+638,clothing,Mütze,0.8416666666666667,5,5.0
+639,clothing,Latzhose,0.7083333333333334,5,5.0
+646,clothing,Haarband,0.19607843137254907,4,4.0
+654,clothing,Lederjacke,0.7083333333333334,6,6.0
+655,clothing,Minirock,0.6833333333333332,5,5.0
+662,clothing,Schlafanzug,0.775,5,5.0
+675,clothing,Strumpfhose,0.7666666666666666,6,6.0
+677,clothing,Top,0.5333333333333333,5,5.0
+680,clothing,Hose,1.0,6,6.0
+681,clothing,Unterhose,0.7916666666666666,6,6.0
+685,clothing,Blouson,0.5916666666666667,5,5.0
+686,clothing,Mieder,0.4561403508771929,5,5.0
+687,clothing,Clogs,0.24074074074074078,5,5.0
+688,clothing,Stoffhose,0.6916666666666668,6,6.0
+689,clothing,Kordhose,0.6916666666666668,6,6.0
+690,clothing,Stulpen,0.22499999999999995,4,4.0
+691,clothing,Jeansjacke,0.7083333333333334,6,6.0
+692,clothing,Jeansrock,0.6083333333333333,5,5.0
+693,clothing,Ohrenwärmer,0.2833333333333334,2,2.0
+694,clothing,Fellmütze,0.5166666666666667,4,4.0
+695,clothing,Hallenschuh,0.324561403508772,3,3.0
+696,clothing,Hot Pant,0.47368421052631576,3,3.0
+697,clothing,Lederhandschuh,0.4833333333333334,4,4.0
+698,clothing,Lederhose,0.5083333333333333,5,5.0
+699,clothing,Langarmshirt,0.6666666666666666,6,6.0
+700,clothing,Nachthemd,0.7583333333333333,5,5.0
+701,clothing,Parka,0.6416666666666667,5,5.0
+702,clothing,Schildmütze,0.37254901960784315,4,4.0
+703,clothing,Lätzchen,0.3684210526315789,3,3.0
+704,clothing,Pumps,0.35964912280701755,5,5.0
+705,clothing,Skihose,0.5499999999999999,5,5.0
+706,clothing,Skijacke,0.5,6,6.0
+707,clothing,Slipper,0.4561403508771929,4,4.0
+708,clothing,Sport-BH,0.4583333333333333,5,5.0
+709,clothing,Sakko,0.8666666666666667,5,5.0
+710,clothing,Stola,0.29824561403508776,4,4.0
+711,clothing,Sonnenhut,0.425,3,3.0
+712,clothing,Pullunder,0.5964912280701754,5,5.0
+713,clothing,Trikot,0.4000000000000001,6,6.0
+714,clothing,Weste,0.7416666666666667,6,6.0
+1391,fruit,Apfel,0.9916666666666667,6,6.0
+1393,fruit,Banane,0.9583333333333334,6,6.0
+1395,fruit,Brombeere,0.7916666666666666,5,5.0
+1396,fruit,Blaubeere,0.8166666666666668,5,5.0
+1398,fruit,Kirsche,0.9500000000000001,4,4.0
+1400,fruit,Preiselbeere,0.7083333333333334,3,3.0
+1401,fruit,Feige,0.5916666666666667,2,2.0
+1403,fruit,Weintraube,0.9666666666666667,2,2.0
+1404,fruit,Grapefruit,0.875,5,5.0
+1406,fruit,Zitrone,0.8833333333333333,3,3.0
+1407,fruit,Limette,0.6166666666666667,4,4.0
+1408,fruit,Mango,0.7583333333333333,5,5.0
+1409,fruit,Melone,0.8166666666666668,4,4.0
+1411,fruit,Orange,0.9333333333333332,3,3.0
+1412,fruit,Papaya,0.4749999999999999,5,5.0
+1413,fruit,Pfirsich,0.9583333333333334,5,5.0
+1414,fruit,Birne,0.975,6,6.0
+1415,fruit,Ananas,0.9333333333333332,5,5.0
+1416,fruit,Pflaume,0.8833333333333333,4,4.0
+1417,fruit,Granatapfel,0.543859649122807,3,3.0
+1420,fruit,Himbeere,0.9,5,5.0
+1422,fruit,Erdbeere,0.9666666666666667,5,5.0
+1425,fruit,Aprikose,0.8666666666666667,5,5.0
+1426,fruit,Blutorange,0.8083333333333332,4,4.0
+1427,fruit,Clementine,0.7666666666666666,5,5.0
+1428,fruit,Dattel,0.4416666666666667,5,5.0
+1429,fruit,Holunderbeere,0.525,3,3.0
+1430,fruit,Stachelbeere,0.8083333333333332,4,4.0
+1431,fruit,Honigmelone,0.8166666666666668,3,3.0
+1432,fruit,Litschi,0.5350877192982456,4,4.0
+1433,fruit,Mirabelle,0.5833333333333334,5,5.0
+1434,fruit,Zuckermelone,0.6481481481481481,5,5.0
+1435,fruit,Nektarine,0.8166666666666668,5,5.0
+1436,fruit,Maracuja,0.5916666666666667,3,3.0
+1437,fruit,Physalis,0.4537037037037037,4,4.0
+1438,fruit,Johannisbeere,0.8416666666666667,5,5.0
+1439,fruit,Hagebutte,0.38235294117647056,3,3.0
+1440,fruit,Sauerkirsche,0.8833333333333333,5,5.0
+1441,fruit,Sternfrucht,0.40740740740740744,2,2.0
+1442,fruit,Süßkirsche,0.8833333333333333,4,4.0
+1443,fruit,Mandarine,0.9166666666666666,4,4.0
+1444,fruit,Wassermelone,0.8083333333333332,5,5.0
+1448,furniture,Bett,0.9666666666666667,6,6.0
+1449,furniture,Bank,0.6140350877192983,2,2.0
+1453,furniture,Stuhl,0.975,6,6.0
+1454,furniture,Truhe,0.6749999999999999,5,5.0
+1457,furniture,Couchtisch,0.875,5,5.0
+1459,furniture,Couch,0.9444444444444445,5,5.0
+1462,furniture,Schreibtisch,0.9,6,6.0
+1464,furniture,Aktenschrank,0.5666666666666667,5,5.0
+1476,furniture,Schaukelstuhl,0.7083333333333334,5,5.0
+1477,furniture,Regal,0.8421052631578947,6,6.0
+1480,furniture,Hocker,0.7999999999999999,5,5.0
+1481,furniture,Tisch,0.9249999999999999,6,6.0
+1484,furniture,Sessel,0.9583333333333334,5,5.0
+1488,furniture,Nachttisch,0.775,5,5.0
+1495,furniture,Kommode,0.8916666666666666,5,5.0
+1503,furniture,Schrank,0.975,6,6.0
+1511,furniture,Schminktisch,0.4833333333333334,4,4.0
+1548,furniture,Anrichte,0.7166666666666667,5,5.0
+1552,furniture,Sofa,0.9666666666666667,6,6.0
+1574,furniture,TV-Schrank,0.6083333333333333,6,6.0
+1575,furniture,Balkontisch,0.4333333333333333,5,5.0
+1576,furniture,Kellerregal,0.34259259259259256,5,5.0
+1577,furniture,Sitzsack,0.2843137254901961,5,5.0
+1578,furniture,Bettkasten,0.3796296296296296,5,5.0
+1579,furniture,Nachtschrank,0.75,5,5.0
+1580,furniture,Bücherschrank,0.8666666666666667,6,6.0
+1581,furniture,Brotschrank,0.4166666666666667,5,5.0
+1582,furniture,Campingstuhl,0.23684210526315796,5,5.0
+1583,furniture,Liege,0.6916666666666668,5,5.0
+1584,furniture,Wiege,0.46491228070175444,4,4.0
+1585,furniture,Liegestuhl,0.6491228070175439,4,4.0
+1586,furniture,Schreibtischstuhl,0.8583333333333334,5,5.0
+1587,furniture,Esstisch,0.9416666666666668,5,5.0
+1588,furniture,Vitrine,0.8333333333333334,4,4.0
+1589,furniture,Einbauschrank,0.725,5,5.0
+1590,furniture,Blumenständer,0.46296296296296297,4,4.0
+1591,furniture,Klapptisch,0.4833333333333334,5,5.0
+1592,furniture,Gartenstuhl,0.4833333333333334,5,5.0
+1593,furniture,Küchentisch,0.9333333333333332,5,5.0
+1594,furniture,Wäschetruhe,0.5175438596491228,4,4.0
+1595,furniture,Wäscheschrank,0.775,5,5.0
+1596,furniture,Zeitungsständer,0.3229166666666667,3,3.0
+1597,furniture,Beistelltisch,0.7166666666666667,5,5.0
+1598,furniture,Klavierhocker,0.5964912280701754,5,5.0
+1599,furniture,Safe,0.14583333333333334,"2
+
+""Safe"" ist kein typisches Mö",
+1600,furniture,Sitzecke,0.7666666666666666,6,6.0
+1601,furniture,Schuhschrank,0.6583333333333333,5,5.0
+1602,furniture,Spültisch,0.5,5,5.0
+1603,furniture,Regenschirmhalter,0.17708333333333334,2,2.0
+1604,furniture,Hängeschrank,0.75,5,5.0
+1605,furniture,Ohrensessel,0.7631578947368421,5,5.0
+2133,musical instrument,Akkordeon,0.7833333333333333,5,5.0
+2134,musical instrument,Dudelsack,0.525,5,5.0
+2136,musical instrument,Fagott,0.6083333333333333,5,5.0
+2137,musical instrument,Schelle,0.4583333333333333,4,4.0
+2139,musical instrument,Cello,0.7833333333333333,5,5.0
+2141,musical instrument,Klarinette,0.7916666666666666,5,5.0
+2143,musical instrument,Trommel,0.7916666666666666,5,5.0
+2144,musical instrument,Flöte,0.9583333333333334,5,5.0
+2147,musical instrument,Gitarre,0.9500000000000001,6,6.0
+2148,musical instrument,Mundharmonika,0.6,5,5.0
+2149,musical instrument,Harfe,0.725,5,5.0
+2152,musical instrument,Keyboard,0.6491228070175439,2,2.0
+2153,musical instrument,Mandoline,0.5583333333333333,5,5.0
+2154,musical instrument,Orgel,0.8416666666666667,"5
+
+Die Orgel ist ein Musikinstrument,",
+2155,musical instrument,Klavier,0.9833333333333334,6,6.0
+2157,musical instrument,Saxophon,0.8083333333333332,5,5.0
+2158,musical instrument,Tamburin,0.4833333333333334,5,5.0
+2159,musical instrument,Triangel,0.5583333333333333,"2
+
+Die meisten Musikinstrumente haben eine Form",
+2160,musical instrument,Posaune,0.7916666666666666,4,4.0
+2161,musical instrument,Trompete,0.9500000000000001,5,5.0
+2162,musical instrument,Tuba,0.5833333333333334,5,5.0
+2164,musical instrument,Geige,0.9833333333333334,5,5.0
+2165,musical instrument,Xylophon,0.5333333333333333,5,5.0
+2166,musical instrument,Balalaika,0.42105263157894735,4,4.0
+2167,musical instrument,Bongo,0.4166666666666667,4,4.0
+2168,musical instrument,Kastagnette,0.3235294117647059,4,4.0
+2169,musical instrument,Kontrabass,0.6916666666666668,5,5.0
+2170,musical instrument,Schlagzeug,0.8416666666666667,"5
+
+Die Kategorie ""Musikinstrument""",
+2171,musical instrument,E-Gitarre,0.775,"5
+
+Die E-Gitarre ist ein relativ",
+2172,musical instrument,Fanfare,0.4561403508771929,"2
+
+Die Fanfare ist ein Musikinstrument,",
+2173,musical instrument,Querflöte,0.8583333333333334,5,5.0
+2174,musical instrument,Cembalo,0.6666666666666666,5,5.0
+2175,musical instrument,Pauke,0.775,4,4.0
+2176,musical instrument,Leier,0.2833333333333334,5,5.0
+2177,musical instrument,Oboe,0.725,5,5.0
+2178,musical instrument,Panflöte,0.6666666666666666,4,4.0
+2179,musical instrument,Piccoloflöte,0.5833333333333334,4,4.0
+2180,musical instrument,Rassel,0.3499999999999999,4,4.0
+2181,musical instrument,Blechtrommel,0.5175438596491228,4,4.0
+2182,musical instrument,Bratsche,0.6583333333333333,5,5.0
+2332,profession,Schauspieler,0.75,6,6.0
+2333,profession,Fluglotse,0.7083333333333334,5,5.0
+2334,profession,Flugzeugbauer,0.6491228070175439,5,5.0
+2335,profession,Anästhesist,0.6583333333333333,5,5.0
+2336,profession,Archäologe,0.6416666666666667,5,5.0
+2337,profession,Architekt,0.8083333333333332,6,6.0
+2338,profession,Künstler,0.5666666666666667,5,5.0
+2339,profession,Steuerfachangestellter,0.5416666666666666,5,5.0
+2340,profession,Gerichtsvollzieher,0.5666666666666667,5,5.0
+2341,profession,Bäcker,0.9,5,5.0
+2342,profession,Bankkaufmann,0.7583333333333333,5,5.0
+2343,profession,Kosmetiker,0.7000000000000001,5,5.0
+2344,profession,Biologe,0.7083333333333334,5,5.0
+2345,profession,Schmied,0.6833333333333332,5,5.0
+2346,profession,Bodygard,0.3947368421052631,3,3.0
+2347,profession,Heizer,0.4083333333333334,5,5.0
+2348,profession,Buchbinder,0.5750000000000001,5,5.0
+2349,profession,Buchhalter,0.6749999999999999,5,5.0
+2350,profession,Buchhändler,0.7666666666666666,5,5.0
+2351,profession,Broker,0.2708333333333333,5,5.0
+2352,profession,Bauarbeiter,0.7583333333333333,5,5.0
+2353,profession,Bauingenieur,0.7333333333333334,5,5.0
+2354,profession,Busfahrer,0.8583333333333334,5,5.0
+2355,profession,Betriebswirt,0.5750000000000001,5,5.0
+2356,profession,Fleischer,0.8166666666666668,5,5.0
+2357,profession,Kapitän,0.7666666666666666,5,5.0
+2358,profession,Kfz-Mechaniker,0.8333333333333334,5,5.0
+2359,profession,Kardiologe,0.6583333333333333,5,5.0
+2360,profession,Zimmermann,0.8166666666666668,4,4.0
+2361,profession,Sachbearbeiter,0.5333333333333333,5,5.0
+2362,profession,Kassierer,0.5964912280701754,5,5.0
+2363,profession,Chauffeur,0.5666666666666667,4,4.0
+2364,profession,Chemieingenieur,0.5833333333333334,5,5.0
+2365,profession,Chemiker,0.7000000000000001,5,5.0
+2366,profession,Schornsteinfeger,0.8166666666666668,5,5.0
+2367,profession,Reinigungskraft,0.5350877192982456,4,4.0
+2368,profession,Kommunikationsassistent,0.375,5,5.0
+2369,profession,Computerfachmann,0.6,5,5.0
+2370,profession,Informatiker,0.725,5,5.0
+2371,profession,Schaffner,0.6749999999999999,5,5.0
+2372,profession,Konditor,0.75,5,5.0
+2373,profession,Restaurator,0.6166666666666667,5,5.0
+2374,profession,Koch,0.9500000000000001,6,6.0
+2375,profession,Gerichtshilfe,0.4333333333333333,5,5.0
+2376,profession,Handwerker,0.7916666666666666,5,5.0
+2377,profession,Kranführer,0.6833333333333332,5,5.0
+2378,profession,Tänzer,0.5,5,5.0
+2379,profession,Zahnarzthelfer,0.6916666666666668,4,4.0
+2380,profession,Zahnarzt,0.9583333333333334,5,5.0
+2381,profession,Designer,0.6166666666666667,5,5.0
+2382,profession,Diätassistent,0.4333333333333333,4,4.0
+2383,profession,Regisseur,0.65,"5
+
+Der Begriff ""Regisseur""",
+2384,profession,Arzt,0.9333333333333332,6,6.0
+2385,profession,Arzthelfer,0.6416666666666667,5,5.0
+2386,profession,Portier,0.3859649122807018,5,5.0
+2387,profession,Kraftfahrer,0.6749999999999999,5,5.0
+2388,profession,Fahrlehrer,0.6,5,5.0
+2389,profession,Volkswirt,0.6,5,5.0
+2390,profession,Redakteur,0.7000000000000001,6,6.0
+2391,profession,Pädagoge,0.6666666666666666,6,6.0
+2392,profession,Erzieher,0.7166666666666667,5,5.0
+2393,profession,Elektriker,0.8583333333333334,5,5.0
+2394,profession,Ingenieur,0.8083333333333332,5,5.0
+2395,profession,Eventmanager,0.3666666666666667,5,5.0
+2396,profession,Forscher,0.5083333333333333,6,6.0
+2397,profession,Bauer,0.8166666666666668,5,5.0
+2398,profession,Modedesigner,0.6416666666666667,5,5.0
+2399,profession,Feuerwehrmann,0.7583333333333333,5,5.0
+2400,profession,Fischer,0.7166666666666667,5,5.0
+2401,profession,Installateur,0.7333333333333334,5,5.0
+2402,profession,Fliesenleger,0.7916666666666666,5,5.0
+2403,profession,Florist,0.75,5,5.0
+2404,profession,Lebensmittelkontrolleur,0.4666666666666666,4,4.0
+2405,profession,Förster,0.7666666666666666,4,4.0
+2406,profession,Obstbauer,0.5499999999999999,4,4.0
+2407,profession,Restaurantfachmann,0.5666666666666667,5,5.0
+2408,profession,Gärtner,0.7583333333333333,5,5.0
+2409,profession,Geologe,0.6083333333333333,5,5.0
+2410,profession,Altenpfleger,0.725,5,5.0
+2411,profession,Glaser,0.6916666666666668,4,4.0
+2412,profession,Goldschmied,0.7333333333333334,5,5.0
+2413,profession,Grafikdesigner,0.5750000000000001,5,5.0
+2414,profession,Gynäkologe,0.75,5,5.0
+2415,profession,Friseur,0.8250000000000001,5,5.0
+2416,profession,Heilpraktiker,0.5750000000000001,4,4.0
+2417,profession,Historiker,0.6333333333333333,5,5.0
+2418,profession,Homöopath,0.4833333333333334,4,4.0
+2419,profession,Hotelfachmann,0.65,5,5.0
+2420,profession,Jäger,0.5648148148148148,5,5.0
+2421,profession,Gastwirt,0.7333333333333334,5,5.0
+2422,profession,Kommissar,0.6166666666666667,5,5.0
+2423,profession,Raumausstatter,0.4833333333333334,5,5.0
+2424,profession,Dolmetscher,0.7333333333333334,5,5.0
+2425,profession,Tischler ,0.8416666666666667,5,5.0
+2426,profession,Journalist,0.8583333333333334,5,5.0
+2427,profession,Richter,0.875,6,6.0
+2428,profession,Rechtspfleger,0.5092592592592592,5,5.0
+2429,profession,Jurist,0.8333333333333334,5,5.0
+2430,profession,Laborant,0.525,6,6.0
+2431,profession,Landschaftsgestalter,0.6,5,5.0
+2432,profession,Dreher,0.6574074074074074,3,3.0
+2433,profession,Anwalt,0.875,6,6.0
+2434,profession,Lektor,0.5175438596491228,6,6.0
+2435,profession,Bibliothekar,0.6666666666666666,5,5.0
+2436,profession,Schlosser,0.7999999999999999,5,5.0
+2437,profession,Fernfahrer,0.6333333333333333,5,5.0
+2438,profession,Maschinist,0.5916666666666667,5,5.0
+2439,profession,Unternehmensberater,0.4666666666666666,5,5.0
+2440,profession,Manager,0.7083333333333334,6,6.0
+2441,profession,Maurer,0.8083333333333332,5,5.0
+2442,profession,Masseur,0.65,5,5.0
+2443,profession,Mathematiker,0.625,5,5.0
+2444,profession,Mechaniker,0.6083333333333333,6,6.0
+2445,profession,Mediendesigner,0.45,5,5.0
+2446,profession,Pharmareferent,0.42105263157894735,4,4.0
+2447,profession,Kaufmann,0.6666666666666666,5,5.0
+2448,profession,Meteorologe,0.6083333333333333,5,5.0
+2449,profession,Hebamme,0.8250000000000001,6,6.0
+2450,profession,Fräser,0.4749999999999999,5,5.0
+2451,profession,Musiker,0.7083333333333334,5,5.0
+2452,profession,Notar,0.725,5,5.0
+2453,profession,Krankenschwester,0.9416666666666668,5,5.0
+2454,profession,Kindergärtner,0.8166666666666668,4,4.0
+2455,profession,Ergotherapeut,0.5833333333333334,5,5.0
+2456,profession,Bürokaufmann,0.725,5,5.0
+2457,profession,Offizier,0.5583333333333333,5,5.0
+2458,profession,Onkologe,0.4916666666666667,5,5.0
+2459,profession,Optiker,0.7166666666666667,5,5.0
+2460,profession,Kieferorthopäde,0.7583333333333333,5,5.0
+2461,profession,Orthopäde,0.7333333333333334,5,5.0
+2462,profession,Maler,0.8666666666666667,6,6.0
+2463,profession,Anwaltsgehilfe,0.45,5,5.0
+2464,profession,Rettungsassistent,0.5333333333333333,5,5.0
+2465,profession,Pastor,0.7105263157894738,5,5.0
+2466,profession,Pathologe,0.6166666666666667,5,5.0
+2467,profession,Apotheker,0.8666666666666667,5,5.0
+2468,profession,Philosoph,0.3148148148148149,5,5.0
+2469,profession,Fotograf,0.7166666666666667,5,5.0
+2470,profession,Physiker,0.7000000000000001,5,5.0
+2471,profession,Physiotherapeut,0.7333333333333334,5,5.0
+2472,profession,Pilot,0.9333333333333332,5,5.0
+2473,profession,Stuckateur,0.6,5,5.0
+2474,profession,Dramaturg,0.5,5,5.0
+2475,profession,Klempner,0.8333333333333334,4,4.0
+2476,profession,Dichter,0.4215686274509804,5,5.0
+2477,profession,Polizist,0.9166666666666666,5,5.0
+2478,profession,Bademeister,0.5416666666666666,5,5.0
+2479,profession,Pförtner,0.6052631578947368,5,5.0
+2480,profession,Postbeamter,0.6166666666666667,5,5.0
+2481,profession,Feinmechaniker,0.625,5,5.0
+2482,profession,Produzent,0.47222222222222215,6,6.0
+2483,profession,Filmvorführer,0.3916666666666666,5,5.0
+2484,profession,Psychologe,0.7166666666666667,6,6.0
+2485,profession,Psychotherapeut,0.6916666666666668,5,5.0
+2486,profession,Publizist,0.45,5,5.0
+2487,profession,Radiologe,0.6166666666666667,5,5.0
+2488,profession,Müllmann,0.5333333333333333,4,4.0
+2489,profession,Dachdecker,0.8166666666666668,5,5.0
+2490,profession,Matrose,0.5916666666666667,5,5.0
+2491,profession,Verkäufer,0.8166666666666668,5,5.0
+2492,profession,Sekretär,0.7583333333333333,5,5.0
+2493,profession,Schiffbauer,0.7017543859649124,5,5.0
+2494,profession,Schuster,0.7999999999999999,5,5.0
+2495,profession,Sozialpädagoge,0.5916666666666667,5,5.0
+2496,profession,Soziologe,0.5166666666666667,5,5.0
+2497,profession,Tontechniker,0.6333333333333333,5,5.0
+2498,profession,Logopäde,0.6166666666666667,5,5.0
+2499,profession,Sportassistent,0.3499999999999999,3,3.0
+2500,profession,Sportarzt,0.7333333333333334,5,5.0
+2501,profession,Sporttherapeut,0.6083333333333333,5,5.0
+2502,profession,Steward,0.75,5,5.0
+2503,profession,Steinmetz,0.6666666666666666,5,5.0
+2504,profession,Chirurg,0.8583333333333334,6,6.0
+2505,profession,Schneider,0.8333333333333334,5,5.0
+2506,profession,Steuerberater,0.7083333333333334,5,5.0
+2507,profession,Lehrer,0.9416666666666668,6,6.0
+2508,profession,Technischer Zeichner,0.5916666666666667,5,5.0
+2509,profession,Techniker,0.6916666666666668,5,5.0
+2510,profession,Theologe,0.6333333333333333,5,5.0
+2511,profession,Therapeut,0.5416666666666666,6,6.0
+2512,profession,Reiseleiter,0.5083333333333333,5,5.0
+2513,profession,Gleisbauer,0.5416666666666666,4,4.0
+2514,profession,Lokführer,0.8250000000000001,5,5.0
+2515,profession,Bestatter,0.6,5,5.0
+2516,profession,Lackierer,0.5916666666666667,5,5.0
+2517,profession,Tierarzt,0.9,5,5.0
+2518,profession,Tierarzthelfer,0.5083333333333333,4,4.0
+2519,profession,Uhrmacher,0.7416666666666667,5,5.0
+2520,profession,Schweißer,0.65,5,5.0
+2521,profession,Großhandelskaufmann,0.6416666666666667,5,5.0
+2522,profession,Schriftsteller,0.6416666666666667,6,6.0
+2523,profession,Tierpfleger,0.7000000000000001,5,5.0
+2524,profession,Zoologe,0.7000000000000001,5,5.0
+2677,sport,Nordic-Walking,0.6416666666666667,5,5.0
+2678,sport,Thai Chi,0.53125,"4
+
+Thai Chi ist eine traditionelle chines",
+2679,sport,Akrobatik,0.49074074074074076,"5
+
+Akrobatik ist ein wichtiger As",
+2680,sport,Kunstfliegen,0.3333333333333333,4,4.0
+2681,sport,Aerobic,0.6228070175438597,"6
+
+Aerobic ist eine Sportart,",
+2682,sport,Geräteturnen,0.875,3,3.0
+2683,sport,Leichtathletik,0.9333333333333332,6,6.0
+2684,sport,Badminton,0.6228070175438597,6,6.0
+2685,sport,Ballett,0.611111111111111,"4
+
+Ballett ist eine Form des Tanz",
+2686,sport,Baseball,0.6583333333333333,"5
+
+Die Kategorie ""Sportart"" um",
+2687,sport,Basketball,0.8583333333333334,6,6.0
+2688,sport,Beachvolleyball,0.6,6,6.0
+2689,sport,Biathlon,0.725,"5
+
+Die Kombination von Laufen und",
+2690,sport,Fahrradrennen,0.7083333333333334,6,6.0
+2691,sport,Billard,0.36111111111111116,5,5.0
+2692,sport,BMX,0.40196078431372556,"5
+
+BMX ist eine spezielle Sport",
+2693,sport,Bobfahren,0.5916666666666667,2,2.0
+2694,sport,Bowling,0.5,"5
+
+(Bowling ist ein Sport, der",
+2695,sport,Kegeln,0.4666666666666666,4,4.0
+2696,sport,Boccia,0.2647058823529411,"4
+
+Boccia ist eine Sportart,",
+2697,sport,Boxen,0.7000000000000001,4,4.0
+2698,sport,Breakdance,0.37254901960784315,"4
+
+Breakdance ist eine Sportart, die",
+2699,sport,Kanufahren,0.5666666666666667,6,6.0
+2700,sport,Katamaransegeln,0.3166666666666667,5,5.0
+2701,sport,Schach,0.3137254901960785,"2
+
+Schach ist ein Spiel, das k",
+2702,sport,Klippenspringen,0.13888888888888884,2,2.0
+2703,sport,Klettern,0.4833333333333334,6,6.0
+2704,sport,Cricket,0.3333333333333333,4,4.0
+2705,sport,Skilanglauf,0.7833333333333333,"5
+
+Skilanglauf ist eine Sportart",
+2706,sport,Radfahren,0.9,6,6.0
+2707,sport,Tanzen,0.6749999999999999,"5
+
+Tanzen kann als Sportart betracht",
+2708,sport,Dart,0.28125,4,4.0
+2709,sport,Zehn-Kampf,0.725,"4
+
+Der ""Zehn-Kampf",
+2710,sport,Diskuswerfen,0.7017543859649124,4,4.0
+2711,sport,Tauchen,0.4333333333333333,5,5.0
+2712,sport,Drachenbootrennen,0.3,4,4.0
+2713,sport,Fechten,0.725,"5
+
+Fechten ist eine Sportart,",
+2714,sport,Eiskunstlauf,0.8166666666666668,"5
+
+Eiskunstlauf ist ein Sport",
+2715,sport,Angeln,0.3583333333333334,"5
+
+Angeln kann als Sportart betracht",
+2716,sport,Bodenturnen,0.8666666666666667,2,2.0
+2717,sport,Fliegen,0.2549019607843137,"2
+
+Fliegen ist nicht direkt eine Sport",
+2718,sport,Fußball,0.9666666666666667,6,6.0
+2719,sport,Football,0.7166666666666667,6,6.0
+2720,sport,Frisbee,0.24074074074074078,5,5.0
+2721,sport,Gymnastik,0.7333333333333334,6,6.0
+2722,sport,Hammerwerfen,0.6,5,5.0
+2723,sport,Handball,0.9166666666666666,6,6.0
+2724,sport,Wasserspringen,0.4215686274509804,5,5.0
+2725,sport,Hochsprung,0.7999999999999999,4,4.0
+2726,sport,Hockey,0.6416666666666667,6,6.0
+2727,sport,Reiten,0.7916666666666666,6,6.0
+2728,sport,Hürdenlauf,0.7333333333333334,"5
+
+Der Hürdenlauf ist ein Teil",
+2729,sport,Eishockey,0.8833333333333333,6,6.0
+2730,sport,Schlittschuhlaufen,0.6416666666666667,5,5.0
+2731,sport,Speerwerfen,0.7416666666666667,5,5.0
+2732,sport,Joggen,0.8583333333333334,6,6.0
+2733,sport,Judo,0.6583333333333333,"5
+
+Judo ist eine Kampfsportart",
+2734,sport,Weitsprung,0.7916666666666666,5,5.0
+2735,sport,Marathonlauf,0.7999999999999999,"5
+
+Die Kategorie ""Sportart"" um",
+2736,sport,Motorradrennen,0.4416666666666667,6,6.0
+2737,sport,Mountainbiken,0.5614035087719298,6,6.0
+2738,sport,Bergsteigen,0.47368421052631576,6,6.0
+2739,sport,Fallschirmspringen,0.3421052631578947,5,5.0
+2740,sport,Paragleiten,0.3859649122807018,5,5.0
+2741,sport,Turnen,0.8583333333333334,"5
+
+Turnen ist ein wichtiger Bestand",
+2742,sport,Turmspringen,0.6,"3
+
+Turmspringen ist ein Teil der",
+2743,sport,Stabhochsprung,0.7583333333333333,6,6.0
+2744,sport,Rudern,0.8416666666666667,5,5.0
+2745,sport,Rugby,0.5350877192982456,6,6.0
+2746,sport,Segeln,0.7166666666666667,6,6.0
+2747,sport,Schießen,0.3166666666666667,"5
+
+(Sportarten wie Schießen,",
+2748,sport,Kugelstoßen,0.7666666666666666,6,6.0
+2749,sport,Springreiten,0.6416666666666667,5,5.0
+2750,sport,Skaten,0.4912280701754386,5,5.0
+2751,sport,Skispringen,0.8166666666666668,6,6.0
+2752,sport,Skiabfahrt,0.7999999999999999,6,6.0
+2753,sport,Schnorcheln,0.30392156862745096,4,4.0
+2754,sport,Snowboarding,0.587719298245614,6,6.0
+2755,sport,Eisschnelllauf,0.7833333333333333,"5
+
+Eisschnelllauf ist eine Sport",
+2756,sport,Squash,0.5964912280701754,5,5.0
+2757,sport,Standardtanz,0.5,"2
+
+Der Standardtanz ist ein Tanzst",
+2758,sport,Streetdance,0.23529411764705888,"4
+
+Streetdance ist ein Tanzstil,",
+2759,sport,Surfen,0.5583333333333333,6,6.0
+2760,sport,Schwimmen,0.9500000000000001,6,6.0
+2761,sport,Tischfußball,0.22916666666666666,"2
+
+Tischfußball ist zwar ein",
+2762,sport,Tischtennis,0.7666666666666666,5,5.0
+2763,sport,Stepptanz,0.375,"3
+
+Der Stepptanz ist eine Form der",
+2764,sport,Tennis,0.9,6,6.0
+2765,sport,Rodeln,0.6083333333333333,5,5.0
+2766,sport,Tontaubenschießen,0.2719298245614035,"2
+
+Tontaubenschießen ist eine",
+2767,sport,Triathlon,0.7416666666666667,"5
+
+Die Kategorie ""Sportart"" um",
+2768,sport,Volleyball,0.9249999999999999,6,6.0
+2769,sport,Kunstschwimmen,0.45,4,4.0
+2770,sport,Wasserball,0.7416666666666667,5,5.0
+2771,sport,Wasserski,0.5701754385964912,5,5.0
+2772,sport,Gewichtheben,0.65,6,6.0
+2773,sport,Ringen,0.5833333333333334,6,6.0
+2774,sport,Yoga,0.5277777777777778,"4
+
+Yoga ist zwar eine körperliche",
+2841,tool,Axt,0.9666666666666667,5,5.0
+2847,tool,Bürste,0.38235294117647056,4,4.0
+2850,tool,Kettensäge,0.7666666666666666,5,5.0
+2851,tool,Meißel,0.8333333333333334,6,6.0
+2857,tool,Brechstange,0.6416666666666667,5,5.0
+2859,tool,Bohrmaschine,0.9500000000000001,5,5.0
+2863,tool,Feile,0.8250000000000001,5,5.0
+2869,tool,Reibeisen ,0.4705882352941176,5,5.0
+2871,tool,Hammer,0.9916666666666667,6,6.0
+2877,tool,Messer,0.7647058823529411,6,6.0
+2902,tool,Zange,0.9583333333333334,5,5.0
+2909,tool,Rechen,0.4912280701754386,"3
+
+Rechengeräte wie Taschen",
+2915,tool,Sandpapier ,0.4561403508771929,4,4.0
+2916,tool,Säge,0.9583333333333334,5,5.0
+2921,tool,Spachtel,0.725,5,5.0
+2922,tool,Schraubenzieher,0.9166666666666666,6,6.0
+2924,tool,Schaufel,0.7166666666666667,6,6.0
+2925,tool,Sichel,0.5185185185185185,2,2.0
+2927,tool,Lötkolben,0.6666666666666666,5,5.0
+2938,tool,Maurerkelle,0.6916666666666668,4,4.0
+2946,tool,Inbusschlüssel,0.6759259259259259,5,5.0
+2947,tool,Kreuzschraubenzieher,0.8583333333333334,6,6.0
+2948,tool,Schleifpapier,0.5370370370370371,4,4.0
+2949,tool,Handbohrer,0.7666666666666666,6,6.0
+2950,tool,Stemmeisen,0.6666666666666666,4,4.0
+2951,tool,Kreissäge,0.85,5,5.0
+2952,tool,Kneifzange,0.8333333333333334,5,5.0
+2953,tool,Glasschneider,0.5750000000000001,3,3.0
+2954,tool,Schleifscheibe,0.46296296296296297,5,5.0
+2955,tool,Schleifstein,0.5,5,5.0
+2956,tool,Sechskantschlüssel,0.7000000000000001,5,5.0
+2957,tool,Locheisen,0.46875,5,5.0
+2958,tool,Heißluftpistole,0.4473684210526316,3,3.0
+2959,tool,Klebepistole,0.5166666666666667,3,3.0
+2960,tool,Laubsäge,0.6666666666666666,5,5.0
+2961,tool,Rührgerät ,0.2962962962962963,4,4.0
+2962,tool,Blattsäge,0.5833333333333334,4,4.0
+2963,tool,Hobel,0.725,5,5.0
+2964,tool,Raspel,0.5098039215686274,4,4.0
+2965,tool,Walze,0.4583333333333333,3,3.0
+2966,tool,Reibebrett,0.2843137254901961,4,4.0
+2967,tool,Schleifmaschine,0.7000000000000001,4,4.0
+2968,tool,Sieb,0.4583333333333333,3,3.0
+2969,tool,Steckschlüssel,0.6052631578947368,4,4.0
+2970,tool,Spaten,0.7083333333333334,5,5.0
+2971,tool,Vierkant,0.5614035087719298,2,2.0
+2972,tool,Tacker,0.48245614035087714,5,5.0
+2973,tool,Fliesenschneider,0.6166666666666667,4,4.0
+2974,tool,Schraubstock,0.6842105263157894,5,5.0
+2975,tool,Quirl ,0.3020833333333333,2,2.0
+2976,tool,Drahtbürste,0.4416666666666667,4,4.0
+3013,vegetable,Spargel,0.9,5,5.0
+3017,vegetable,Brokkoli,0.8833333333333333,5,5.0
+3018,vegetable,Rosenkohl,0.9249999999999999,5,5.0
+3020,vegetable,Mohrrübe,0.975,5,5.0
+3021,vegetable,Blumenkohl,0.9416666666666668,6,6.0
+3022,vegetable,Sellerie,0.7583333333333333,5,5.0
+3027,vegetable,Gurke,0.9833333333333334,6,6.0
+3034,vegetable,Porree,0.8083333333333332,5,5.0
+3035,vegetable,Salat,0.7916666666666666,5,5.0
+3037,vegetable,Zwiebel,0.875,5,5.0
+3039,vegetable,Erbse,0.875,4,4.0
+3040,vegetable,Paprika,0.8916666666666666,6,6.0
+3041,vegetable,Kartoffel,0.9385964912280702,4,4.0
+3042,vegetable,Kürbis,0.7105263157894738,6,6.0
+3043,vegetable,Radieschen,0.8666666666666667,6,6.0
+3046,vegetable,Spinat,0.8666666666666667,6,6.0
+3050,vegetable,Tomate,0.975,6,6.0
+3053,vegetable,Chinakohl,0.6666666666666666,5,5.0
+3054,vegetable,Aubergine,0.75,6,6.0
+3055,vegetable,Avocado,0.6018518518518519,4,4.0
+3056,vegetable,Bohne,0.8083333333333332,5,5.0
+3057,vegetable,Fleischtomate,0.7916666666666666,3,3.0
+3058,vegetable,Rote Beete,0.775,4,4.0
+3059,vegetable,Knollensellerie,0.6583333333333333,5,5.0
+3060,vegetable,Kirschtomate,0.7037037037037037,5,5.0
+3061,vegetable,Chicoree,0.7666666666666666,4,4.0
+3062,vegetable,Peperoni,0.5614035087719298,2,2.0
+3063,vegetable,Chilischote,0.49074074074074076,4,4.0
+3064,vegetable,Cocktailtomate,0.7166666666666667,4,4.0
+3065,vegetable,Zucchini,0.8333333333333334,6,6.0
+3066,vegetable,Fenchel,0.5686274509803921,3,3.0
+3067,vegetable,Ingwer,0.5098039215686274,2,2.0
+3068,vegetable,Grünkohl,0.8416666666666667,6,6.0
+3069,vegetable,Eisbergsalat,0.7083333333333334,2,2.0
+3070,vegetable,Kidneybohne,0.4583333333333333,2,2.0
+3071,vegetable,Kohlrabi,0.8666666666666667,5,5.0
+3072,vegetable,Feldsalat,0.725,5,5.0
+3073,vegetable,Blattsalat,0.775,5,5.0
+3074,vegetable,Olive,0.6018518518518519,4,4.0
+3075,vegetable,Rotkohl,0.8666666666666667,5,5.0
+3076,vegetable,Rucola,0.6754385964912281,5,5.0
+3077,vegetable,Wirsingkohl,0.7916666666666666,6,6.0
+3078,vegetable,Schalotte,0.6929824561403509,5,5.0
+3079,vegetable,Sprosse,0.4083333333333334,3,3.0
+3080,vegetable,Sauerampfer,0.35294117647058815,5,5.0
+3081,vegetable,Stangensellerie,0.7105263157894738,5,5.0
+3082,vegetable,Esskastanie,0.41228070175438597,2,2.0
+3083,vegetable,Mais,0.7894736842105262,3,3.0
+3084,vegetable,Strauchtomate,0.7666666666666666,5,5.0
+3085,vegetable,Weißkohl,0.8083333333333332,6,6.0
+3086,vegetable,Rettich,0.6916666666666668,5,5.0
+3092,vehicle,Boot,0.8166666666666668,5,5.0
+3095,vehicle,Bus,1.0,5,5.0
+3097,vehicle,Kanu,0.3,4,4.0
+3098,vehicle,Auto,1.0,6,6.0
+3099,vehicle,Kutsche,0.5416666666666666,4,4.0
+3104,vehicle,Fähre,0.6583333333333333,4,4.0
+3112,vehicle,Hubschrauber,0.7833333333333333,5,5.0
+3119,vehicle,Kajak,0.325,4,4.0
+3122,vehicle,Motorrad,0.7999999999999999,6,6.0
+3125,vehicle,Floß,0.3083333333333333,4,4.0
+3131,vehicle,Laufroller,0.16666666666666666,2,2.0
+3133,vehicle,Schiff,0.9666666666666667,5,5.0
+3134,vehicle,Skateboard,0.2549019607843137,4,4.0
+3143,vehicle,U-Boot,0.21052631578947376,3,3.0
+3145,vehicle,Taxi,0.9500000000000001,5,5.0
+3146,vehicle,Traktor,0.5263157894736842,5,5.0
+3147,vehicle,Zug,0.9833333333333334,5,5.0
+3148,vehicle,Dreirad,0.31578947368421045,4,4.0
+3156,vehicle,Yacht,0.4833333333333334,4,4.0
+3157,vehicle,Flugzeug,1.0,6,6.0
+3158,vehicle,Luftschiff,0.41228070175438597,3,3.0
+3159,vehicle,Fahrrad,0.9,6,6.0
+3160,vehicle,Seilbahn,0.5666666666666667,3,3.0
+3161,vehicle,Wohnmobil,0.5333333333333333,5,5.0
+3162,vehicle,Katamaran,0.3083333333333333,3,3.0
+3163,vehicle,Sessellift,0.3416666666666666,2,2.0
+3164,vehicle,S-Bahn,0.9833333333333334,"5
+
+Die S-Bahn ist ein spez",
+3165,vehicle,Kran,0.21875,4,4.0
+3166,vehicle,Kutter,0.4083333333333334,4,4.0
+3167,vehicle,Gabelstapler,0.34259259259259256,4,4.0
+3168,vehicle,Kabinenlift,0.3833333333333333,2,2.0
+3169,vehicle,Leiterwagen,0.4166666666666667,4,4.0
+3170,vehicle,LKW,0.9416666666666668,6,6.0
+3171,vehicle,Moped,0.7833333333333333,5,5.0
+3172,vehicle,Omnibus,0.9083333333333333,"3
+
+Ein Omnibus ist ein Fahrzeug,",
+3173,vehicle,Motorboot,0.6749999999999999,5,5.0
+3174,vehicle,Tretboot,0.34259259259259256,4,4.0
+3175,vehicle,Draisine,0.2333333333333334,4,4.0
+3176,vehicle,Rollschuh,0.25,2,2.0
+3177,vehicle,Kahn,0.4333333333333333,3,3.0
+3178,vehicle,Segelschiff,0.5583333333333333,5,5.0
+3179,vehicle,Schlitten,0.3666666666666667,3,3.0
+3180,vehicle,Straßenbahn,0.9416666666666668,5,5.0
+3181,vehicle,U-Bahn,0.9583333333333334,4,4.0
