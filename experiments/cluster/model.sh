@@ -7,7 +7,8 @@
 #   cluster/model.sh ministral --after 123456
 #
 # The script submits three stages of jobs. The download job fetches the
-# model. Once it succeeds, one job per experiment runs, in parallel. Once every
+# model. Once it succeeds, one job per experiment runs, in parallel, except
+# neuron_perplexity, which waits for the neuron analysis. Once every
 # experiment job succeeds, the removal job deletes the model. A job that fails
 # or reaches its time limit cancels the jobs that wait for it, so the model
 # stays on disk. Running this script again then resumes the unfinished
@@ -66,11 +67,10 @@ for num_rounds in 26 52; do
   jobs+=("$(submit "${after_download[@]}" cluster/run.sbatch scattergories "$MODEL" \
     --rounds with_history_sampling --num-rounds "$num_rounds")")
 done
-# The neuron analysis reads the neurons of Llama and Gemma only.
-case "$MODEL" in
-  llama|gemma)
-    jobs+=("$(submit "${after_download[@]}" cluster/run.sbatch neurons "$MODEL")") ;;
-esac
+neurons=$(submit "${after_download[@]}" cluster/run.sbatch neurons "$MODEL")
+# The perplexity check ablates the sets that the neuron analysis selects.
+jobs+=("$neurons" "$(submit --dependency="afterok:$neurons" --kill-on-invalid-dep=yes \
+  cluster/run.sbatch neuron_perplexity "$MODEL")")
 echo "experiments ${jobs[*]}" >&2
 
 remove=$(submit --dependency="afterok:$(IFS=:; echo "${jobs[*]}")" \

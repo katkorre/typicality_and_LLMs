@@ -142,7 +142,12 @@ class CategoryEvaluationConfig(SelectedScoresConfig):
 )
 class NeuronEvaluationConfig(EvaluationConfig):
     first_line_models: list[str] = Param(
-        ["llama"],
+        ["llama", "eurollm"],
         description="Models whose ratings also count when only the first line of "
         "the answer parses, as in the evaluation of the rating experiment.",
+    )
+    answer_frames: dict[str, list[str]] = Param(
+        {"eurollm": [r"\**Respuesta:\**\s*(\S+)"]},
+        description="Regular expressions, per model, that match the start of the "
+        "first line of a rating, as in the evaluation of the rating experiment.",
     )
