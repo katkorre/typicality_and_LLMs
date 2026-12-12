@@ -225,7 +225,9 @@ def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
     Registry.from_key(key, **options).run()
     assert backend.loads == 1, "finished results build no model"
 
-    evaluation = NeuronEvaluation(str(results), first_line_models=["llama"])
+    evaluation = NeuronEvaluation(
+        str(results), first_line_models=["llama"], answer_frames={}
+    )
     evaluation.run()
     tables = {
         name: pd.read_csv(results / "neurons" / f"{name}.csv")
@@ -267,8 +269,13 @@ def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
 
 
 def tiny_model(architecture: str):
-    """Return an HFModel around a tiny random Llama or Gemma 3 network, whose
-    prompts are given as token ids."""
+    """Return an HFModel around a tiny random network of one of the
+    architectures of the open models, whose prompts are given as token ids.
+
+    Llama stands for Salamandra and EuroLLM as well, which share its
+    architecture. The networks of Gemma 3, Qwen3.5 and Ministral 3 hold a
+    vision encoder, as the released checkpoints do.
+    """
     torch = pytest.importorskip("torch")
     transformers = pytest.importorskip("transformers")
     torch.manual_seed(0)
@@ -281,21 +288,37 @@ def tiny_model(architecture: str):
         head_dim=8,
         vocab_size=100,
     )
+    vision = dict(
+        hidden_size=32,
+        intermediate_size=64,
+        num_hidden_layers=1,
+        num_attention_heads=2,
+        image_size=28,
+        patch_size=14,
+    )
     if architecture == "llama":
         network = transformers.LlamaForCausalLM(transformers.LlamaConfig(**text))
-    else:
-        vision = dict(
-            hidden_size=32,
-            intermediate_size=64,
-            num_hidden_layers=1,
-            num_attention_heads=2,
-            image_size=28,
-            patch_size=14,
-        )
+    elif architecture == "gemma3":
         config = transformers.Gemma3Config(
             text_config=dict(text, sliding_window=4), vision_config=vision
         )
         network = transformers.Gemma3ForConditionalGeneration(config)
+    elif architecture == "qwen3_5":
+        # Qwen3.5 alternates linear attention with full attention.
+        layer_types = ["linear_attention", "linear_attention", "full_attention"]
+        config = transformers.Qwen3_5Config(
+            text_config=dict(text, layer_types=layer_types),
+            vision_config=dict(
+                depth=1, hidden_size=32, intermediate_size=64, num_heads=2
+            ),
+        )
+        network = transformers.Qwen3_5ForConditionalGeneration(config)
+    else:
+        config = transformers.Mistral3Config(
+            text_config=dict(text, model_type="ministral3"),
+            vision_config=dict(vision, head_dim=16),
+        )
+        network = transformers.Mistral3ForConditionalGeneration(config)
     network.eval()
     model = models.HFModel.__new__(models.HFModel)
     model.model, model.batch_size = network, 2
@@ -335,7 +358,10 @@ def mlp_inputs(model, torch, prompts):
     return [found[i] for i in range(len(blocks))], encoded["attention_mask"]
 
 
-@pytest.mark.parametrize("architecture", ["llama", "gemma3"])
+ARCHITECTURES = ["llama", "gemma3", "qwen3_5", "ministral3"]
+
+
+@pytest.mark.parametrize("architecture", ARCHITECTURES)
 def test_activations_and_ablation_hold_the_neurons(architecture):
     """The recorded neurons equal those of the feed-forward blocks at the last
     token, the means skip the first token and the padding, and an ablation
@@ -381,7 +407,7 @@ def test_ablation_can_spare_the_first_position():
     assert torch.allclose(seen[0][1:], torch.tensor(0.5))
 
 
-@pytest.mark.parametrize("architecture", ["llama", "gemma3"])
+@pytest.mark.parametrize("architecture", ARCHITECTURES)
 def test_text_nll_matches_the_model(architecture):
     """The loss of the first tokens of a text, after the BOS token, equals that of
     a full forward pass, and a short text is refused."""
