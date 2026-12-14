@@ -293,7 +293,9 @@ target language, the Spearman correlation of the ratings, its drop from the
 reference, and the z-score of that drop among the random sets and among the
 matched sets. It also
 reports the perplexity of the articles, its ratio to the reference and a
-bootstrap interval of the change in loss per token.
+bootstrap interval of the change in loss per token. The ratings follow the
+parse rules of the rating evaluation, with the same defaults of
+`first_line_models` and `answer_frames`.
 
 For `scattergories`, the evaluation compares the typicality of the members
 that the agents produced with that of the other members with the same initial,
@@ -338,7 +340,7 @@ agents, averaged over the seeds.
 
 ### Neuron analysis
 
-The command `neurons` asks which feed-forward neurons of Llama and Gemma track
+The command `neurons` asks which feed-forward neurons of the six open models track
 typicality, whether the languages share them, and whether the model needs
 them to rate. It adapts the neuron-level analysis of Tang et al. (2024) from
 a language to a graded property. One run per model covers three steps, and
@@ -393,7 +395,8 @@ uv run python -m utility.wikipedia
 
 It draws 20 days from September 2024 to August 2025, and reads the first 500
 articles created on each day. The training data of Llama 3.1 ends in December
-2023, and that of Gemma 3 in August 2024. It keeps the first 200 articles per language created on these
+2023, and that of Gemma 3 in August 2024. The training data of the other four
+open models may hold these articles. It keeps the first 200 articles per language created on these
 days that hold at least 512 words. Redirects and disambiguation pages do not
 count.
 
@@ -483,8 +486,8 @@ The six models take about 122 GB together, so the script `cluster/model.sh`
 holds one model on disk at a time. For one model, it submits three stages of
 jobs. A job on the build partition downloads the model into
 `$SCRATCH/hf_home`. Then one job per experiment runs the model offline, all
-in parallel. For Llama and Gemma, one more job runs
-the neuron analysis. Once every experiment job succeeds, a last job removes
+in parallel, except the check `neuron_perplexity`, which waits for the
+neuron analysis. Once every experiment job succeeds, a last job removes
 the model from the cache, and the next model starts downloading.
 
 A job that fails or reaches its time limit of 24 hours cancels the jobs that

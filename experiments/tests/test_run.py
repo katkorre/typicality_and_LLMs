@@ -49,7 +49,15 @@ def test_every_key_builds_the_component_of_its_experiment():
         "salamandra",
         "gpt",
     }
-    assert run.models_of("neurons") == {"llama", "gemma"}
+    assert run.models_of("neurons") == {
+        "llama",
+        "gemma",
+        "qwen",
+        "ministral",
+        "eurollm",
+        "salamandra",
+    }
+    assert run.models_of("neuron_perplexity") == run.models_of("neurons")
     assert len(run.select_keys("evaluation", None, {})) == 7
 
 

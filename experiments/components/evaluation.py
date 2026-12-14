@@ -877,9 +877,15 @@ class NeuronEvaluation(Evaluation):
 
     experiment = "neurons"
 
-    def __init__(self, results_dir: str, first_line_models: list[str]):
+    def __init__(
+        self,
+        results_dir: str,
+        first_line_models: list[str],
+        answer_frames: dict[str, list[str]],
+    ):
         super().__init__(results_dir)
         self.first_line_models = first_line_models
+        self.answer_frames = answer_frames
 
     def run(self):
         tables = self.tables()
@@ -1026,7 +1032,10 @@ class NeuronEvaluation(Evaluation):
         )
         parse = partial(parse_rating, setting="likert_7")
         ratings, counts = reparse(
-            df["response"], parse, model in self.first_line_models
+            df["response"],
+            parse,
+            model in self.first_line_models,
+            self.answer_frames.get(model, ()),
         )
         return pd.to_numeric(ratings), counts
 

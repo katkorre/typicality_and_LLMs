@@ -1,7 +1,7 @@
 from cinnamon.configuration import Configuration, Param
 from cinnamon.registry import RegistrationKey, register_class
 
-from configurations.base import GEMMA, LLAMA, NEURON_PERPLEXITY, NEURONS, Language
+from configurations.base import NEURON_PERPLEXITY, NEURONS, OPEN_MODELS, Language
 
 
 @register_class(key=NEURONS, component="components.neurons.Neurons")
@@ -21,8 +21,8 @@ class NeuronsConfig(Configuration):
         "articles, for a sanity check. None uses all of them.",
     )
     model: RegistrationKey = Param(
-        LLAMA,
-        variants=[GEMMA],
+        OPEN_MODELS[0],
+        variants=OPEN_MODELS[1:],
         description="The model, built only when the analysis has work left. The "
         "analysis reads the neurons of an open model.",
     )
@@ -83,8 +83,8 @@ class PerplexityCheckConfig(Configuration):
         "results_dir/<model>/perplexity_check.",
     )
     model: RegistrationKey = Param(
-        LLAMA,
-        variants=[GEMMA],
+        OPEN_MODELS[0],
+        variants=OPEN_MODELS[1:],
         description="The model, built only when the check has work left.",
     )
     languages: list[Language] = Param(

@@ -240,7 +240,7 @@ and Gemma 3 models when torch is
 installed. The file `test_utility.py` tests the dataset loader, the parsers,
 the records and the Wikipedia sample. The file `test_neurons.py` tests the
 selection, a run of `Neurons` and of `PerplexityCheck` with a fake model and
-its evaluation, and the neuron hooks and `HFModel.text_nll` with tiny Llama
-and Gemma 3 models when
+its evaluation, and the neuron hooks and `HFModel.text_nll` with tiny Llama,
+Gemma 3, Qwen3.5 and Ministral 3 models when
 torch is installed. The file `test_run.py` builds every key and calls
 `run.main`.

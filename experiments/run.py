@@ -15,7 +15,7 @@
     python run.py evaluation                            # every experiment
 
 The experiments are rating (1), pairwise (2), fill_gap (3) and scattergories
-(4), and neurons runs the neuron analysis of Llama or Gemma, whose
+(4), and neurons runs the neuron analysis of an open model, whose
 perplexity neuron_perplexity checks. Rating has four
 settings: likert_7, continuous, likert_5 and yes_no, the probabilities of yes
 and no. Fill_gap has the templates generic and
