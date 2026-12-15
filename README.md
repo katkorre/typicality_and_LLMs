@@ -496,6 +496,17 @@ the end of the job log states the reason. Start the loop again with the list
 from that model, such as `for model in qwen ministral eurollm salamandra`. The
 unfinished experiments of that model then resume.
 
+The script `cluster/neurons.sh` runs only the neuron analysis and its
+perplexity check, with the same chain of one model at a time. Without
+arguments, it runs Qwen, Ministral, EuroLLM and Salamandra:
+
+```bash
+cluster/neurons.sh
+cluster/neurons.sh ministral salamandra
+```
+
+After a failure, run it again with the list from the model that failed.
+
 The script `cluster/run.sbatch` also runs one experiment of a downloaded
 model, and `cluster/download.sbatch` and `cluster/remove.sbatch` take a model
 key alone. Two jobs must not select the same configuration, since both would
