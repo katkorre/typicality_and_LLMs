@@ -291,10 +291,12 @@ reference ratings of the model, each also with the other removed, against
 the random sets. The table `evaluation.csv` reports, per ablated set and
 target language, the Spearman correlation of the ratings, its drop from the
 reference, and the z-score of that drop among the random sets and among the
-matched sets. It also
-reports the perplexity of the articles, its ratio to the reference and a
-bootstrap interval of the change in loss per token. The ratings follow the
-parse rules of the rating evaluation, with the same defaults of
+matched sets. For a selected set, the column `range_drop` estimates the part
+of the drop that a narrower range of ratings causes alone. It gives the
+ratings under ablation to the members in the order of their reference ratings.
+The table also reports the perplexity of the articles, its ratio to the
+reference and a bootstrap interval of the change in loss per token. The
+ratings follow the parse rules of the rating evaluation, with the same defaults of
 `first_line_models` and `answer_frames`.
 
 For `scattergories`, the evaluation compares the typicality of the members

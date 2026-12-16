@@ -7,10 +7,11 @@ import numpy as np
 import pandas as pd
 import pytest
 from cinnamon.registry import Registry
+from scipy.stats import spearmanr
 
 import run
 from components import models
-from components.evaluation import NeuronEvaluation, expected_overlap
+from components.evaluation import NeuronEvaluation, expected_overlap, range_drop
 from components.neurons import (
     correlations,
     random_sets,
@@ -139,6 +140,21 @@ def test_expected_overlap_matches_random_draws():
     assert sd == pytest.approx(np.std(shared), abs=0.03)
 
 
+def test_range_drop_separates_the_distribution_from_the_order():
+    human = pd.Series(np.arange(40.0))
+    coarse = pd.Series(np.repeat([3.0, 4.0], 20))
+    expected = 1 - spearmanr(coarse, human).statistic
+    assert range_drop(human, coarse, human) == pytest.approx(expected)
+    # The order of the ablated ratings does not count, only their distribution.
+    assert range_drop(human, coarse[::-1].reset_index(drop=True), human) == (
+        pytest.approx(expected)
+    )
+    assert range_drop(human, human[::-1].reset_index(drop=True), human) == (
+        pytest.approx(0)
+    )
+    assert np.isnan(range_drop(human, pd.Series(np.full(40, 4.0)), human))
+
+
 class NeuronModel(FakeModel):
     """Two layers of four neurons. A neuron of a prompt is a fixed function of
     its text, and an ablation lowers every rating and raises the
@@ -248,7 +264,7 @@ def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
     assert selected["perplexity_ratio"].tolist() == pytest.approx([np.e] * 4)
     assert selected["nll_change_low"].tolist() == pytest.approx([1.0] * 4)
     assert table["set"].str.startswith("matched").sum() == 2 * 2 * 2
-    assert {"drop_z", "drop_matched_z"} <= set(table)
+    assert {"drop_z", "drop_matched_z", "range_drop"} <= set(table)
 
     (check,) = run.select_keys("neuron_perplexity", ["llama"], {})
     Registry.from_key(
