@@ -835,6 +835,35 @@ def bootstrap_interval(values: np.ndarray, draws: int = 2000) -> tuple[float, fl
     return float(low), float(high)
 
 
+def range_drop(
+    reference: pd.Series, ablated: pd.Series, human: pd.Series, draws: int = 200
+) -> float:
+    """Return the drop in the Spearman correlation with ``human`` that the
+    distribution of the ``ablated`` ratings would cause alone.
+
+    An ablation that gives most members one rating lowers the correlation even
+    when it keeps the order of the members. The members take the sorted ablated
+    ratings in the order of their ``reference`` ratings, with ties broken at
+    random, seeded. The result is the mean drop over the ``draws``. The random
+    ties add noise, so it rather overstates the effect of the distribution.
+    Only the members with every value count.
+    """
+    data = pd.DataFrame(
+        {"reference": reference, "ablated": ablated, "human": human}
+    ).dropna()
+    if len(data) < 4 or data["ablated"].nunique() < 2:
+        return np.nan
+    rng = np.random.default_rng(0)
+    values = np.sort(data["ablated"].to_numpy())
+    kept = np.empty(len(data))
+    correlations_kept = []
+    for _ in range(draws):
+        kept[np.lexsort((rng.random(len(data)), data["reference"]))] = values
+        correlations_kept.append(spearmanr(kept, data["human"]).statistic)
+    base = spearmanr(data["reference"], data["human"]).statistic
+    return float(base - np.mean(correlations_kept))
+
+
 class NeuronEvaluation(Evaluation):
     """The neuron analysis of ``components.neurons``, in five tables under
     ``results_dir/neurons``. Only the members with a word frequency count.
@@ -869,7 +898,9 @@ class NeuronEvaluation(Evaluation):
     half, with the answers of each parse status. Each correlation also
     appears as its drop from the reference without ablation, and a selected
     set reports the z-score of its drop among the drops of its random sets,
-    and of its matched sets when they exist.
+    and of its matched sets when they exist. A selected set also reports
+    ``range_drop``, the drop that the distribution of its ratings would cause
+    alone, with the order of the members unchanged.
     The perplexity of the articles appears with its ratio to the reference
     and the 95% bootstrap interval, over the articles, of the mean change in
     negative log-likelihood per token.
@@ -1141,6 +1172,11 @@ class NeuronEvaluation(Evaluation):
                     "n": n,
                     "spearman_r": r,
                     "drop": r_base - r,
+                    "range_drop": np.nan
+                    if kind
+                    else range_drop(
+                        base["ratings"], result["ratings"], base["members"]["human"]
+                    ),
                     "n_held_out": n_held,
                     "held_out_r": r_held,
                     "held_out_drop": r_held_base - r_held,

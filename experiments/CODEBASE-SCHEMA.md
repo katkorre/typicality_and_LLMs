@@ -118,7 +118,8 @@ which calls `NeuronEvaluation.tables`. The method `tables` calls
 `confound_row` the reference ratings of `reference_ratings`. Both it and
 `ablation_rows` read ratings through `ratings`, which calls `reparse` with
 `components.rating.parse_rating`. The method `ablation_rows` also calls
-the scipy function `spearmanr` and `bootstrap_interval`.
+the scipy function `spearmanr`, `bootstrap_interval` and `range_drop`, which
+calls `spearmanr`.
 
 `ScattergoriesEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
 `utility.dataset.load_gold` once per language, and `game_answers`,
