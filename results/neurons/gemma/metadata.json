@@ -14,6 +14,7 @@
     ],
     "top_share": 0.01,
     "random_sets": 5,
+    "matched_sets": 5,
     "wikipedia_dir": "../data/wikipedia",
     "perplexity_tokens": 512,
     "max_new_tokens": 10,
@@ -60,7 +61,7 @@
   },
   "runs": [
     {
-      "started": "2026-12-09T16:30:34+00:00",
+      "started": "2026-12-17T15:27:57+00:00",
       "overwrite": false
     }
   ]
