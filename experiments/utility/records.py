@@ -2,7 +2,8 @@
 
 A model and a language write into ``results_dir/<model>/<language>``. The
 file ``results.csv`` holds the results, and ``metadata.json`` holds the run
-settings with the start of every run. A run resumes the rows that
+settings with the start of every run. ``prompt_root`` separates the runs whose
+prompts are not in the language of the members. A run resumes the rows that
 ``results.csv`` lacks, so it stops when the recorded settings differ from its
 own. A run that overwrites the results skips this check.
 """
@@ -31,6 +32,17 @@ def model_settings(model: RegistrationKey) -> dict:
 
 def run_dir(results_dir: str, model: RegistrationKey, language: str) -> Path:
     return Path(results_dir) / model_tag(model) / language
+
+
+def prompt_root(results_dir: str | Path, prompt_language: str) -> Path:
+    """Return the directory of the runs with prompts in ``prompt_language``.
+
+    The runs with ``native`` prompts, in the language of the members, write into
+    ``results_dir`` itself. The others write into a directory of their own, one
+    level deeper, where the evaluation of the native runs does not look.
+    """
+    root = Path(results_dir)
+    return root if prompt_language == "native" else root / f"{prompt_language}_prompt"
 
 
 def library_versions() -> dict[str, str]:

@@ -7,6 +7,7 @@ from configurations.base import (
     MIXED_EFFECTS_EVALUATION,
     NEURONS_EVALUATION,
     PAIRWISE_EVALUATION,
+    PROMPT_LANGUAGE_EVALUATION,
     RATING_EVALUATION,
     SCATTERGORIES_EVALUATION,
 )
@@ -89,6 +90,18 @@ class ScattergoriesEvaluationConfig(EvaluationConfig):
     dataset_path: str = Param(
         "../data/typicalities_dataset.csv",
         description="CSV file with the category members and their human typicality.",
+    )
+
+
+@register_class(
+    key=PROMPT_LANGUAGE_EVALUATION,
+    component="components.evaluation.PromptLanguageEvaluation",
+)
+class PromptLanguageEvaluationConfig(EvaluationConfig):
+    evaluations: dict[str, RegistrationKey] = Param(
+        {"rating": RATING_EVALUATION, "pairwise": PAIRWISE_EVALUATION},
+        description="The evaluation of each experiment that also asks its German "
+        "and Spanish members in English prompts.",
     )
 
 

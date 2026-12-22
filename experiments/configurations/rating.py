@@ -3,13 +3,13 @@ from typing import Literal
 from cinnamon.configuration import Param
 from cinnamon.registry import register_class
 
-from configurations.base import RATING, GenerationConfig
+from configurations.base import RATING, PromptLanguageConfig
 
 Setting = Literal["likert_7", "continuous", "likert_5", "yes_no"]
 
 
 @register_class(key=RATING, component="components.rating.Rating")
-class RatingConfig(GenerationConfig):
+class RatingConfig(PromptLanguageConfig):
     results_dir: str = Param(
         "../results/rating",
         description="A setting, model and language write into "

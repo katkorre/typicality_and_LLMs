@@ -11,6 +11,10 @@ members, the winner and the raw answer.
 ``components.evaluation.PairwiseEvaluation`` fits a Bradley-Terry model on the
 winners, which gives each member a typicality score.
 
+With ``prompt_language`` ``english``, the prompt and the category name are in
+English, while the members keep their language. The draw ignores the prompt, so
+both prompts show every pair in the same order.
+
 The results grow by one batch of pairs at a time, so a run that stops resumes
 at its first missing pair. An answer that cannot be parsed is final and keeps
 an empty winner.
@@ -30,6 +34,7 @@ from utility.records import (
     check_settings,
     library_versions,
     model_settings,
+    prompt_root,
     record_run,
     run_dir,
 )
@@ -56,10 +61,15 @@ class Pairwise:
         overwrite: bool,
         seed: int,
         batch_size: int,
+        prompt_language: str,
     ):
         self.dataset_path = dataset_path
-        self.directory = run_dir(results_dir, model, language)
+        root = prompt_root(results_dir, prompt_language)
+        self.directory = run_dir(str(root), model, language)
         self.language = language
+        self.prompt_language = (
+            language if prompt_language == "native" else prompt_language
+        )
         self.limit = limit
         self.model = model
         self.decoding = {
@@ -70,7 +80,7 @@ class Pairwise:
         self.overwrite = overwrite
         self.seed = seed
         self.batch_size = batch_size
-        self.prompt = PAIRWISE_PROMPTS[language.capitalize()]
+        self.prompt = PAIRWISE_PROMPTS[self.prompt_language.capitalize()]
         self.settings = {
             "dataset_path": dataset_path,
             "language": language,
@@ -80,7 +90,7 @@ class Pairwise:
             "seed": seed,
             **model_settings(model),
             "prompt": self.prompt,
-            "category_names": CATEGORY_NAMES.get(language.capitalize()),
+            "category_names": CATEGORY_NAMES.get(self.prompt_language.capitalize()),
             **library_versions(),
         }
 
@@ -125,7 +135,7 @@ class Pairwise:
             batch = todo[start : start + self.batch_size]
             prompts = [
                 self.prompt.format(
-                    category=category_name(category, self.language), a=a, b=b
+                    category=category_name(category, self.prompt_language), a=a, b=b
                 )
                 for _, _, category, a, b in batch
             ]

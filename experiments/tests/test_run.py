@@ -34,10 +34,12 @@ def test_every_key_builds_the_component_of_its_experiment():
         assert keys
         for key in keys[:6]:
             assert isinstance(Registry.from_key(key), component)
-    for experiment, per_language in (("rating", 4), ("pairwise", 1), ("fill_gap", 2)):
+    # The German and Spanish members of rating and pairwise also have an English
+    # prompt, in every setting.
+    for experiment, count in (("rating", 5 * 4), ("pairwise", 5), ("fill_gap", 3 * 2)):
         for model in run.models_of(experiment):
             keys = run.select_keys(experiment, [model], {"language": None})
-            assert len(keys) == 3 * per_language
+            assert len(keys) == count
             built = Registry.from_key(keys[0])
             assert built.directory.parts[-2] == model
     assert run.models_of("rating") == {
@@ -58,7 +60,7 @@ def test_every_key_builds_the_component_of_its_experiment():
         "salamandra",
     }
     assert run.models_of("neuron_perplexity") == run.models_of("neurons")
-    assert len(run.select_keys("evaluation", None, {})) == 7
+    assert len(run.select_keys("evaluation", None, {})) == 8
 
 
 def test_every_open_model_names_its_repository():
@@ -90,13 +92,14 @@ def test_run_checks_the_options_of_each_experiment(monkeypatch):
         ["pairwise", "--setting", "yes_no"],
         ["rating", "--template", "generic"],
         ["fill_gap", "--model", "gpt"],
+        ["fill_gap", "--prompt-language", "english"],
     ):
         monkeypatch.setattr(sys, "argv", ["run.py", *argv])
         with pytest.raises(SystemExit):
             run.main()
 
     argv = ["run.py", "rating", "--model", "gemma", "gpt", "--language", "german"]
-    argv += ["--setting", "yes_no", "likert_5"]
+    argv += ["--setting", "yes_no", "likert_5", "--prompt-language", "native"]
     monkeypatch.setattr(sys, "argv", argv + ["--overwrite", "--sanity-check"])
     run.main()
     assert len(built) == 4
@@ -108,11 +111,21 @@ def test_run_checks_the_options_of_each_experiment(monkeypatch):
     built.clear()
     monkeypatch.setattr(sys, "argv", ["run.py", "rating"])
     run.main()
-    assert len(built) == 7 * 3 * 4
+    assert len(built) == 7 * 5 * 4
     built.clear()
     monkeypatch.setattr(sys, "argv", ["run.py", "fill_gap", "--template", "generic"])
     run.main()
     assert len(built) == 6 * 3
+
+
+def test_an_english_prompt_takes_german_and_spanish_members_only():
+    """English members have no second English prompt, which would repeat their native
+    run, and every model runs the others."""
+    for experiment, settings in (("rating", 4), ("pairwise", 1)):
+        keys = run.select_keys(experiment, None, {"prompt_language": ["english"]})
+        languages = [Registry.retrieve_variant_values(key)["language"] for key in keys]
+        assert set(languages) == {"german", "spanish"}
+        assert len(keys) == 7 * 2 * settings
 
 
 def test_run_applies_the_filters_and_overrides(monkeypatch, capsys):

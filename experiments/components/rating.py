@@ -17,6 +17,9 @@ probability below about 5e-324 is 0. An API model scores an answer only from
 the alternatives of its first token, so an answer can be missing, and the run
 reports how many.
 
+With ``prompt_language`` ``english``, the prompt, the category name and the
+answers yes and no are in English, while the members keep their language.
+
 Every answer is final, so a run resumes the members that are not scored yet.
 The prompts are asked one at a time, so an answer never depends on the other
 prompts of a batch.
@@ -41,6 +44,7 @@ from utility.records import (
     check_settings,
     library_versions,
     model_settings,
+    prompt_root,
     record_run,
     run_dir,
 )
@@ -79,10 +83,15 @@ class Rating:
         max_new_tokens: int,
         setting: str,
         overwrite: bool,
+        prompt_language: str,
     ):
         self.dataset_path = dataset_path
-        self.directory = run_dir(str(Path(results_dir) / setting), model, language)
+        root = prompt_root(results_dir, prompt_language) / setting
+        self.directory = run_dir(str(root), model, language)
         self.language = language
+        self.prompt_language = (
+            language if prompt_language == "native" else prompt_language
+        )
         self.limit = limit
         self.model = model
         self.decoding = {
@@ -92,8 +101,8 @@ class Rating:
         }
         self.setting = setting
         self.overwrite = overwrite
-        self.prompt = RATING_PROMPTS[setting][language.capitalize()]
-        self.answers = YES_NO_ANSWERS[language.capitalize()]
+        self.prompt = RATING_PROMPTS[setting][self.prompt_language.capitalize()]
+        self.answers = YES_NO_ANSWERS[self.prompt_language.capitalize()]
         self.columns = YES_NO_COLUMNS if setting == "yes_no" else RATING_COLUMNS
         self.settings = {
             "dataset_path": dataset_path,
@@ -103,7 +112,7 @@ class Rating:
             **({"answers": self.answers} if setting == "yes_no" else self.decoding),
             **model_settings(model),
             "prompt": self.prompt,
-            "category_names": CATEGORY_NAMES.get(language.capitalize()),
+            "category_names": CATEGORY_NAMES.get(self.prompt_language.capitalize()),
             **library_versions(),
         }
 
@@ -146,7 +155,7 @@ class Rating:
             llm = Registry.from_key(self.model)
             record_run(self.directory, self.settings, self.overwrite)
             for row, item in pending.iterrows():
-                category = category_name(item["concept"], self.language)
+                category = category_name(item["concept"], self.prompt_language)
                 values = self.ask(llm, item[self.language], category)
                 df.loc[row, ["scored", *self.columns]] = (True, *values)
                 df.to_csv(results)

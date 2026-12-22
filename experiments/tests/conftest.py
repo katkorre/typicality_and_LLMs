@@ -85,7 +85,7 @@ def build(tmp_path):
     ``dataset``, with ``overrides`` applied.
 
     An override named after a filter of run.py, such as ``setting``, selects
-    the key instead.
+    the key instead. The prompts are native unless an override says otherwise.
     """
 
     def make(experiment, dataset, **overrides):
@@ -95,6 +95,8 @@ def build(tmp_path):
         filters |= {
             name: [overrides.pop(name)] for name in FILTERS if name in overrides
         }
+        if experiment in ("rating", "pairwise"):
+            filters.setdefault("prompt_language", ["native"])
         (key,) = select_keys(experiment, ["llama"], filters)
         params = {
             "dataset_path": str(dataset),

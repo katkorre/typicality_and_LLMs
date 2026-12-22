@@ -63,3 +63,27 @@ def test_pairwise_asks_every_pair_once_and_resumes(pair_dataset, backend, build)
     assert backend.loads == 1
     build("pairwise", pair_dataset, batch_size=2, overwrite=True).run()
     assert len(pd.read_csv(pairwise.directory / "results.csv")) == 3
+
+
+def test_an_english_prompt_asks_the_same_pairs_in_the_same_order(
+    pair_dataset, backend, build
+):
+    """An English prompt names the category in English, keeps the Spanish members, and
+    shows every pair in the order of the native prompt."""
+    backend.model = FakeModel(reply=lambda p: "A")
+    native = build("pairwise", pair_dataset)
+    english = build("pairwise", pair_dataset, prompt_language="english")
+    native.run()
+    english.run()
+    first, second = (
+        pd.read_csv(run.directory / "results.csv") for run in (native, english)
+    )
+    pd.testing.assert_frame_equal(first, second)
+    assert english.directory.parts[-3:] == ("english_prompt", "llama", "spanish")
+    a, b = first.loc[1, ["item_a", "item_b"]]
+    assert backend.model.prompts[4] == (
+        "You are participating in a psychology experiment.\n\n"
+        'Which is a more typical example of the category "furniture": '
+        f'"{a}" or "{b}"?\n'
+        f'Respond with ONLY one letter: A or B.\nA = "{a}"\nB = "{b}"'
+    )

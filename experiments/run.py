@@ -4,6 +4,7 @@
     python run.py rating --model gpt --language german --setting likert_5
     python run.py rating --setting yes_no --model gemma --sanity-check
     python run.py pairwise --model llama --language spanish --overwrite
+    python run.py pairwise --prompt-language english    # the prompt ablation
     python run.py fill_gap --model llama --template generic
     python run.py scattergories --model llama --rounds with_history \\
         --use-strategies true
@@ -18,12 +19,13 @@ The experiments are rating (1), pairwise (2), fill_gap (3) and scattergories
 (4), and neurons runs the neuron analysis of an open model, whose
 perplexity neuron_perplexity checks. Rating has four
 settings: likert_7, continuous, likert_5 and yes_no, the probabilities of yes
-and no. Fill_gap has the templates generic and
-indefinite_prod. The evaluation compares the results of every experiment with
-the human norms. A filter that is not given matches every value, and a filter
-that an experiment lacks is an error. Rating, pairwise, fill_gap and neurons
-resume their results, unless --overwrite discards them. The
-option --seeds replaces the seeds of the Scattergories games, and a seed names
+and no. Rating and pairwise ask the German and Spanish members in their own
+language, native, and in an English prompt, english. Fill_gap has the templates
+generic and indefinite_prod. The evaluation compares the results of every
+experiment with the human norms. A filter that is not given matches every value,
+and a filter that an experiment lacks is an error. Rating, pairwise, fill_gap
+and neurons resume their results, unless --overwrite discards them. The option
+--seeds replaces the seeds of the Scattergories games, and a seed names
 its game directory. A model without a seed, such as GPT, plays only the first.
 A sanity check uses the first 3 categories and writes under
 ../results/sanity_check. Run from the experiments directory, since the
@@ -43,6 +45,7 @@ logger = logging.getLogger("run")
 
 FILTERS = {
     "language": ["english", "german", "spanish"],
+    "prompt_language": ["native", "english"],
     "setting": ["likert_7", "continuous", "likert_5", "yes_no"],
     "template": ["generic", "indefinite_prod"],
     "rounds": ["without_history", "with_history", "with_history_sampling"],

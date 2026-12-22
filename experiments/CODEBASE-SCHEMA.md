@@ -32,7 +32,9 @@ analysis included. Every module
 registers its configurations with these keys. Its
 class `ExperimentConfig` holds the dataset, the language and the `model`
 field, whose variants are the model keys. Its subclass `GenerationConfig` adds the decoding of the experiments
-that generate.
+that generate. `PromptLanguageConfig` subclasses it for `rating` and `pairwise`,
+with the field `prompt_language`. Its method `default` adds the condition that
+excludes an English prompt with English members.
 
 The module `models` registers one configuration per model key, bound to
 `components.models.HFModel`, `OpenAIModel` or `RandomModel`. The modules
@@ -41,7 +43,8 @@ register one configuration, bound to the component of the experiment. The
 `ScattergoriesConfig` method `default` adds the condition that limits
 `num_rounds` to games with sampling. The module `evaluation` registers one
 key named `evaluation` per experiment, tagged with the experiment, one
-tagged `mixed_effects`, one tagged `per_category`, and
+tagged `mixed_effects`, one tagged `per_category`,
+`PromptLanguageEvaluationConfig` one tagged `prompt_language`, and
 `NeuronEvaluationConfig` one tagged `neurons`. `CorrelationConfig` registers the key of `fill_gap`
 through a class method. Its subclass `ParsedCorrelationConfig` registers the
 key of `rating`, and `PairwiseEvaluationConfig` subclasses it.
@@ -52,7 +55,8 @@ rating, pairwise and fill_gap evaluations.
 
 ## components.rating
 
-`Rating.run` calls `utility.records.check_settings` and `Rating.load`, which
+`Rating.__init__` calls `utility.records.prompt_root` and
+`utility.records.run_dir`. `Rating.run` calls `utility.records.check_settings` and `Rating.load`, which
 calls `utility.dataset.load_members`. Then it calls `Registry.from_key` on its
 model key and `utility.records.record_run`. For every pending member, it calls
 `utility.prompts.category_name` and `Rating.ask`. The method `ask` calls the
@@ -63,7 +67,8 @@ The module holds `SCALES`, and depends on pandas.
 
 ## components.pairwise
 
-`Pairwise.run` calls `utility.records.check_settings`,
+`Pairwise.__init__` calls `utility.records.prompt_root` and
+`utility.records.run_dir`. `Pairwise.run` calls `utility.records.check_settings`,
 `utility.dataset.load_members` and `Pairwise.pairs`, which seeds one
 `random.Random` per pair. Then it calls
 `Registry.from_key` on its model key and `utility.records.record_run`. For
@@ -108,6 +113,13 @@ calls the statsmodels functions `mixedlm` and `ols`, and the scipy function
 `chi2.sf`. `CategoryEvaluation` subclasses `Evaluation`. Its method `evaluate`
 calls `selected_scores` and the scipy function `spearmanr` for every
 category.
+
+`PromptLanguageEvaluation` subclasses `Evaluation`. Its method `evaluate` calls
+`Registry.from_keys` on the rating and pairwise evaluations, points their
+directory at the runs of each prompt with `utility.records.prompt_root`, and
+calls their `members` methods. It then calls `PromptLanguageEvaluation.answers`,
+`spearman_change` and the scipy function `spearmanr`. The function
+`spearman_change` calls the scipy functions `spearmanr` and `rankdata`.
 
 `NeuronEvaluation` subclasses `Evaluation` and writes five tables in `run`,
 which calls `NeuronEvaluation.tables`. The method `tables` calls
