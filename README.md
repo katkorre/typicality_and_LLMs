@@ -18,7 +18,8 @@ three languages.
    without a strategy that favors typical or atypical answers.
 
 An evaluation compares the results of every experiment with the
-human norms.
+human norms. An ablation of experiments 1 and 2 asks the German and Spanish
+members in English prompts.
 
 | Key | Model | Parameters | GPU memory |
 |---|---|---|---|
@@ -112,7 +113,8 @@ uv run python run.py scattergories --model gpt --list
 The experiments are `rating`, `pairwise`, `fill_gap` and `scattergories`.
 The command `evaluation` summarizes the results. The option `--setting`
 selects the settings of `rating`, and `--template` the templates of
-`fill_gap`. An omitted
+`fill_gap`. The option `--prompt-language` selects the `native` or the
+`english` prompts of `rating` and `pairwise`. An omitted
 `--model` or filter selects every value, and a filter that the experiment
 lacks is an error. The option
 `--list` prints the matching configurations without running them. The option
@@ -192,6 +194,17 @@ parameters, the prompt, the model configuration and the library versions.
    asks "Name an example of the category bird: ___". The mean corrects for the length of the member,
    since every further token lowers the total. GPT does not run this
    experiment, since its API scores only the first token of an answer.
+
+The parameter `prompt_language` of `rating` and `pairwise` separates the
+language of the instructions from the language of the members. With `native`,
+the prompt and the category name are in the language of the members. With
+`english`, German or Spanish members appear in the English prompt with the
+English category name, and the `yes_no` setting scores `Yes` and `No`.
+
+The ablation separates the instructions from the members. The template and the
+category name both belong to the instructions and change together. Both prompts show every pair in the same order. The results go to
+`results/rating/english_prompt/<setting>/<model>/<language>` and
+`results/pairwise/english_prompt/<model>/<language>`.
 
 These experiments do not sample. The open models decode greedily and GPT
 answers with temperature 0. The open models also run PyTorch deterministic
@@ -275,6 +288,20 @@ The correlation of every category goes to
 language. It reports the number of categories, the median, quartiles, minimum
 and maximum of their correlations, and the share of categories with
 `p < 0.05`.
+
+The evaluation `prompt_language` compares the native and the English prompts of
+`rating` and `pairwise`, and writes `results/prompt_language/evaluation.csv`. A
+row covers the members of one language with a norm and a score under both
+prompts. It reports the Spearman correlation with the norms under each prompt,
+and the change from native to English.
+
+The 95% interval of the change comes
+from 2000 bootstrap resamples of the members. It does not cover the choice of
+the categories or, for `pairwise`, the uncertainty of the strengths. The column
+`spearman_between` correlates the two scores, and `same_answer` reports the
+share of equal ratings, equal yes or no answers, or equal winners. The invalid
+answers are counted per prompt. A run without its native run is skipped with a
+warning.
 
 The evaluation `neurons` writes five tables into `results/neurons`. Only the
 members with a word frequency count. The table `selection.csv` reports, per
@@ -513,6 +540,33 @@ The script `cluster/run.sbatch` also runs one experiment of a downloaded
 model, and `cluster/download.sbatch` and `cluster/remove.sbatch` take a model
 key alone. Two jobs must not select the same configuration, since both would
 write the same results.
+
+### Running the ablation of the prompt language
+
+The script `cluster/model.sh` includes the English prompts, since its jobs
+select every value of `prompt_language`. When the other experiments are finished,
+the script `cluster/english_prompt.sh` runs only the English prompts, with the
+same chain of one model at a time. Without arguments, it runs the six open
+models:
+
+```bash
+cluster/english_prompt.sh
+cluster/english_prompt.sh qwen ministral
+```
+
+The answer frames of the evaluation come from the answers to the native prompts.
+Compare the invalid answers of both prompts in the evaluation, and read the raw
+answers of a model whose number rises.
+
+GPT runs the ablation from the `experiments` directory. The evaluation compares
+it only in the settings that also have native results:
+
+```bash
+uv run python run.py rating --model gpt --setting likert_7 \
+    --language german spanish
+uv run python run.py pairwise --model gpt --prompt-language english
+uv run python run.py evaluation
+```
 
 ### Running GPT and the evaluation
 

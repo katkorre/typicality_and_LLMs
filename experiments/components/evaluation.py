@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
 from cinnamon.registry import RegistrationKey, Registry
-from scipy.stats import chi2, mannwhitneyu, pearsonr, spearmanr
+from scipy.stats import chi2, mannwhitneyu, pearsonr, rankdata, spearmanr
 from statsmodels.tools.sm_exceptions import ConvergenceWarning
 
 from components.neurons import correlations, load_recording
@@ -27,6 +27,7 @@ from components.pairwise import CHOICES
 from components.rating import SCALES, parse_rating
 from utility.dataset import LANGUAGE_CODES, load_gold, load_members, typicality_column
 from utility.parsing import PARSE_STATUSES, parse_answer, parse_choice
+from utility.records import prompt_root
 from utility.scoring import initial
 
 logger = logging.getLogger(__name__)
@@ -193,7 +194,8 @@ class CorrelationEvaluation(Evaluation):
         table is indexed by dataset row and holds the model ``score``, the
         ``human`` typicality and the ``concept`` of every member, and the
         ``unit`` value of the score between 0 and 1 when it has one. The counts
-        are further fields of the evaluation row.
+        are further fields of the evaluation row. A pairwise entry also holds
+        the ``winners``, option A or B, indexed by the rows of both members.
         """
         raise NotImplementedError
 
@@ -399,6 +401,7 @@ class PairwiseEvaluation(CorrelationEvaluation):
             )
             option_b = df["item_b"].where(choices.eq(CHOICES[1]))
             df["winner"] = df["item_a"].where(choices.eq(CHOICES[0]), option_b)
+            winners = choices.set_axis(pd.MultiIndex.from_frame(df[["row_a", "row_b"]]))
             answered = df[df["winner"].notna()]
             members = load_members(self.dataset_path, language)
             norms = members[typicality_column(language)]
@@ -435,6 +438,7 @@ class PairwiseEvaluation(CorrelationEvaluation):
                         "language": language,
                         "table": table,
                         "counts": counts | {"a_advantage": advantage},
+                        "winners": winners,
                     }
                 )
         return entries
@@ -794,6 +798,118 @@ def selected_scores(
                 .reset_index()
             )
             yield experiment, model, data
+
+
+def spearman_change(
+    native: pd.Series, english: pd.Series, human: pd.Series, draws: int = 2000
+) -> dict:
+    """Return the Spearman correlation of two scores of the same members with
+    ``human``, and the change from ``native`` to ``english``.
+
+    The 95% interval of the change comes from a seeded bootstrap that resamples
+    the members, and keeps the two scores of a member together. The interval is
+    missing when a score is constant in a draw.
+    """
+    rows = np.random.default_rng(0).integers(len(human), size=(draws, len(human)))
+
+    def draw_correlations(score: pd.Series) -> np.ndarray:
+        x, y = (
+            rankdata(values.to_numpy()[rows], axis=1) - (len(human) + 1) / 2
+            for values in (score, human)
+        )
+        with np.errstate(invalid="ignore"):
+            return (x * y).sum(axis=1) / np.sqrt(
+                (x**2).sum(axis=1) * (y**2).sum(axis=1)
+            )
+
+    before = spearmanr(native, human).statistic
+    after = spearmanr(english, human).statistic
+    change = draw_correlations(english) - draw_correlations(native)
+    low, high = np.quantile(change, [0.025, 0.975])
+    return {
+        "spearman_native": before,
+        "spearman_english": after,
+        "change": after - before,
+        "change_low": low,
+        "change_high": high,
+    }
+
+
+class PromptLanguageEvaluation(Evaluation):
+    """Effect of an English prompt on the German and Spanish members, one row per
+    experiment, setting, score, model and language.
+
+    The evaluations of ``evaluations`` score the runs with native prompts and
+    those with English prompts, with the same parse rules. A row compares the
+    two on the ``n`` members with a norm and a score in both. It reports the
+    correlation of each with the norms and their change, from
+    ``spearman_change``. The column ``spearman_between`` correlates the two
+    scores. The column ``same_answer`` is the share of equal answers among the
+    questions answered in both: the ratings, the likelier of yes and no, or the
+    winners of the pairs. The columns ``invalid_native`` and ``invalid_english``
+    count the invalid answers. A run with English prompts without its native run
+    is skipped with a warning.
+    The table goes to ``results_dir/prompt_language/evaluation.csv``.
+    """
+
+    experiment = "prompt_language"
+
+    def __init__(self, results_dir: str, evaluations: dict[str, RegistrationKey]):
+        super().__init__(results_dir)
+        self.results_dir = results_dir
+        self.evaluations = evaluations
+
+    @staticmethod
+    def answers(entry: dict) -> pd.Series:
+        """Return the answer to every question of ``entry``."""
+        if "winners" in entry:
+            return entry["winners"].dropna()
+        score = entry["table"]["score"].dropna()
+        return score > 0 if entry["setting"] == "yes_no" else score
+
+    def evaluate(self) -> pd.DataFrame:
+        names = ("setting", "score", "model", "language")
+        built = Registry.from_keys(self.evaluations, results_dir=self.results_dir)
+        rows = []
+        for experiment, evaluation in built.items():
+            runs = {}
+            for prompt in ("native", "english"):
+                evaluation.directory = prompt_root(
+                    Path(self.results_dir) / experiment, prompt
+                )
+                runs[prompt] = {
+                    tuple(entry[name] for name in names): entry
+                    for entry in evaluation.members()
+                }
+            for key, english in runs["english"].items():
+                native = runs["native"].get(key)
+                if native is None:
+                    logger.warning(f"{experiment} {key} lacks its native run, skipped")
+                    continue
+                scores = pd.DataFrame(
+                    {
+                        "native": native["table"]["score"],
+                        "english": english["table"]["score"],
+                        "human": native["table"]["human"],
+                    }
+                ).dropna()
+                row = {"experiment": experiment, **dict(zip(names, key))}
+                row["n"] = len(scores)
+                if len(scores) >= 4:
+                    row |= spearman_change(
+                        scores["native"], scores["english"], scores["human"]
+                    )
+                    row["spearman_between"] = spearmanr(
+                        scores["native"], scores["english"]
+                    ).statistic
+                both = pd.concat(
+                    [self.answers(native), self.answers(english)], axis=1, join="inner"
+                )
+                row["same_answer"] = both.iloc[:, 0].eq(both.iloc[:, 1]).mean()
+                row["invalid_native"] = native["counts"].get("invalid")
+                row["invalid_english"] = english["counts"].get("invalid")
+                rows.append(row)
+        return pd.DataFrame(rows)
 
 
 def expected_overlap(sets: list[np.ndarray], width: int) -> tuple[float, float]:

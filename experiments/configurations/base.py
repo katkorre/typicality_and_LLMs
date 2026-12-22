@@ -23,8 +23,8 @@ OPEN_MODELS = [LLAMA, GEMMA, QWEN, MINISTRAL, EUROLLM, SALAMANDRA]
 
 #: The key of every experiment, registered in the module named after it. The
 #: evaluation registers one key per experiment, tagged with the experiment, and
-#: one each for the mixed models and the per-category correlations across the
-#: experiments. The neuron analysis is not
+#: one each for the mixed models, the per-category correlations and the language
+#: of the prompts across the experiments. The neuron analysis is not
 #: one of the four experiments, but it registers its keys the same way.
 RATING = NAMESPACE.key("rating")
 PAIRWISE = NAMESPACE.key("pairwise")
@@ -36,11 +36,13 @@ RATING_EVALUATION = NAMESPACE.key("evaluation", "rating")
 PAIRWISE_EVALUATION = NAMESPACE.key("evaluation", "pairwise")
 FILL_GAP_EVALUATION = NAMESPACE.key("evaluation", "fill_gap")
 SCATTERGORIES_EVALUATION = NAMESPACE.key("evaluation", "scattergories")
+PROMPT_LANGUAGE_EVALUATION = NAMESPACE.key("evaluation", "prompt_language")
 MIXED_EFFECTS_EVALUATION = NAMESPACE.key("evaluation", "mixed_effects")
 CATEGORY_EVALUATION = NAMESPACE.key("evaluation", "per_category")
 NEURONS_EVALUATION = NAMESPACE.key("evaluation", "neurons")
 
 Language = Literal["english", "german", "spanish"]
+PromptLanguage = Literal["native", "english"]
 
 
 class ExperimentConfig(Configuration):
@@ -89,3 +91,28 @@ class GenerationConfig(ExperimentConfig):
         "samples. GPT receives no threshold.",
     )
     max_new_tokens: int = Param(10, ge=1, description="Token budget of each answer.")
+
+
+class PromptLanguageConfig(GenerationConfig):
+    """Language of the instructions, apart from the language of the members."""
+
+    prompt_language: PromptLanguage = Param(
+        "native",
+        variants=["english"],
+        description="Language of the prompt and of the category name. native uses "
+        "the language of the category members. english keeps the German or Spanish "
+        "members in an English prompt with an English category name, and writes "
+        "under an english_prompt directory of results_dir.",
+    )
+
+    @classmethod
+    def default(cls) -> "PromptLanguageConfig":
+        config = super().default()
+        config.add_condition(
+            name="english_prompt_only_with_other_members",
+            condition=lambda config: (
+                config.language != "english" or config.prompt_language == "native"
+            ),
+            description="An English prompt with English members is the native one",
+        )
+        return config

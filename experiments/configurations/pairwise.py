@@ -1,11 +1,11 @@
 from cinnamon.configuration import Param
 from cinnamon.registry import register_class
 
-from configurations.base import PAIRWISE, GenerationConfig
+from configurations.base import PAIRWISE, PromptLanguageConfig
 
 
 @register_class(key=PAIRWISE, component="components.pairwise.Pairwise")
-class PairwiseConfig(GenerationConfig):
+class PairwiseConfig(PromptLanguageConfig):
     results_dir: str = Param(
         "../results/pairwise",
         description="A model and language write into results_dir/<model>/<language>.",

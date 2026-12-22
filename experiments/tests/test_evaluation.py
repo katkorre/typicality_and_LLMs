@@ -16,8 +16,13 @@ from components.evaluation import (
     bradley_terry,
     mixed_effects,
     rank_biserial,
+    spearman_change,
 )
-from configurations.base import CATEGORY_EVALUATION, MIXED_EFFECTS_EVALUATION
+from configurations.base import (
+    CATEGORY_EVALUATION,
+    MIXED_EFFECTS_EVALUATION,
+    PROMPT_LANGUAGE_EVALUATION,
+)
 from utility.dataset import load_members, typicality_column
 
 QUARTILES = ["low", "mid_low", "mid_high", "high"]
@@ -461,3 +466,65 @@ def test_a_group_variance_on_the_boundary_does_not_converge():
     reports no convergence although statsmodels marks it converged."""
     data = mixed_data({"english": 1.0, "german": 1.0, "spanish": 1.0}, spread=0)
     assert not mixed_effects(data, True)["converged"]
+
+
+def test_spearman_change_matches_scipy_and_covers_no_change():
+    """The correlations equal those of scipy, equal scores give no change, and a noisy
+    score gives an interval below zero."""
+    rng = np.random.default_rng(0)
+    human = pd.Series(rng.normal(size=300))
+    good = human + rng.normal(0, 0.3, 300)
+    bad = human + rng.normal(0, 3, 300)
+    same = spearman_change(good, good, human)
+    assert (same["change"], same["change_low"], same["change_high"]) == (0, 0, 0)
+    row = spearman_change(good.round(), bad.round(), human)
+    before = spearmanr(good.round(), human).statistic
+    after = spearmanr(bad.round(), human).statistic
+    assert row["spearman_native"] == pytest.approx(before)
+    assert row["change"] == pytest.approx(after - before)
+    assert row["change_low"] < row["change"] < row["change_high"] < 0
+
+
+def test_prompt_language_evaluation_pairs_both_prompts(tmp_path, caplog):
+    """The evaluation compares the members scored under both prompts, counts the equal
+    answers and winners, skips a run without its native run, and leaves the native
+    evaluation alone."""
+    members = load_members(DATASET, "spanish", limit=1)
+    ratings = 1 + (members["typ_es"].rank(pct=True) * 6).round()
+    rating = members.assign(rating=ratings, response=ratings.map("{:.0f}".format))
+    english = rating.copy()
+    english.iloc[0, english.columns.get_loc("response")] = "I cannot answer."
+    flip = english.index[1]
+    english.loc[flip, "response"] = "1" if rating.loc[flip, "response"] != "1" else "2"
+
+    group = members.iloc[:6]
+    rows = [(a, b) for i, a in enumerate(group.index) for b in group.index[i + 1 :]]
+    pairs = pd.DataFrame(rows, columns=["row_a", "row_b"]).assign(category="animal")
+    for side in "ab":
+        pairs[f"item_{side}"] = pairs[f"row_{side}"].map(group["spanish"])
+    a_wins = pairs["row_a"].map(group["typ_es"]) > pairs["row_b"].map(group["typ_es"])
+    pairs["response"] = np.where(a_wins, "A", "B")
+    changed = pairs.copy()
+    changed.loc[0, "response"] = "B" if pairs.loc[0, "response"] == "A" else "A"
+
+    for path, table in (
+        ("rating/likert_7/gemma/spanish", rating),
+        ("rating/english_prompt/likert_7/gemma/spanish", english),
+        ("rating/english_prompt/likert_7/gpt/spanish", english),
+        ("pairwise/gemma/spanish", pairs),
+        ("pairwise/english_prompt/gemma/spanish", changed),
+    ):
+        (tmp_path / path).mkdir(parents=True)
+        table.to_csv(tmp_path / path / "results.csv", index=table is not pairs)
+    Registry.from_key(PROMPT_LANGUAGE_EVALUATION, results_dir=str(tmp_path)).run()
+    table = pd.read_csv(tmp_path / "prompt_language" / "evaluation.csv")
+    assert table["experiment"].tolist() == ["rating", "pairwise", "pairwise"]
+    assert "gpt" in caplog.text and set(table["model"]) == {"gemma"}
+    first = table.iloc[0]
+    assert first["n"] == len(members) - 1
+    assert first["same_answer"] == pytest.approx(1 - 1 / (len(members) - 1))
+    assert (first["invalid_native"], first["invalid_english"]) == (0, 1)
+    assert table.iloc[1]["n"] == 6
+    assert table.iloc[1]["same_answer"] == pytest.approx(14 / 15)
+    evaluation = RatingEvaluation(str(tmp_path), QUARTILES, [], {})
+    assert [entry["model"] for entry in evaluation.members()] == ["gemma"]

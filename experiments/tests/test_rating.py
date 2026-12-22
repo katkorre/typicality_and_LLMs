@@ -95,6 +95,36 @@ def test_yes_no_stores_probabilities_and_log_probabilities(dataset, backend, bui
     assert backend.loads == 1, "a missing answer is final"
 
 
+def test_an_english_prompt_keeps_the_members_in_their_language(dataset, backend, build):
+    """An English prompt names the category in English and the member in Spanish, scores
+    Yes and No, and leaves the native results alone."""
+    build("rating", dataset, setting="likert_7").run()
+    rating = build("rating", dataset, setting="likert_7", prompt_language="english")
+    rating.run()
+    assert backend.model.prompts[3] == (
+        "You are a cognitive psychology expert.\n"
+        'Rate how typical the item "Poncho" is of the category "clothing".\n'
+        'Respond with ONLY one integer from 1 to 7, where 1 means "not typical at all" '
+        'and 7 means "extremely typical".'
+    )
+    parts = ("english_prompt", "likert_7", "llama", "spanish")
+    assert rating.directory.parts[-4:] == parts
+    metadata = json.loads((rating.directory / "metadata.json").read_text())
+    assert metadata["settings"]["language"] == "spanish"
+    assert metadata["settings"]["category_names"] is None
+    build("rating", dataset, setting="likert_7").run()
+    build("rating", dataset, setting="likert_7", prompt_language="english").run()
+    assert backend.loads == 2, "both runs are finished"
+
+    def logprobs(prompt, answers):
+        assert answers == [["Yes"], ["No"]]
+        return [-1, -2]
+
+    backend.model = FakeModel(logprobs=logprobs)
+    build("rating", dataset, setting="yes_no", prompt_language="english").run()
+    assert 'Is "Poncho" a prototypical example' in backend.model.prompts[0]
+
+
 def test_a_failed_model_build_records_no_run(dataset, build, monkeypatch):
     """A model that fails to build leaves no run record behind."""
     rating = build("rating", dataset, setting="likert_7")
