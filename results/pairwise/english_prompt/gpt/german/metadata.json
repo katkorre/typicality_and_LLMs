@@ -1,0 +1,30 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "german",
+    "limit": null,
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "choices": "AB",
+    "seed": 42,
+    "model": "gpt",
+    "seeded": false,
+    "model_name": "gpt-5.4",
+    "base_url": null,
+    "reasoning_effort": "none",
+    "max_retries": 8,
+    "top_logprobs": 20,
+    "concurrency": 16,
+    "prompt": "You are participating in a psychology experiment.\n\nWhich is a more typical example of the category \"{category}\": \"{a}\" or \"{b}\"?\nRespond with ONLY one letter: A or B.\nA = \"{a}\"\nB = \"{b}\"",
+    "category_names": null,
+    "openai": "3.55.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-23T10:43:45+00:00",
+      "overwrite": false
+    }
+  ]
+}
