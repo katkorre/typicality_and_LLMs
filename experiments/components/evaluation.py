@@ -1060,11 +1060,14 @@ class NeuronEvaluation(Evaluation):
                 path.parent.name: load_recording(model_dir, path.parent.name)
                 for path in sorted(model_dir.glob("*/activations.npy"))
             }
-            width = np.load(model_dir / next(iter(recordings)) / "means.npy").shape[1]
             sets = {
                 (int(path.parent.name.removeprefix("seed_")), path.stem): np.load(path)
                 for path in sorted(model_dir.glob("selection/seed_*/*.npz"))
             }
+            if not recordings or {language for _, language in sets} - recordings.keys():
+                logger.warning(f"{model_dir} lacks its activations, skipped")
+                continue
+            width = np.load(model_dir / next(iter(recordings)) / "means.npy").shape[1]
             for (seed, language), found in sets.items():
                 rows["selection"].append(
                     {"model": model, "seed": seed, "language": language}

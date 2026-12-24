@@ -324,7 +324,8 @@ ratings under ablation to the members in the order of their reference ratings.
 The table also reports the perplexity of the articles, its ratio to the
 reference and a bootstrap interval of the change in loss per token. The
 ratings follow the parse rules of the rating evaluation, with the same defaults of
-`first_line_models` and `answer_frames`.
+`first_line_models` and `answer_frames`. The evaluation skips a model without
+its activations, with a warning. Run it where the activations lie.
 
 For `scattergories`, the evaluation compares the typicality of the members
 that the agents produced with that of the other members with the same initial,

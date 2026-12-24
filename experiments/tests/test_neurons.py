@@ -266,6 +266,10 @@ def test_neurons_record_select_ablate_and_evaluate(dataset, backend, tmp_path):
     assert table["set"].str.startswith("matched").sum() == 2 * 2 * 2
     assert {"drop_z", "drop_matched_z", "range_drop"} <= set(table)
 
+    # The repository leaves the activations out, so a clone lacks them.
+    (model_dir / "spanish" / "activations.npy").unlink()
+    assert evaluation.tables() == {}
+
     (check,) = run.select_keys("neuron_perplexity", ["llama"], {})
     Registry.from_key(
         check,
