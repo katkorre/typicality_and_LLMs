@@ -370,7 +370,11 @@ Every model samples at temperature 0.8, and the open models also with top-p
 0.9. A configuration plays the seeds 42, 2026 and 1337, and GPT, which takes
 no seed, plays only the first. The games go to
 `results/scattergories/<model>/<language>/<strategies>/<rounds>/seed_<seed>`,
-one directory per round. The command `evaluation` reports the points of the
+one directory per round. The file `metadata.json` of a game holds its settings,
+as in the other experiments, with its letters and the prompt templates that it
+fills. The games of 24 December 2026 and earlier do not have this file. An
+unfinished game whose recorded settings differ raises an error. To play it
+again, delete its directory. The command `evaluation` reports the points of the
 agents, averaged over the seeds.
 
 ### Neuron analysis

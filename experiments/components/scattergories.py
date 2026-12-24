@@ -25,8 +25,21 @@ from cinnamon.registry import RegistrationKey, Registry
 from components.agent import Agent, AgentAnswer
 from components.models import ChatModel
 from utility.dataset import load_gold
-from utility.prompts import SCATTERGORIES_STRATEGIES
-from utility.records import model_tag
+from utility.prompts import (
+    CATEGORY_NAMES,
+    SCATTERGORIES_PROMPTS,
+    SCATTERGORIES_SCORES,
+    SCATTERGORIES_STRATEGIES,
+    SCATTERGORIES_STRATEGY_HEADER,
+    SCATTERGORIES_USED_WORDS,
+)
+from utility.records import (
+    check_settings,
+    library_versions,
+    model_settings,
+    model_tag,
+    record_run,
+)
 from utility.scoring import (
     initial,
     score_answers,
@@ -44,6 +57,10 @@ class Scattergories:
     it stopped when started again. Every round reseeds the model, so its outcome
     does not depend on the games or rounds played before it in the same run. A
     model without a seed, such as GPT, plays only the first seed.
+
+    Every game records its settings and prompts in ``metadata.json``. An
+    unfinished game with other recorded settings raises an error, since its
+    rounds would not match.
     """
 
     def __init__(
@@ -111,6 +128,43 @@ class Scattergories:
         if self.rounds == "with_history":
             return "".join(rng.sample(self.letters, len(self.letters)))
         return "".join(rng.choices(self.letters, k=self.num_rounds))
+
+    def settings(self, seed: int) -> dict:
+        """Return the settings of the game with ``seed``, for the run record.
+
+        The prompts are the templates that the game fills: the strategies only
+        with strategies, and the points and used words only with history.
+        """
+        language = self.language.capitalize()
+        prompts = {"prompt": SCATTERGORIES_PROMPTS[language]}
+        if self.use_strategies:
+            prompts["strategy_header"] = SCATTERGORIES_STRATEGY_HEADER[language]
+            prompts["strategies"] = {
+                name: texts[language]
+                for name, texts in SCATTERGORIES_STRATEGIES.items()
+            }
+        if self.rounds != "without_history":
+            prompts["scores"] = SCATTERGORIES_SCORES[language]
+            prompts["used_words"] = SCATTERGORIES_USED_WORDS[language]
+        return {
+            "dataset_path": self.dataset_path,
+            "language": self.language,
+            "limit": self.limit,
+            "use_strategies": self.use_strategies,
+            "num_agents": (
+                len(SCATTERGORIES_STRATEGIES)
+                if self.use_strategies
+                else self.num_agents
+            ),
+            "rounds": self.rounds,
+            "letters": self.letter_sequence(seed),
+            "seed": seed,
+            **self.decoding,
+            **model_settings(self.model),
+            **prompts,
+            "category_names": CATEGORY_NAMES.get(language),
+            **library_versions(),
+        }
 
     def play_game(
         self,
@@ -239,6 +293,15 @@ class Scattergories:
         logger.info(f"{len(games)} games, {done} already played")
         if not pending:
             return
+        for seed, save_path in pending:
+            # The answers are generated, without log-probabilities.
+            check_settings(
+                save_path,
+                self.settings(seed),
+                overwrite=False,
+                results=None,
+                unused=("top_logprobs",),
+            )
 
         llm = Registry.from_key(self.model)
         logger.info(f"Model loaded: {self.model_name}")
@@ -246,6 +309,7 @@ class Scattergories:
         gold = load_gold(self.dataset_path, self.language)
         categories = gold["category"].unique().tolist()[: self.limit]
         for seed, save_path in pending:
+            record_run(save_path, self.settings(seed), overwrite=False)
             self.play_game(
                 llm,
                 gold=gold,
