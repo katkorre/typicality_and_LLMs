@@ -215,8 +215,9 @@ answer. An answer that cannot be parsed is final and keeps an empty value in
 The `yes_no` and `fill_gap` scores of the open models come from float32
 logits, since their bfloat16 output layer would round the logits to a coarse
 grid. The whole model must then fit on the GPUs. An answer is scored on the
-tokens that follow the chat text, as the model would generate them. GPT returns only the 20 likeliest first
-answer tokens, so its probability of an answer can be missing.
+tokens that follow the chat text, as the model would generate them. The API returns
+only the 5 likeliest first answer tokens of GPT, so the less likely of its two
+answers is missing for most members.
 
 ### Evaluation
 
@@ -249,6 +250,10 @@ log-probability of `fill_gap`. For `rating`, it also reports the bias of the
 model on the scale from 0 to 1, per quartile of human typicality. A rating
 from 1 to 7 maps to that scale as `(r - 1) / 6`, and a rating from 1 to 5 as
 `(r - 1) / 4`. The setting `yes_no` uses `p_yes / (p_yes + p_no)`.
+When the API does not return one of the two answers, the evaluation gives it the
+probability that the other leaves, `1 - p`. This counts all other tokens as the
+missing answer. Dropping these members instead would remove the ones that GPT is
+surest of. The file `results.csv` keeps the empty values.
 
 For `pairwise`, a Bradley-Terry model fitted on the winners gives every
 member a strength within its category, and the evaluation correlates that
