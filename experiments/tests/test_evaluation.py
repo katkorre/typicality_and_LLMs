@@ -104,6 +104,25 @@ def test_yes_no_correlates_the_log_odds():
     assert all(map(math.isfinite, quartiles))
 
 
+def test_yes_no_replaces_a_missing_answer_by_the_rest_of_the_probability():
+    """A missing yes or no takes the probability that the other leaves, a certain
+    answer stays finite and extreme, and a member without both has no score."""
+    df = results()
+    odds, ratio = RatingEvaluation.scores(df, "yes_no")["log_odds"]
+    partial = df.copy()
+    partial.loc[df.p_yes > 0.9, ["p_no", "logp_no"]] = np.nan
+    partial.loc[df.p_yes < 0.1, ["p_yes", "logp_yes"]] = np.nan
+    assert partial.logp_no.isna().any() and partial.logp_yes.isna().any()
+    got, unit = RatingEvaluation.scores(partial, "yes_no")["log_odds"]
+    np.testing.assert_allclose(got, odds)
+    np.testing.assert_allclose(unit, ratio)
+    names = ["p_yes", "p_no", "logp_yes", "logp_no"]
+    partial.loc[0, names] = [1.0, np.nan, 0.0, np.nan]
+    partial.loc[1, names] = np.nan
+    got, _ = RatingEvaluation.scores(partial, "yes_no")["log_odds"]
+    assert math.isfinite(got[0]) and got.idxmax() == 0 and math.isnan(got[1])
+
+
 def test_fill_gap_correlates_both_scores_without_a_scale():
     """A fill_gap template correlates the total and the mean log-probability, and
     reports no bias."""

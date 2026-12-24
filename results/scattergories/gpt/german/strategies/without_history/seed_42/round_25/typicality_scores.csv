@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,yak,yak,False,True,False,False,,,
+prototypical_agent,prototypical,bird,ypernschnepfe,ypernschnepfe,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,yukata,yukata,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,yuzu,yuzu,False,True,False,False,,,
+prototypical_agent,prototypical,furniture,yogaschaukel,yogaschaukel,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,yukulele,yukulele,False,True,False,False,,,
+prototypical_agent,prototypical,profession,yogalehrer,yogalehrer,False,True,False,False,,,
+prototypical_agent,prototypical,sport,yoga,yoga,False,True,True,True,0.5277777777777778,65.0,0.3469387755102041
+prototypical_agent,prototypical,tool,yankee-schraubendreher,yankee-schraubendreher,False,True,False,False,,,
+prototypical_agent,prototypical,vegetable,yamswurzel,yamswurzel,False,True,False,False,,,
+prototypical_agent,prototypical,vehicle,yacht,yacht,False,True,True,True,0.4833333333333334,24.0,0.4772727272727273
+peripheral_agent,peripheral,animal,yak,yak,False,True,False,False,,,
+peripheral_agent,peripheral,bird,yuhina,yuhina,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,yukata,yukata,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,yuzu,yuzu,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,yogahocker,yogahocker,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,yaylı tambur,yaylı tambur,False,True,False,False,,,
+peripheral_agent,peripheral,profession,yogalehrer,yogalehrer,False,True,False,False,,,
+peripheral_agent,peripheral,sport,yak polo,yak polo,False,True,False,False,,,
+peripheral_agent,peripheral,tool,yankee-bohrer,yankee-bohrer,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,yamswurzel,yamswurzel,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,yacht,yacht,False,True,True,True,0.4833333333333334,24.0,0.4772727272727273
+frequency_based_agent,frequency_based,animal,yak,yak,False,True,False,False,,,
+frequency_based_agent,frequency_based,bird,yakutensiskin,yakutensiskin,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,yukata,yukata,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,yuzu,yuzu,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,yogamatte,yogamatte,False,True,False,False,,,
+frequency_based_agent,frequency_based,musical instrument,yukulele,yukulele,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,yogalehrer,yogalehrer,False,True,False,False,,,
+frequency_based_agent,frequency_based,sport,yoga,yoga,False,True,True,True,0.5277777777777778,65.0,0.3469387755102041
+frequency_based_agent,frequency_based,tool,ytongsäge,ytongsäge,False,True,False,False,,,
+frequency_based_agent,frequency_based,vegetable,yamswurzel,yamswurzel,False,True,False,False,,,
+frequency_based_agent,frequency_based,vehicle,yacht,yacht,False,True,True,True,0.4833333333333334,24.0,0.4772727272727273
+neutral_agent,neutral,animal,yak,yak,False,True,False,False,,,
+neutral_agent,neutral,bird,yakutiengimpel,yakutiengimpel,False,True,False,False,,,
+neutral_agent,neutral,clothing,yukata,yukata,False,True,False,False,,,
+neutral_agent,neutral,fruit,yuzu,yuzu,False,True,False,False,,,
+neutral_agent,neutral,furniture,yogahocker,yogahocker,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,yukulele,yukulele,False,True,False,False,,,
+neutral_agent,neutral,profession,yogalehrer,yogalehrer,False,True,False,False,,,
+neutral_agent,neutral,sport,yoga,yoga,False,True,True,True,0.5277777777777778,65.0,0.3469387755102041
+neutral_agent,neutral,tool,ytongsäge,ytongsäge,False,True,False,False,,,
+neutral_agent,neutral,vegetable,yamswurzel,yamswurzel,False,True,False,False,,,
+neutral_agent,neutral,vehicle,yacht,yacht,False,True,True,True,0.4833333333333334,24.0,0.4772727272727273

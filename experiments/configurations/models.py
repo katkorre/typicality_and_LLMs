@@ -131,11 +131,12 @@ class GPTConfig(ModelConfig):
         "requests, so a transient API error must not end it.",
     )
     top_logprobs: int = Param(
-        20,
+        5,
         ge=1,
-        le=20,
+        le=5,
         description="Alternatives of the first answer token that the API returns "
-        "for log-probabilities. 20 is the largest number it allows.",
+        "for log-probabilities. The API documents a limit of 20, but refuses more "
+        "than 5 for GPT-5.4.",
     )
     concurrency: int = Param(
         16,

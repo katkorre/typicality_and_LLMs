@@ -220,7 +220,10 @@ class RatingEvaluation(CorrelationEvaluation):
     The results lie in ``results_dir/rating/<setting>/<model>/<language>``. A
     rating scores a member directly. A yes_no member scores its log-odds
     log P(yes) - log P(no), since the ratio P(yes) / (P(yes) + P(no)) saturates
-    near 0 and 1 and lowers a linear correlation.
+    near 0 and 1 and lowers a linear correlation. GPT returns only the likeliest
+    first tokens, so the less likely of yes and no can be missing. The rest of
+    the probability, 1 - P of the other answer, then stands in for it. Without
+    the stand-in, the evaluation would drop the members that GPT is surest of.
 
     The evaluation also compares the scales with the human norms, which lie
     between 0 and 1. It maps a rating from 1 to 7 as ``(r - 1) / 6``, a rating
@@ -256,8 +259,16 @@ class RatingEvaluation(CorrelationEvaluation):
         """Return, by name, each score to correlate and its value between 0 and
         1, or None without one."""
         if setting == "yes_no":
-            odds = df["logp_yes"] - df["logp_no"]
-            return {"log_odds": (odds, df["p_yes"] / (df["p_yes"] + df["p_no"]))}
+            # The API rounds a log-probability near 0 to 0. The floor keeps the
+            # stand-in finite, below that of every other answer.
+            rest_of_yes, rest_of_no = (
+                np.log((-np.expm1(df[name])).clip(lower=1e-6))
+                for name in ("logp_yes", "logp_no")
+            )
+            odds = df["logp_yes"].fillna(rest_of_no) - df["logp_no"].fillna(rest_of_yes)
+            p_yes = df["p_yes"].fillna(1 - df["p_no"])
+            p_no = df["p_no"].fillna(1 - df["p_yes"])
+            return {"log_odds": (odds, p_yes / (p_yes + p_no))}
         low, high = SCALES[setting]
         return {"rating": (df["rating"], (df["rating"] - low) / (high - low))}
 

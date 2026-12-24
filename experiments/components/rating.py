@@ -146,7 +146,9 @@ class Rating:
         return df.assign(scored=False, **empty)
 
     def run(self):
-        check_settings(self.directory, self.settings, self.overwrite)
+        # Only yes_no reads log-probabilities.
+        unused = () if self.setting == "yes_no" else ("top_logprobs",)
+        check_settings(self.directory, self.settings, self.overwrite, unused=unused)
         results = self.directory / "results.csv"
         df = self.load(results)
         pending = df[~df["scored"]]

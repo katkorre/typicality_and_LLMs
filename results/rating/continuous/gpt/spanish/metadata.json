@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "spanish",
+    "limit": null,
+    "setting": "continuous",
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "model": "gpt",
+    "seeded": false,
+    "model_name": "gpt-5.4",
+    "base_url": null,
+    "reasoning_effort": "none",
+    "max_retries": 8,
+    "top_logprobs": 5,
+    "concurrency": 16,
+    "prompt": "Usted es un experto en psicología cognitiva.\nEvalúe hasta qué punto el elemento «{member}» es típico de la categoría «{category}».\nResponda ÚNICAMENTE con un número entre 0 y 1, donde 0 significa «nada típico» y 1 significa «extremadamente típico».",
+    "category_names": {
+      "animal": "animal",
+      "body part": "parte del cuerpo",
+      "clothing": "ropa",
+      "furniture": "mueble",
+      "intelligence": "inteligencia"
+    },
+    "openai": "3.55.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-24T16:01:05+00:00",
+      "overwrite": false
+    }
+  ]
+}

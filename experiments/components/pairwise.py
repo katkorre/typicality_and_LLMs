@@ -114,7 +114,10 @@ class Pairwise:
         return pairs
 
     def run(self):
-        check_settings(self.directory, self.settings, self.overwrite)
+        # The answers are generated, without log-probabilities.
+        check_settings(
+            self.directory, self.settings, self.overwrite, unused=("top_logprobs",)
+        )
         results = self.directory / "results.csv"
         done = set()
         if results.exists() and not self.overwrite:

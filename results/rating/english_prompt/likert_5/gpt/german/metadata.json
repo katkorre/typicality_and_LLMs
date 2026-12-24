@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "german",
+    "limit": null,
+    "setting": "likert_5",
+    "max_new_tokens": 10,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "model": "gpt",
+    "seeded": false,
+    "model_name": "gpt-5.4",
+    "base_url": null,
+    "reasoning_effort": "none",
+    "max_retries": 8,
+    "top_logprobs": 20,
+    "concurrency": 16,
+    "prompt": "You are a cognitive psychology expert.\nRate how typical the item \"{member}\" is of the category \"{category}\".\nRespond with ONLY one integer from 1 to 5, where 1 means \"not typical at all\" and 5 means \"extremely typical\".",
+    "category_names": null,
+    "openai": "3.55.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-24T13:24:23+00:00",
+      "overwrite": false
+    },
+    {
+      "started": "2026-12-24T14:46:22+00:00",
+      "overwrite": false
+    }
+  ]
+}
