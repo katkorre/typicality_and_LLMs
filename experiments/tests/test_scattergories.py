@@ -1,5 +1,6 @@
 """Tests of experiment 4, Scattergories."""
 
+import json
 import logging
 from pathlib import Path
 
@@ -12,6 +13,11 @@ from components.agent import Agent, AgentAnswer
 from components.scattergories import Scattergories
 from configurations.base import GPT, LLAMA, RANDOM
 from utility.dataset import load_gold, load_members
+from utility.prompts import (
+    SCATTERGORIES_PROMPTS,
+    SCATTERGORIES_SCORES,
+    SCATTERGORIES_STRATEGIES,
+)
 from utility.records import model_tag
 from utility.scoring import initial, score_answers, score_answers_with_typicality
 
@@ -339,6 +345,43 @@ def test_an_interrupted_game_resumes_exactly(tmp_path):
         for round_idx in range(1, 7):
             path = f"round_{round_idx}/{name}.csv"
             assert (full / path).read_text() == (resumed / path).read_text(), path
+
+
+def test_a_game_records_its_prompts_and_refuses_other_settings(tmp_path):
+    """A game records the prompts it fills, and an unfinished game resumes only with
+    the recorded settings."""
+
+    def play(rounds, **overrides):
+        make_game(
+            results_dir=str(tmp_path),
+            language="spanish",
+            use_strategies=rounds != "without_history",
+            rounds=rounds,
+            model=RANDOM,
+            **overrides,
+        ).run()
+
+    def recorded(game):
+        path = tmp_path / "random" / "spanish" / game / "seed_1" / "metadata.json"
+        return json.loads(path.read_text())
+
+    play("without_history")
+    settings = recorded("no_strategies/without_history")["settings"]
+    assert settings["prompt"] == SCATTERGORIES_PROMPTS["Spanish"]
+    assert settings["letters"] == "abc" and settings["num_agents"] == 2
+    assert not {"strategies", "scores", "used_words"} & settings.keys()
+
+    play("with_history")
+    game = "strategies/with_history"
+    settings = recorded(game)["settings"]
+    assert settings["strategies"].keys() == SCATTERGORIES_STRATEGIES.keys()
+    assert settings["scores"] == SCATTERGORIES_SCORES["Spanish"]
+
+    (tmp_path / "random" / "spanish" / game / "seed_1" / "game_info.txt").unlink()
+    with pytest.raises(ValueError, match="other settings"):
+        play("with_history", temperature=0.5)
+    play("with_history")
+    assert len(recorded(game)["runs"]) == 2
 
 
 def test_a_model_without_a_seed_plays_only_the_first():

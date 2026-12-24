@@ -5,7 +5,8 @@ file ``results.csv`` holds the results, and ``metadata.json`` holds the run
 settings with the start of every run. ``prompt_root`` separates the runs whose
 prompts are not in the language of the members. A run resumes the rows that
 ``results.csv`` lacks, so it stops when the recorded settings differ from its
-own. A run that overwrites the results skips this check.
+own. A run that overwrites the results skips this check. A Scattergories game
+keeps its own ``metadata.json`` in the directory of its seed.
 """
 
 import importlib.metadata
