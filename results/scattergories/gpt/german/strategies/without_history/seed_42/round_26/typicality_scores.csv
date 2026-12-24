@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,zebra,zebra,False,True,True,True,0.8166666666666668,31.0,0.7201834862385321
+prototypical_agent,prototypical,bird,zebrafink,zebrafink,False,True,False,False,,,
+prototypical_agent,prototypical,clothing,zylinder,zylinder,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+prototypical_agent,prototypical,furniture,zweisitzer,zweisitzer,False,True,False,False,,,
+prototypical_agent,prototypical,musical instrument,zither,zither,False,True,False,False,,,
+prototypical_agent,prototypical,profession,zahnarzt,zahnarzt,False,True,True,True,0.9583333333333334,1.0,1.0
+prototypical_agent,prototypical,sport,zumba,zumba,False,True,False,False,,,
+prototypical_agent,prototypical,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+prototypical_agent,prototypical,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
+prototypical_agent,prototypical,vehicle,zug,zug,False,True,True,True,0.9833333333333334,4.0,0.9204545454545454
+peripheral_agent,peripheral,animal,zikade,zikade,False,True,False,False,,,
+peripheral_agent,peripheral,bird,zwergtaucher,zwergtaucher,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,zylinder,zylinder,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,zitronatzitrone,zitronatzitrone,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,zeitungständer,zeitungständer,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,zink,zink,False,True,False,False,,,
+peripheral_agent,peripheral,profession,zirkuspädagoge,zirkuspädagoge,False,True,False,False,,,
+peripheral_agent,peripheral,sport,zorbing,zorbing,False,True,False,False,,,
+peripheral_agent,peripheral,tool,ziehklinge,ziehklinge,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,zuckerschote,zuckerschote,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,zeppelin,zeppelin,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,zebra,zebra,False,True,True,True,0.8166666666666668,31.0,0.7201834862385321
+frequency_based_agent,frequency_based,bird,zebrafink,zebrafink,False,True,False,False,,,
+frequency_based_agent,frequency_based,clothing,zipfelmütze,zipfelmütze,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,zwetschge,zwetschge,False,True,False,False,,,
+frequency_based_agent,frequency_based,furniture,zeitungsständer,zeitungsständer,False,True,True,True,0.3229166666666667,47.0,0.09803921568627451
+frequency_based_agent,frequency_based,musical instrument,zither,zither,False,True,False,False,,,
+frequency_based_agent,frequency_based,profession,zimmermann,zimmermann,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+frequency_based_agent,frequency_based,sport,zumba,zumba,False,True,False,False,,,
+frequency_based_agent,frequency_based,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+frequency_based_agent,frequency_based,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
+frequency_based_agent,frequency_based,vehicle,zug,zug,False,True,True,True,0.9833333333333334,4.0,0.9204545454545454
+neutral_agent,neutral,animal,zebra,zebra,False,True,True,True,0.8166666666666668,31.0,0.7201834862385321
+neutral_agent,neutral,bird,zwergadler,zwergadler,False,True,False,False,,,
+neutral_agent,neutral,clothing,zipfelmütze,zipfelmütze,False,True,False,False,,,
+neutral_agent,neutral,fruit,zitrone,zitrone,False,True,True,True,0.8833333333333333,12.0,0.7023809523809523
+neutral_agent,neutral,furniture,zweisitzer,zweisitzer,False,True,False,False,,,
+neutral_agent,neutral,musical instrument,zither,zither,False,True,False,False,,,
+neutral_agent,neutral,profession,zimmermann,zimmermann,False,True,True,True,0.8166666666666668,26.0,0.8549222797927462
+neutral_agent,neutral,sport,zumba,zumba,False,True,False,False,,,
+neutral_agent,neutral,tool,zange,zange,False,True,True,True,0.9583333333333334,3.0,0.9509803921568627
+neutral_agent,neutral,vegetable,zucchini,zucchini,False,True,True,True,0.8333333333333334,17.0,0.6862745098039216
+neutral_agent,neutral,vehicle,zeppelin,zeppelin,False,True,False,False,,,

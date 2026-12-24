@@ -1,0 +1,34 @@
+{
+  "settings": {
+    "dataset_path": "../data/typicalities_dataset.csv",
+    "language": "spanish",
+    "limit": null,
+    "setting": "yes_no",
+    "answers": {
+      "yes": [
+        "Yes"
+      ],
+      "no": [
+        "No"
+      ]
+    },
+    "model": "gpt",
+    "seeded": false,
+    "model_name": "gpt-5.4",
+    "base_url": null,
+    "reasoning_effort": "none",
+    "max_retries": 8,
+    "top_logprobs": 5,
+    "concurrency": 16,
+    "prompt": "You are participating in a psychology experiment.\n\nIs \"{member}\" a prototypical example of the category \"{category}\"?\nRespond with ONLY one word: Yes or No.",
+    "category_names": null,
+    "openai": "3.55.0",
+    "cinnamon-core": "3.1.0"
+  },
+  "runs": [
+    {
+      "started": "2026-12-24T15:56:15+00:00",
+      "overwrite": false
+    }
+  ]
+}

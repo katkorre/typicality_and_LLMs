@@ -1,0 +1,21 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+prototypical_agent,prototypical,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+prototypical_agent,prototypical,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+prototypical_agent,prototypical,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+prototypical_agent,prototypical,intelligence,cociente intelectual,cociente intelectual,False,True,False,False,,,
+peripheral_agent,peripheral,animal,cochinilla,cochinilla,False,True,False,False,,,
+peripheral_agent,peripheral,body part,cóccix,cóccix,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,corsé,corsé,False,True,True,True,0.21999999999999997,80.0,0.21
+peripheral_agent,peripheral,furniture,canapé,canapé,False,True,False,False,,,
+peripheral_agent,peripheral,intelligence,clarividencia,clarividencia,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,caballo,caballo,False,True,True,True,0.9133333333333334,10.0,0.9
+frequency_based_agent,frequency_based,body part,cabeza,cabeza,False,True,True,True,1.0,1.0,0.9949494949494949
+frequency_based_agent,frequency_based,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+frequency_based_agent,frequency_based,furniture,cama,cama,False,True,True,True,0.9866666666666667,2.0,0.985
+frequency_based_agent,frequency_based,intelligence,coeficiente,coeficiente,False,True,False,False,,,
+neutral_agent,neutral,animal,corzo,corzo,False,True,False,False,,,
+neutral_agent,neutral,body part,codo,codo,False,True,True,True,0.7133333333333334,34.0,0.6666666666666666
+neutral_agent,neutral,clothing,camisa,camisa,False,True,True,True,0.9133333333333334,7.0,0.94
+neutral_agent,neutral,furniture,cómoda,cómoda,False,True,True,True,0.7799999999999999,14.0,0.87
+neutral_agent,neutral,intelligence,cociente intelectual,cociente intelectual,False,True,False,False,,,

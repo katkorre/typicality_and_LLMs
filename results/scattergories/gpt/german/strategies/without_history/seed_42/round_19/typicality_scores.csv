@@ -1,0 +1,45 @@
+agent,strategy,category,answer,answer_norm,is_blank,starts_with_letter,in_gold_category,is_valid,typicality,typicality_rank,typicality_percentile
+prototypical_agent,prototypical,animal,schaf,schaf,False,True,True,True,0.9583333333333334,11.0,0.908256880733945
+prototypical_agent,prototypical,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
+prototypical_agent,prototypical,clothing,shirt,shirt,False,True,False,False,,,
+prototypical_agent,prototypical,fruit,sternfrucht,sternfrucht,False,True,True,True,0.40740740740740744,41.0,0.047619047619047616
+prototypical_agent,prototypical,furniture,sessel,sessel,False,True,True,True,0.9583333333333334,5.0,0.9215686274509803
+prototypical_agent,prototypical,musical instrument,saxophon,saxophon,False,True,True,True,0.8083333333333332,9.0,0.8
+prototypical_agent,prototypical,profession,sekretär,sekretär,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+prototypical_agent,prototypical,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
+prototypical_agent,prototypical,tool,schraubenzieher,schraubenzieher,False,True,True,True,0.9166666666666666,6.0,0.9019607843137255
+prototypical_agent,prototypical,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+prototypical_agent,prototypical,vehicle,straßenbahn,straßenbahn,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+peripheral_agent,peripheral,animal,seegurke,seegurke,False,True,False,False,,,
+peripheral_agent,peripheral,bird,strauß,strauß,False,True,False,False,,,
+peripheral_agent,peripheral,clothing,schulterpolster,schulterpolster,False,True,False,False,,,
+peripheral_agent,peripheral,fruit,salak,salak,False,True,False,False,,,
+peripheral_agent,peripheral,furniture,sekretär,sekretär,False,True,False,False,,,
+peripheral_agent,peripheral,musical instrument,sheng,sheng,False,True,False,False,,,
+peripheral_agent,peripheral,profession,schausteller,schausteller,False,True,False,False,,,
+peripheral_agent,peripheral,sport,skeleton,skeleton,False,True,False,False,,,
+peripheral_agent,peripheral,tool,spitzzange,spitzzange,False,True,False,False,,,
+peripheral_agent,peripheral,vegetable,sprossen,sprossen,False,True,False,False,,,
+peripheral_agent,peripheral,vehicle,segway,segway,False,True,False,False,,,
+frequency_based_agent,frequency_based,animal,schaf,schaf,False,True,True,True,0.9583333333333334,11.0,0.908256880733945
+frequency_based_agent,frequency_based,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
+frequency_based_agent,frequency_based,clothing,schuh,schuh,False,True,False,False,,,
+frequency_based_agent,frequency_based,fruit,sternfrucht,sternfrucht,False,True,True,True,0.40740740740740744,41.0,0.047619047619047616
+frequency_based_agent,frequency_based,furniture,stuhl,stuhl,False,True,True,True,0.975,1.0,0.9901960784313726
+frequency_based_agent,frequency_based,musical instrument,schlagzeug,schlagzeug,False,True,True,True,0.8416666666666667,7.0,0.8375
+frequency_based_agent,frequency_based,profession,sekretär,sekretär,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+frequency_based_agent,frequency_based,sport,schwimmen,schwimmen,False,True,True,True,0.9500000000000001,2.0,0.9897959183673469
+frequency_based_agent,frequency_based,tool,schraubenzieher,schraubenzieher,False,True,True,True,0.9166666666666666,6.0,0.9019607843137255
+frequency_based_agent,frequency_based,vegetable,salat,salat,False,True,True,True,0.7916666666666666,21.0,0.5882352941176471
+frequency_based_agent,frequency_based,vehicle,straßenbahn,straßenbahn,False,True,True,True,0.9416666666666668,9.0,0.8068181818181818
+neutral_agent,neutral,animal,seehund,seehund,False,True,True,True,0.6833333333333332,64.0,0.39908256880733944
+neutral_agent,neutral,bird,spatz,spatz,False,True,True,True,0.9583333333333334,3.0,0.9705882352941176
+neutral_agent,neutral,clothing,sakko,sakko,False,True,True,True,0.8666666666666667,12.0,0.8506493506493507
+neutral_agent,neutral,fruit,sternfrucht,sternfrucht,False,True,True,True,0.40740740740740744,41.0,0.047619047619047616
+neutral_agent,neutral,furniture,sofa,sofa,False,True,True,True,0.9666666666666667,3.0,0.9509803921568627
+neutral_agent,neutral,musical instrument,sitar,sitar,False,True,False,False,,,
+neutral_agent,neutral,profession,sekretär,sekretär,False,True,True,True,0.7583333333333333,43.0,0.7694300518134715
+neutral_agent,neutral,sport,segeln,segeln,False,True,True,True,0.7166666666666667,35.0,0.6479591836734694
+neutral_agent,neutral,tool,schraubenzieher,schraubenzieher,False,True,True,True,0.9166666666666666,6.0,0.9019607843137255
+neutral_agent,neutral,vegetable,spinat,spinat,False,True,True,True,0.8666666666666667,12.0,0.7549019607843137
+neutral_agent,neutral,vehicle,segelboot,segelboot,False,True,False,False,,,
